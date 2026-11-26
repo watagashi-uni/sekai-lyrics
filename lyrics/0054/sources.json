@@ -194,6 +194,31 @@
       "url": null,
       "license": null,
       "note": "2026-11 句首校准（试点）：按默认音频 0054_01（vocalId 49）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 3 行起点、2 行句尾随下一句起点（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/start-calibration-2026-11.json"
+    },
+    {
+      "usage": "逐字时间轴",
+      "provider": "QQ音乐",
+      "recordId": "315659076",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000gqHsB2Yb8IQ",
+      "license": null,
+      "sourceFormat": "QRC",
+      "sourceRecording": "Ready Steady / Vivid BAD SQUAD",
+      "sourceAlbum": "Ready Steady/Forward",
+      "gameVocalId": 49,
+      "gameAssetbundle": "0054_01",
+      "referenceClockEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0054/source-snapshot/timing-overlay.json",
+      "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/315659076/source.words.json",
+      "playbackRows": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "wordUnits": 72,
+      "evidence": "reports/word-timing-search-2026-11-26-remaining-zero-early.json",
+      "note": "同演唱曲目，按当前默认游戏人声轨已有 CTC 逐句起止锚点拟合各保留段；只采用来源边界、实唱顺序及独立锚点均能确定的原生单元。"
     }
   ]
 }

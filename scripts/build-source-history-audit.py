@@ -45,7 +45,7 @@ def saved_batches():
         *REPORTS.glob('word-timing-search-*.json'),
         *REPORTS.glob('moesekai-singer-search-*.json'),
         *REPORTS.glob('sekaipedia-singer-search-*.json'),
-    ])
+    ], key=lambda path: path.stem)
     for path in paths:
         batch = read_json(path)
         for song in batch['songs']:
@@ -262,9 +262,9 @@ def main(history_path):
 
         for review in reviews:
             # Older raw captures may be absent, but the maintenance decision still belongs in the ledger.
-            rid = review['recordId']
+            rid = str(review['recordId'])
             qrc[rid] = {
-                'id': rid, 'title': song['title'], 'source_url': review['source_url'],
+                'id': rid, 'title': song['title'], 'source_url': review.get('source_url'),
                 **qrc.get(rid, {}),
                 'decision': review['decision'], 'reason': review['reason'],
                 'evidence': review['evidence'],

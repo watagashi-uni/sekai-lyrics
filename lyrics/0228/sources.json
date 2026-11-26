@@ -49,6 +49,48 @@
       "url": null,
       "license": null,
       "note": "2026-11 句首校准（试点）：按默认音频 vs_0228_01（vocalId 568）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 3 行起点、3 行句尾随下一句起点（LRC lineTimings）；10 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/start-calibration-2026-11.json"
+    },
+    {
+      "usage": "逐字时间轴",
+      "provider": "QQ音乐",
+      "recordId": "230365800",
+      "url": "https://y.qq.com/n/ryqq/songDetail/00379rT00mXU4K",
+      "license": null,
+      "sourceFormat": "QRC",
+      "sourceRecording": "Goodbye / Circus-P",
+      "sourceAlbum": "FIVE",
+      "gameVocalId": 568,
+      "gameAssetbundle": "vs_0228_01",
+      "referenceClockEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0228/source-snapshot/cut-map.json",
+      "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/230365800/source.words.json",
+      "playbackRows": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "wordUnits": 115,
+      "evidence": "reports/word-timing-search-2026-11-26-remaining-zero-early.json",
+      "note": "CircusP 的 FIVE 同一专辑、初音ミク录音和约 205 秒时长，按游戏实际剪辑配对。"
     }
   ]
 }

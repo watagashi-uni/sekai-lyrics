@@ -6,6 +6,7 @@ to the supplied path only. --write also updates the affected lyric assets.
 import argparse
 import collections
 import functools
+import hashlib
 import itertools
 import json
 import math
@@ -19,7 +20,7 @@ from merge_common import rows as playback_rows
 ROOT = Path(__file__).resolve().parents[1]
 LRC = re.compile(r'\[(\d+):(\d+(?:\.\d+)?)\]')
 INLINE = re.compile(r'<\d+:\d+(?:\.\d+)?>')
-BRACKETS = re.compile(r'\([^()（）]*\)|（[^()（）]*）|\[[^\[\]［］]*\]|［[^\[\]［］]*］')
+BRACKETS = re.compile(r'\([^()（）]*\)|（[^()（）]*）|\[[^\[\]［］]*\]|［[^\[\]［］]*］|【[^【】]*】|〈[^〈〉]*〉')
 LEADING_CALLOUT = re.compile(r'^(?:あ[あー]+|お[おー]+|[ao]h+)[!！,、]?\s+', re.IGNORECASE)
 PROVIDERS = {
     'qqmusic': ('QQ音乐', 'qrc'),
@@ -107,6 +108,7 @@ def source_groups(rows):
             previous = group[-1]
             if (
                 source_key(row) != source_key(other)
+                or row.get('anchoredClock') != other.get('anchoredClock')
                 or not -.08 <= other['start'] - previous['end'] <= 1.2
             ):
                 break
@@ -149,30 +151,50 @@ def matches(text, source, source_spans, group, references):
             yield offsets, 0, len(source), left, 'edit'
 
 
-def project(text, group, source, source_spans, references=()):
-    for offsets, at, length, offset, basis in matches(text, source, source_spans, group, references):
+def local_variant(text, source, group):
+    if len(group) != 1 or not source:
+        return None
+    target, offsets = spelling(text)
+    if abs(len(source) - len(target)) > 3 or source == target:
+        return None
+    # Allow a small spelling difference between two exact phrases only.
+    first = next((i for i, (a, b) in enumerate(zip(source, target)) if a != b), min(len(source), len(target)))
+    last = next((i for i, (a, b) in enumerate(zip(reversed(source), reversed(target))) if a != b),
+                min(len(source), len(target)))
+    if min(first, last) < 3 or first + last > min(len(source), len(target)):
+        return None
+    common = first + last
+    if common >= .84 * max(len(source), len(target)) and max(len(source), len(target)) - common <= 3:
+        return offsets, ((0, first, 0), (len(source) - last, last, len(target) - last))
+    return None
+
+
+def project(text, group, source, source_spans, references=(), include_variants=False):
+    variants = [
+        (offsets, ((left, size, right),), basis)
+        for offsets, left, size, right, basis in matches(text, source, source_spans, group, references)
+    ]
+    if include_variants and (variant := local_variant(text, source, group)):
+        variants.append((*variant, 'local_spelling_difference'))
+    for offsets, blocks, basis in variants:
         selected = []
-        for left, right, row, word in source_spans:
-            # A source word spanning the edge of two display lines cannot be split.
-            # Other words in the same line still have their own native times.
-            if left < at or right > at + length:
-                continue
-            chars = offsets[left - at + offset:right - at + offset]
-            if any(a[1] < b[0] for a, b in zip(chars, chars[1:])):
-                # Whitespace and symbols within a native word may be spanned.
-                # Skipped bracketed lyrics are kept outside that word.
-                if basis == 'brackets' and spelling(
-                    text.encode('utf-16-le')[chars[0][0] * 2:chars[-1][1] * 2].decode('utf-16-le')
-                )[0] != source[left:right]:
+        for at, length, offset in blocks:
+            for left, right, row, word in source_spans:
+                # Keep full native units within the matched portion of the display.
+                if left < at or right > at + length:
                     continue
-            selected.append((chars[0][0], chars[-1][1], row, word))
+                chars = offsets[left - at + offset:right - at + offset]
+                if basis == 'brackets' and unit_spelling(text, chars[0][0], chars[-1][1]) != source[left:right]:
+                    continue
+                selected.append((chars[0][0], chars[-1][1], row, word))
+        length = sum(size for _, size, _ in blocks)
         covered = sum(len(spelling(word['text'])[0]) for _, _, _, word in selected)
         if covered and covered / length >= .65 and (
             len(selected) >= 2 or covered == length and len(spelling(text)[0]) == length
         ) and all(a[1] <= b[0] for a, b in zip(selected, selected[1:])):
             coverage = covered / len(spelling(text)[0])
             if coverage >= .35:
-                yield selected, basis, coverage, at
+                yield selected, basis, coverage, blocks[0][0]
 
 
 def offset_at(anchors, key, at):
@@ -245,7 +267,7 @@ def locate(target, groups, anchors, duration, target_id=None, remap=()):
             continue
         reference = target_id is not None and any(target_id in row.get('line_ids', ()) for row in group)
         key = source_key(group[0])
-        for selected, basis, coverage, offset in project(text, group, source, spans, reference):
+        for selected, basis, coverage, offset in project(text, group, source, spans, reference, include_variants=True):
             onset = selected[0][3]['start']
             shift, anchor_count = offset_at(anchors, key, onset)
             segment = remap_at(remap, onset)
@@ -286,6 +308,10 @@ def locate(target, groups, anchors, duration, target_id=None, remap=()):
                 continue
             if basis == 'leading_callout' and not (reference or segment or anchor_count >= 2):
                 continue
+            if basis == 'local_spelling_difference' and (
+                abs(first - start) > (.32 if reference else .13) or coverage < .78
+            ):
+                continue
             # Already-timed text must agree with the recovered clock before we
             # use the same source to fill an uncovered part of the line.
             overlap = [
@@ -324,6 +350,7 @@ def locate(target, groups, anchors, duration, target_id=None, remap=()):
                         'nativeEndMs': word.get('source_end_ms'),
                         **({'nativeEndBoundMs': word['source_end_bound_ms']} if word.get('source_end_ms') is None else {}),
                         **({'clock': row['clock_location']} if row.get('clock_location') else {}),
+                        **({'anchoredClock': row['anchoredClock']} if 'anchoredClock' in row else {}),
                     }
                     for _, _, row, word in chosen
                 ],
@@ -336,7 +363,7 @@ def best_match(options):
     for option in options:
         key = tuple((w['from'], w['to'], w['start'], w['end']) for w in option['words'])
         rank = (
-            option['basis'] == 'edit',
+            option['basis'] in ('edit', 'local_spelling_difference'),
             -round(option['coverage'], 3),
             not option['reference'],
             option['rank'],
@@ -474,6 +501,120 @@ def prepare_groups(rows):
         for entries in collections_by_source.values()
         for group in source_groups(sorted(entries, key=lambda row: (row['start'], row['end'])))
     ]
+
+
+def fit_qrc_clock(points):
+    runs = []
+    for point in sorted(points):
+        source, game, _ = point
+        if runs:
+            previous_source, previous_game, _ = runs[-1][-1]
+            gap = source - previous_source
+            if 0 <= gap <= 25 and abs(game - previous_game - gap) <= .015 * gap + .020:
+                runs[-1].append(point)
+                continue
+        runs.append([point])
+    for run in runs:
+        if len(run) < 12 or len({p[2] for p in run}) < 3 or run[-1][0] - run[0][0] < 4:
+            continue
+        source_mean = statistics.mean(p[0] for p in run)
+        game_mean = statistics.mean(p[1] for p in run)
+        rate = sum((s - source_mean) * (g - game_mean) for s, g, _ in run) / sum(
+            (s - source_mean) ** 2 for s, _, _ in run
+        )
+        offset = game_mean - rate * source_mean
+        residual = max(abs(rate * source + offset - game) for source, game, _ in run)
+        if .984 <= rate <= 1.016 and residual <= .006:
+            yield {
+                'from': run[0][0], 'to': run[-1][0], 'rate': rate, 'offset': offset,
+                'maxResidual': round(residual, 6), 'anchors': run,
+            }
+
+
+def qrc_anchor_points(targets, groups, records, remap):
+    index = collections.defaultdict(lambda: collections.defaultdict(set))
+    for rid, record in records.items():
+        for row_index, _, words in record['rows']:
+            for word_index, (text, start, end) in enumerate(words):
+                if norm := spelling(text)[0]:
+                    index[rid][start, end, norm].add((row_index, word_index))
+    points = collections.defaultdict(set)
+    for target in targets:
+        existing = {(w['from'], w['to']): w for w in target.get('words', [])}
+        if len(existing) < 4:
+            continue
+        for group, stream, spans in groups:
+            provider, rid = source_key(group[0])
+            if provider != 'qqmusic' or rid not in index:
+                continue
+            if group[0]['start'] > target['end'] + 1.4 or group[-1]['end'] < target['start'] - 1.4:
+                continue
+            for selected, basis, _, _ in project(target['text'], group, stream, spans):
+                if basis == 'edit':
+                    continue
+                correction = remap_at(remap, selected[0][3]['start'])
+                agreeing = []
+                for left, right, row, native in selected:
+                    play_unit = existing.get((left, right))
+                    start, end = native.get('source_start_ms'), native.get('source_end_ms')
+                    hits = index[rid].get((start, end, spelling(native['text'])[0]), ())
+                    if not play_unit or len(hits) != 1:
+                        continue
+                    if any(
+                        abs(play_unit[k] - native[k] - (shift_at(correction, native[k]) if correction else 0)) > .024
+                        for k in ('start', 'end')
+                    ):
+                        continue
+                    agreeing.append((row, native, start, end, next(iter(hits))[0]))
+                if len(agreeing) < min(5, len(existing)) or len(agreeing) < len(selected) * .75:
+                    continue
+                for row, native, start, end, raw_row in agreeing:
+                    segment = native.get('segment_index', native.get('segment', row.get('segment_index', row.get('segment'))))
+                    clock = native.get('clock_index', row.get('clock_index'))
+                    points[rid, segment, clock].update(((start / 1000, native['start'], raw_row),
+                                                        (end / 1000, native['end'], raw_row)))
+    return points
+
+
+def project_qrc_clocks(targets, groups, records, remap, artifacts):
+    for (rid, _, _), points in qrc_anchor_points(targets, groups, records, remap).items():
+        record = records[rid]
+        archive = f'qq-native-{rid}.json'
+        clocks = artifacts.setdefault(archive, {
+            'path': f"yokohama:{record['path']}", 'sha256': record['sha256'], 'anchoredClocks': [],
+        })['anchoredClocks']
+        for fit in fit_qrc_clock(points):
+            clock_index = len(clocks)
+            clocks.append(fit)
+            for row_index, text, words in record['rows']:
+                # Long ranges of exactly equal units are not sufficient granular timing evidence.
+                lengths = collections.Counter(end - start for word, start, end in words if spelling(word)[0])
+                length_count = sum(lengths.values())
+                if length_count >= 12 and max(lengths.values()) >= .9 * length_count:
+                    continue
+                units = [
+                    {
+                        'text': word, 'start': round(fit['rate'] * start / 1000 + fit['offset'], 6),
+                        'end': round(fit['rate'] * end / 1000 + fit['offset'], 6),
+                        'source_start_ms': start, 'source_end_ms': end,
+                        'provider_word_index': word_index, 'provider_row_index': row_index,
+                    }
+                    for word_index, (word, start, end) in enumerate(words)
+                    if fit['from'] <= start / 1000 <= end / 1000 <= fit['to']
+                ]
+                if not units or not any(usable_word(w) and spelling(w['text'])[0] for w in units):
+                    continue
+                yield {
+                    'provider': 'qqmusic', 'record_id': rid, 'archive': archive, 'array': 'rows',
+                    'archive_row': row_index, 'rank': 4, 'anchoredClock': clock_index, 'line_ids': set(),
+                    'text': text, 'words': units, 'start': units[0]['start'], 'end': max(u['end'] for u in units),
+                    'metadata': {
+                        'id': rid, 'title': record['title'], 'artists': record['artists'],
+                        'url': record['source_url'], 'format': 'qrc', 'proof': {},
+                        'rawEvidence': artifacts[archive]['path'], 'rawSha256': record['sha256'],
+                        'nativeSourceUnitCount': record['native_unit_count'],
+                    },
+                }
 
 
 def matching_ids(targets, bilingual):
@@ -688,7 +829,7 @@ def apply_playback(play, targets, accepted):
         ]
 
 
-def changes_for_song(song, capture, history, provenance, report_path, write):
+def changes_for_song(song, capture, history, provenance, qq_records, report_path, write):
     folder = ROOT / song['directory']
     play = read(folder / 'lyrics.json')
     targets = playback_rows(play)
@@ -754,6 +895,14 @@ def changes_for_song(song, capture, history, provenance, report_path, write):
         entry['segments'] for entry in reversed(sources['sources'])
         if entry['usage'] == '时间轴映射修正' and entry.get('segments')
     ), [])
+    records = {
+        rid: qq_records[rid] for provider, rid in {source_key(row) for row in native}
+        if provider == 'qqmusic' and rid in qq_records and song['musicId'] in qq_records[rid]['music_ids']
+    }
+    if records:
+        derived = list(project_qrc_clocks(targets, groups, records, remap, capture['artifacts']))
+        groups.extend(prepare_groups(derived))
+        native.extend(derived)
     accepted, rejected = update_rows(targets, groups, anchors, play['duration'], ids, song['musicId'], remap)
     result.update(
         status='added_native_units' if accepted else 'no_additional_units_verified',
@@ -768,13 +917,22 @@ def changes_for_song(song, capture, history, provenance, report_path, write):
     used_files = {unit['archive'] for change in accepted for unit in change['native']}
     used_files.update(unit['clock'][0] for change in accepted for unit in change['native'] if 'clock' in unit)
     used_files.add('song-result.json')
-    result['archiveFiles'] = {
-        filename: {
-            'path': f"yokohama:{capture['path']}/{filename}",
-            'sha256': capture['artifacts'].get(filename, {}).get('sha256'),
+    result['archiveFiles'] = {}
+    for filename in sorted(used_files):
+        artifact = capture['artifacts'].get(filename, {})
+        result['archiveFiles'][filename] = {
+            'path': artifact.get('path') or f"yokohama:{capture['path']}/{filename}",
+            'sha256': artifact.get('sha256'),
         }
-        for filename in sorted(used_files)
-    }
+        used_clocks = {
+            unit['anchoredClock'] for change in accepted for unit in change['native']
+            if filename == unit['archive'] and 'anchoredClock' in unit
+        }
+        if used_clocks:
+            result['archiveFiles'][filename]['anchoredClocks'] = {
+                index: artifact['anchoredClocks'][index] for index in sorted(used_clocks)
+            }
+            result['previousPlaybackSha256'] = hashlib.sha256((folder / 'lyrics.json').read_bytes()).hexdigest()
     report = str(report_path.relative_to(ROOT)) if report_path.is_relative_to(ROOT) else str(report_path)
     for key, related in itertools.groupby(
         sorted(accepted, key=lambda x: (x['provider'], x['recordId'])),
@@ -829,14 +987,17 @@ def main():
     parser.add_argument('--only', nargs='+', type=int)
     parser.add_argument('--cuts', type=Path, action='append', default=[])
     parser.add_argument('--provenance', type=Path)
+    parser.add_argument('--qq-records', type=Path)
     args = parser.parse_args()
     capture = read(args.capture)
     for path in args.cuts:
         for mid, supplement in read(path).items():
             if mid in capture and capture[mid]['path'] == supplement['path']:
                 capture[mid]['rows'].extend(supplement['rows'])
-                capture[mid]['artifacts'].update(supplement['artifacts'])
+                for name, artifact in supplement['artifacts'].items():
+                    capture[mid]['artifacts'].setdefault(name, {}).update(artifact)
     provenance = read(args.provenance) if args.provenance else {}
+    qq_records = read(args.qq_records) if args.qq_records else {}
     history = read(args.history)['qq']
     reviews = []
     for song in read(ROOT / 'catalog.json')['songs']:
@@ -844,7 +1005,7 @@ def main():
         if args.only and music_id not in args.only:
             continue
         review = changes_for_song(
-            song, capture.get(str(music_id)), history.get(str(music_id), {}), provenance.get(str(music_id), {}),
+            song, capture.get(str(music_id)), history.get(str(music_id), {}), provenance.get(str(music_id), {}), qq_records,
             args.report, args.write,
         )
         if review:

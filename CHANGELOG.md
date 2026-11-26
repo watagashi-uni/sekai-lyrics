@@ -4,6 +4,7 @@
 
 ## 2026-11-26
 
+- 继续核查漏段，另为 118 首补入 584 行、6,765 个原生单元，其中 37 首首次有逐字。通过已采用单元核对原始 QRC 时钟，通过游戏剪辑及人声证据核对原本只有逐句的歌曲。另从独立增强 LRC 补回同一演唱位置的原生时间。[游戏版原生归档](reports/word-timing-search-2026-11-26-remaining-native.json) · [增强 LRC](reports/word-timing-search-2026-11-26-remaining-standalone.json) · [无逐字复核 0400 前](reports/word-timing-search-2026-11-26-remaining-zero-early.json) · [无逐字复核 0400 起](reports/word-timing-search-2026-11-26-zero-word-archive-02-late.json)
 - 复用已保存的游戏版原生时间，为 159 首歌补入 490 行、4,942 个逐字／逐词单元。括号和颜文字照常显示，有来源时间的部分单独高亮。剪接处只保留能映射到游戏录音的单元，同一时间标签下的重复句依实际出现次序对应。[逐行归档复核](reports/word-timing-search-2026-11-26-native-archive.json) · [增强 LRC 复核](reports/word-timing-search-2026-11-26-standalone-review.json)
 - 其中 8 首此前只有逐句时间。《セカイ》的 24 行均已补入逐字，其他歌曲按已核对的唱段补入。录音或剪辑证据不足的候选保留在跟进表。[无逐字歌曲复核](reports/word-timing-search-2026-11-26-zero-word-archive.json)
 

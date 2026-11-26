@@ -72,6 +72,8 @@ python3 scripts/recover-native-word-timing.py \
 
 先复核预览中的重复句、剪接点和分段平移，再将输出改为仓库内的新批次报告并加 `--write`。可用 `--only` 指定歌曲 ID。脚本保留歌词、译文和分唱，匹配时跳过缺少原生时刻的括号内内容，遇到剪接只保留可验证的单元。批次归档复核记录使用 `wordTimingSearch: false`，已拉取的 QQ 记录另列采用结果和原始证据。
 
+同一个已采用的 QQ 记录还有原生单元时，可在 yokohama 通过采集器的 `qq-records --ids 124 207` 导出指定歌曲的 QRC，传给导入器的 `--qq-records`。仅在原生毫秒值和文字均能对应现有游戏版单元、且至少三句已采用歌词能约束同段时钟时，才从锚点覆盖范围内补入单元。映射参数、锚点、原生文件哈希和播放文件校验值写入报告。
+
 写入后先运行 `python3 scripts/update-catalog.py`，再将同一份 `history.json` 传给 `scripts/build-source-history-audit.py`，最后构建并校验播放资源。
 
 构建脚本会按 `lyrics.json` 的原始字节计算 SHA-256，取前 16 个十六进制字符作为文件名。仅改变 JSON 排版也会改变哈希。已发布的哈希文件不覆盖。仓库的 `playback/` 只保留当前 `version.json` 引用的文件，构建时自动删除其余旧哈希文件；COS 上的旧文件不删除，供缓存着旧索引的客户端读取。
