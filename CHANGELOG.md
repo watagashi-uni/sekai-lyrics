@@ -2,6 +2,11 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)；逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 是 2026-11-12 的历史快照，下列修正未写入 Excel。
 
+## 2026-11-26
+
+- 复用已保存的游戏版原生时间，为 159 首歌补入 490 行、4,942 个逐字／逐词单元。括号和颜文字照常显示，有来源时间的部分单独高亮。剪接处只保留能映射到游戏录音的单元，同一时间标签下的重复句依实际出现次序对应。[逐行归档复核](reports/word-timing-search-2026-11-26-native-archive.json) · [增强 LRC 复核](reports/word-timing-search-2026-11-26-standalone-review.json)
+- 其中 8 首此前只有逐句时间。《セカイ》的 24 行均已补入逐字，其他歌曲按已核对的唱段补入。录音或剪辑证据不足的候选保留在跟进表。[无逐字歌曲复核](reports/word-timing-search-2026-11-26-zero-word-archive.json)
+
 ## 2026-11-21
 
 - 移除《レグルス（REMIX）》（777）和《ジグソーパズル》（796）歌词来源面板的编曲署名。
