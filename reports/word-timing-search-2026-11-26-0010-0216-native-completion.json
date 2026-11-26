@@ -1,0 +1,2623 @@
+{
+  "date": "2026-11-26",
+  "scope": "复核同发行原生来源与游戏波形剪辑。未重新请求歌词接口。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 10,
+      "title": "ハッピーシンセサイザ",
+      "wordTimingSearch": false,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "570385470",
+              "title": "ハッピーシンセサイザ",
+              "artists": [
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004R1g9a0sFkL4",
+              "format": "qrc",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385470/source.words.json",
+              "qrcXmlSha256": "09845060736bcbd784f5e31169b41d8b37286decfdc6c97854bdbc88a5209316",
+              "rawSearchEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/raw/searches/0010.json",
+              "searchQueries": [
+                {
+                  "title": "ハッピーシンセサイザ"
+                }
+              ],
+              "decision": "partial_use",
+              "reason": "采用与已验证参考网易云 2623862941 同一官方桃井愛莉／日野森雫另唱专辑的 QQ 570385470。按三段游戏剪辑直接映射，与 16 个已校准逐字句首的差值中位数 −0.030 秒。新候选的原生轴直接吻合，不叠加旧 QQ 103715818 的修正。末字「葉」跨过 129.9395 秒剪点，保留显示。"
+            }
+          ]
+        }
+      },
+      "maintenanceReview": {
+        "recordId": "570385470",
+        "decision": "partial_use",
+        "reason": "采用与已验证参考网易云 2623862941 同一官方桃井愛莉／日野森雫另唱专辑的 QQ 570385470。按三段游戏剪辑直接映射，与 16 个已校准逐字句首的差值中位数 −0.030 秒。新候选的原生轴直接吻合，不叠加旧 QQ 103715818 的修正。末字「葉」跨过 129.9395 秒剪点，保留显示。",
+        "evidence": "reports/word-timing-search-2026-11-26-0010-0216-native-completion.json"
+      },
+      "archiveReview": {
+        "decision": "added_native_units",
+        "previousWordTimedLines": 16,
+        "currentWordTimedLines": 26,
+        "additionalWordUnits": 127,
+        "proof": {
+          "reference": {
+            "id": "2623862941",
+            "title": "ハッピーシンセサイザ",
+            "artists": [
+              "桃井愛莉",
+              "日野森雫"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+            "duration_seconds": 234.3,
+            "unavailable": false,
+            "evidence": "yokohama:/data/watagashi/lyrics-alignment-trial/full-catalog/snapshots/20261110-all-v2/jobs/0010-89-alternate-alternate-vocal-airi-shizuku/candidates-1.json"
+          },
+          "cutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0010/source-snapshot/cut-map.json",
+          "vocalId": 89,
+          "coverage": 0.8209,
+          "medianScore": 0.91754,
+          "method": "waveform",
+          "segments": [
+            {
+              "source_start": 0.4825,
+              "source_end": 85.51913,
+              "target_start": 9.007,
+              "target_end": 94.04363,
+              "source_minus_target": -8.5245
+            },
+            {
+              "source_start": 157.33163,
+              "source_end": 193.2275,
+              "target_start": 94.04363,
+              "target_end": 129.9395,
+              "source_minus_target": 63.288
+            },
+            {
+              "source_start": 223.46425,
+              "source_end": 234.3,
+              "target_start": 129.9395,
+              "target_end": 140.77525,
+              "source_minus_target": 93.52475
+            }
+          ],
+          "priorCalibration": "reports/word-timing-search-2026-11-16-0010-remap.json"
+        },
+        "rows": [
+          {
+            "playbackRow": 0,
+            "cutSegment": 0,
+            "beforeInterval": [
+              10.9355,
+              14.4535
+            ],
+            "afterInterval": [
+              10.9355,
+              14.4535
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 3,
+                "sourceUnit": 0,
+                "sourceStartMs": 2442,
+                "sourceEndMs": 2554,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 1,
+                "sourceStartMs": 2554,
+                "sourceEndMs": 2603,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 2,
+                "sourceStartMs": 2603,
+                "sourceEndMs": 2708,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 3,
+                "sourceStartMs": 2708,
+                "sourceEndMs": 2814,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 4,
+                "sourceStartMs": 2815,
+                "sourceEndMs": 2938,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 5,
+                "sourceStartMs": 2938,
+                "sourceEndMs": 3041,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 6,
+                "sourceStartMs": 3041,
+                "sourceEndMs": 3265,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 7,
+                "sourceStartMs": 3265,
+                "sourceEndMs": 3409,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 8,
+                "sourceStartMs": 3409,
+                "sourceEndMs": 3555,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 9,
+                "sourceStartMs": 3555,
+                "sourceEndMs": 3711,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 0,
+                "sourceStartMs": 3711,
+                "sourceEndMs": 3985,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 1,
+                "sourceStartMs": 3985,
+                "sourceEndMs": 4250,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 3,
+                "sourceStartMs": 4250,
+                "sourceEndMs": 4738,
+                "from": 14,
+                "to": 15
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 4,
+                "sourceStartMs": 4738,
+                "sourceEndMs": 4975,
+                "from": 15,
+                "to": 16
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 5,
+                "sourceStartMs": 4975,
+                "sourceEndMs": 5435,
+                "from": 16,
+                "to": 17
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 6,
+                "sourceStartMs": 5435,
+                "sourceEndMs": 5585,
+                "from": 17,
+                "to": 18
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 7,
+                "sourceStartMs": 5585,
+                "sourceEndMs": 5865,
+                "from": 18,
+                "to": 19
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 1,
+            "cutSegment": 0,
+            "beforeInterval": [
+              14.4535,
+              18.0
+            ],
+            "afterInterval": [
+              14.3895,
+              18.0
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 5,
+                "sourceUnit": 0,
+                "sourceStartMs": 5865,
+                "sourceEndMs": 6338,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 1,
+                "sourceStartMs": 6338,
+                "sourceEndMs": 6509,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 2,
+                "sourceStartMs": 6509,
+                "sourceEndMs": 6641,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 3,
+                "sourceStartMs": 6641,
+                "sourceEndMs": 6760,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 4,
+                "sourceStartMs": 6760,
+                "sourceEndMs": 6947,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 5,
+                "sourceStartMs": 6947,
+                "sourceEndMs": 7212,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 6,
+                "sourceStartMs": 7212,
+                "sourceEndMs": 7474,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 7,
+                "sourceStartMs": 7474,
+                "sourceEndMs": 7586,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 8,
+                "sourceStartMs": 7586,
+                "sourceEndMs": 7663,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 10,
+                "sourceStartMs": 7851,
+                "sourceEndMs": 8312,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 11,
+                "sourceStartMs": 8312,
+                "sourceEndMs": 8548,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 12,
+                "sourceStartMs": 8548,
+                "sourceEndMs": 8768,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 13,
+                "sourceStartMs": 8768,
+                "sourceEndMs": 9444,
+                "from": 13,
+                "to": 14
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 18,
+            "cutSegment": 1,
+            "beforeInterval": [
+              103.533,
+              106.987
+            ],
+            "afterInterval": [
+              103.484,
+              107.044
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 49,
+                "sourceUnit": 0,
+                "sourceStartMs": 166772,
+                "sourceEndMs": 166887,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 1,
+                "sourceStartMs": 166887,
+                "sourceEndMs": 166968,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 2,
+                "sourceStartMs": 166968,
+                "sourceEndMs": 167088,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 3,
+                "sourceStartMs": 167089,
+                "sourceEndMs": 167168,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 4,
+                "sourceStartMs": 167168,
+                "sourceEndMs": 167289,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 5,
+                "sourceStartMs": 167289,
+                "sourceEndMs": 167361,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 6,
+                "sourceStartMs": 167362,
+                "sourceEndMs": 167519,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 7,
+                "sourceStartMs": 167519,
+                "sourceEndMs": 167654,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 8,
+                "sourceStartMs": 167654,
+                "sourceEndMs": 167880,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 9,
+                "sourceStartMs": 167880,
+                "sourceEndMs": 168052,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 0,
+                "sourceStartMs": 168052,
+                "sourceEndMs": 168426,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 1,
+                "sourceStartMs": 168426,
+                "sourceEndMs": 168672,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 3,
+                "sourceStartMs": 168672,
+                "sourceEndMs": 169133,
+                "from": 14,
+                "to": 15
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 4,
+                "sourceStartMs": 169133,
+                "sourceEndMs": 169355,
+                "from": 15,
+                "to": 16
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 5,
+                "sourceStartMs": 169355,
+                "sourceEndMs": 169796,
+                "from": 16,
+                "to": 17
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 6,
+                "sourceStartMs": 169796,
+                "sourceEndMs": 169938,
+                "from": 17,
+                "to": 18
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 7,
+                "sourceStartMs": 169938,
+                "sourceEndMs": 170332,
+                "from": 18,
+                "to": 19
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 19,
+            "cutSegment": 1,
+            "beforeInterval": [
+              106.987,
+              110.56
+            ],
+            "afterInterval": [
+              106.987,
+              110.607
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 51,
+                "sourceUnit": 0,
+                "sourceStartMs": 170332,
+                "sourceEndMs": 170760,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 1,
+                "sourceStartMs": 170760,
+                "sourceEndMs": 170950,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 2,
+                "sourceStartMs": 170950,
+                "sourceEndMs": 171066,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 3,
+                "sourceStartMs": 171066,
+                "sourceEndMs": 171098,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 4,
+                "sourceStartMs": 171098,
+                "sourceEndMs": 171344,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 5,
+                "sourceStartMs": 171344,
+                "sourceEndMs": 171605,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 6,
+                "sourceStartMs": 171605,
+                "sourceEndMs": 171802,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 7,
+                "sourceStartMs": 171802,
+                "sourceEndMs": 171935,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 8,
+                "sourceStartMs": 171935,
+                "sourceEndMs": 172029,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 10,
+                "sourceStartMs": 172257,
+                "sourceEndMs": 172689,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 11,
+                "sourceStartMs": 172689,
+                "sourceEndMs": 172926,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 12,
+                "sourceStartMs": 172926,
+                "sourceEndMs": 173150,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 13,
+                "sourceStartMs": 173150,
+                "sourceEndMs": 173895,
+                "from": 13,
+                "to": 14
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 20,
+            "cutSegment": 1,
+            "beforeInterval": [
+              111.04,
+              114.556
+            ],
+            "afterInterval": [
+              110.976,
+              114.556
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 52,
+                "sourceUnit": 0,
+                "sourceStartMs": 174264,
+                "sourceEndMs": 174556,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 1,
+                "sourceStartMs": 174556,
+                "sourceEndMs": 174787,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 2,
+                "sourceStartMs": 174787,
+                "sourceEndMs": 174987,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 3,
+                "sourceStartMs": 174987,
+                "sourceEndMs": 175121,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 4,
+                "sourceStartMs": 175121,
+                "sourceEndMs": 175135,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 6,
+                "sourceStartMs": 175292,
+                "sourceEndMs": 175427,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 7,
+                "sourceStartMs": 175427,
+                "sourceEndMs": 175643,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 8,
+                "sourceStartMs": 175643,
+                "sourceEndMs": 175816,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 9,
+                "sourceStartMs": 175816,
+                "sourceEndMs": 175863,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 11,
+                "sourceStartMs": 176001,
+                "sourceEndMs": 176253,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 13,
+                "sourceStartMs": 176253,
+                "sourceEndMs": 176472,
+                "from": 13,
+                "to": 14
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 14,
+                "sourceStartMs": 176472,
+                "sourceEndMs": 176689,
+                "from": 14,
+                "to": 15
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 15,
+                "sourceStartMs": 176689,
+                "sourceEndMs": 177162,
+                "from": 15,
+                "to": 16
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 16,
+                "sourceStartMs": 177162,
+                "sourceEndMs": 177534,
+                "from": 16,
+                "to": 17
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 17,
+                "sourceStartMs": 177534,
+                "sourceEndMs": 177739,
+                "from": 17,
+                "to": 18
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 21,
+            "cutSegment": 1,
+            "beforeInterval": [
+              114.556,
+              118.13
+            ],
+            "afterInterval": [
+              114.54,
+              118.142
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 53,
+                "sourceUnit": 0,
+                "sourceStartMs": 177828,
+                "sourceEndMs": 178054,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 1,
+                "sourceStartMs": 178054,
+                "sourceEndMs": 178285,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 2,
+                "sourceStartMs": 178285,
+                "sourceEndMs": 178470,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 3,
+                "sourceStartMs": 178470,
+                "sourceEndMs": 178692,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 4,
+                "sourceStartMs": 178692,
+                "sourceEndMs": 178931,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 5,
+                "sourceStartMs": 178931,
+                "sourceEndMs": 179167,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 6,
+                "sourceStartMs": 179167,
+                "sourceEndMs": 179380,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 7,
+                "sourceStartMs": 179380,
+                "sourceEndMs": 179781,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 9,
+                "sourceStartMs": 179781,
+                "sourceEndMs": 180013,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 10,
+                "sourceStartMs": 180013,
+                "sourceEndMs": 180237,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 11,
+                "sourceStartMs": 180237,
+                "sourceEndMs": 180655,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 12,
+                "sourceStartMs": 180655,
+                "sourceEndMs": 181430,
+                "from": 12,
+                "to": 13
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 22,
+            "cutSegment": 1,
+            "beforeInterval": [
+              118.8,
+              122.491
+            ],
+            "afterInterval": [
+              118.778,
+              122.491
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 54,
+                "sourceUnit": 0,
+                "sourceStartMs": 182066,
+                "sourceEndMs": 182566,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 1,
+                "sourceStartMs": 182566,
+                "sourceEndMs": 182827,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 2,
+                "sourceStartMs": 182827,
+                "sourceEndMs": 182994,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 3,
+                "sourceStartMs": 182994,
+                "sourceEndMs": 183141,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 4,
+                "sourceStartMs": 183141,
+                "sourceEndMs": 183377,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 5,
+                "sourceStartMs": 183377,
+                "sourceEndMs": 183534,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 6,
+                "sourceStartMs": 183534,
+                "sourceEndMs": 183655,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 7,
+                "sourceStartMs": 183655,
+                "sourceEndMs": 183798,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 9,
+                "sourceStartMs": 184007,
+                "sourceEndMs": 184466,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 10,
+                "sourceStartMs": 184466,
+                "sourceEndMs": 184715,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 11,
+                "sourceStartMs": 184715,
+                "sourceEndMs": 185059,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 12,
+                "sourceStartMs": 185059,
+                "sourceEndMs": 185409,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 13,
+                "sourceStartMs": 185409,
+                "sourceEndMs": 185722,
+                "from": 13,
+                "to": 14
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 23,
+            "cutSegment": 1,
+            "beforeInterval": [
+              122.491,
+              125.7
+            ],
+            "afterInterval": [
+              122.491,
+              125.731
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 55,
+                "sourceUnit": 0,
+                "sourceStartMs": 185848,
+                "sourceEndMs": 186370,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 1,
+                "sourceStartMs": 186370,
+                "sourceEndMs": 186600,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 2,
+                "sourceStartMs": 186600,
+                "sourceEndMs": 186816,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 3,
+                "sourceStartMs": 186816,
+                "sourceEndMs": 186959,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 4,
+                "sourceStartMs": 186959,
+                "sourceEndMs": 187341,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 6,
+                "sourceStartMs": 187341,
+                "sourceEndMs": 187567,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 7,
+                "sourceStartMs": 187567,
+                "sourceEndMs": 187789,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 8,
+                "sourceStartMs": 187789,
+                "sourceEndMs": 188011,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 9,
+                "sourceStartMs": 188011,
+                "sourceEndMs": 189019,
+                "from": 9,
+                "to": 10
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "playbackRow": 24,
+            "cutSegment": 1,
+            "beforeInterval": [
+              126.39,
+              130.128
+            ],
+            "afterInterval": [
+              126.366,
+              130.128
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 56,
+                "sourceUnit": 0,
+                "sourceStartMs": 189654,
+                "sourceEndMs": 190361,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 1,
+                "sourceStartMs": 190361,
+                "sourceEndMs": 190741,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 2,
+                "sourceStartMs": 190741,
+                "sourceEndMs": 190961,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 3,
+                "sourceStartMs": 190961,
+                "sourceEndMs": 191096,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 4,
+                "sourceStartMs": 191096,
+                "sourceEndMs": 191353,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 6,
+                "sourceStartMs": 191578,
+                "sourceEndMs": 191957,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 7,
+                "sourceStartMs": 191957,
+                "sourceEndMs": 192148,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 8,
+                "sourceStartMs": 192148,
+                "sourceEndMs": 192302,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 9,
+                "sourceStartMs": 192302,
+                "sourceEndMs": 192543,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 11,
+                "sourceStartMs": 192543,
+                "sourceEndMs": 192977,
+                "from": 11,
+                "to": 12
+              }
+            ],
+            "heldUnits": [
+              {
+                "sourceRow": 56,
+                "sourceUnit": 12,
+                "sourceStartMs": 192977,
+                "sourceEndMs": 193282,
+                "from": 12,
+                "to": 13,
+                "reason": "源单元延伸过游戏剪点。"
+              }
+            ]
+          },
+          {
+            "playbackRow": 25,
+            "cutSegment": 2,
+            "beforeInterval": [
+              130.128,
+              133.46
+            ],
+            "afterInterval": [
+              130.128,
+              133.46
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 68,
+                "sourceUnit": 0,
+                "sourceStartMs": 223715,
+                "sourceEndMs": 224100,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 1,
+                "sourceStartMs": 224101,
+                "sourceEndMs": 224356,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 2,
+                "sourceStartMs": 224356,
+                "sourceEndMs": 224713,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 3,
+                "sourceStartMs": 224714,
+                "sourceEndMs": 225082,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 4,
+                "sourceStartMs": 225082,
+                "sourceEndMs": 225579,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 5,
+                "sourceStartMs": 225579,
+                "sourceEndMs": 225806,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 6,
+                "sourceStartMs": 225806,
+                "sourceEndMs": 226012,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 7,
+                "sourceStartMs": 226012,
+                "sourceEndMs": 226961,
+                "from": 7,
+                "to": 8
+              }
+            ],
+            "heldUnits": []
+          }
+        ],
+        "enhancedLrcRows": [
+          {
+            "physicalLrcRow": 3,
+            "cueStart": 10.935,
+            "cutSegment": 0,
+            "units": [
+              {
+                "sourceRow": 3,
+                "sourceUnit": 0,
+                "sourceStartMs": 2442,
+                "sourceEndMs": 2554,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 1,
+                "sourceStartMs": 2554,
+                "sourceEndMs": 2603,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 2,
+                "sourceStartMs": 2603,
+                "sourceEndMs": 2708,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 3,
+                "sourceStartMs": 2708,
+                "sourceEndMs": 2814,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 4,
+                "sourceStartMs": 2815,
+                "sourceEndMs": 2938,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 5,
+                "sourceStartMs": 2938,
+                "sourceEndMs": 3041,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 6,
+                "sourceStartMs": 3041,
+                "sourceEndMs": 3265,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 7,
+                "sourceStartMs": 3265,
+                "sourceEndMs": 3409,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 8,
+                "sourceStartMs": 3409,
+                "sourceEndMs": 3555,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 3,
+                "sourceUnit": 9,
+                "sourceStartMs": 3555,
+                "sourceEndMs": 3711,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 0,
+                "sourceStartMs": 3711,
+                "sourceEndMs": 3985,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 1,
+                "sourceStartMs": 3985,
+                "sourceEndMs": 4250,
+                "from": 12,
+                "to": 13
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 4,
+            "cueStart": 12.701,
+            "cutSegment": 0,
+            "units": [
+              {
+                "sourceRow": 4,
+                "sourceUnit": 3,
+                "sourceStartMs": 4250,
+                "sourceEndMs": 4738,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 4,
+                "sourceStartMs": 4738,
+                "sourceEndMs": 4975,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 5,
+                "sourceStartMs": 4975,
+                "sourceEndMs": 5435,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 6,
+                "sourceStartMs": 5435,
+                "sourceEndMs": 5585,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 7,
+                "sourceStartMs": 5585,
+                "sourceEndMs": 5865,
+                "from": 4,
+                "to": 5
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 5,
+            "cueStart": 14.453,
+            "cutSegment": 0,
+            "units": [
+              {
+                "sourceRow": 5,
+                "sourceUnit": 0,
+                "sourceStartMs": 5865,
+                "sourceEndMs": 6338,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 1,
+                "sourceStartMs": 6338,
+                "sourceEndMs": 6509,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 2,
+                "sourceStartMs": 6509,
+                "sourceEndMs": 6641,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 3,
+                "sourceStartMs": 6641,
+                "sourceEndMs": 6760,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 4,
+                "sourceStartMs": 6760,
+                "sourceEndMs": 6947,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 5,
+                "sourceStartMs": 6947,
+                "sourceEndMs": 7212,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 6,
+                "sourceStartMs": 7212,
+                "sourceEndMs": 7474,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 7,
+                "sourceStartMs": 7474,
+                "sourceEndMs": 7586,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 8,
+                "sourceStartMs": 7586,
+                "sourceEndMs": 7663,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 10,
+                "sourceStartMs": 7851,
+                "sourceEndMs": 8312,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 11,
+                "sourceStartMs": 8312,
+                "sourceEndMs": 8548,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 12,
+                "sourceStartMs": 8548,
+                "sourceEndMs": 8768,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 5,
+                "sourceUnit": 13,
+                "sourceStartMs": 8768,
+                "sourceEndMs": 9444,
+                "from": 13,
+                "to": 14
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 28,
+            "cueStart": 103.533,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 49,
+                "sourceUnit": 0,
+                "sourceStartMs": 166772,
+                "sourceEndMs": 166887,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 1,
+                "sourceStartMs": 166887,
+                "sourceEndMs": 166968,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 2,
+                "sourceStartMs": 166968,
+                "sourceEndMs": 167088,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 3,
+                "sourceStartMs": 167089,
+                "sourceEndMs": 167168,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 4,
+                "sourceStartMs": 167168,
+                "sourceEndMs": 167289,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 5,
+                "sourceStartMs": 167289,
+                "sourceEndMs": 167361,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 6,
+                "sourceStartMs": 167362,
+                "sourceEndMs": 167519,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 7,
+                "sourceStartMs": 167519,
+                "sourceEndMs": 167654,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 8,
+                "sourceStartMs": 167654,
+                "sourceEndMs": 167880,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 49,
+                "sourceUnit": 9,
+                "sourceStartMs": 167880,
+                "sourceEndMs": 168052,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 0,
+                "sourceStartMs": 168052,
+                "sourceEndMs": 168426,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 1,
+                "sourceStartMs": 168426,
+                "sourceEndMs": 168672,
+                "from": 12,
+                "to": 13
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 29,
+            "cueStart": 105.304,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 50,
+                "sourceUnit": 3,
+                "sourceStartMs": 168672,
+                "sourceEndMs": 169133,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 4,
+                "sourceStartMs": 169133,
+                "sourceEndMs": 169355,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 5,
+                "sourceStartMs": 169355,
+                "sourceEndMs": 169796,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 6,
+                "sourceStartMs": 169796,
+                "sourceEndMs": 169938,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 50,
+                "sourceUnit": 7,
+                "sourceStartMs": 169938,
+                "sourceEndMs": 170332,
+                "from": 4,
+                "to": 5
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 30,
+            "cueStart": 106.987,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 51,
+                "sourceUnit": 0,
+                "sourceStartMs": 170332,
+                "sourceEndMs": 170760,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 1,
+                "sourceStartMs": 170760,
+                "sourceEndMs": 170950,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 2,
+                "sourceStartMs": 170950,
+                "sourceEndMs": 171066,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 3,
+                "sourceStartMs": 171066,
+                "sourceEndMs": 171098,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 4,
+                "sourceStartMs": 171098,
+                "sourceEndMs": 171344,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 5,
+                "sourceStartMs": 171344,
+                "sourceEndMs": 171605,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 6,
+                "sourceStartMs": 171605,
+                "sourceEndMs": 171802,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 7,
+                "sourceStartMs": 171802,
+                "sourceEndMs": 171935,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 8,
+                "sourceStartMs": 171935,
+                "sourceEndMs": 172029,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 10,
+                "sourceStartMs": 172257,
+                "sourceEndMs": 172689,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 11,
+                "sourceStartMs": 172689,
+                "sourceEndMs": 172926,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 12,
+                "sourceStartMs": 172926,
+                "sourceEndMs": 173150,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 51,
+                "sourceUnit": 13,
+                "sourceStartMs": 173150,
+                "sourceEndMs": 173895,
+                "from": 13,
+                "to": 14
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 31,
+            "cueStart": 111.04,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 52,
+                "sourceUnit": 0,
+                "sourceStartMs": 174264,
+                "sourceEndMs": 174556,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 1,
+                "sourceStartMs": 174556,
+                "sourceEndMs": 174787,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 2,
+                "sourceStartMs": 174787,
+                "sourceEndMs": 174987,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 3,
+                "sourceStartMs": 174987,
+                "sourceEndMs": 175121,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 4,
+                "sourceStartMs": 175121,
+                "sourceEndMs": 175135,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 6,
+                "sourceStartMs": 175292,
+                "sourceEndMs": 175427,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 7,
+                "sourceStartMs": 175427,
+                "sourceEndMs": 175643,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 8,
+                "sourceStartMs": 175643,
+                "sourceEndMs": 175816,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 9,
+                "sourceStartMs": 175816,
+                "sourceEndMs": 175863,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 11,
+                "sourceStartMs": 176001,
+                "sourceEndMs": 176253,
+                "from": 11,
+                "to": 12
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 32,
+            "cueStart": 112.906,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 52,
+                "sourceUnit": 13,
+                "sourceStartMs": 176253,
+                "sourceEndMs": 176472,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 14,
+                "sourceStartMs": 176472,
+                "sourceEndMs": 176689,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 15,
+                "sourceStartMs": 176689,
+                "sourceEndMs": 177162,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 16,
+                "sourceStartMs": 177162,
+                "sourceEndMs": 177534,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 17,
+                "sourceStartMs": 177534,
+                "sourceEndMs": 177739,
+                "from": 4,
+                "to": 5
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 33,
+            "cueStart": 114.556,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 53,
+                "sourceUnit": 0,
+                "sourceStartMs": 177828,
+                "sourceEndMs": 178054,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 1,
+                "sourceStartMs": 178054,
+                "sourceEndMs": 178285,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 2,
+                "sourceStartMs": 178285,
+                "sourceEndMs": 178470,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 3,
+                "sourceStartMs": 178470,
+                "sourceEndMs": 178692,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 4,
+                "sourceStartMs": 178692,
+                "sourceEndMs": 178931,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 5,
+                "sourceStartMs": 178931,
+                "sourceEndMs": 179167,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 6,
+                "sourceStartMs": 179167,
+                "sourceEndMs": 179380,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 7,
+                "sourceStartMs": 179380,
+                "sourceEndMs": 179781,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 9,
+                "sourceStartMs": 179781,
+                "sourceEndMs": 180013,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 10,
+                "sourceStartMs": 180013,
+                "sourceEndMs": 180237,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 11,
+                "sourceStartMs": 180237,
+                "sourceEndMs": 180655,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 53,
+                "sourceUnit": 12,
+                "sourceStartMs": 180655,
+                "sourceEndMs": 181430,
+                "from": 12,
+                "to": 13
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 34,
+            "cueStart": 118.8,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 54,
+                "sourceUnit": 0,
+                "sourceStartMs": 182066,
+                "sourceEndMs": 182566,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 1,
+                "sourceStartMs": 182566,
+                "sourceEndMs": 182827,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 2,
+                "sourceStartMs": 182827,
+                "sourceEndMs": 182994,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 3,
+                "sourceStartMs": 182994,
+                "sourceEndMs": 183141,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 4,
+                "sourceStartMs": 183141,
+                "sourceEndMs": 183377,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 5,
+                "sourceStartMs": 183377,
+                "sourceEndMs": 183534,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 6,
+                "sourceStartMs": 183534,
+                "sourceEndMs": 183655,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 7,
+                "sourceStartMs": 183655,
+                "sourceEndMs": 183798,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 9,
+                "sourceStartMs": 184007,
+                "sourceEndMs": 184466,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 10,
+                "sourceStartMs": 184466,
+                "sourceEndMs": 184715,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 11,
+                "sourceStartMs": 184715,
+                "sourceEndMs": 185059,
+                "from": 11,
+                "to": 12
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 12,
+                "sourceStartMs": 185059,
+                "sourceEndMs": 185409,
+                "from": 12,
+                "to": 13
+              },
+              {
+                "sourceRow": 54,
+                "sourceUnit": 13,
+                "sourceStartMs": 185409,
+                "sourceEndMs": 185722,
+                "from": 13,
+                "to": 14
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 35,
+            "cueStart": 122.491,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 55,
+                "sourceUnit": 0,
+                "sourceStartMs": 185848,
+                "sourceEndMs": 186370,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 1,
+                "sourceStartMs": 186370,
+                "sourceEndMs": 186600,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 2,
+                "sourceStartMs": 186600,
+                "sourceEndMs": 186816,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 3,
+                "sourceStartMs": 186816,
+                "sourceEndMs": 186959,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 4,
+                "sourceStartMs": 186959,
+                "sourceEndMs": 187341,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 6,
+                "sourceStartMs": 187341,
+                "sourceEndMs": 187567,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 7,
+                "sourceStartMs": 187567,
+                "sourceEndMs": 187789,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 8,
+                "sourceStartMs": 187789,
+                "sourceEndMs": 188011,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 9,
+                "sourceStartMs": 188011,
+                "sourceEndMs": 189019,
+                "from": 9,
+                "to": 10
+              }
+            ],
+            "heldUnits": []
+          },
+          {
+            "physicalLrcRow": 36,
+            "cueStart": 126.39,
+            "cutSegment": 1,
+            "units": [
+              {
+                "sourceRow": 56,
+                "sourceUnit": 0,
+                "sourceStartMs": 189654,
+                "sourceEndMs": 190361,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 1,
+                "sourceStartMs": 190361,
+                "sourceEndMs": 190741,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 2,
+                "sourceStartMs": 190741,
+                "sourceEndMs": 190961,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 3,
+                "sourceStartMs": 190961,
+                "sourceEndMs": 191096,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 4,
+                "sourceStartMs": 191096,
+                "sourceEndMs": 191353,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 6,
+                "sourceStartMs": 191578,
+                "sourceEndMs": 191957,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 7,
+                "sourceStartMs": 191957,
+                "sourceEndMs": 192148,
+                "from": 7,
+                "to": 8
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 8,
+                "sourceStartMs": 192148,
+                "sourceEndMs": 192302,
+                "from": 8,
+                "to": 9
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 9,
+                "sourceStartMs": 192302,
+                "sourceEndMs": 192543,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "sourceRow": 56,
+                "sourceUnit": 11,
+                "sourceStartMs": 192543,
+                "sourceEndMs": 192977,
+                "from": 11,
+                "to": 12
+              }
+            ],
+            "heldUnits": [
+              {
+                "sourceRow": 56,
+                "sourceUnit": 12,
+                "sourceStartMs": 192977,
+                "sourceEndMs": 193282,
+                "from": 12,
+                "to": 13,
+                "reason": "源单元延伸过游戏剪点。"
+              }
+            ]
+          },
+          {
+            "physicalLrcRow": 37,
+            "cueStart": 130.128,
+            "cutSegment": 2,
+            "units": [
+              {
+                "sourceRow": 68,
+                "sourceUnit": 0,
+                "sourceStartMs": 223715,
+                "sourceEndMs": 224100,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 1,
+                "sourceStartMs": 224101,
+                "sourceEndMs": 224356,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 2,
+                "sourceStartMs": 224356,
+                "sourceEndMs": 224713,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 3,
+                "sourceStartMs": 224714,
+                "sourceEndMs": 225082,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 4,
+                "sourceStartMs": 225082,
+                "sourceEndMs": 225579,
+                "from": 4,
+                "to": 5
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 5,
+                "sourceStartMs": 225579,
+                "sourceEndMs": 225806,
+                "from": 5,
+                "to": 6
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 6,
+                "sourceStartMs": 225806,
+                "sourceEndMs": 226012,
+                "from": 6,
+                "to": 7
+              },
+              {
+                "sourceRow": 68,
+                "sourceUnit": 7,
+                "sourceStartMs": 226012,
+                "sourceEndMs": 226961,
+                "from": 7,
+                "to": 8
+              }
+            ],
+            "heldUnits": []
+          }
+        ],
+        "existingWordsCopiedToBilingualRows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "musicId": 216,
+      "title": "ルカルカ★ナイトフィーバー",
+      "wordTimingSearch": false,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "107669200",
+              "title": "ルカルカ★ナイトフィーバー (露卡露卡★狂欢之夜)",
+              "artists": [
+                "巡音流歌 (巡音ルカ)"
+              ],
+              "album": "初音ミク-Project DIVA-extend Complete Collection",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000DtOGU3mPnIG",
+              "format": "qrc",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107669200/source.words.json",
+              "qrcXmlSha256": "43c6f37381d91747ca3c7d1358596744764b0ab6d9cdb730b1dc17750142d11c",
+              "rawSearchEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/raw/searches/0216.json",
+              "searchQueries": [
+                {
+                  "title": "ルカルカ★ナイトフィーバー"
+                }
+              ],
+              "decision": "partial_use",
+              "reason": "QQ 107669200 与选定的网易云 28844024 同为 Project DIVA-extend Complete Collection 的巡音ルカ录音。使用前奏波形映射，五个原生单元位于已经独立核对过、无需平移的前奏；保留原有「(woo!)」且不套用后段修正。"
+            }
+          ]
+        }
+      },
+      "maintenanceReview": {
+        "recordId": "107669200",
+        "decision": "partial_use",
+        "reason": "QQ 107669200 与选定的网易云 28844024 同为 Project DIVA-extend Complete Collection 的巡音ルカ录音。使用前奏波形映射，五个原生单元位于已经独立核对过、无需平移的前奏；保留原有「(woo!)」且不套用后段修正。",
+        "evidence": "reports/word-timing-search-2026-11-26-0010-0216-native-completion.json"
+      },
+      "archiveReview": {
+        "decision": "added_native_units",
+        "previousWordTimedLines": 34,
+        "currentWordTimedLines": 35,
+        "additionalWordUnits": 5,
+        "proof": {
+          "reference": {
+            "id": "28844024",
+            "title": "ルカルカ★ナイトフィーバー",
+            "artists": [
+              "巡音ルカ",
+              "samfree"
+            ],
+            "album": "初音ミク-Project DIVA-extend Complete Collection",
+            "duration_seconds": 240.4,
+            "unavailable": false,
+            "evidence": "yokohama:/data/watagashi/lyrics-alignment-trial/full-catalog/snapshots/20261110-all-v2/jobs/0216-532-vocaloid/candidates-1.json"
+          },
+          "cutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0216/source-snapshot/cut-map.json",
+          "vocalId": 532,
+          "coverage": 0.913,
+          "medianScore": 0.927346,
+          "method": "waveform",
+          "segments": [
+            {
+              "source_start": 0.0,
+              "source_end": 73.34775,
+              "target_start": 8.803,
+              "target_end": 82.15075,
+              "source_minus_target": -8.803
+            },
+            {
+              "source_start": 139.34625,
+              "source_end": 157.74387,
+              "target_start": 82.15075,
+              "target_end": 100.54837,
+              "source_minus_target": 57.1955
+            },
+            {
+              "source_start": 181.74312,
+              "source_end": 207.56725,
+              "target_start": 100.54837,
+              "target_end": 126.3725,
+              "source_minus_target": 81.19475
+            },
+            {
+              "source_start": 219.56675,
+              "source_end": 240.19425,
+              "target_start": 126.3725,
+              "target_end": 147.0,
+              "source_minus_target": 93.19425
+            }
+          ],
+          "priorCalibration": "reports/word-timing-search-2026-11-16-0216-remap.json"
+        },
+        "rows": [
+          {
+            "playbackRow": 0,
+            "cutSegment": 0,
+            "beforeInterval": [
+              9.205,
+              11.095
+            ],
+            "afterInterval": [
+              9.205,
+              11.095
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 4,
+                "sourceUnit": 0,
+                "sourceStartMs": 650,
+                "sourceEndMs": 881,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 1,
+                "sourceStartMs": 881,
+                "sourceEndMs": 1088,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 2,
+                "sourceStartMs": 1088,
+                "sourceEndMs": 1263,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 3,
+                "sourceStartMs": 1263,
+                "sourceEndMs": 1446,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 4,
+                "sourceStartMs": 1446,
+                "sourceEndMs": 1837,
+                "from": 4,
+                "to": 5
+              }
+            ],
+            "untimedSuffix": "☆ (woo!) 没有来源时间。"
+          }
+        ],
+        "enhancedLrcRows": [
+          {
+            "physicalLrcRow": 3,
+            "cueStart": 9.205,
+            "cutSegment": 0,
+            "units": [
+              {
+                "sourceRow": 4,
+                "sourceUnit": 0,
+                "sourceStartMs": 650,
+                "sourceEndMs": 881,
+                "from": 0,
+                "to": 1
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 1,
+                "sourceStartMs": 881,
+                "sourceEndMs": 1088,
+                "from": 1,
+                "to": 2
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 2,
+                "sourceStartMs": 1088,
+                "sourceEndMs": 1263,
+                "from": 2,
+                "to": 3
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 3,
+                "sourceStartMs": 1263,
+                "sourceEndMs": 1446,
+                "from": 3,
+                "to": 4
+              },
+              {
+                "sourceRow": 4,
+                "sourceUnit": 4,
+                "sourceStartMs": 1446,
+                "sourceEndMs": 1837,
+                "from": 4,
+                "to": 5
+              }
+            ],
+            "heldUnits": []
+          }
+        ],
+        "existingWordsCopiedToBilingualRows": []
+      }
+    }
+  ]
+}
