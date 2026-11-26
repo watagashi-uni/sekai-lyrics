@@ -433,16 +433,43 @@ def capture_cuts(stage, *, selected):
                 yield str(int(folder.name)), captured
 
 
+def capture_qq_records(archive, music_ids):
+    root = archive / 'deliverables/qq-native-sources'
+    for record in read(root / 'catalog.json')['records']:
+        if (
+            record.get('source_format') != 'qrc' or not record.get('has_lyric_content')
+            or not music_ids.intersection(record['music_ids'])
+        ):
+            continue
+        path = root / record['words_json_path']
+        content = path.read_bytes()
+        facts = select(record, 'id title artists source_url qrc_xml_sha256 native_unit_count music_ids')
+        facts.update(
+            path=str(path),
+            sha256=sha256(content),
+            rows=[
+                [row['row_index'], row['text'], [[w['text'], w['start_ms'], w['end_ms']] for w in row['words']]]
+                for row in json.loads(content)['rows'] if row['words']
+            ],
+        )
+        yield str(record['id']), facts
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('component', choices=['stage', 'cuts', 'selected-cuts', 'provenance'])
+    parser.add_argument('component', choices=['stage', 'cuts', 'selected-cuts', 'provenance', 'qq-records'])
     parser.add_argument('--archive', type=Path, default=DEFAULT_ROOT)
+    parser.add_argument('--ids', type=int, nargs='+', default=[])
     args = parser.parse_args()
     stage = args.archive.resolve() / 'round3/stage/song-lyrics-v3'
     if args.component == 'stage':
         songs = capture_stage(stage)
     elif args.component == 'provenance':
         songs = capture_provenance(stage, args.archive.resolve())
+    elif args.component == 'qq-records':
+        if not args.ids:
+            parser.error('qq-records requires --ids')
+        songs = capture_qq_records(args.archive.resolve(), set(args.ids))
     else:
         songs = capture_cuts(stage, selected=args.component == 'selected-cuts')
     # Emit each song separately so a full stage export does not accumulate in memory.
