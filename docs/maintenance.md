@@ -50,6 +50,30 @@ yokohama 上的 `sekai-lyrics-publish.timer` 每 10 分钟用 `git ls-remote` �
 
 只复核文字、注音而未检索逐字的批次（`reports/word-timing-search-*.json`）在歌曲项中写 `"wordTimingSearch": false`，来源清单不会把它算作逐字补查，也不改变无逐字歌曲的建议下一步。
 
+## 从已有游戏版映射补逐字
+
+在 yokohama 只读采集选定游戏版本的历史成品、源单元和剪辑映射。采集文件用于本地复核，采用的记录号、归档文件哈希、行号和原生时刻写入来源清单。
+
+```sh
+capture_dir=$(mktemp -d)
+set -o pipefail
+for view in stage cuts selected-cuts provenance; do
+  timeout 60 ssh -o BatchMode=yes -o ConnectTimeout=10 yokohama \
+    "set -o pipefail && python3 - $view | gzip -c" \
+    < scripts/collect-native-word-timing.py | gzip -dc > "$capture_dir/$view.json"
+done
+timeout 60 ssh -o BatchMode=yes -o ConnectTimeout=10 yokohama python3 - \
+  < scripts/collect-source-history.py > "$capture_dir/history.json"
+python3 scripts/recover-native-word-timing.py \
+  "$capture_dir/stage.json" "$capture_dir/history.json" "$capture_dir/preview.json" \
+  --cuts "$capture_dir/cuts.json" --cuts "$capture_dir/selected-cuts.json" \
+  --provenance "$capture_dir/provenance.json" --date YYYY-MM-DD
+```
+
+先复核预览中的重复句、剪接点和分段平移，再将输出改为仓库内的新批次报告并加 `--write`。可用 `--only` 指定歌曲 ID。脚本保留歌词、译文和分唱，匹配时跳过缺少原生时刻的括号内内容，遇到剪接只保留可验证的单元。批次归档复核记录使用 `wordTimingSearch: false`，已拉取的 QQ 记录另列采用结果和原始证据。
+
+写入后先运行 `python3 scripts/update-catalog.py`，再将同一份 `history.json` 传给 `scripts/build-source-history-audit.py`，最后构建并校验播放资源。
+
 构建脚本会按 `lyrics.json` 的原始字节计算 SHA-256，取前 16 个十六进制字符作为文件名。仅改变 JSON 排版也会改变哈希。已发布的哈希文件不覆盖。仓库的 `playback/` 只保留当前 `version.json` 引用的文件，构建时自动删除其余旧哈希文件；COS 上的旧文件不删除，供缓存着旧索引的客户端读取。
 
 Excel 是本次快照报告，构建脚本不会自动更新它。不要在只修改了 JSON 后宣称报告也已更新。新版本应记录新的快照日期，并重新核对已收录、纯音乐和未收录歌曲的统计。

@@ -83,7 +83,7 @@ def next_step(timed, review, qq, qrc, checks, batches):
             return batch['nextStep']
     if timed:
         return '已有逐字，可查未覆盖行'
-    if review:
+    if any(record.get('replacement', {}).get('provider') == 'Typing Tube' for record in review):
         return '维护者因逐字效果极差换源，保留 Typing Tube 逐句轴'
     if batches:
         if checks and all(q['status'] not in ('ok', 'empty') for q in checks):
@@ -107,6 +107,35 @@ def write_csv(name, records):
         writer = csv.DictWriter(handle, fieldnames=list(records[0]))
         writer.writeheader()
         writer.writerows(records)
+
+
+def apply_qq_archive_reviews(qrc, batches):
+    for batch in batches:
+        reviewed = list(batch['providers'].get('qqmusic', {}).get('reviewedSavedRecords', []))
+        reviewed.extend(
+            record for record in batch.get('archiveReview', {}).get('sources', [])
+            if record['provider'] == 'qqmusic'
+        )
+        for record in reviewed:
+            if record.get('format') != 'qrc' or not record.get('rawEvidence') or not (
+                record.get('fetchedFromArchive') or record.get('fetchedInPreviousBatch')
+            ) or not record.get('hasLyricWordUnits', record.get('decision') == 'adopted_additional_units'):
+                continue
+            rid = str(record['id'])
+            previous = qrc.get(rid, {})
+            qrc[rid] = {
+                **previous,
+                'id': rid,
+                'title': record.get('title') or previous.get('title'),
+                'artists': record.get('artists') or previous.get('artists'),
+                'source_url': record.get('source_url') or record.get('url') or previous.get('source_url'),
+                'wordUnits': record.get('nativeSourceUnitCount') or previous.get('wordUnits', ''),
+                'hasLyricWordUnits': True,
+                'rawEvidence': record['rawEvidence'],
+                'decision': record['decision'],
+                'reason': record.get('reason') or '按当前游戏录音和剪辑补入已保存的原生单元，见逐行证据。',
+                'evidence': batch['evidence'],
+            }
 
 
 def main(history_path):
@@ -184,6 +213,8 @@ def main(history_path):
                         'rawEvidence': c.get('temporaryRawCapture', ''),
                         'evidence': evidence,
                     }
+        apply_qq_archive_reviews(qrc, batches)
+        qq_pulled.update(rid for rid, record in qrc.items() if record.get('hasLyricWordUnits'))
 
         timings = [s for s in sources if ('时间' in s['usage'] or '轴' in s['usage']) and not s['usage'].startswith('历史')]
         ne_ids = {str(s['recordId']) for s in sources if ('网易' in s['provider'] or 'netease' in s['provider'].lower()) and s.get('recordId')}
@@ -195,7 +226,11 @@ def main(history_path):
         yrc_checked = {str(r['id']) for r in ne_fetched if 'yrcPayloadReturned' in r}
         yrc_found = {str(r['id']) for r in ne_fetched if r.get('format') == 'yrc'}
         history_proofs = stage.get('wordProofs', [])
-        recommended = next_step(timed, reviews, has_qq_index, qrc, qq_checks, word_batches)
+        archive_steps = [b['nextStep'] for b in batches if 'archiveReview' in b and b.get('nextStep')]
+        recommended = (
+            archive_steps[-1] if not timed and archive_steps
+            else next_step(timed, reviews, has_qq_index, qrc, qq_checks, word_batches)
+        )
         evidence_paths = ([qq['path']] if qq.get('path') else []) + [batch['evidence'] for batch in batches]
         inventory.append({
             '歌曲ID': music_id,
@@ -264,7 +299,7 @@ def main(history_path):
             'neteaseRecordedIds': sorted(ne_ids),
             'unlabelledSearchLogs': history['unlabelledSearchLogs'].get(mid, []),
             'nextStep': recommended,
-            'qqFetchedLyricQrcIds': sorted(c['id'] for c in qrc.values() if c.get('wordUnits')),
+            'qqFetchedLyricQrcIds': sorted(c['id'] for c in qrc.values() if c.get('wordUnits') or c.get('hasLyricWordUnits')),
         })
 
     followup = [r for r in inventory if not r['当前有逐字']]

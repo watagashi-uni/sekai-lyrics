@@ -6,6 +6,10 @@ c=json.loads((p/'catalog.json').read_text())
 totals={'sekaipediaRomajiLines':0,'generatedRomajiLines':0,'additionalVersions':0,'versionedSongs':0,'versionSources':{k:0 for k in 'ABCD'}}
 for song in c['songs']:
  d=json.loads((p/song['directory']/'lyrics.json').read_text())
+ word_rows=d['lines'] if d['format']=='bilingual_json' else d.get('wordLines',[])
+ song['wordTimedLines']=sum(bool(row.get('words')) for row in word_rows)
+ song['wordUnits']=sum(len(row.get('words',[])) for row in word_rows)
+ song['hasWordTiming']=song['wordTimedLines']>0
  lines=d.get('lines',[]) if d['format']=='bilingual_json' else d.get('romajiLines',[])
  for origin,key in [('sekaipedia','sekaipediaRomajiLines'),('generated','generatedRomajiLines')]:
   song[key]=sum(r.get('romajiSource',r.get('source'))==origin for r in lines)
