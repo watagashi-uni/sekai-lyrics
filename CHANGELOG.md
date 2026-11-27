@@ -2,6 +2,10 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)；逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 是 2026-11-12 的历史快照，下列修正未写入 Excel。
 
+## 2026-11-27
+
+- 继续为 53 首已有完整逐字来源的歌补入 151 行、1,398 个原生单元，其中 14 首现已每行有逐字。按同一录音的波形和剪辑对应复原副歌、括号读法、合行及剪接保留片段，并从同发行的网易云 YRC 补入已核实的唱段。[发行录音与逐字时钟](reports/word-timing-search-2026-11-27-native-publisher-audio-clocks.json) · [显示写法复核](reports/word-timing-search-2026-11-27-native-audio-display-review.json) · [同录音 YRC 检索](reports/word-timing-search-2026-11-27-native-yrc-exact-recordings.json) · [0400 起的录音复核](reports/word-timing-search-2026-11-27-native-audio-followup-late.json) · [早段录音复核](reports/word-timing-search-2026-11-26-full-native-low-recordings.json) · [逐字锚点间的漏行](reports/word-timing-search-2026-11-26-complete-native-between-anchors.json) · [0646 剪辑](reports/word-timing-search-2026-11-27-0646-retained-native.json) · [0775 原录音](reports/word-timing-search-2026-11-27-0775-creator-recording.json)
+
 ## 2026-11-26
 
 - 复核有完整逐字来源、游戏版仍有逐句行的歌曲，先为 67 首补入 629 行、6,951 个原生单元。其中 19 首现已每行有逐字。补入依据为选定游戏录音的波形／声谱剪辑图、原作者录音对照，以及当前剪辑内的同读法、分句和保留片段。逐曲记录了仍需核查的行。[范围与基准清单](reports/native-word-timing-cohort-2026-11-26.json) · [原录音查找](reports/word-timing-search-2026-11-26-full-native-audio-lookup.json) · [早段同录音批次](reports/word-timing-search-2026-11-26-complete-source-audio-early.json) · [后段同录音批次](reports/word-timing-search-2026-11-26-native-audio-late.json)
