@@ -1,0 +1,629 @@
+{
+  "date": "2026-11-27",
+  "scope": "从ハチ官方原唱 MV 逐帧复原《マトリョシカ》片头口白，按初音／GUMI 实装的独立声相核验。",
+  "songs": [
+    {
+      "musicId": 221,
+      "title": "マトリョシカ",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "ハチ MV マトリョシカ HACHI Matoryoshka 米津玄師 公式 count 1 2 3 4",
+              "requestUrl": "https://www.youtube.com/watch?v=HOz-9FzIDf0",
+              "status": "ok",
+              "candidateIds": [
+                "HOz-9FzIDf0"
+              ]
+            },
+            {
+              "query": "マトリョシカ カラオケ １・２・３・４ ハチ GUMI on vocal sm 字幕",
+              "requestUrl": "https://www.youtube.com/watch?v=_HQbsxR45ho",
+              "status": "ok",
+              "candidateIds": [
+                "_HQbsxR45ho",
+                "lMezDN6O79A"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "HOz-9FzIDf0",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=HOz-9FzIDf0",
+              "format": "原作者 MV 独立数字画面",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "作曲者原唱 MV 的四个数字各自单独出现。以实际口白相位换算，经实装和作者原奏比对，四个数字分别对应四次实际发声。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json",
+              "timingAuthors": [
+                "ハチ"
+              ],
+              "sha256": "1253d31590e1955d530c1e019dbc42e9f679792fcd5bb06c212f8a36dfc5e23c"
+            },
+            {
+              "id": "_HQbsxR45ho",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=_HQbsxR45ho",
+              "format": "Off vocal 数字逐个扫色",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "independent_visual_corroboration",
+              "reason": "二次制作的卡拉画面给出四个独立青色扫色事件。实装映射后与官方逐个上屏接近，用于佐证顺序和时钟。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json",
+              "sha256": "8030e2959a4eda5d9def3edceae820dd81c89542d3a094773439612cecc00959"
+            },
+            {
+              "id": "lMezDN6O79A",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=lMezDN6O79A",
+              "format": "重新打谱的卡拉画面",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "no_count_in_caption",
+              "reason": "前奏 0–9 秒无独立数字字幕。视频说明明确是耳复制的另配器。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json",
+              "sha256": "21bd2a0b93801728b5f44a5e9e8a4bc653972df7c5534a49fe30feb0c433443c"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "マトリョシカ 1 2 3 4 On Vocal sm11812083 ハチ 初音ミク GUMI",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm11812083",
+              "status": "ok",
+              "candidateIds": [
+                "sm11812083",
+                "sm11832728"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm11812083",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm11812083",
+              "format": "同唱卡拉数字变色",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "same_recording_but_early_small_caption",
+              "reason": "实取同唱。四次口白片段逐一与实装核对，小字的扫色起点比同录音实际发声位置普遍早约 0.23–0.30 秒，因此使用原作者 MV 大数字。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json",
+              "sha256": "3feff03901c9f2369c14a5bf4de359f131355ddc64f446554131164ad5d928d7"
+            }
+          ]
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "ハチ マトリョシカ 原作者 off vocal sm11809611 Piapro 61zc7sceslg04gcx",
+              "requestUrl": "https://piapro.jp/content/61zc7sceslg04gcx",
+              "status": "ok",
+              "candidateIds": [
+                "61zc7sceslg04gcx"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "61zc7sceslg04gcx",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://piapro.jp/content/61zc7sceslg04gcx",
+              "format": "作者版本伴奏 MP3",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "spoken_count_control",
+              "reason": "实取伴奏并作为同乐句负控制。与实装相位相减后，四次实装口白清楚区分于背景鼓点和乐器。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json",
+              "audioUrl": "https://cdn.piapro.jp/mp3_a/61/61zc7sceslg04gcx_20100821190915_audition.mp3",
+              "sha256": "c443725218ee3403bed2c12bc97d20860bc3f9a6b074d3c04c870d7c7ee24271"
+            }
+          ]
+        },
+        "vocal_scores": {
+          "queries": [
+            {
+              "query": "マトリョシカ 1 2 3 4 UST 配布 sm12212600 ハチ マトリョシカ UST download",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm12212600",
+              "status": "ok",
+              "candidateIds": [
+                "sm12212600",
+                "dn5qNs",
+                "sm40274708",
+                "308764"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "dn5qNs",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://ll.la/dn5qNs",
+              "format": "UST 旧发布地址",
+              "status": "http_404",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "not_found",
+              "reason": "实取原发布视频说明的 UST 链接，发布地址 HTTP 404。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json"
+            },
+            {
+              "id": "sm40274708",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm40274708",
+              "format": "谱件检索命中的翻唱视频说明",
+              "status": "metadata_only",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "no_published_score_in_description",
+              "reason": "实取说明记录。该唱为夏色花梨／小春六花，无公开音符文件链接。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json"
+            },
+            {
+              "id": "308764",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://bowlroll.net/file/308764",
+              "format": "Rodro D UST 发布页",
+              "status": "page_unavailable",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "page_unavailable",
+              "reason": "检索发布引用后尝试读取发布页，未取得谱件。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-15-0221-0635-0645.json",
+          "reports/word-timing-search-2026-11-27-native-0221-restored-yrc.json"
+        ],
+        "playableVocalId": 546,
+        "playableSource": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0221_01/vs_0221_01.mp3",
+        "gameSha256": "9872e0644bb1a4cfb7d9eb424b9b56f3ceb40e653334b886ba2a747ce286756e",
+        "row": 0,
+        "verifiedText": "１・２・３・４",
+        "beforeLineSeconds": [
+          12.16,
+          13.44
+        ],
+        "proposedLineSeconds": [
+          12.16,
+          13.747321
+        ],
+        "proposedWords": [
+          {
+            "from": 0,
+            "to": 1,
+            "start": 12.546121,
+            "end": 12.846421,
+            "nativePts": [
+              4.771433,
+              5.071733
+            ]
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "start": 12.846421,
+            "end": 13.146721,
+            "nativePts": [
+              5.071733,
+              5.372033
+            ]
+          },
+          {
+            "from": 4,
+            "to": 5,
+            "start": 13.146721,
+            "end": 13.447021,
+            "nativePts": [
+              5.372033,
+              5.672333
+            ]
+          },
+          {
+            "from": 6,
+            "to": 7,
+            "start": 13.447021,
+            "end": 13.747321,
+            "nativePts": [
+              5.672333,
+              5.972633
+            ]
+          }
+        ],
+        "frameBasis": "以大数字首次可见的源帧为开始，以该数字换成下一数字的源帧为结束。最后一字到标题首次完全取代大数字的源帧。标题前的第一转场仍保留４。",
+        "officialFrameRate": "30000/1001",
+        "officialFrames": {
+          "142": [
+            142,
+            4.738067,
+            0,
+            null
+          ],
+          "143": [
+            143,
+            4.771433,
+            350,
+            [
+              29,
+              51,
+              51,
+              81
+            ]
+          ],
+          "151": [
+            151,
+            5.038367,
+            351,
+            [
+              29,
+              51,
+              51,
+              81
+            ]
+          ],
+          "152": [
+            152,
+            5.071733,
+            714,
+            [
+              23,
+              50,
+              52,
+              88
+            ]
+          ],
+          "160": [
+            160,
+            5.338667,
+            714,
+            [
+              23,
+              50,
+              52,
+              88
+            ]
+          ],
+          "161": [
+            161,
+            5.372033,
+            838,
+            [
+              25,
+              53,
+              52,
+              88
+            ]
+          ],
+          "169": [
+            169,
+            5.638967,
+            838,
+            [
+              25,
+              53,
+              52,
+              88
+            ]
+          ],
+          "170": [
+            170,
+            5.672333,
+            873,
+            [
+              16,
+              50,
+              50,
+              88
+            ]
+          ],
+          "176": [
+            176,
+            5.872533,
+            873,
+            [
+              16,
+              50,
+              50,
+              88
+            ]
+          ],
+          "177": [
+            177,
+            5.9059,
+            1110,
+            [
+              0,
+              83,
+              0,
+              88
+            ]
+          ],
+          "178": [
+            178,
+            5.939267,
+            1859,
+            [
+              0,
+              83,
+              0,
+              88
+            ]
+          ],
+          "179": [
+            179,
+            5.972633,
+            1261,
+            [
+              0,
+              83,
+              19,
+              63
+            ]
+          ]
+        },
+        "nativeIndependentOffKaraokeTealFirstPtsSeconds": [
+          4.738067,
+          5.071733,
+          5.372033,
+          5.672333
+        ],
+        "nativeNicoOnKaraokeWhiteSweepPtsSeconds": [
+          [
+            4.6046,
+            4.7047
+          ],
+          [
+            4.871533,
+            5.005
+          ],
+          [
+            5.171833,
+            5.3053
+          ],
+          [
+            5.438767,
+            5.638967
+          ]
+        ],
+        "sameRecordingGameToOfficialMethod": "以独立的四个发声窗用 16kHz 的 850–4400Hz 单声道相位复核，145ms 窗从每个中心前 35ms 开始，在已知偏移 ±8ms 找最优。再使用作曲者官方伴奏确认语音并区别于伴奏节拍。",
+        "sourceMinusGameSpokenSeconds": -7.774688,
+        "actualSpeechSamples": [
+          {
+            "gamePeakWindowStartSeconds": 12.51,
+            "officialMvSourceMinusGameAndCorrelation": [
+              -7.774688,
+              0.758985
+            ],
+            "nicoKaraSourceMinusGameAndCorrelation": [
+              -7.673688,
+              0.825978
+            ],
+            "offPiaproSourceMinusGameAndCorrelation": [
+              -7.817438,
+              0.379144
+            ]
+          },
+          {
+            "gamePeakWindowStartSeconds": 12.81,
+            "officialMvSourceMinusGameAndCorrelation": [
+              -7.77475,
+              0.78237
+            ],
+            "nicoKaraSourceMinusGameAndCorrelation": [
+              -7.673688,
+              0.886643
+            ],
+            "offPiaproSourceMinusGameAndCorrelation": [
+              -7.817438,
+              0.456415
+            ]
+          },
+          {
+            "gamePeakWindowStartSeconds": 13.11,
+            "officialMvSourceMinusGameAndCorrelation": [
+              -7.774688,
+              0.78758
+            ],
+            "nicoKaraSourceMinusGameAndCorrelation": [
+              -7.673688,
+              0.901996
+            ],
+            "offPiaproSourceMinusGameAndCorrelation": [
+              -7.817438,
+              0.411262
+            ]
+          },
+          {
+            "gamePeakWindowStartSeconds": 13.41,
+            "officialMvSourceMinusGameAndCorrelation": [
+              -7.774688,
+              0.775197
+            ],
+            "nicoKaraSourceMinusGameAndCorrelation": [
+              -7.673688,
+              0.818699
+            ],
+            "offPiaproSourceMinusGameAndCorrelation": [
+              -7.819812,
+              0.304207
+            ]
+          }
+        ],
+        "actualVoiceDifferenceControl": [
+          {
+            "reference": "game-off",
+            "bandHz": [
+              2500,
+              5500
+            ],
+            "strongestVocalDifferenceWindows": [
+              [
+                12.51,
+                0.38752,
+                0.071016
+              ],
+              [
+                12.81,
+                0.3718,
+                0.077327
+              ],
+              [
+                13.11,
+                0.47004,
+                0.075552
+              ],
+              [
+                13.41,
+                0.60135,
+                0.066915
+              ]
+            ]
+          },
+          {
+            "reference": "game-author-off",
+            "bandHz": [
+              2500,
+              5500
+            ],
+            "strongestVocalDifferenceWindows": [
+              [
+                12.51,
+                0.4007,
+                0.070581
+              ],
+              [
+                12.81,
+                0.36932,
+                0.077409
+              ],
+              [
+                13.11,
+                0.46374,
+                0.075836
+              ],
+              [
+                13.41,
+                0.60143,
+                0.06691
+              ]
+            ]
+          }
+        ],
+        "broadOfficialWaveMatches": [
+          {
+            "targetStart": 8.0,
+            "sourceMinusTarget": -7.780312,
+            "correlation": 0.686935,
+            "alternativeCorrelation": 0.189717
+          },
+          {
+            "targetStart": 9.0,
+            "sourceMinusTarget": -7.780312,
+            "correlation": 0.671781,
+            "alternativeCorrelation": 0.208203
+          },
+          {
+            "targetStart": 10.0,
+            "sourceMinusTarget": -7.775625,
+            "correlation": 0.591976,
+            "alternativeCorrelation": 0.174867
+          },
+          {
+            "targetStart": 11.0,
+            "sourceMinusTarget": -7.78125,
+            "correlation": 0.543408,
+            "alternativeCorrelation": 0.265695
+          },
+          {
+            "targetStart": 12.0,
+            "sourceMinusTarget": -7.78125,
+            "correlation": 0.690145,
+            "alternativeCorrelation": 0.470629
+          },
+          {
+            "targetStart": 13.0,
+            "sourceMinusTarget": -7.78125,
+            "correlation": 0.719708,
+            "alternativeCorrelation": 0.54367
+          },
+          {
+            "targetStart": 14.0,
+            "sourceMinusTarget": -7.78125,
+            "correlation": 0.740206,
+            "alternativeCorrelation": 0.633623
+          },
+          {
+            "targetStart": 15.0,
+            "sourceMinusTarget": -7.780938,
+            "correlation": 0.727332,
+            "alternativeCorrelation": 0.644744
+          },
+          {
+            "targetStart": 16.0,
+            "sourceMinusTarget": -7.780938,
+            "correlation": 0.704177,
+            "alternativeCorrelation": 0.629116
+          }
+        ],
+        "nativeVisualEvidenceSufficientForRows": 1,
+        "nativeVisualUnitsReady": 4,
+        "adoptedPlaybackRows": [
+          0
+        ],
+        "adoptedNativeUnits": 4
+      }
+    }
+  ]
+}
