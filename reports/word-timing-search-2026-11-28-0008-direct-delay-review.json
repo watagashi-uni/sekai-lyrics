@@ -1,0 +1,309 @@
+{
+  "date": "2026-11-28",
+  "scope": "タイムマシン 实装延迟与官方同唱录音对照。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 8,
+      "title": "タイムマシン",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "no_delay_confirmed",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "353828532",
+              "title": "タイムマシン",
+              "artists": [
+                "Leo/need"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003V8OHA1QwV3J",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "matchesGameRecording": true,
+              "decision": "existing_native_units_retained",
+              "reason": "对照实装和同唱原音比较现有轴，逐字原生范围保留。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/353828532/source.words.json",
+              "rawSha256": "10a3beaa16d89b5f221bd6664ec088c87cf0ae6e45fdf337efdc71fee75d5b95"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "タイムマシン Leo/need × 初音ミク official full MV",
+              "status": "ok",
+              "candidateIds": [
+                "s1yW2jPJiVE"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "s1yW2jPJiVE",
+              "title": "タイムマシン",
+              "artists": [
+                "Leo/need × 初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=s1yW2jPJiVE",
+              "fetched": true,
+              "format": "WebM Opus",
+              "hasLyricWordUnits": false,
+              "audioSha256": "e3e3e6a289e480cdbd6236f01927804bdf3d40ab4dbc4a76d3d837b15739e4b6",
+              "matchesGameRecording": true,
+              "decision": "Leo/need 官方 MV 校准到实装的两个音频相位，歌词只在前一个段落出现。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "no_coherent_lag",
+        "vocalId": 10,
+        "assetbundle": "0008_02",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/0008_02/0008_02.mp3",
+        "gameAudioSha256": "aed058107bb0b80afcc3ae0a6463801cbef414c321e6ce0e8a3d00fcdd551096",
+        "afterSha256": "49ac68c1f2c08c1c93e4337ecca40c3058df8a98e4adf81770213ffe3bf0923d",
+        "currentWords": 136,
+        "currentWordTimedLines": 15,
+        "officialAudioWaveformBands": [
+          {
+            "start": 9.0,
+            "end": 104.0,
+            "n": 93,
+            "shift": -8.336875,
+            "r": 0.984725
+          },
+          {
+            "start": 102.0,
+            "end": 132.0,
+            "n": 28,
+            "shift": 113.567813,
+            "r": 0.987633
+          }
+        ],
+        "archivedCutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0008/source-snapshot/cut-map.json",
+        "archivedCutMapSha256": "6f45b7a28eeb44cc655a5d8ee296d660703163c0e6920848985f65cd2c59d11b",
+        "approximateGameSplicesFromArchive": [
+          {
+            "target_time": 100.784,
+            "source_before": 92.024,
+            "source_after": 213.944,
+            "removed_source_seconds": 121.92
+          }
+        ],
+        "modelUsedAsOnsetComparisonOnly": "MMS Japanese phoneme CTC on game mix; edge-pinned or low-confidence hypotheses excluded from medians.",
+        "matchedBodyOnsets": {
+          "mix": [
+            {
+              "row": 0,
+              "window": [
+                38.077473999999995,
+                46.348284
+              ],
+              "oldNativeOnset": 38.677474,
+              "modelOnset": 38.789974,
+              "confidence": 0.003,
+              "firstToken": "tokuige",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.1125
+            },
+            {
+              "row": 1,
+              "window": [
+                38.077473999999995,
+                46.348284
+              ],
+              "oldNativeOnset": 42.666222,
+              "modelOnset": 42.789974,
+              "confidence": 0.349,
+              "firstToken": "shinpai",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.123752
+            },
+            {
+              "row": 2,
+              "window": [
+                45.750142,
+                53.922008
+              ],
+              "oldNativeOnset": 46.350142,
+              "modelOnset": 46.362642,
+              "confidence": 0.569,
+              "firstToken": "hito",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.0125
+            },
+            {
+              "row": 3,
+              "window": [
+                45.750142,
+                53.922008
+              ],
+              "oldNativeOnset": 50.634723,
+              "modelOnset": 50.642642,
+              "confidence": 0.581,
+              "firstToken": "hetakuso",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.007919
+            },
+            {
+              "row": 4,
+              "window": [
+                53.36884,
+                61.509723
+              ],
+              "oldNativeOnset": 53.96884,
+              "modelOnset": 53.38134,
+              "confidence": 0.036,
+              "firstToken": "toutotsu",
+              "atLeftEdge": true,
+              "displayMinusAudio": 0.5875
+            },
+            {
+              "row": 5,
+              "window": [
+                53.36884,
+                61.509723
+              ],
+              "oldNativeOnset": 57.884629,
+              "modelOnset": 57.80134,
+              "confidence": 0.756,
+              "firstToken": "boku",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.083289
+            },
+            {
+              "row": 6,
+              "window": [
+                60.963550999999995,
+                69.998929
+              ],
+              "oldNativeOnset": 61.563551,
+              "modelOnset": 61.536051,
+              "confidence": 0.717,
+              "firstToken": "minareta",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0275
+            },
+            {
+              "row": 7,
+              "window": [
+                60.963550999999995,
+                69.998929
+              ],
+              "oldNativeOnset": 65.783169,
+              "modelOnset": 65.816051,
+              "confidence": 0.608,
+              "firstToken": "shibaraku",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.032882
+            },
+            {
+              "row": 8,
+              "window": [
+                70.53800000000001,
+                78.649045
+              ],
+              "oldNativeOnset": 71.138,
+              "modelOnset": 71.1305,
+              "confidence": 0.742,
+              "firstToken": "aa",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0075,
+              "confidentChantedReading": "koe",
+              "untimedAhAt": 70.5505
+            },
+            {
+              "row": 9,
+              "window": [
+                70.53800000000001,
+                78.649045
+              ],
+              "oldNativeOnset": 74.800077,
+              "modelOnset": 74.9105,
+              "confidence": 0.744,
+              "firstToken": "miburiteburi",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.110423
+            },
+            {
+              "row": 10,
+              "window": [
+                78.26878,
+                89.261053
+              ],
+              "oldNativeOnset": 78.86878,
+              "modelOnset": 78.72128,
+              "confidence": 0.649,
+              "firstToken": "itterasshai",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.1475
+            },
+            {
+              "row": 11,
+              "window": [
+                78.26878,
+                89.261053
+              ],
+              "oldNativeOnset": 84.914366,
+              "modelOnset": 84.88128,
+              "confidence": 0.575,
+              "firstToken": "sukoshi",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.033086
+            },
+            {
+              "row": 12,
+              "window": [
+                88.82082100000001,
+                100.784
+              ],
+              "oldNativeOnset": 89.420821,
+              "modelOnset": 89.453321,
+              "confidence": 0.659,
+              "firstToken": "zenbu",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.0325
+            },
+            {
+              "row": 13,
+              "window": [
+                88.82082100000001,
+                100.784
+              ],
+              "oldNativeOnset": 93.103742,
+              "modelOnset": 93.253321,
+              "confidence": 0.808,
+              "firstToken": "kanashiku",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.149579
+            },
+            {
+              "row": 14,
+              "window": [
+                88.82082100000001,
+                100.784
+              ],
+              "oldNativeOnset": 97.670163,
+              "modelOnset": 97.793321,
+              "confidence": 0.564,
+              "firstToken": "iyahon",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.123158
+            }
+          ]
+        },
+        "medianDisplayMinusGameVocalSeconds": -0.0125,
+        "validGameOnsets": 13,
+        "decision": [
+          "主要声学样本的偏差方向交错，末五句也没有一致偏晚。上游逐句比较提示的 264 毫秒末段差未在人声中复现。",
+          "第 8 行最早的「ah」本来就是整行提示。实装／同唱录音约 70.55 秒有元音，QQ 原生记录只给随后「声が遮られていく」的时间。未用语音模型估点伪作逐字。",
+          "第 10 行最早一组词的模型位置靠近已显示的句提示，既有原生逐字保留。"
+        ]
+      }
+    }
+  ]
+}

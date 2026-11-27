@@ -90,6 +90,8 @@ Excel 是本次快照报告，构建脚本不会自动更新它。不要在只�
 
 历史中位数在歌词起点后来分段变动、演唱版本不同或无法可靠重连时标为未知。筛查候选须核对实装各唱段及每处剪辑，再依据可信的同录音原生词点修正。筛查脚本只输出报告。[首次全库筛查](../reports/lyric-delay-screen-2026-11-28.json)
 
+实装复核排除延迟时，可记录 `delayReviewStatus: "no_delay_confirmed"` 与当前播放哈希。生成报告保留历史筛查证据，并把该曲移出剩余延迟候选。
+
 ## 从 Sekaipedia 补行内分唱
 
 1. 从 [List of songs](https://www.sekaipedia.org/wiki/List_of_songs) 找歌曲页链接。用本地曲名、已存的来源链接或罗马音来源定位候选，再用歌曲页的 **Song ID** 对照 `catalog.json`。按 JP master 的 `musicVocals` 选出本地已有游戏时间轴、需要补分唱的 `vocalId`。

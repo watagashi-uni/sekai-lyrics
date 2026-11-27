@@ -1,0 +1,893 @@
+{
+  "date": "2026-11-28",
+  "scope": "レイニースノードロップ 实装延迟与官方同唱录音对照。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 283,
+      "title": "レイニースノードロップ",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "local_correction_followup",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "393712455",
+              "title": "レイニースノードロップ",
+              "artists": [
+                "Re:nG",
+                "KAITO"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001l5jlF46Cymr",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "matchesGameRecording": true,
+              "decision": "adopted_recalibrated_one_native_phrase",
+              "reason": "第一遍该唱句的各音节均有约 0.12–0.22 秒的晚偏，经实装和官方同唱证据校正八个已采用的原生词块。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/393712455/source.words.json",
+              "rawSha256": "5ff05acf71df7e4ff9f8e67f0a8aec587499376ad753f16e4286f14656c7965a"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "レイニースノードロップ Re:nG feat. KAITO official full MV",
+              "status": "ok",
+              "candidateIds": [
+                "XQh5Uf5itkI"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "XQh5Uf5itkI",
+              "title": "レイニースノードロップ",
+              "artists": [
+                "Re:nG feat. KAITO"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=XQh5Uf5itkI",
+              "fetched": true,
+              "format": "WebM Opus",
+              "hasLyricWordUnits": false,
+              "audioSha256": "42e02407bfc472a127cc873aa1b56bab0d1f18106dc878828f48cd1c298c946a",
+              "matchesGameRecording": true,
+              "decision": "作者及官方发行的 MV 与游戏 KAITO 实唱相符；使用三个独立波形区段对应两个剪口。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "local_correction_followup",
+        "vocalId": 707,
+        "assetbundle": "vs_0283_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0283_01/vs_0283_01.mp3",
+        "gameAudioSha256": "5037ac26396af51e79abb51f3d6b5ad4f90ff42560efa6d2294d4c20af5918cf",
+        "afterSha256": "709434dbce1b5edb5c997f36bca4c4de300c34206b05a927fb98708ea91d5bec",
+        "currentWords": 297,
+        "currentWordTimedLines": 33,
+        "officialAudioWaveformBands": [
+          {
+            "start": 7.0,
+            "end": 95.0,
+            "n": 84,
+            "shift": -6.796563,
+            "r": 0.792899
+          },
+          {
+            "start": 96.0,
+            "end": 143.0,
+            "n": 44,
+            "shift": 73.203438,
+            "r": 0.724668
+          },
+          {
+            "start": 143.0,
+            "end": 159.0,
+            "n": 6,
+            "shift": 83.203438,
+            "r": 0.64266
+          }
+        ],
+        "archivedCutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0283/source-snapshot/cut-map.json",
+        "archivedCutMapSha256": "1b1f406ed962026604fac06b163854130cef907288d7c6937b42f3a99d0224b2",
+        "approximateGameSplicesFromArchive": [
+          {
+            "target_time": 95.544,
+            "source_before": 86.784,
+            "source_after": 166.784,
+            "removed_source_seconds": 80.0
+          },
+          {
+            "target_time": 141.504,
+            "source_before": 212.744,
+            "source_after": 222.744,
+            "removed_source_seconds": 10.0
+          }
+        ],
+        "modelUsedAsOnsetComparisonOnly": "MMS Japanese phoneme CTC on game mix; edge-pinned or low-confidence hypotheses excluded from medians.",
+        "matchedBodyOnsets": {
+          "mix": [
+            {
+              "row": 0,
+              "window": [
+                8.458659,
+                17.968012
+              ],
+              "oldNativeOnset": 9.058659,
+              "modelOnset": 8.971159,
+              "confidence": 0.576,
+              "firstToken": "koe",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0875
+            },
+            {
+              "row": 1,
+              "window": [
+                8.458659,
+                17.968012
+              ],
+              "oldNativeOnset": 11.211007,
+              "modelOnset": 11.171159,
+              "confidence": 0.624,
+              "firstToken": "damatta",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.039848
+            },
+            {
+              "row": 2,
+              "window": [
+                8.458659,
+                17.968012
+              ],
+              "oldNativeOnset": 15.104019,
+              "modelOnset": 14.911159,
+              "confidence": 0.326,
+              "firstToken": "doko",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.19286
+            },
+            {
+              "row": 3,
+              "window": [
+                28.315417,
+                34.023688
+              ],
+              "oldNativeOnset": 28.915417,
+              "modelOnset": 28.987917,
+              "confidence": 0.536,
+              "firstToken": "atarashii",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.0725
+            },
+            {
+              "row": 4,
+              "window": [
+                28.315417,
+                34.023688
+              ],
+              "oldNativeOnset": 31.261617,
+              "modelOnset": 31.167917,
+              "confidence": 0.612,
+              "firstToken": "sugu",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0937
+            },
+            {
+              "row": 5,
+              "window": [
+                33.300591,
+                38.876963
+              ],
+              "oldNativeOnset": 33.900591,
+              "modelOnset": 33.853091,
+              "confidence": 0.423,
+              "firstToken": "kasa",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0475
+            },
+            {
+              "row": 6,
+              "window": [
+                33.300591,
+                38.876963
+              ],
+              "oldNativeOnset": 35.462392,
+              "modelOnset": 35.433091,
+              "confidence": 0.726,
+              "firstToken": "uso",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.029301
+            },
+            {
+              "row": 7,
+              "window": [
+                38.282767,
+                48.49558
+              ],
+              "oldNativeOnset": 38.882767,
+              "modelOnset": 38.835267,
+              "confidence": 0.605,
+              "firstToken": "mukashi",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0475
+            },
+            {
+              "row": 8,
+              "window": [
+                38.282767,
+                48.49558
+              ],
+              "oldNativeOnset": 43.952875,
+              "modelOnset": 43.855267,
+              "confidence": 0.422,
+              "firstToken": "hana",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.097608
+            },
+            {
+              "row": 9,
+              "window": [
+                48.015296,
+                53.612652
+              ],
+              "oldNativeOnset": 48.615296,
+              "modelOnset": 48.527796,
+              "confidence": 0.429,
+              "firstToken": "kawari",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0875
+            },
+            {
+              "row": 10,
+              "window": [
+                48.015296,
+                53.612652
+              ],
+              "oldNativeOnset": 51.260266,
+              "modelOnset": 51.067796,
+              "confidence": 0.472,
+              "firstToken": "eraba",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.19247
+            },
+            {
+              "row": 11,
+              "window": [
+                53.240285,
+                64.061632
+              ],
+              "oldNativeOnset": 53.840285,
+              "modelOnset": 53.352785,
+              "confidence": 0.17,
+              "firstToken": "utsumuki",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.4875
+            },
+            {
+              "row": 12,
+              "window": [
+                53.240285,
+                64.061632
+              ],
+              "oldNativeOnset": 59.07127,
+              "modelOnset": 58.912785,
+              "confidence": 0.47,
+              "firstToken": "sotto",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.158485
+            },
+            {
+              "row": 13,
+              "window": [
+                63.392493,
+                73.532362
+              ],
+              "oldNativeOnset": 63.992493,
+              "modelOnset": 63.404993,
+              "confidence": 0.0,
+              "firstToken": "aoku",
+              "atLeftEdge": true,
+              "displayMinusAudio": 0.5875
+            },
+            {
+              "row": 14,
+              "window": [
+                63.392493,
+                73.532362
+              ],
+              "oldNativeOnset": 68.906721,
+              "modelOnset": 68.844993,
+              "confidence": 0.624,
+              "firstToken": "mata",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.061728
+            },
+            {
+              "row": 15,
+              "window": [
+                63.392493,
+                73.532362
+              ],
+              "oldNativeOnset": 71.045079,
+              "modelOnset": 71.004993,
+              "confidence": 0.01,
+              "firstToken": "tsuki",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.040086
+            },
+            {
+              "row": 16,
+              "window": [
+                73.393816,
+                82.413545
+              ],
+              "oldNativeOnset": 73.993816,
+              "modelOnset": 73.986316,
+              "confidence": 0.539,
+              "firstToken": "koe",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0075
+            },
+            {
+              "row": 17,
+              "window": [
+                73.393816,
+                82.413545
+              ],
+              "oldNativeOnset": 76.184134,
+              "modelOnset": 76.146316,
+              "confidence": 0.522,
+              "firstToken": "damatta",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.037818
+            },
+            {
+              "row": 18,
+              "window": [
+                73.393816,
+                82.413545
+              ],
+              "oldNativeOnset": 79.908276,
+              "modelOnset": 79.866316,
+              "confidence": 0.432,
+              "firstToken": "doko",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.04196
+            },
+            {
+              "row": 19,
+              "window": [
+                82.777613,
+                87.625544
+              ],
+              "oldNativeOnset": 83.377613,
+              "modelOnset": 83.530113,
+              "confidence": 0.18,
+              "firstToken": "mogake",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.1525
+            },
+            {
+              "row": 20,
+              "window": [
+                96.12596,
+                105.859141
+              ],
+              "oldNativeOnset": 96.72596,
+              "modelOnset": 96.51846,
+              "confidence": 0.051,
+              "firstToken": "kako",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.2075
+            },
+            {
+              "row": 21,
+              "window": [
+                96.12596,
+                105.859141
+              ],
+              "oldNativeOnset": 101.330425,
+              "modelOnset": 101.35846,
+              "confidence": 0.15,
+              "firstToken": "tebasazu",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.028035
+            },
+            {
+              "row": 22,
+              "window": [
+                96.12596,
+                105.859141
+              ],
+              "oldNativeOnset": 102.435577,
+              "modelOnset": 102.43846,
+              "confidence": 0.75,
+              "firstToken": "mukiau",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.002883
+            },
+            {
+              "row": 23,
+              "window": [
+                105.81652100000001,
+                113.782059
+              ],
+              "oldNativeOnset": 106.416521,
+              "modelOnset": 106.489021,
+              "confidence": 0.793,
+              "firstToken": "ochiru",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.0725
+            },
+            {
+              "row": 24,
+              "window": [
+                105.81652100000001,
+                113.782059
+              ],
+              "oldNativeOnset": 108.58086,
+              "modelOnset": 108.689021,
+              "confidence": 0.714,
+              "firstToken": "kodoku",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.108161
+            },
+            {
+              "row": 25,
+              "window": [
+                105.81652100000001,
+                113.782059
+              ],
+              "oldNativeOnset": 112.444894,
+              "modelOnset": 112.429021,
+              "confidence": 0.192,
+              "firstToken": "tooi",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.015873
+            },
+            {
+              "row": 26,
+              "window": [
+                113.315765,
+                123.416664
+              ],
+              "oldNativeOnset": 113.915765,
+              "modelOnset": 113.988265,
+              "confidence": 0.753,
+              "firstToken": "aoku",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.0725
+            },
+            {
+              "row": 27,
+              "window": [
+                113.315765,
+                123.416664
+              ],
+              "oldNativeOnset": 118.793021,
+              "modelOnset": 118.848265,
+              "confidence": 0.515,
+              "firstToken": "mata",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.055244
+            },
+            {
+              "row": 28,
+              "window": [
+                113.315765,
+                123.416664
+              ],
+              "oldNativeOnset": 120.927383,
+              "modelOnset": 121.008265,
+              "confidence": 0.001,
+              "firstToken": "tsuki",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.080882
+            },
+            {
+              "row": 29,
+              "window": [
+                123.19817900000001,
+                129.930664
+              ],
+              "oldNativeOnset": 123.798179,
+              "modelOnset": 123.210679,
+              "confidence": 0.017,
+              "firstToken": "koe",
+              "atLeftEdge": true,
+              "displayMinusAudio": 0.5875
+            },
+            {
+              "row": 30,
+              "window": [
+                123.19817900000001,
+                129.930664
+              ],
+              "oldNativeOnset": 126.148375,
+              "modelOnset": 126.230679,
+              "confidence": 0.224,
+              "firstToken": "muryokusa",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.082304
+            },
+            {
+              "row": 31,
+              "window": [
+                129.221556,
+                137.816611
+              ],
+              "oldNativeOnset": 129.821556,
+              "modelOnset": 129.274056,
+              "confidence": 0.316,
+              "firstToken": "tobira",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.5475
+            },
+            {
+              "row": 32,
+              "window": [
+                129.221556,
+                137.816611
+              ],
+              "oldNativeOnset": 133.483745,
+              "modelOnset": 133.514056,
+              "confidence": 0.386,
+              "firstToken": "namida",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.030311
+            }
+          ],
+          "album": [
+            {
+              "row": 0,
+              "window": [
+                8.458659,
+                17.968012
+              ],
+              "oldNativeOnset": 9.058659,
+              "modelOnset": 8.971159,
+              "confidence": 0.593,
+              "firstToken": "koe",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0875
+            },
+            {
+              "row": 1,
+              "window": [
+                8.458659,
+                17.968012
+              ],
+              "oldNativeOnset": 11.211007,
+              "modelOnset": 11.171159,
+              "confidence": 0.585,
+              "firstToken": "damatta",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.039848
+            },
+            {
+              "row": 2,
+              "window": [
+                8.458659,
+                17.968012
+              ],
+              "oldNativeOnset": 15.104019,
+              "modelOnset": 14.891159,
+              "confidence": 0.37,
+              "firstToken": "doko",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.21286
+            },
+            {
+              "row": 9,
+              "window": [
+                48.015296,
+                53.612652
+              ],
+              "oldNativeOnset": 48.615296,
+              "modelOnset": 48.027796,
+              "confidence": 0.353,
+              "firstToken": "kawari",
+              "atLeftEdge": true,
+              "displayMinusAudio": 0.5875
+            },
+            {
+              "row": 10,
+              "window": [
+                48.015296,
+                53.612652
+              ],
+              "oldNativeOnset": 51.260266,
+              "modelOnset": 51.127796,
+              "confidence": 0.43,
+              "firstToken": "eraba",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.13247
+            },
+            {
+              "row": 16,
+              "window": [
+                73.393816,
+                82.413545
+              ],
+              "oldNativeOnset": 73.993816,
+              "modelOnset": 73.986316,
+              "confidence": 0.535,
+              "firstToken": "koe",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.0075
+            },
+            {
+              "row": 17,
+              "window": [
+                73.393816,
+                82.413545
+              ],
+              "oldNativeOnset": 76.184134,
+              "modelOnset": 76.146316,
+              "confidence": 0.625,
+              "firstToken": "damatta",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.037818
+            },
+            {
+              "row": 18,
+              "window": [
+                73.393816,
+                82.413545
+              ],
+              "oldNativeOnset": 79.908276,
+              "modelOnset": 79.906316,
+              "confidence": 0.445,
+              "firstToken": "doko",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.00196
+            },
+            {
+              "row": 20,
+              "window": [
+                96.12596,
+                105.859141
+              ],
+              "oldNativeOnset": 96.72596,
+              "modelOnset": 96.49846,
+              "confidence": 0.459,
+              "firstToken": "kako",
+              "atLeftEdge": false,
+              "displayMinusAudio": 0.2275
+            },
+            {
+              "row": 21,
+              "window": [
+                96.12596,
+                105.859141
+              ],
+              "oldNativeOnset": 101.330425,
+              "modelOnset": 101.37846,
+              "confidence": 0.345,
+              "firstToken": "tebasazu",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.048035
+            },
+            {
+              "row": 22,
+              "window": [
+                96.12596,
+                105.859141
+              ],
+              "oldNativeOnset": 102.435577,
+              "modelOnset": 102.49846,
+              "confidence": 0.015,
+              "firstToken": "mukiau",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.062883
+            },
+            {
+              "row": 26,
+              "window": [
+                113.315765,
+                123.416664
+              ],
+              "oldNativeOnset": 113.915765,
+              "modelOnset": 113.968265,
+              "confidence": 0.777,
+              "firstToken": "aoku",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.0525
+            },
+            {
+              "row": 27,
+              "window": [
+                113.315765,
+                123.416664
+              ],
+              "oldNativeOnset": 118.793021,
+              "modelOnset": 118.828265,
+              "confidence": 0.43,
+              "firstToken": "mata",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.035244
+            },
+            {
+              "row": 28,
+              "window": [
+                113.315765,
+                123.416664
+              ],
+              "oldNativeOnset": 120.927383,
+              "modelOnset": 121.008265,
+              "confidence": 0.007,
+              "firstToken": "tsuki",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.080882
+            },
+            {
+              "row": 29,
+              "window": [
+                123.19817900000001,
+                129.930664
+              ],
+              "oldNativeOnset": 123.798179,
+              "modelOnset": 124.010679,
+              "confidence": 0.629,
+              "firstToken": "koe",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.2125
+            },
+            {
+              "row": 30,
+              "window": [
+                123.19817900000001,
+                129.930664
+              ],
+              "oldNativeOnset": 126.148375,
+              "modelOnset": 126.250679,
+              "confidence": 0.07,
+              "firstToken": "muryokusa",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.102304
+            },
+            {
+              "row": 31,
+              "window": [
+                129.221556,
+                137.816611
+              ],
+              "oldNativeOnset": 129.821556,
+              "modelOnset": 129.234056,
+              "confidence": 0.786,
+              "firstToken": "tobira",
+              "atLeftEdge": true,
+              "displayMinusAudio": 0.5875
+            },
+            {
+              "row": 32,
+              "window": [
+                129.221556,
+                137.816611
+              ],
+              "oldNativeOnset": 133.483745,
+              "modelOnset": 133.494056,
+              "confidence": 0.766,
+              "firstToken": "namida",
+              "atLeftEdge": false,
+              "displayMinusAudio": -0.010311
+            }
+          ]
+        },
+        "medianDisplayMinusGameVocalSeconds": 0.038833,
+        "validGameOnsets": 26,
+        "decision": [
+          "仅第一遍「どこにもないんだ」多个词音起点稳定偏晚。游戏混音和官方同唱音轨得出近 0.20 秒的延迟，原双语镜像逐句起点 14.890 也一致。第二遍的同词逐字符合其自己的录音和局部时钟。",
+          "后半歌曲多个起点在目前逐字的前后两侧，无法支持整曲位移。对「選ばれない自分」等个别词候选，句内起点偏差大小不一致，保持原生轴。"
+        ],
+        "beforeSha256": "959dfc906b791e0079e7e44774e4bf6db2ed41894577275c7d3201a9f71464dc",
+        "audioOnsetsComparedAgainst": "词点改动前的播放文件",
+        "changedRows": [
+          {
+            "row": 2,
+            "previousWordBounds": [
+              15.104019,
+              17.718012
+            ],
+            "newWordBounds": [
+              14.897019,
+              17.511012
+            ],
+            "sourceRecordId": "393712455",
+            "oldBilingualLineStart": 14.89,
+            "nativeRows": [
+              5
+            ],
+            "projectionPhaseDeltaSeconds": -0.207,
+            "phoneticControls": [
+              {
+                "track": "mix",
+                "tokens": [
+                  [
+                    "doko",
+                    14.911159,
+                    15.211159,
+                    0.326,
+                    0.3675
+                  ],
+                  [
+                    "ni",
+                    15.231159,
+                    15.351159,
+                    0.326,
+                    0.307
+                  ],
+                  [
+                    "mo",
+                    15.371159,
+                    15.711159,
+                    0.47,
+                    0.4715
+                  ],
+                  [
+                    "nai",
+                    15.811159,
+                    16.411159,
+                    0.603,
+                    0.6267
+                  ],
+                  [
+                    "nda",
+                    16.431159,
+                    17.951159,
+                    0.489,
+                    0.679
+                  ]
+                ]
+              },
+              {
+                "track": "album",
+                "tokens": [
+                  [
+                    "doko",
+                    14.891159,
+                    15.211159,
+                    0.37,
+                    0.39
+                  ],
+                  [
+                    "ni",
+                    15.231159,
+                    15.291159,
+                    0.322,
+                    0.267
+                  ],
+                  [
+                    "mo",
+                    15.371159,
+                    15.711159,
+                    0.478,
+                    0.476
+                  ],
+                  [
+                    "nai",
+                    15.811159,
+                    16.391159,
+                    0.598,
+                    0.6253
+                  ],
+                  [
+                    "nda",
+                    16.411159,
+                    17.951159,
+                    0.474,
+                    0.6583
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

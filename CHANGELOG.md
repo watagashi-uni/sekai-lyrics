@@ -4,6 +4,13 @@
 
 ## 2026-11-28
 
+- 《正解》和《CRASH THE PARTY》按实装复核历史筛查点。旧的大幅偏差来自相邻唱段，沿用现有时间轴。[实装复核](reports/word-timing-search-2026-11-28-0804-0679-direct-delay.json)
+
+- 《アイスドロップ》按实装及同唱发行校准 189 个原生词点，提前中位数为 139 毫秒，并修正一处误跟上句尾音的字幕。《群青讃歌》复核后沿用现有轴，补记对应的 QQ 原生记录。[アイスドロップ](reports/word-timing-search-2026-11-28-0140-native-delay.json) · [群青讃歌](reports/word-timing-search-2026-11-28-0141-native-delay-review.json)
+- 按实装校准《独りんぼエンヴィー》《みくみくにしてあげる♪【してやんよ】》和《レイニースノードロップ》的偏晚唱词。《独りんぼエンヴィー》用团体和初音ミク两版核对 7 句。《タイムマシン》实装复核未复现延迟，保留原轴。[独りんぼエンヴィー](reports/word-timing-search-2026-11-28-0074-direct-native-delay.json) · [みくみくにしてあげる](reports/word-timing-search-2026-11-28-0124-native-delay.json) · [レイニースノードロップ](reports/word-timing-search-2026-11-28-0283-direct-delay-review.json) · [タイムマシン](reports/word-timing-search-2026-11-28-0008-direct-delay-review.json)
+- 修正《potatoになっていく》《Ready Steady》《トンデモワンダーズ》的局部延迟。《アイムマイン》校准 6 个可核实的首字，《オーバーライド》修正 4 处偏晚词点，补回两个同录音原生句尾。「豪快さ」两字按实装首音对时。[三首逐曲记录](reports/word-timing-search-2026-11-28-0052-0054-0127-direct-delay.json) · [アイムマイン](reports/word-timing-search-2026-11-28-0368-direct-delay-review.json) · [オーバーライド](reports/word-timing-search-2026-11-28-0521-direct-native-delay.json)
+- 清理《悪ノ娘》《上弦の月》和《ヘレディティ》在实装剪口留下的旧字幕。《生命性シンドロウム》复核桥段快速效果，四句的词界仍待确定。[悪ノ娘](reports/word-timing-search-2026-11-28-0190-retire-cut-line.json) · [上弦の月](reports/word-timing-search-2026-11-28-0658-retire-cut-line.json) · [ヘレディティ](reports/word-timing-search-2026-11-28-0811-retire-cut-line.json) · [生命性シンドロウム](reports/word-timing-search-2026-11-28-native-0543-bridge-phrasing-review.json)
+
 - 按实装录音校准《リモコン》《メモリア》《傀儡のうつつ》的字词边界。《リモコン》和《メモリア》按各个保留唱段映射原生 QRC。《傀儡のうつつ》调整七处可确认的偏晚唱句。[リモコン](reports/word-timing-search-2026-11-28-0146-native-album-clock.json) · [メモリア](reports/word-timing-search-2026-11-28-0488-native-clock.json) · [傀儡のうつつ](reports/word-timing-search-2026-11-28-0735-local-vocal-clock.json)
 - 《1925》按同录音校准 21 行，保留开头剪过的原生词点。《スノーマン》校准 19 行，《Snow Fairy Story》提前前 17 行并保留原剪口。[1925](reports/word-timing-search-2026-11-28-0306-native-phase.json) · [スノーマン](reports/word-timing-search-2026-11-28-0343-native-phase.json) · [Snow Fairy Story](reports/word-timing-search-2026-11-28-0612-native-delay.json)
 - 《脳天》恢复实装首遍的词点、译文和注音，另校准偏晚唱句。《導火愛》按实装与作者伴奏校准 20 个句首，并撤下剪口中未保留的字幕。[脳天](reports/word-timing-search-2026-11-28-0545-native-delay.json) · [導火愛](reports/word-timing-search-2026-11-28-0737-line-delay-and-cut.json)
