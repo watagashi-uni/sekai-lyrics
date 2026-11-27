@@ -1,0 +1,3841 @@
+{
+  "date": "2026-11-27",
+  "scope": "逐行复核前段歌曲剩余未加逐字的显示行，追加正版发行原生接口及同唱候选检索证据。",
+  "songs": [
+    {
+      "musicId": 3,
+      "title": "テオ",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "adopted_all",
+        "vocalId": 6,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0003/source-snapshot/cut-map.json",
+          "sha256": "98aa1d382136b754e96888577397afff994a179b9f4579a3987750e227ed3bb5",
+          "method": "spectral"
+        },
+        "sourceRecordId": "1946818330",
+        "reason": "切口后的第二次手を有独立原生单元，按下一行同源时钟确认。",
+        "restoredRows": [
+          30
+        ],
+        "remainingRows": [],
+        "candidateArchive": [
+          {
+            "id": "215077083",
+            "title": "グリーンライツ・セレナーデ (绿光小夜曲)",
+            "artists": [
+              "初音未来",
+              "Omoi"
+            ],
+            "album": "初音ミク「マジカルミライ 2018」OFFICIAL ALBUM (初音未来魔法未来2018 官方专辑)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002CHhSB1GtvnU",
+            "duration_seconds": 244,
+            "words_json_path": "sources/215077083/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/215077083/source.words.json"
+          },
+          {
+            "id": "353828527",
+            "title": "テオ",
+            "artists": [
+              "Leo/need"
+            ],
+            "album": "Leo/need SEKAI ALBUM vol.1",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000M9Rdh1q4uNd",
+            "duration_seconds": 209,
+            "words_json_path": "sources/353828527/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/353828527/source.words.json"
+          },
+          {
+            "id": "570385618",
+            "title": "テオ",
+            "artists": [
+              "星乃一歌"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム Leo/need",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003KhEp44MX7p7",
+            "duration_seconds": 210,
+            "words_json_path": "sources/570385618/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385618/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json",
+        "adoptedEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth.json"
+      }
+    },
+    {
+      "musicId": 11,
+      "title": "ビバハピ",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "2623865621",
+              "title": "ビバハピ",
+              "artists": [
+                "花里みのり",
+                "桃井愛莉"
+              ],
+              "source_url": "https://music.163.com/song?id=2623865621",
+              "format": "lrc",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "wordUnits": 0,
+              "yrcPayloadReturned": false,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "fda2904269abac1538d57d6aea6f85460f0370ac971fad17f926ef4671cb67db",
+              "returnedLyricStringLengths": {
+                "lrc": 2160,
+                "yrc": 0,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "line_timing_only",
+              "reason": "同一主唱二人的正式发行仅返回逐句，QQ 570385669 没有可定位至本游戏剪辑的三条独立喊声。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ビバハピ 花里みのり 桃井愛莉",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "570385669",
+                  "mid": "000QBpK51oqwSn",
+                  "title": "ビバハピ",
+                  "artists": [
+                    "花里みのり",
+                    "桃井愛莉"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+                  "duration": 217,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000QBpK51oqwSn"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "430671278",
+                  "mid": "000caDW74DzHY3",
+                  "title": "DREAM PLACE",
+                  "artists": [
+                    "MORE MORE JUMP！",
+                    "MEIKO",
+                    "桐谷遥",
+                    "花里みのり",
+                    "桃井愛莉",
+                    "日野森雫"
+                  ],
+                  "album": "DREAM PLACE/フロート・プランナー",
+                  "duration": 248,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000caDW74DzHY3"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "8557967",
+                  "mid": "003rWGly1k5reS",
+                  "title": "ビバハピ (快乐万岁)",
+                  "artists": [
+                    "Mitchie M",
+                    "初音未来"
+                  ],
+                  "album": "グレイテスト・アイドル",
+                  "duration": 215,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003rWGly1k5reS"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "430671279",
+                  "mid": "001gzP682OdNwg",
+                  "title": "フロート・プランナー",
+                  "artists": [
+                    "MORE MORE JUMP！",
+                    "镜音铃",
+                    "桐谷遥",
+                    "花里みのり",
+                    "桃井愛莉",
+                    "日野森雫"
+                  ],
+                  "album": "DREAM PLACE/フロート・プランナー",
+                  "duration": 241,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001gzP682OdNwg"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "344210721",
+                  "mid": "000MRlge3ysFF6",
+                  "title": "ビバハピ (快乐万岁)",
+                  "artists": [
+                    "MORE MORE JUMP！"
+                  ],
+                  "album": "MORE MORE JUMP！ SEKAI Album Vol.1",
+                  "duration": 214,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000MRlge3ysFF6"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "406079752",
+                  "mid": "003T37v24AvRSt",
+                  "title": "深海少女",
+                  "artists": [
+                    "日野森雫",
+                    "桐谷遥",
+                    "桃井愛莉",
+                    "初音未来",
+                    "花里みのり"
+                  ],
+                  "album": "",
+                  "duration": 142,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003T37v24AvRSt"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "102636914",
+                  "mid": "004R3P8c1Tj8mz",
+                  "title": "ビバハピ (快乐万岁)",
+                  "artists": [
+                    "Mitchie M",
+                    "初音未来"
+                  ],
+                  "album": "VOCA NICO☆Party~Nonstop Mix~",
+                  "duration": 127,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/004R3P8c1Tj8mz"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "232964007",
+                  "mid": "003UIJ2m47Y3IR",
+                  "title": "ビバハピ (比巴皮) (Live)",
+                  "artists": [
+                    "初音未来",
+                    "Mitchie M"
+                  ],
+                  "album": "初音ミク「マジカルミライ 2018」LIVE",
+                  "duration": 220,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003UIJ2m47Y3IR"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "109134506",
+                  "mid": "000QCz8520xfEE",
+                  "title": "FREELY TOMORROW～ビバハピ (FREELY TOMORROW～快乐万岁)",
+                  "artists": [
+                    "東京フィルハーモニー交響楽団",
+                    "初音未来"
+                  ],
+                  "album": "初音ミクシンフォニー～Miku Symphony 2016～オーケストラ ライブ CD (初音未来交响曲~Miku Symphony 2016~ 管弦乐演唱会CD)",
+                  "duration": 256,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000QCz8520xfEE"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "5166153",
+                  "mid": "000Qcn8q2yJNPW",
+                  "title": "ビバハピ (Viva Happy)",
+                  "artists": [
+                    "陆艺元"
+                  ],
+                  "album": "哔芭芭哔",
+                  "duration": 215,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000Qcn8q2yJNPW"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 82,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0011/source-snapshot/cut-map.json",
+          "sha256": "dea313d46aa88c0dd7a9ed10f5492342c2a8e4f34438c6300efb4707318541b9",
+          "method": "waveform"
+        },
+        "sourceRecordId": "2623865621",
+        "reason": "三个短句都是独立的应声／拟声；原生 QRC 的相似场合出现于主唱不同的区间，未套用。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 8,
+            "time": [
+              33.29,
+              34.8
+            ],
+            "reason": "三个短句都是独立的应声／拟声；原生 QRC 的相似场合出现于主唱不同的区间，未套用。"
+          },
+          {
+            "playbackRow": 9,
+            "time": [
+              39.86,
+              41.44
+            ],
+            "reason": "三个短句都是独立的应声／拟声；原生 QRC 的相似场合出现于主唱不同的区间，未套用。"
+          },
+          {
+            "playbackRow": 26,
+            "time": [
+              95.15,
+              97.186771
+            ],
+            "reason": "三个短句都是独立的应声／拟声；原生 QRC 的相似场合出现于主唱不同的区间，未套用。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "8557967",
+            "title": "ビバハピ (快乐万岁)",
+            "artists": [
+              "Mitchie M",
+              "初音未来"
+            ],
+            "album": "グレイテスト・アイドル",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003rWGly1k5reS",
+            "duration_seconds": 215,
+            "words_json_path": "sources/8557967/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/8557967/source.words.json"
+          },
+          {
+            "id": "102636914",
+            "title": "ビバハピ (快乐万岁)",
+            "artists": [
+              "Mitchie M",
+              "初音未来"
+            ],
+            "album": "VOCA NICO☆Party~Nonstop Mix~",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004R3P8c1Tj8mz",
+            "duration_seconds": 127,
+            "words_json_path": "sources/102636914/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/102636914/source.words.json"
+          },
+          {
+            "id": "570385669",
+            "title": "ビバハピ",
+            "artists": [
+              "花里みのり",
+              "桃井愛莉"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000QBpK51oqwSn",
+            "duration_seconds": 217,
+            "words_json_path": "sources/570385669/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385669/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 26,
+      "title": "劣等上等",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "unreliable_native_cues",
+        "vocalId": 27,
+        "assetbundle": null,
+        "verifiedCut": null,
+        "sourceRecordId": null,
+        "reason": "发行原音同游戏录音。主记录前奏少量相同字符串只返回零时长或跨 13.970 秒的标记，不能用作相关三条喊声；两段 hey 和尾部口号没有可验证的这一遍。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              11.04575,
+              12.38575
+            ],
+            "reason": "YRC 第一条首部集中在 0ms，时长字段横跨片头。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              12.92575,
+              14.90575
+            ],
+            "reason": "YRC 有标题式条目，起点 4580ms、行时长为零。"
+          },
+          {
+            "playbackRow": 2,
+            "time": [
+              15.822,
+              17.742
+            ],
+            "reason": "YRC 起点仍为 4580ms、区间与其他三条共用。"
+          },
+          {
+            "playbackRow": 3,
+            "time": [
+              21.657,
+              23.002
+            ],
+            "reason": "原版该处 hey 无对应可用独立单位，首条对应标签仅 10ms。"
+          },
+          {
+            "playbackRow": 5,
+            "time": [
+              24.657,
+              26.002
+            ],
+            "reason": "第二次对应标签也只有 10ms，词时钟因此无法使用。"
+          },
+          {
+            "playbackRow": 27,
+            "time": [
+              92.157,
+              95.002
+            ],
+            "reason": "尾部该重复声明尚未找到对应的独立源单元。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "232964022",
+            "title": "劣等上等 (Live)",
+            "artists": [
+              "镜音双子 (鏡音リン・レン)"
+            ],
+            "album": "初音ミク「マジカルミライ 2018」LIVE",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002xddFp3iGJsL",
+            "duration_seconds": 241,
+            "words_json_path": "sources/232964022/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/232964022/source.words.json"
+          },
+          {
+            "id": "357876360",
+            "title": "劣等上等",
+            "artists": [
+              "Vivid BAD SQUAD"
+            ],
+            "album": "Vivid BAD SQUAD SEKAI ALBUM vol.1",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004AnsZ32abMnu",
+            "duration_seconds": 235,
+            "words_json_path": "sources/357876360/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/357876360/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json"
+      }
+    },
+    {
+      "musicId": 36,
+      "title": "ミラクルペイント",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 34,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0036/source-snapshot/cut-map.json",
+          "sha256": "fdcbb5581480241b3e214835ed53c1bb3ce05c1468a4aa651b27d215ee852c4f",
+          "method": "spectral"
+        },
+        "sourceRecordId": "1919134558",
+        "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              9.603,
+              11.704
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              11.704,
+              13.965
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 2,
+            "time": [
+              13.965,
+              16.285
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 3,
+            "time": [
+              16.285,
+              18.126
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 4,
+            "time": [
+              18.126,
+              20.727
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 5,
+            "time": [
+              20.727,
+              22.968
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 6,
+            "time": [
+              22.988,
+              27.289
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 36,
+            "time": [
+              144.573,
+              147.014
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          },
+          {
+            "playbackRow": 37,
+            "time": [
+              147.014,
+              149.22
+            ],
+            "reason": "已验证同唱正式版的 QQ 340853046 和 YRC 1919134558 有正词逐字；前后无歌词段的位置未提供拟声单元。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "4966716",
+            "title": "ミラクルペイント (魔法笔刷) (Game Version)",
+            "artists": [
+              "初音未来 (初音ミク)"
+            ],
+            "album": "Project DIVA-F Complete Collection",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001xitl83DgfvY",
+            "duration_seconds": 146,
+            "words_json_path": "sources/4966716/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/4966716/source.words.json"
+          },
+          {
+            "id": "340853046",
+            "title": "ミラクルペイント (魔法画笔)",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.1(Selected Edition)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000rbfPh2azMdO",
+            "duration_seconds": 259,
+            "words_json_path": "sources/340853046/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/340853046/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-publisher-fourth-lookups.json"
+      }
+    },
+    {
+      "musicId": 41,
+      "title": "スイートマジック",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 38,
+        "assetbundle": null,
+        "verifiedCut": null,
+        "sourceRecordId": null,
+        "reason": "同唱 QQ 340853042 原生行在三处拟声之间留空，未找到同唱 release YRC 提供独立标签。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              10.7242,
+              14.565759
+            ],
+            "reason": "同唱 QQ 340853042 原生行在三处拟声之间留空，未找到同唱 release YRC 提供独立标签。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              14.565759,
+              18.90752
+            ],
+            "reason": "同唱 QQ 340853042 原生行在三处拟声之间留空，未找到同唱 release YRC 提供独立标签。"
+          },
+          {
+            "playbackRow": 14,
+            "time": [
+              81.072742,
+              84.894293
+            ],
+            "reason": "同唱 QQ 340853042 原生行在三处拟声之间留空，未找到同唱 release YRC 提供独立标签。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "105645481",
+            "title": "スイートマジック (甜蜜魔法)",
+            "artists": [
+              "镜音铃 (鏡音リン)"
+            ],
+            "album": "初音ミク Project mirai こんぷり~と (初音未来计划complete)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001r1mfX3Kyk7x",
+            "duration_seconds": 212,
+            "words_json_path": "sources/105645481/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105645481/source.words.json"
+          },
+          {
+            "id": "107904955",
+            "title": "スイートマジック (甜蜜魔法)",
+            "artists": [
+              "Junky",
+              "镜音铃"
+            ],
+            "album": "初音ミク「マジカルミライ 2016」OFFICIAL ALBUM (初音未来魔法未来2016 官方专辑)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002J3Yei1RwKqR",
+            "duration_seconds": 221,
+            "words_json_path": "sources/107904955/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107904955/source.words.json"
+          },
+          {
+            "id": "340853042",
+            "title": "スイートマジック (甜蜜魔法)",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.1(Selected Edition)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004e7T2i1h4i1r",
+            "duration_seconds": 211,
+            "words_json_path": "sources/340853042/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/340853042/source.words.json"
+          },
+          {
+            "id": "570385421",
+            "title": "スイートマジック",
+            "artists": [
+              "鳳えむ"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム ワンダーランズ×ショウタイム",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004cOFbq0mU8y7",
+            "duration_seconds": 212,
+            "words_json_path": "sources/570385421/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385421/source.words.json"
+          },
+          {
+            "id": "570385457",
+            "title": "スイートマジック",
+            "artists": [
+              "草薙寧々"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム ワンダーランズ×ショウタイム",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000fUcEH1GZuxl",
+            "duration_seconds": 212,
+            "words_json_path": "sources/570385457/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385457/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json"
+      }
+    },
+    {
+      "musicId": 71,
+      "title": "ツギハギスタッカート",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "display_annotation",
+        "vocalId": 76,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0071/source-snapshot/cut-map.json",
+          "sha256": "c98388193cf49d6e3cb4ade2cd248c774cedbedf564476325b745849ff7de891",
+          "method": "waveform"
+        },
+        "sourceRecordId": "1924741049",
+        "reason": "显示行只有音符符号；进入下一行的原生文字不能关联此符号。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 23,
+            "time": [
+              112.115252,
+              117.101601
+            ],
+            "reason": "显示行只有音符符号；进入下一行的原生文字不能关联此符号。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "105564426",
+            "title": "ツギハギスタッカート (拼凑的断音) (feat. 初音ミク)",
+            "artists": [
+              "とあ",
+              "初音未来"
+            ],
+            "album": "MIKU/TOA",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003bxunK4Hvfq8",
+            "duration_seconds": 247,
+            "words_json_path": "sources/105564426/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105564426/source.words.json"
+          },
+          {
+            "id": "107300279",
+            "title": "ツギハギスタッカート (拼凑的断音) (Game Version)",
+            "artists": [
+              "とあ",
+              "初音未来"
+            ],
+            "album": "初音ミク -Project DIVA- X Complete Collection",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001sJwPo3z9bit",
+            "duration_seconds": 183,
+            "words_json_path": "sources/107300279/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107300279/source.words.json"
+          },
+          {
+            "id": "344210717",
+            "title": "ツギハギスタッカート (拼凑的断音)",
+            "artists": [
+              "MORE MORE JUMP！"
+            ],
+            "album": "MORE MORE JUMP！ SEKAI Album Vol.1",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000MBbHC39UQwn",
+            "duration_seconds": 244,
+            "words_json_path": "sources/344210717/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/344210717/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 72,
+      "title": "ブレス・ユア・ブレス",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "1915297636",
+              "title": "ブレス・ユア・ブレス (feat. 初音ミク)",
+              "artists": [
+                "和田たけあき",
+                "初音ミク"
+              ],
+              "source_url": "https://music.163.com/song?id=1915297636",
+              "format": "yrc",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "wordUnits": 423,
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "57e7a631796514f1ce98dc1fcc2c8f05be1d97d8275bdae0bf3e857bb3c6a365",
+              "returnedLyricStringLengths": {
+                "lrc": 1213,
+                "yrc": 7101,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "native_omits_residual_phrases",
+              "reason": "同一正式版提供正词 YRC；两次弹幕感叹词在 QQ 241496692、499307475 和该 YRC 均没有独立标签。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ブレス・ユア・ブレス 初音ミク 和田たけあき",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "241496692",
+                  "mid": "001X2xlI2Kxh5x",
+                  "title": "ブレス・ユア・ブレス (Bless Your Breath)",
+                  "artists": [
+                    "和田たけあき",
+                    "初音未来"
+                  ],
+                  "album": "初音ミク「マジカルミライ 2019」OFFICIAL ALBUM",
+                  "duration": 248,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001X2xlI2Kxh5x"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "262819651",
+                  "mid": "000TTmLA2ZbRn9",
+                  "title": "ロストアンブレラ (Lost Umbrella)",
+                  "artists": [
+                    "稲葉曇",
+                    "歌愛ユキ"
+                  ],
+                  "album": "アンチサイクロン",
+                  "duration": 204,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000TTmLA2ZbRn9"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "824770",
+                  "mid": "003S2C263auCcF",
+                  "title": "UNBREAKABLE",
+                  "artists": [
+                    "水树奈奈"
+                  ],
+                  "album": "POP MASTER",
+                  "duration": 281,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003S2C263auCcF"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "290879779",
+                  "mid": "001HCqKi2TsjEx",
+                  "title": "Break Your Heart",
+                  "artists": [
+                    "Taio Cruz",
+                    "Ludacris"
+                  ],
+                  "album": "Throwback Hits (Explicit)",
+                  "duration": 187,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001HCqKi2TsjEx"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "279146918",
+                  "mid": "003HCjAa0DyOTf",
+                  "title": "I Want To Break Free (Live At Rock In Rio, Lisbon, Portugal, 2016)",
+                  "artists": [
+                    "Queen",
+                    "Adam Lambert"
+                  ],
+                  "album": "Live Around The World (Deluxe) [Explicit]",
+                  "duration": 213,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003HCjAa0DyOTf"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "319348656",
+                  "mid": "003tA7r73ws17i",
+                  "title": "ロストアンブレラ (Lost Umbrella)",
+                  "artists": [
+                    "歌愛ユキ"
+                  ],
+                  "album": "ロストアンブレラ",
+                  "duration": 183,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003tA7r73ws17i"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "731403761",
+                  "mid": "000I9t1g1Wa4bp",
+                  "title": "ブランチにアイ・ミス・ユー",
+                  "artists": [
+                    "コレサワ"
+                  ],
+                  "album": "ブランチにアイ・ミス・ユー",
+                  "duration": 226,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000I9t1g1Wa4bp"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "5540334",
+                  "mid": "002XdYER1Fwqmd",
+                  "title": "As Your Friend (Explicit)",
+                  "artists": [
+                    "Afrojack",
+                    "Chris Brown"
+                  ],
+                  "album": "Forget The World (Deluxe) [Explicit]",
+                  "duration": 292,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002XdYER1Fwqmd"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "213314748",
+                  "mid": "000EL5IL0hNu6b",
+                  "title": "メドレー アンドロメダアンドロメダ / ダンスロボットダンス / リバースユニバース / エイリアンエイリアン (Live)",
+                  "artists": [
+                    "初音未来",
+                    "東京フィルハーモニー交響楽団"
+                  ],
+                  "album": "初音ミクシンフォニー Miku Symphony 2017 オーケストラ ライブ CD",
+                  "duration": 697,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000EL5IL0hNu6b"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "518696358",
+                  "mid": "004J4J2o1PBOld",
+                  "title": "Break out of your bubble",
+                  "artists": [
+                    "Little Glee Monster"
+                  ],
+                  "album": "Break out of your bubble",
+                  "duration": 236,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/004J4J2o1PBOld"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 65,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0072/source-snapshot/cut-map.json",
+          "sha256": "692f29ad981c20b386ae03a96c074f53bdffd54ab3690fd00114ea0ed6a2b502",
+          "method": "waveform"
+        },
+        "sourceRecordId": "1915297636",
+        "reason": "两段 Wow 的原生标签未进入同一发行的 QQ 241496692 和网易云 1915297636。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 10,
+            "time": [
+              66.06,
+              69.001
+            ],
+            "reason": "两段 Wow 的原生标签未进入同一发行的 QQ 241496692 和网易云 1915297636。"
+          },
+          {
+            "playbackRow": 12,
+            "time": [
+              72.4,
+              75.327
+            ],
+            "reason": "两段 Wow 的原生标签未进入同一发行的 QQ 241496692 和网易云 1915297636。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "241496692",
+            "title": "ブレス・ユア・ブレス (Bless Your Breath)",
+            "artists": [
+              "和田たけあき",
+              "初音未来"
+            ],
+            "album": "初音ミク「マジカルミライ 2019」OFFICIAL ALBUM (初音未来魔法未来2019 官方专辑)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001X2xlI2Kxh5x",
+            "duration_seconds": 248,
+            "words_json_path": "sources/241496692/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/241496692/source.words.json"
+          },
+          {
+            "id": "499307475",
+            "title": "ブレス・ユア・ブレス",
+            "artists": [
+              "和田たけあき (くらげP)"
+            ],
+            "album": "FACELESSXIV",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/0020F1QV0wfvFH",
+            "duration_seconds": 252,
+            "words_json_path": "sources/499307475/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/499307475/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 73,
+      "title": "ニア",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ニア 初音ミク 桐谷遥 花里みのり",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "384391639",
+                  "mid": "0024l3513g9WAI",
+                  "title": "ニア (feat. 花里みのり&桐谷遥&初音ミク)",
+                  "artists": [
+                    "夏代孝明"
+                  ],
+                  "album": "",
+                  "duration": 244,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0024l3513g9WAI"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "4831297",
+                  "mid": "000kQd6i3OD5EI",
+                  "title": "Trap (陷阱)",
+                  "artists": [
+                    "HENRY刘宪华",
+                    "圭贤",
+                    "泰民"
+                  ],
+                  "album": "The 1st Mini Album 'Trap'",
+                  "duration": 225,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000kQd6i3OD5EI"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "344210720",
+                  "mid": "003vNx4u2PgP5Z",
+                  "title": "ニア (Near)",
+                  "artists": [
+                    "MORE MORE JUMP！"
+                  ],
+                  "album": "MORE MORE JUMP！ SEKAI Album Vol.1",
+                  "duration": 244,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003vNx4u2PgP5Z"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "203423595",
+                  "mid": "00040dAR1sU3dp",
+                  "title": "ニア (尼亚)",
+                  "artists": [
+                    "初音未来",
+                    "夏代孝明"
+                  ],
+                  "album": "VOCALOID殿堂入り (V家殿堂曲合集)",
+                  "duration": 248,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/00040dAR1sU3dp"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "204519191",
+                  "mid": "004988HA0YCicV",
+                  "title": "ニア (Near)",
+                  "artists": [
+                    "96猫"
+                  ],
+                  "album": "O2O",
+                  "duration": 245,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/004988HA0YCicV"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "202369907",
+                  "mid": "000BwWqc1hAQFy",
+                  "title": "ニア",
+                  "artists": [
+                    "夏代孝明"
+                  ],
+                  "album": "TVアニメ｢弱虫ペダル NEW GENERATION｣第2クールオープニングテーマ「トランジット」 (转变)",
+                  "duration": 248,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000BwWqc1hAQFy"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "230331860",
+                  "mid": "002Z0gru3ShQ8k",
+                  "title": "ニア (尼亚) (尼亚)",
+                  "artists": [
+                    "熊子"
+                  ],
+                  "album": "ニア",
+                  "duration": 245,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002Z0gru3ShQ8k"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "612626062",
+                  "mid": "000HSviX3uy9cI",
+                  "title": "アポフェニア",
+                  "artists": [
+                    "黒うさぎ"
+                  ],
+                  "album": "アポフェニア",
+                  "duration": 146,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000HSviX3uy9cI"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385497",
+                  "mid": "004f4xm91KzKGv",
+                  "title": "ニア",
+                  "artists": [
+                    "桐谷遥"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+                  "duration": 245,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/004f4xm91KzKGv"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "5029912",
+                  "mid": "003Ocx1a2qkuDe",
+                  "title": "SORRY, SORRY",
+                  "artists": [
+                    "SUPER JUNIOR"
+                  ],
+                  "album": "쏘리 쏘리(SORRY, SORRY)",
+                  "duration": 232,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003Ocx1a2qkuDe"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "qqmusic",
+              "id": "384391639",
+              "mid": "0024l3513g9WAI",
+              "title": "ニア (feat. 花里みのり&桐谷遥&初音ミク)",
+              "artists": [
+                "夏代孝明"
+              ],
+              "album": "",
+              "duration": 244,
+              "has_timing": null,
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0024l3513g9WAI",
+              "format": null,
+              "fetched": true,
+              "wordUnits": 0,
+              "responseSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "decision": "empty_lyric_payload",
+              "reason": "已有同唱 QQ 344210720 记录。补查另一同唱 QQ 384391639 的歌词响应无有效逐字或逐句。",
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "temporaryRawCapture": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "hasLyricWordUnits": false
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 120,
+        "assetbundle": null,
+        "verifiedCut": null,
+        "sourceRecordId": null,
+        "reason": "已存同唱 QQ 344210720 有一般唱词 QRC，两个英语循环均未标注。QQ 384391639 本轮实际请求返回空歌词；其他同名条目为翻唱或独唱。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 9,
+            "time": [
+              41.0204,
+              44.78066
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 10,
+            "time": [
+              44.78066,
+              48.58092
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 11,
+            "time": [
+              48.58092,
+              52.04115
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 12,
+            "time": [
+              52.04115,
+              55.06136
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 24,
+            "time": [
+              104.65475,
+              108.34
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 25,
+            "time": [
+              108.45501,
+              112.10526
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 26,
+            "time": [
+              112.10526,
+              115.79551
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          },
+          {
+            "playbackRow": 27,
+            "time": [
+              115.79551,
+              118.77572
+            ],
+            "reason": "两个 Hello 循环中的各次独立演唱均未标注，拒绝套用其他阵容或另一遍副歌。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "202369907",
+            "title": "ニア",
+            "artists": [
+              "夏代孝明 (ナツシロタカアキ)"
+            ],
+            "album": "TVアニメ｢弱虫ペダル NEW GENERATION｣第2クールオープニングテーマ「トランジット」 (转变)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000BwWqc1hAQFy",
+            "duration_seconds": 248,
+            "words_json_path": "sources/202369907/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/202369907/source.words.json"
+          },
+          {
+            "id": "213440915",
+            "title": "ニア",
+            "artists": [
+              "灯油",
+              "夏代孝明"
+            ],
+            "album": "セカンドハート (second heart)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004FlHSU2pb9kv",
+            "duration_seconds": 246,
+            "words_json_path": "sources/213440915/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/213440915/source.words.json"
+          },
+          {
+            "id": "430103323",
+            "title": "人マニア (人狂热症) (Explicit)",
+            "artists": [
+              "原口沙輔"
+            ],
+            "album": "人マニア (Explicit)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004MQWgr08sAhO",
+            "duration_seconds": 127,
+            "words_json_path": "sources/430103323/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/430103323/source.words.json"
+          },
+          {
+            "id": "570385497",
+            "title": "ニア",
+            "artists": [
+              "桐谷遥"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004f4xm91KzKGv",
+            "duration_seconds": 245,
+            "words_json_path": "sources/570385497/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385497/source.words.json"
+          },
+          {
+            "id": "611729497",
+            "title": "人マニア (人狂热症、人狂热者、Human Enthusiast、Man Maniac、Human Mania、Human Maniac) (Human Enthusiast) (feat_天馬司&鳳えむ&草薙寧々&神代類&KAITO)",
+            "artists": [
+              "团TY;ワンダーランズ×ショウタイム;天馬司;鳳えむ;草薙寧々;神代類;KAITO;原口沙輔"
+            ],
+            "album": "人マニア (feat.Wonderlands x Showtime＆KAITO)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001qzI7T4FQJ2J",
+            "duration_seconds": 127,
+            "words_json_path": "sources/611729497/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/611729497/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-26-full-native-low-recordings.json"
+      }
+    },
+    {
+      "musicId": 95,
+      "title": "威風堂々",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "different_vocal_recording",
+        "vocalId": 230,
+        "assetbundle": null,
+        "verifiedCut": null,
+        "sourceRecordId": null,
+        "reason": "游戏和正式版的短切段能核对，所存 QQ 524236481 和酷狗候选为青柳冬弥单唱。网易云 3348852730 只有逐句。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 5,
+            "time": [
+              47.01825,
+              47.77
+            ],
+            "reason": "游戏和正式版的短切段能核对，所存 QQ 524236481 和酷狗候选为青柳冬弥单唱。网易云 3348852730 只有逐句。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "226865915",
+            "title": "威風堂々 (威风堂堂)",
+            "artists": [
+              "梅とら",
+              "luz"
+            ],
+            "album": "tWoluz",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004HbS9C0mL69F",
+            "duration_seconds": 201,
+            "words_json_path": "sources/226865915/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/226865915/source.words.json"
+          },
+          {
+            "id": "524236481",
+            "title": "威風堂々 (Pomp and Circumstance) (Pomp and Circumstance)",
+            "artists": [
+              "青柳冬弥"
+            ],
+            "album": "Vivid BAD SQUAD アナザーボーカルアルバム (Vivid BAD SQUAD Another Vocal Album)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000vuo290l65YH",
+            "duration_seconds": 198,
+            "words_json_path": "sources/524236481/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/524236481/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-record-queries.json"
+      }
+    },
+    {
+      "musicId": 104,
+      "title": "サンドリヨン 10th Anniversary",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 152,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0104/source-snapshot/cut-map.json",
+          "sha256": "3c06edb1310abaf4a8ea656f414d113ecf7738b5c11b0a9ed7ba646659b15031",
+          "method": "waveform"
+        },
+        "sourceRecordId": "1358188100",
+        "reason": "第零行和第一行开场独立拟声在 10th Anniversary 的两份 QQ 原生文件间都只有演职员和随后唱词。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              26.960395,
+              40.02162
+            ],
+            "reason": "第零行和第一行开场独立拟声在 10th Anniversary 的两份 QQ 原生文件间都只有演职员和随后唱词。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              46.552232,
+              53.082844
+            ],
+            "reason": "第零行和第一行开场独立拟声在 10th Anniversary 的两份 QQ 原生文件间都只有演职员和随后唱词。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "252115980",
+            "title": "サンドリヨン 10th Anniversary",
+            "artists": [
+              "Dios;初音ミク;KAITO"
+            ],
+            "album": "EXIT TUNES PRESENTS Vocalostream feat.初音ミク",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/0002Ter52Mvmkt",
+            "duration_seconds": 283,
+            "words_json_path": "sources/252115980/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/252115980/source.words.json"
+          },
+          {
+            "id": "387859069",
+            "title": "サンドリヨン 10th Anniversary",
+            "artists": [
+              "SignalP",
+              "初音未来",
+              "KAITO"
+            ],
+            "album": "Bal Masque",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002VWDHT2GHPaf",
+            "duration_seconds": 280,
+            "words_json_path": "sources/387859069/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/387859069/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 109,
+      "title": "ヒビカセ",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "35314234",
+              "title": "ヒビカセ",
+              "artists": [
+                "Giga",
+                "初音ミク"
+              ],
+              "source_url": "https://music.163.com/song?id=35314234",
+              "format": "yrc",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "wordUnits": 557,
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "ea7000ceaf992c4cb2e736aabfa06a2114a953a1f078ab12e7313e9729f495dc",
+              "returnedLyricStringLengths": {
+                "lrc": 1438,
+                "yrc": 9040,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "native_omits_residual_phrases",
+              "reason": "同一作者发行有 YRC，母带该处两段拟声未收录标签；存档两条 QQ 也没有独立标注。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 157,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0109/source-snapshot/cut-map.json",
+          "sha256": "03a4e7e9e21ae212db983c20fa24340df114c5a6f60f608c5bcfed202a6d5c33",
+          "method": "spectral"
+        },
+        "sourceRecordId": "35314234",
+        "reason": "Ah 和 Woh 所在的两个部分没有该录音独立原生歌词标签。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 18,
+            "time": [
+              93.414,
+              103.18299999999999
+            ],
+            "reason": "Ah 和 Woh 所在的两个部分没有该录音独立原生歌词标签。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "105537637",
+            "title": "ヒビカセ (让其响彻)",
+            "artists": [
+              "初音未来 (初音ミク)"
+            ],
+            "album": "EVERGREEN SONGS 2014",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000sN4Rj0MP9hg",
+            "duration_seconds": 255,
+            "words_json_path": "sources/105537637/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105537637/source.words.json"
+          },
+          {
+            "id": "107586677",
+            "title": "ヒビカセ (让其响彻)",
+            "artists": [
+              "ギガ",
+              "REOL",
+              "初音未来"
+            ],
+            "album": "初音ミク「マジカルミライ 2016」OFFICIAL ALBUM (初音未来魔法未来2016 官方专辑)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/0046gYJ40tyMNs",
+            "duration_seconds": 260,
+            "words_json_path": "sources/107586677/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107586677/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 123,
+      "title": "どりーみんチュチュ",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "1924741069",
+              "title": "どりーみんチュチュ (feat. 花里みのり&桐谷遥&桃井愛莉&日野森雫&巡音ルカ)",
+              "artists": [
+                "emon (Tes.)",
+                "MORE MORE JUMP！",
+                "巡音ルカ"
+              ],
+              "source_url": "https://music.163.com/song?id=1924741069",
+              "format": "yrc",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "wordUnits": 609,
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "16a470ff814043a0203a8a3397aba5b59ac43fa924ec6b561cf8999cb3c718ba",
+              "returnedLyricStringLengths": {
+                "lrc": 2120,
+                "yrc": 10596,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "native_omits_residual_phrases",
+              "reason": "同一正式版有 YRC，两次尾部英文拟声词在该发行和 QQ 344210725 中均未单独标记。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "どりーみんチュチュ 巡音ルカ MORE MORE JUMP",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "105537638",
+                  "mid": "003MlhsC1seOMY",
+                  "title": "どりーみんチュチュ (Dreamin' Chuchu)",
+                  "artists": [
+                    "巡音流歌"
+                  ],
+                  "album": "MIKU-Pack 05 Song Collection \"夢見るチョコレート\" (MIKU-Pack 05 Song Collection 梦中的巧克力)",
+                  "duration": 243,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003MlhsC1seOMY"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "344210725",
+                  "mid": "001KLJKR38PvVj",
+                  "title": "どりーみんチュチュ (Dreamin Chuchu)",
+                  "artists": [
+                    "MORE MORE JUMP！"
+                  ],
+                  "album": "MORE MORE JUMP！ SEKAI Album Vol.1",
+                  "duration": 241,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001KLJKR38PvVj"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385689",
+                  "mid": "002iZNKa1BzA9W",
+                  "title": "どりーみんチュチュ",
+                  "artists": [
+                    "桃井愛莉"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+                  "duration": 242,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002iZNKa1BzA9W"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "234231692",
+                  "mid": "003GsDvf2fdCKx",
+                  "title": "どりーみんチュチュ (dreamin chuchu)",
+                  "artists": [
+                    "emon"
+                  ],
+                  "album": "どりーみんチュチュ",
+                  "duration": 262,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003GsDvf2fdCKx"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "606602958",
+                  "mid": "0009phOx4SvgJw",
+                  "title": "どりーみんチュチュ",
+                  "artists": [
+                    "東京フィルハーモニー交響楽団"
+                  ],
+                  "album": "Miku Symphony Live at Sapporo & Tokyo - 10th Anniversary Best - (東京公演 DISC1)",
+                  "duration": 263,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0009phOx4SvgJw"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385691",
+                  "mid": "003z6ITu31nbVg",
+                  "title": "どりーみんチュチュ",
+                  "artists": [
+                    "日野森雫"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+                  "duration": 242,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003z6ITu31nbVg"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385496",
+                  "mid": "002hvWAc4HOp3t",
+                  "title": "どりーみんチュチュ",
+                  "artists": [
+                    "桐谷遥"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+                  "duration": 242,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002hvWAc4HOp3t"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "699301932",
+                  "mid": "001zyDBi1JmnZn",
+                  "title": "どりーみんチュチュ (STEAKA Short Remix)",
+                  "artists": [
+                    "STEAKA",
+                    "初音未来"
+                  ],
+                  "album": "どりーみんチュチュ (STEAKA Short Remix)",
+                  "duration": 156,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001zyDBi1JmnZn"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "289465298",
+                  "mid": "000jV4aW2gTyJr",
+                  "title": "どりーみんチュチュ (Dreamin' Chuchu)",
+                  "artists": [
+                    "VOCALOID"
+                  ],
+                  "album": "MIKU-Pack 05 Song Collection \"夢見るチョコレート\"",
+                  "duration": 243,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000jV4aW2gTyJr"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "124050659",
+                  "mid": "001ZcEH71l3Lp4",
+                  "title": "どりーみんチュチュ（Dreamin' Chuchu） (Single Version)",
+                  "artists": [
+                    "emon",
+                    "巡音ルカ"
+                  ],
+                  "album": "",
+                  "duration": 243,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001ZcEH71l3Lp4"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 260,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0123/source-snapshot/cut-map.json",
+          "sha256": "68b57cad12e6848a15c39720930becbca9f672a35408f43d3a57f73908828fe7",
+          "method": "spectral"
+        },
+        "sourceRecordId": "1924741069",
+        "reason": "当前游戏尾部两次拟声并未在正式版的 QQ 和网易云原生唱词中分开出现。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 30,
+            "time": [
+              130.510838,
+              132.103412
+            ],
+            "reason": "当前游戏尾部两次拟声并未在正式版的 QQ 和网易云原生唱词中分开出现。"
+          },
+          {
+            "playbackRow": 31,
+            "time": [
+              132.335495,
+              134.161153
+            ],
+            "reason": "当前游戏尾部两次拟声并未在正式版的 QQ 和网易云原生唱词中分开出现。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "105537638",
+            "title": "どりーみんチュチュ (Dreamin' Chuchu)",
+            "artists": [
+              "巡音流歌 (巡音ルカ)"
+            ],
+            "album": "MIKU-Pack 05 Song Collection \"夢見るチョコレート\" (miku-pack 05 song collection 梦中的巧克力)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003MlhsC1seOMY",
+            "duration_seconds": 243,
+            "words_json_path": "sources/105537638/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105537638/source.words.json"
+          },
+          {
+            "id": "344210725",
+            "title": "どりーみんチュチュ (Dreamin Chuchu)",
+            "artists": [
+              "MORE MORE JUMP！"
+            ],
+            "album": "MORE MORE JUMP！ SEKAI Album Vol.1",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001KLJKR38PvVj",
+            "duration_seconds": 241,
+            "words_json_path": "sources/344210725/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/344210725/source.words.json"
+          },
+          {
+            "id": "570385691",
+            "title": "どりーみんチュチュ",
+            "artists": [
+              "日野森雫"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム MORE MORE JUMP！",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003z6ITu31nbVg",
+            "duration_seconds": 242,
+            "words_json_path": "sources/570385691/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385691/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 124,
+      "title": "みくみくにしてあげる♪【してやんよ】",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "display_annotation",
+        "vocalId": 215,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0124/source-snapshot/cut-map.json",
+          "sha256": "47797345293d77729e0b70a87b97ba78ff82666bad575f955406ab603e554892",
+          "method": "spectral"
+        },
+        "sourceRecordId": "26124548",
+        "reason": "这两行是游戏快照的标题和歌手名。QQ 1157859 相近位置为同一题签，未当作人声逐字。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              10.24,
+              19.72
+            ],
+            "reason": "这两行是游戏快照的标题和歌手名。QQ 1157859 相近位置为同一题签，未当作人声逐字。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              19.72,
+              22.9
+            ],
+            "reason": "这两行是游戏快照的标题和歌手名。QQ 1157859 相近位置为同一题签，未当作人声逐字。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "1157859",
+            "title": "みくみくにしてあげる♪【してやんよ】 (把你给MIKUMIKU掉♪)",
+            "artists": [
+              "初音未来 (初音ミク)"
+            ],
+            "album": "VOCALOID2.初音ミク 1st song album",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004THDsb18QpXW",
+            "duration_seconds": 100,
+            "words_json_path": "sources/1157859/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/1157859/source.words.json"
+          },
+          {
+            "id": "102876548",
+            "title": "みくみくにしてあげる♪【してやんよ】 (把你给MIKUMIKU掉♪【一起来吧】) (Live)",
+            "artists": [
+              "初音未来 (初音ミク)"
+            ],
+            "album": "[初音ミク]ミクの日大感謝祭 2DaysコンプリートBOX (初音未来 生日大感谢祭 2days complete box)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003kEKvZ30XMgL",
+            "duration_seconds": 230,
+            "words_json_path": "sources/102876548/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/102876548/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 134,
+      "title": "テレキャスタービーボーイ",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "1919134613",
+              "title": "テレキャスタービーボーイ (feat. 天馬司&鳳えむ&草薙寧々&神代類&鏡音レン)",
+              "artists": [
+                "すりぃ",
+                "ワンダーランズ×ショウタイム",
+                "鏡音レン"
+              ],
+              "source_url": "https://music.163.com/song?id=1919134613",
+              "format": "yrc",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "wordUnits": 561,
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "618655b7b0ebc138588c386b4167990d1abad4561f55b45ad96f7805cc0248df",
+              "returnedLyricStringLengths": {
+                "lrc": 1428,
+                "yrc": 8955,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "native_omits_residual_phrases",
+              "reason": "同一正式版有 YRC，首音及两次计数未出现在该 YRC 和 QQ 340853051 的原生唱词位置。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "テレキャスタービーボーイ ワンダーランズ×ショウタイム 鏡音レン",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "340853051",
+                  "mid": "000Rqflu4HRnWr",
+                  "title": "テレキャスタービーボーイ (Telecaster B-boy)",
+                  "artists": [
+                    "ワンダーランズ×ショウタイム"
+                  ],
+                  "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.1(Selected Edition)",
+                  "duration": 164,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000Rqflu4HRnWr"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385607",
+                  "mid": "0034OuLA1kLmgs",
+                  "title": "テレキャスタービーボーイ",
+                  "artists": [
+                    "草薙寧々"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム ワンダーランズ×ショウタイム",
+                  "duration": 165,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0034OuLA1kLmgs"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "330540986",
+                  "mid": "002L1Iyr13cQNU",
+                  "title": "テレキャスタービーボーイ",
+                  "artists": [
+                    "すりぃ",
+                    "镜音连"
+                  ],
+                  "album": "「マジカルミライ 2021」OFFICIAL ALBUM",
+                  "duration": 167,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002L1Iyr13cQNU"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385373",
+                  "mid": "000UxTzr4H8BkJ",
+                  "title": "テレキャスタービーボーイ",
+                  "artists": [
+                    "鳳えむ"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム ワンダーランズ×ショウタイム",
+                  "duration": 166,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000UxTzr4H8BkJ"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "523149467",
+                  "mid": "0001EORo4a3khz",
+                  "title": "多家良と麻美 (Anxious Mix)",
+                  "artists": [
+                    "諸橋邦行"
+                  ],
+                  "album": "テレビ東京×WOWOW共同製作連続ドラマ 『ダブルチート 偽りの警官 シーズン1』 オリジナル・サウンドトラック Vol.2",
+                  "duration": 166,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0001EORo4a3khz"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "355751063",
+                  "mid": "004NSOe62mFQD1",
+                  "title": "テレキャスタービーボーイ",
+                  "artists": [
+                    "麻婆豆腐"
+                  ],
+                  "album": "テレキャスタービーボーイ",
+                  "duration": 170,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/004NSOe62mFQD1"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "297827165",
+                  "mid": "0032Je161Sh41w",
+                  "title": "テレキャスタービーボーイ",
+                  "artists": [
+                    "すりぃ"
+                  ],
+                  "album": "HEAUTOSCOPY",
+                  "duration": 165,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0032Je161Sh41w"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "621547855",
+                  "mid": "003HCxty4QpAXa",
+                  "title": "テレキャスタービーボーイ (Telecaster B-Boy)",
+                  "artists": [
+                    "まふまふ"
+                  ],
+                  "album": "テレキャスタービーボーイ",
+                  "duration": 164,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003HCxty4QpAXa"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "569459934",
+                  "mid": "001ON1aU1o4Ogs",
+                  "title": "テレキャスタービーボーイ（Afterglow）",
+                  "artists": [
+                    "邦多利"
+                  ],
+                  "album": "テレキャスタービーボーイ（Afterglow）",
+                  "duration": 107,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001ON1aU1o4Ogs"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "422537399",
+                  "mid": "001tO15Z4g5eOa",
+                  "title": "テレキャスタービーボーイ-初音ミク「マジカルミライ 2021」Live-",
+                  "artists": [
+                    "すりぃ",
+                    "镜音连"
+                  ],
+                  "album": "初音ミク「マジカルミライ 2021」 [Live]",
+                  "duration": 165,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001tO15Z4g5eOa"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 246,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0134/source-snapshot/cut-map.json",
+          "sha256": "8f58445d3f26b1410e11d66610338ace3d4f3a271ab5df18afad273c8bcb1d6b",
+          "method": "waveform"
+        },
+        "sourceRecordId": "1919134613",
+        "reason": "首句短 Ma 与两组计数在同唱原生文件前奏无独立标记。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              9.17731,
+              9.50625
+            ],
+            "reason": "首句短 Ma 与两组计数在同唱原生文件前奏无独立标记。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              9.642,
+              14.594
+            ],
+            "reason": "首句短 Ma 与两组计数在同唱原生文件前奏无独立标记。"
+          },
+          {
+            "playbackRow": 2,
+            "time": [
+              14.834,
+              19.706
+            ],
+            "reason": "首句短 Ma 与两组计数在同唱原生文件前奏无独立标记。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "330540986",
+            "title": "テレキャスタービーボーイ",
+            "artists": [
+              "すりぃ",
+              "镜音连"
+            ],
+            "album": "「マジカルミライ 2021」OFFICIAL ALBUM",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002L1Iyr13cQNU",
+            "duration_seconds": 167,
+            "words_json_path": "sources/330540986/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/330540986/source.words.json"
+          },
+          {
+            "id": "340853051",
+            "title": "テレキャスタービーボーイ (Telecaster B-boy)",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.1(Selected Edition)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000Rqflu4HRnWr",
+            "duration_seconds": 164,
+            "words_json_path": "sources/340853051/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/340853051/source.words.json"
+          },
+          {
+            "id": "422537399",
+            "title": "テレキャスタービーボーイ-初音ミク「マジカルミライ 2021」Live-",
+            "artists": [
+              "すりぃ",
+              "镜音连"
+            ],
+            "album": "初音ミク「マジカルミライ 2021」 [Live] (初音未来「魔法未来2021」演唱会)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001tO15Z4g5eOa",
+            "duration_seconds": 165,
+            "words_json_path": "sources/422537399/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/422537399/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 143,
+      "title": "トラフィック・ジャム",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "1952525621",
+              "title": "トラフィック・ジャム (feat. 小豆沢こはね, 白石杏, 東雲彰人, 青柳冬弥 & 鏡音リン)",
+              "artists": [
+                "煮ル果実",
+                "Vivid BAD SQUAD",
+                "鏡音リン"
+              ],
+              "source_url": "https://music.163.com/song?id=1952525621",
+              "format": "yrc",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "wordUnits": 716,
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "b5db94efcf9ae324ab63a079ef15fe52721d6b77ec6e089513a585bc8bdb6067",
+              "returnedLyricStringLengths": {
+                "lrc": 2248,
+                "yrc": 12097,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "native_omits_residual_phrases",
+              "reason": "同一正式版有 YRC，开场英语说话在该 YRC 和同唱 QQ 357876364 未出现原生标签。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "トラフィック・ジャム Vivid BAD SQUAD 鏡音リン",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "101810791",
+                  "mid": "001TYOXa1jrp8z",
+                  "title": "千本桜",
+                  "artists": [
+                    "初音未来"
+                  ],
+                  "album": "エグジット・チューンズ・プレゼンツ ボカロドリーム フィーチャリング・はつねミク (EXIT TUNES PRESENTS Vocalodream (ボカロドリーム) feat. 初音ミク)",
+                  "duration": 242,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001TYOXa1jrp8z"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "101810792",
+                  "mid": "004R2ytD1hqLQK",
+                  "title": "深海少女",
+                  "artists": [
+                    "初音未来"
+                  ],
+                  "album": "エグジット・チューンズ・プレゼンツ ボカロドリーム フィーチャリング・はつねミク (EXIT TUNES PRESENTS Vocalodream (ボカロドリーム) feat. 初音ミク)",
+                  "duration": 205,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/004R2ytD1hqLQK"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "101810797",
+                  "mid": "000hGfHw3YKAYn",
+                  "title": "FREELY TOMORROW",
+                  "artists": [
+                    "初音未来"
+                  ],
+                  "album": "エグジット・チューンズ・プレゼンツ ボカロドリーム フィーチャリング・はつねミク (EXIT TUNES PRESENTS Vocalodream (ボカロドリーム) feat. 初音ミク)",
+                  "duration": 241,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000hGfHw3YKAYn"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "733755171",
+                  "mid": "003TCyFZ4VZ6j1",
+                  "title": "トラフィック・ジャム・レストラン",
+                  "artists": [
+                    "てこ"
+                  ],
+                  "album": "トラフィック・ジャム・レストラン",
+                  "duration": 142,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003TCyFZ4VZ6j1"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "102208254",
+                  "mid": "002LRDZl2dNmxa",
+                  "title": "二次元ドリームフィーバー (二次元Dream Fever)",
+                  "artists": [
+                    "初音未来",
+                    "PolyphonicBranch"
+                  ],
+                  "album": "初音ミク「マジカルミライ 2014」オフィシャルアルバム",
+                  "duration": 189,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002LRDZl2dNmxa"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "101810794",
+                  "mid": "003D0uZG1iV1KV",
+                  "title": "桜ノ雨 (樱之雨)",
+                  "artists": [
+                    "初音未来"
+                  ],
+                  "album": "エグジット・チューンズ・プレゼンツ ボカロドリーム フィーチャリング・はつねミク (EXIT TUNES PRESENTS Vocalodream (ボカロドリーム) feat. 初音ミク)",
+                  "duration": 393,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003D0uZG1iV1KV"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "234232042",
+                  "mid": "0003BtBI3dWnJH",
+                  "title": "トラフィックジャム (Traffic jam)",
+                  "artists": [
+                    "パトリチェフ"
+                  ],
+                  "album": "Ｂランチ！ (B-lunch!)",
+                  "duration": 268,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0003BtBI3dWnJH"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "1316124",
+                  "mid": "001QInrF28Xu8F",
+                  "title": "The Traffic Jam",
+                  "artists": [
+                    "Stephen Marley"
+                  ],
+                  "album": "Mind Control",
+                  "duration": 220,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001QInrF28Xu8F"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "237428006",
+                  "mid": "002vpC8F0d41sx",
+                  "title": "Traffic Jam (トラフィック ジャム(アコースティックバージョン)) (Acoustic ver.)",
+                  "artists": [
+                    "SPiCYSOL"
+                  ],
+                  "album": "トラフィック ジャム(アコースティックバージョン) (Traffic Jam (Acoustic ver.))",
+                  "duration": 224,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002vpC8F0d41sx"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "264309055",
+                  "mid": "001PhUGm37y6um",
+                  "title": "Traffic Jam (トラフィック ジャム (アコースティックバージョン)) (Acoustic)",
+                  "artists": [
+                    "SPiCYSOL"
+                  ],
+                  "album": "The U-KiMAMA’N’i",
+                  "duration": 220,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001PhUGm37y6um"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 286,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0143/source-snapshot/cut-map.json",
+          "sha256": "3ec6b65305dd0bf07f6cc2760ebf36467987b0db4563e109a9cdd9b37e1e25a2",
+          "method": "waveform"
+        },
+        "sourceRecordId": "1952525621",
+        "reason": "英语开场在同唱原生唱词前，两个服务未独立标注。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              18.927,
+              19.823
+            ],
+            "reason": "英语开场在同唱原生唱词前，两个服务未独立标注。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "357876364",
+            "title": "トラフィック・ジャム (交通堵塞)",
+            "artists": [
+              "Vivid BAD SQUAD"
+            ],
+            "album": "Vivid BAD SQUAD SEKAI ALBUM vol.1",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003oBr382VY9dM",
+            "duration_seconds": 239,
+            "words_json_path": "sources/357876364/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/357876364/source.words.json"
+          },
+          {
+            "id": "458997413",
+            "title": "トラフィック・ジャム",
+            "artists": [
+              "煮ル果実"
+            ],
+            "album": "トラフィック・ジャム",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000xMe2b2T44fU",
+            "duration_seconds": 240,
+            "words_json_path": "sources/458997413/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/458997413/source.words.json"
+          },
+          {
+            "id": "524236467",
+            "title": "トラフィック・ジャム",
+            "artists": [
+              "白石杏;東雲彰人"
+            ],
+            "album": "Vivid BAD SQUAD アナザーボーカルアルバム (Vivid BAD SQUAD Another Vocal Album)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000YIUAG1gt8hQ",
+            "duration_seconds": 241,
+            "words_json_path": "sources/524236467/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/524236467/source.words.json"
+          },
+          {
+            "id": "570385759",
+            "title": "トラフィック・ジャム (Traffic jam)",
+            "artists": [
+              "白石杏",
+              "東雲彰人"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム Vivid BAD SQUAD",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001PdZmZ1EaRDb",
+            "duration_seconds": 241,
+            "words_json_path": "sources/570385759/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385759/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 146,
+      "title": "リモコン",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "リモコン 鳳えむ 草薙寧々 鏡音リン 鏡音レン",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "103715817",
+                  "mid": "002FFJWv4X8K17",
+                  "title": "リモコン (遥控器)",
+                  "artists": [
+                    "じーざす",
+                    "镜音铃",
+                    "镜音连"
+                  ],
+                  "album": "EXIT TUNES PRESENTS Vocalonation(ボカロネイション) feat.初音ミク",
+                  "duration": 310,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002FFJWv4X8K17"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "218038050",
+                  "mid": "000PN7sY2mSSF1",
+                  "title": "リモコン",
+                  "artists": [
+                    "緑川光",
+                    "浅沼晋太郎"
+                  ],
+                  "album": "EXIT TUNES PRESENTS ACTORS 2",
+                  "duration": 308,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000PN7sY2mSSF1"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "212675012",
+                  "mid": "000VKrfw4PL3yZ",
+                  "title": "リモコン (遥控器) (V4X ver.)",
+                  "artists": [
+                    "镜音双子",
+                    "じーざす"
+                  ],
+                  "album": "鏡音リン・レン 10th Anniversary -LODESTAR-",
+                  "duration": 312,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000VKrfw4PL3yZ"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "5190826",
+                  "mid": "003RjSx62WiDYe",
+                  "title": "リモコン (遥控器)",
+                  "artists": [
+                    "Kradness"
+                  ],
+                  "album": "KRAD VORTEX",
+                  "duration": 312,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003RjSx62WiDYe"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "459855174",
+                  "mid": "002lmcoS3fCRGu",
+                  "title": "リモコン (遥控器)",
+                  "artists": [
+                    "ワンダーランズ×ショウタイム"
+                  ],
+                  "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.2",
+                  "duration": 311,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002lmcoS3fCRGu"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "4966676",
+                  "mid": "000iGiBy1940mt",
+                  "title": "リモコン (遥控器) (Game Version)",
+                  "artists": [
+                    "镜音双子"
+                  ],
+                  "album": "Project DIVA-F Complete Collection",
+                  "duration": 210,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000iGiBy1940mt"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "103640525",
+                  "mid": "002yzqVb1fIATm",
+                  "title": "リモコン (遥控器)",
+                  "artists": [
+                    "WONDERFUL★OPPORTUNITY!",
+                    "镜音铃",
+                    "镜音连"
+                  ],
+                  "album": "初音ミク「マジカルミライ 2015」OFFICIAL ALBUM (《魔法未来》初音未来2015 官方专辑)",
+                  "duration": 310,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002yzqVb1fIATm"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "126707157",
+                  "mid": "001d4EjA0EVW2X",
+                  "title": "遥控器",
+                  "artists": [
+                    "hanser",
+                    "YUKIri"
+                  ],
+                  "album": "Hanser唱的歌 (180924为止 hanser)",
+                  "duration": 313,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001d4EjA0EVW2X"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "1397177",
+                  "mid": "001PHiKJ0cC8ML",
+                  "title": "リモコン (遥控器)",
+                  "artists": [
+                    "saiya"
+                  ],
+                  "album": "-祭屋01-",
+                  "duration": 313,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001PHiKJ0cC8ML"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "226867005",
+                  "mid": "001HvIc10RuZRM",
+                  "title": "リモコン (遥控器)",
+                  "artists": [
+                    "咕噜碳"
+                  ],
+                  "album": "EXIT TUNES PRESENTS る ～そんなふいんきで歌ってみた～",
+                  "duration": 312,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001HvIc10RuZRM"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "partially_adopted",
+        "vocalId": 303,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0146/source-snapshot/cut-map.json",
+          "sha256": "a42bd6de44b204a4c7881206e6c27086fe1eee1ea55a481600d98c1fbd4f48d4",
+          "method": "waveform"
+        },
+        "sourceRecordId": "2111988582",
+        "reason": "已在第一回本来有逐字的显示行补足三个原生尾单元。第二回没有独立原生证据。",
+        "restoredRows": [
+          1
+        ],
+        "remainingRows": [
+          {
+            "playbackRow": 2,
+            "time": [
+              17.93575,
+              23.7245
+            ],
+            "reason": "与第 3 行共用显示区间；完整原生切出开场后的 L/R 没有属于此显示行的尚未使用单元。"
+          },
+          {
+            "playbackRow": 3,
+            "time": [
+              17.93575,
+              23.7245
+            ],
+            "reason": "首回的 B、S、tart 单元接在首回已有的 A 之后，不能用到第二回同文显示。"
+          },
+          {
+            "playbackRow": 32,
+            "time": [
+              125.36725,
+              127.32775
+            ],
+            "reason": "同文 QQ 源行 66 在源 283.978–287.076 秒，游戏剪掉该段（切口前源尾 282.723 秒，之后 294.360 秒）。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "103715817",
+            "title": "リモコン (遥控器)",
+            "artists": [
+              "じーざす",
+              "镜音铃",
+              "镜音连"
+            ],
+            "album": "EXIT TUNES PRESENTS Vocalonation(ボカロネイション) feat.初音ミク",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002FFJWv4X8K17",
+            "duration_seconds": 310,
+            "words_json_path": "sources/103715817/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/103715817/source.words.json"
+          },
+          {
+            "id": "283519465",
+            "title": "リモコン",
+            "artists": [
+              "鏡音レン;鏡音リン;じーざす (じーざすP)"
+            ],
+            "album": "初音ミク「マジカルミライ 2016」LIVE",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000DrQFm25ZIJ9",
+            "duration_seconds": 314,
+            "words_json_path": "sources/283519465/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/283519465/source.words.json"
+          },
+          {
+            "id": "459855174",
+            "title": "リモコン (遥控器)",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.2",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002lmcoS3fCRGu",
+            "duration_seconds": 311,
+            "words_json_path": "sources/459855174/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/459855174/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json",
+        "adoptedEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth.json"
+      }
+    },
+    {
+      "musicId": 153,
+      "title": "Miku",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "partially_adopted",
+        "vocalId": 324,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0153/source-snapshot/cut-map.json",
+          "sha256": "e5685e7e72b1aed39bb3315d2964a465208595a8d420b2904d02af1f288eedc6",
+          "method": "spectral"
+        },
+        "sourceRecordId": "415786416",
+        "reason": "99 秒后第一次主题句和桥段原生词有独立源行。前一组循环的实际剪辑映回已经用于 39–55 秒的同四条原生行，禁止再使用；切点两条几乎零时长显示行无可保留原生词。",
+        "restoredRows": [
+          26,
+          35
+        ],
+        "remainingRows": [
+          {
+            "playbackRow": 16,
+            "time": [
+              69.264,
+              69.32
+            ],
+            "reason": "69.264–69.320 秒为剪接显示，原生正文在该剪辑位置没有可使用的剩余单元。"
+          },
+          {
+            "playbackRow": 17,
+            "time": [
+              69.32,
+              73.08
+            ],
+            "reason": "当前游戏剪辑源区映回 QQ 原生第 5 行，该原生出现已采用在前一段同词中。"
+          },
+          {
+            "playbackRow": 18,
+            "time": [
+              73.08,
+              76.4395
+            ],
+            "reason": "当前游戏剪辑源区映回 QQ 原生第 6 行，该原生出现已采用在前一段同词中。"
+          },
+          {
+            "playbackRow": 19,
+            "time": [
+              76.71000000000001,
+              80.1405
+            ],
+            "reason": "当前游戏剪辑源区映回 QQ 原生第 7 行，该原生出现已采用在前一段同词中。"
+          },
+          {
+            "playbackRow": 20,
+            "time": [
+              80.47,
+              84.0405
+            ],
+            "reason": "当前游戏剪辑源区映回 QQ 原生第 8 行，该原生出现已采用在前一段同词中。"
+          },
+          {
+            "playbackRow": 21,
+            "time": [
+              84.98400000000001,
+              85.07
+            ],
+            "reason": "84.984–85.070 秒为剪接显示，原生单位没有落入当前保留的一遍。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "1162271",
+            "title": "初音ミクの消失 (初音未来的消失)",
+            "artists": [
+              "cosMo@暴走P",
+              "初音未来"
+            ],
+            "album": "初音ミクの消失 / cosMo@暴走P feat. 初音ミク (初音未来的消失 / cosmo@暴走p feat. 初音未来)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001580Bd2BZcDs",
+            "duration_seconds": 289,
+            "words_json_path": "sources/1162271/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/1162271/source.words.json"
+          },
+          {
+            "id": "105648034",
+            "title": "Miku",
+            "artists": [
+              "初音未来",
+              "Anamanaguchi"
+            ],
+            "album": "HATSUNE MIKU EXPO 2016 E.P.",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004Knor205SbZb",
+            "duration_seconds": 220,
+            "words_json_path": "sources/105648034/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105648034/source.words.json"
+          },
+          {
+            "id": "108344841",
+            "title": "妄想感傷代償連盟",
+            "artists": [
+              "DECO*27",
+              "初音未来"
+            ],
+            "album": "GHOST",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000qiToY03CMRk",
+            "duration_seconds": 270,
+            "words_json_path": "sources/108344841/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/108344841/source.words.json"
+          },
+          {
+            "id": "203662684",
+            "title": "アンノウン・マザーグース (Unknown Mother-Goose)",
+            "artists": [
+              "wowaka",
+              "初音未来"
+            ],
+            "album": "Re:Start",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000uhpPG3Rc91F",
+            "duration_seconds": 279,
+            "words_json_path": "sources/203662684/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/203662684/source.words.json"
+          },
+          {
+            "id": "213480861",
+            "title": "神のまにまに (神的随波逐流)",
+            "artists": [
+              "初音未来",
+              "GUMI",
+              "镜音铃"
+            ],
+            "album": "聖槍爆裂ボーイ (圣枪爆裂男孩)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004JJt594ga4KU",
+            "duration_seconds": 256,
+            "words_json_path": "sources/213480861/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/213480861/source.words.json"
+          },
+          {
+            "id": "584420176",
+            "title": "T氏の話を信じるな (不要相信t氏的话) (feat. 初音ミク & 重音テト)",
+            "artists": [
+              "ピノキオピー",
+              "初音未来",
+              "重音テト"
+            ],
+            "album": "T氏の話を信じるな (feat. 初音ミク & 重音テト)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002H26rY0MGnXL",
+            "duration_seconds": 163,
+            "words_json_path": "sources/584420176/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/584420176/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json",
+        "adoptedEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth.json"
+      }
+    },
+    {
+      "musicId": 160,
+      "title": "ショウタイム・ルーラー",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 394,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0160/source-snapshot/cut-map.json",
+          "sha256": "53da9dfc9f2aaed0588b722c1bde206f3fb7e702d01075bec11995f4772ebc59",
+          "method": "waveform"
+        },
+        "sourceRecordId": "2038892592",
+        "reason": "三个 Oh yeah 均落在同一正式录音的已验证剪辑中；原生 QQ 405500802 和参考网易云没有对应词轴。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 6,
+            "time": [
+              32.85,
+              36.074
+            ],
+            "reason": "三个 Oh yeah 均落在同一正式录音的已验证剪辑中；原生 QQ 405500802 和参考网易云没有对应词轴。"
+          },
+          {
+            "playbackRow": 16,
+            "time": [
+              61.078,
+              64.27
+            ],
+            "reason": "三个 Oh yeah 均落在同一正式录音的已验证剪辑中；原生 QQ 405500802 和参考网易云没有对应词轴。"
+          },
+          {
+            "playbackRow": 32,
+            "time": [
+              108.138,
+              110.954
+            ],
+            "reason": "三个 Oh yeah 均落在同一正式录音的已验证剪辑中；原生 QQ 405500802 和参考网易云没有对应词轴。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "317249257",
+            "title": "potatoになっていく (变身土豆)",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "セカイはまだ始まってすらいない/potatoになっていく",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003Qr7TF00zPeG",
+            "duration_seconds": 187,
+            "words_json_path": "sources/317249257/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/317249257/source.words.json"
+          },
+          {
+            "id": "340853048",
+            "title": "ポジティブ☆ダンスタイム (Positive Dance Time)",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "ワンダーランズ×ショウタイム SEKAI ALBUM vol.1(Selected Edition)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000LKOkZ00vd4W",
+            "duration_seconds": 238,
+            "words_json_path": "sources/340853048/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/340853048/source.words.json"
+          },
+          {
+            "id": "393951879",
+            "title": "Glory Steady Go!",
+            "artists": [
+              "ワンダーランズ×ショウタイム;巡音流歌;天馬司;鳳えむ;草薙寧々;神代類"
+            ],
+            "album": "トンデモワンダーズ/Glory Steady Go!",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002cNQFm34vfyV",
+            "duration_seconds": 239,
+            "words_json_path": "sources/393951879/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/393951879/source.words.json"
+          },
+          {
+            "id": "401970177",
+            "title": "Mr.Showtime",
+            "artists": [
+              "ワンダーランズ×ショウタイム",
+              "巡音流歌"
+            ],
+            "album": "",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002dmoF61NOTNd",
+            "duration_seconds": 231,
+            "words_json_path": "sources/401970177/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/401970177/source.words.json"
+          },
+          {
+            "id": "405500802",
+            "title": "ショウタイム・ルーラー",
+            "artists": [
+              "ワンダーランズ×ショウタイム;镜音铃;天馬司;鳳えむ;草薙寧々;神代類"
+            ],
+            "album": "ショウタイム・ルーラー/にっこり^^調査隊のテーマ",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003cBVwt0UsIiD",
+            "duration_seconds": 212,
+            "words_json_path": "sources/405500802/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/405500802/source.words.json"
+          },
+          {
+            "id": "405500803",
+            "title": "にっこり^^調査隊のテーマ",
+            "artists": [
+              "ワンダーランズ×ショウタイム;初音未来;天馬司;鳳えむ;草薙寧々;神代類"
+            ],
+            "album": "ショウタイム・ルーラー/にっこり^^調査隊のテーマ",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000QHZLL3QYXZu",
+            "duration_seconds": 206,
+            "words_json_path": "sources/405500803/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/405500803/source.words.json"
+          },
+          {
+            "id": "512942270",
+            "title": "成敗いたAAAAAす！ (降下诸罚AAAAA！) (降下诸罚AAAAA！)",
+            "artists": [
+              "ワンダーランズ×ショウタイム;巡音ルカ"
+            ],
+            "album": "",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000szjA42fc6Ai",
+            "duration_seconds": 201,
+            "words_json_path": "sources/512942270/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/512942270/source.words.json"
+          },
+          {
+            "id": "558341066",
+            "title": "スマイル*シンフォニー",
+            "artists": [
+              "ワンダーランズ×ショウタイム"
+            ],
+            "album": "スマイル*シンフォニー",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000kzWXX4Gr4g6",
+            "duration_seconds": 204,
+            "words_json_path": "sources/558341066/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/558341066/source.words.json"
+          },
+          {
+            "id": "570385589",
+            "title": "KING",
+            "artists": [
+              "神代類"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム ワンダーランズ×ショウタイム",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003sQTU42YJnV4",
+            "duration_seconds": 135,
+            "words_json_path": "sources/570385589/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385589/source.words.json"
+          },
+          {
+            "id": "631731396",
+            "title": "ショウタイム・ルーラー",
+            "artists": [
+              "镜音铃",
+              "カラスヤサボウ"
+            ],
+            "album": "ショウタイム・ルーラー",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000g8GJ61FD2xU",
+            "duration_seconds": 213,
+            "words_json_path": "sources/631731396/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/631731396/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 166,
+      "title": "Glory Steady Go!",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 379,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0166/source-snapshot/cut-map.json",
+          "sha256": "7b5b02f5d718c77107f57d2ca67285c97997d5e3b0ae9bfe1378c56a29d8785a",
+          "method": "spectral"
+        },
+        "sourceRecordId": "2019337031",
+        "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              9.27,
+              10.07
+            ],
+            "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              10.88,
+              11.49
+            ],
+            "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。"
+          },
+          {
+            "playbackRow": 2,
+            "time": [
+              11.49,
+              13.36
+            ],
+            "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。"
+          },
+          {
+            "playbackRow": 3,
+            "time": [
+              13.36,
+              16.33
+            ],
+            "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。"
+          },
+          {
+            "playbackRow": 4,
+            "time": [
+              16.33,
+              20.43
+            ],
+            "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。"
+          },
+          {
+            "playbackRow": 36,
+            "time": [
+              92.88,
+              95.06
+            ],
+            "reason": "同唱 QQ 393951879 和参考网易云的开场旁白与 Doo 声没有对应原生词轴；已检测到的后续わんだほーい发生在不同唱句。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "393951879",
+            "title": "Glory Steady Go!",
+            "artists": [
+              "ワンダーランズ×ショウタイム;巡音流歌;天馬司;鳳えむ;草薙寧々;神代類"
+            ],
+            "album": "トンデモワンダーズ/Glory Steady Go!",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002cNQFm34vfyV",
+            "duration_seconds": 239,
+            "words_json_path": "sources/393951879/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/393951879/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-publisher-fourth-lookups.json"
+      }
+    },
+    {
+      "musicId": 168,
+      "title": "ダーリンダンス",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "raw_unit_already_used",
+        "vocalId": 589,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0168/source-snapshot/cut-map.json",
+          "sha256": "dff80afcb6b889776248b5ad75e6696776dd1008b0a0c0624611242e015db5c9",
+          "method": "waveform"
+        },
+        "sourceRecordId": "2122286005",
+        "reason": "单独显示行的駄停在 68.564 秒。QQ 467443944 原生第 26 行首个駄开始在约 68.740 秒，已经属于下一显示句，不能复制。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 23,
+            "time": [
+              68.099,
+              68.564
+            ],
+            "reason": "单独显示行的駄停在 68.564 秒。QQ 467443944 原生第 26 行首个駄开始在约 68.740 秒，已经属于下一显示句，不能复制。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "327317177",
+            "title": "ダーリンダンス (Darling Dance)",
+            "artists": [
+              "かいりきベア",
+              "初音未来"
+            ],
+            "album": "ダーリンシンドローム",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002Fru3S35dCpl",
+            "duration_seconds": 206,
+            "words_json_path": "sources/327317177/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/327317177/source.words.json"
+          },
+          {
+            "id": "330540990",
+            "title": "ダーリンダンス",
+            "artists": [
+              "かいりきベア;初音ミク"
+            ],
+            "album": "「マジカルミライ 2021」OFFICIAL ALBUM",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/004Ssehb21pB4k",
+            "duration_seconds": 206,
+            "words_json_path": "sources/330540990/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/330540990/source.words.json"
+          },
+          {
+            "id": "467443944",
+            "title": "ダーリンダンス",
+            "artists": [
+              "MORE MORE JUMP！"
+            ],
+            "album": "MORE MORE JUMP！ SEKAI ALBUM vol.2",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002nRuGl4WUWA6",
+            "duration_seconds": 204,
+            "words_json_path": "sources/467443944/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443944/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 173,
+      "title": "流星のパルス",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "1996821601",
+              "title": "流星のパルス (feat. 星乃一歌&天馬咲希&望月穂波&日野森志歩&MEIKO)",
+              "artists": [
+                "*Luna",
+                "Leo/need",
+                "MEIKO"
+              ],
+              "source_url": "https://music.163.com/song?id=1996821601",
+              "format": "yrc",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "wordUnits": 658,
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "88fe635a8609a62a1719738dbef73173cc84715d070417eb581df9a78c5f29ee",
+              "returnedLyricStringLengths": {
+                "lrc": 1928,
+                "yrc": 11010,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "native_omits_residual_phrases",
+              "reason": "同一正式版有 YRC，Ooh 未单独标记；QQ 382943581 与其一致。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "流星のパルス Leo/need MEIKO",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "382943581",
+                  "mid": "001yz85E3tyKKC",
+                  "title": "流星のパルス (流星的脉搏)",
+                  "artists": [
+                    "Leo/need"
+                  ],
+                  "album": "フロムトーキョー/流星のパルス",
+                  "duration": 286,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001yz85E3tyKKC"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "382943580",
+                  "mid": "001H4uOo09jLmV",
+                  "title": "フロムトーキョー (From Tokyo)",
+                  "artists": [
+                    "Leo/need"
+                  ],
+                  "album": "フロムトーキョー/流星のパルス",
+                  "duration": 169,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001H4uOo09jLmV"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385675",
+                  "mid": "0048Yhrm3lLWR2",
+                  "title": "流星のパルス",
+                  "artists": [
+                    "星乃一歌"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム Leo/need",
+                  "duration": 285,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0048Yhrm3lLWR2"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "328163496",
+                  "mid": "002HxiaV1vGbmO",
+                  "title": "流星のパルス (流星的脉搏)",
+                  "artists": [
+                    "*Luna",
+                    "镜音连"
+                  ],
+                  "album": "流星のパルス",
+                  "duration": 285,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002HxiaV1vGbmO"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "570385708",
+                  "mid": "000STHiF3oAwv4",
+                  "title": "流星のパルス",
+                  "artists": [
+                    "日野森志步"
+                  ],
+                  "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム Leo/need",
+                  "duration": 286,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000STHiF3oAwv4"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "593219611",
+                  "mid": "003ifuca4DStPH",
+                  "title": "流星のパルス",
+                  "artists": [
+                    "SENORIA"
+                  ],
+                  "album": "流星のパルス",
+                  "duration": 250,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003ifuca4DStPH"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "654499020",
+                  "mid": "0030NWkn15P4FP",
+                  "title": "流星のパルス (COVER版)",
+                  "artists": [
+                    "オルゴール・ポップスメドレー"
+                  ],
+                  "album": "プロジェクトセカイ オルゴールリラックスBGM フォース",
+                  "duration": 378,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0030NWkn15P4FP"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "559776260",
+                  "mid": "000WsdGK2hrYYX",
+                  "title": "流星のパルス (Ryūsei no Parusu)",
+                  "artists": [
+                    "Senpai Soundlab"
+                  ],
+                  "album": "Anime World ,Vol. 2",
+                  "duration": 130,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000WsdGK2hrYYX"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "614528020",
+                  "mid": "000Ug6mi02dYRJ",
+                  "title": "【中文字幕】歌曲推荐：流星のパルス 流星的脉搏—*Luna (Feat.鏡音レン) (Feat.鏡音レン)",
+                  "artists": [
+                    "_村正_"
+                  ],
+                  "album": "",
+                  "duration": 286,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000Ug6mi02dYRJ"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "544874060",
+                  "mid": "000Lyhq04ImFgL",
+                  "title": "【ななひら×花雲くゆり×浅木ゆめみ×さけこ。】流星のパルス",
+                  "artists": [
+                    "重叠广州"
+                  ],
+                  "album": "ななひら翻唱补充",
+                  "duration": 288,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/000Lyhq04ImFgL"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "qqmusic",
+              "id": "614528020",
+              "mid": "000Ug6mi02dYRJ",
+              "title": "【中文字幕】歌曲推荐：流星のパルス 流星的脉搏—*Luna (Feat.鏡音レン) (Feat.鏡音レン)",
+              "artists": [
+                "_村正_"
+              ],
+              "album": "",
+              "duration": 286,
+              "has_timing": null,
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000Ug6mi02dYRJ",
+              "format": null,
+              "fetched": true,
+              "wordUnits": 0,
+              "responseSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "decision": "not_adopted_other_cast",
+              "reason": "找到同名作者镜音连上传，非默认组合。",
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "temporaryRawCapture": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "hasLyricWordUnits": false
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 378,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0173/source-snapshot/cut-map.json",
+          "sha256": "d510ee5c006634d568981d5c93c3bbea8857666a2b8aa780f02978e39c307915",
+          "method": "waveform"
+        },
+        "sourceRecordId": "1996821601",
+        "reason": "Ooh 位于正常歌词之前，QQ 382943581 和同一正式版 YRC 都没有标注。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 3,
+            "time": [
+              22.24,
+              25.88
+            ],
+            "reason": "Ooh 位于正常歌词之前，QQ 382943581 和同一正式版 YRC 都没有标注。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "328163496",
+            "title": "流星のパルス (流星的脉搏)",
+            "artists": [
+              "*Luna",
+              "镜音连"
+            ],
+            "album": "流星のパルス",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002HxiaV1vGbmO",
+            "duration_seconds": 285,
+            "words_json_path": "sources/328163496/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/328163496/source.words.json"
+          },
+          {
+            "id": "382943580",
+            "title": "フロムトーキョー (From Tokyo)",
+            "artists": [
+              "Leo/need"
+            ],
+            "album": "フロムトーキョー/流星のパルス",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001H4uOo09jLmV",
+            "duration_seconds": 169,
+            "words_json_path": "sources/382943580/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/382943580/source.words.json"
+          },
+          {
+            "id": "382943581",
+            "title": "流星のパルス (流星的脉搏)",
+            "artists": [
+              "Leo/need"
+            ],
+            "album": "フロムトーキョー/流星のパルス",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001yz85E3tyKKC",
+            "duration_seconds": 286,
+            "words_json_path": "sources/382943581/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/382943581/source.words.json"
+          },
+          {
+            "id": "570385675",
+            "title": "流星のパルス",
+            "artists": [
+              "星乃一歌"
+            ],
+            "album": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク アナザーボーカルアルバム Leo/need",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/0048Yhrm3lLWR2",
+            "duration_seconds": 285,
+            "words_json_path": "sources/570385675/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385675/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 177,
+      "title": "右肩の蝶",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "右肩の蝶 のりぴー 鏡音レン 紫蝶々",
+              "status": "ok",
+              "hits": [
+                {
+                  "provider": "qqmusic",
+                  "id": "105566450",
+                  "mid": "002sUECb19IBMN",
+                  "title": "右肩の蝶 (右肩之蝶)",
+                  "artists": [
+                    "镜音铃",
+                    "镜音连",
+                    "のりぴー"
+                  ],
+                  "album": "EXIT TUNES PRESENTS Vocalogemini feat.鏡音リン、鏡音レン",
+                  "duration": 263,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002sUECb19IBMN"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "1440827",
+                  "mid": "0016uens2a0DwY",
+                  "title": "右肩の蝶 (右肩之蝶)",
+                  "artists": [
+                    "のりぴー",
+                    "镜音连"
+                  ],
+                  "album": "EXIT TUNES PRESENTS Vocalogenesis feat. 初音ミク (ボカロジェネシス)",
+                  "duration": 264,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/0016uens2a0DwY"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "362911318",
+                  "mid": "001Aqf5n1UHC17",
+                  "title": "右肩の蝶",
+                  "artists": [
+                    "Roselia"
+                  ],
+                  "album": "ガルパ ボカロカバーコレクション",
+                  "duration": 276,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001Aqf5n1UHC17"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "105593924",
+                  "mid": "003z7vFI2yQEb0",
+                  "title": "右肩の蝶 (右肩之蝶) (Bonus Track)",
+                  "artists": [
+                    "+α/あるふぁきゅん。"
+                  ],
+                  "album": "",
+                  "duration": 265,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003z7vFI2yQEb0"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "1736614",
+                  "mid": "003umObR2kjccm",
+                  "title": "右肩の蝶 (右肩之蝶)",
+                  "artists": [
+                    "のりぴー",
+                    "镜音连"
+                  ],
+                  "album": "初音ミク-Project DIVA- 2nd NONSTOP MIX COLLECTION (初音未来 Project DIVA- 2nd NONSTOP MIX COLLECTION)",
+                  "duration": 155,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003umObR2kjccm"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "251027160",
+                  "mid": "003Q7Hdk02dTTA",
+                  "title": "右肩の蝶 (右肩之蝶) (右肩之蝶) (Single Version)",
+                  "artists": [
+                    "鏡音リン"
+                  ],
+                  "album": "Butterfly",
+                  "duration": 279,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003Q7Hdk02dTTA"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "4844404",
+                  "mid": "003VtWdO4M1l2a",
+                  "title": "右肩の蝶 (右肩之蝶) (Live)",
+                  "artists": [
+                    "镜音连"
+                  ],
+                  "album": "ミクの日感謝祭 39's Giving Day Project DIVA presents 初音ミク・ソロコンサート～こんばんは、初音ミクです。～ (初音未来日感谢祭 初音未来单独演唱会～晚上好，我是初音未来。～)",
+                  "duration": 182,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/003VtWdO4M1l2a"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "102169570",
+                  "mid": "001P3ZQA3Z7xpL",
+                  "title": "右肩の蝶 (右肩之蝶)",
+                  "artists": [
+                    "のりぴー",
+                    "镜音铃"
+                  ],
+                  "album": "EXIT TUNES PRESENTS Vocalotwinkle feat. 鏡音リン、鏡音レン",
+                  "duration": 277,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/001P3ZQA3Z7xpL"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "247405170",
+                  "mid": "002j3WVX34Wn7I",
+                  "title": "ロキ / 右肩の蝶 (2019 Live)",
+                  "artists": [
+                    "東京フィルハーモニー交響楽団"
+                  ],
+                  "album": "初音ミクシンフォニー〜Miku Symphony 2019 オーケストラ ライブ (初音未来交响乐~Miku Symphony 2019 交响乐演奏会)",
+                  "duration": 222,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002j3WVX34Wn7I"
+                },
+                {
+                  "provider": "qqmusic",
+                  "id": "107668457",
+                  "mid": "002eZTio2OT8Yj",
+                  "title": "右肩の蝶 (右肩之蝶)",
+                  "artists": [
+                    "镜音铃",
+                    "azuma"
+                  ],
+                  "album": "初音ミク-Project DIVA-extend Complete Collection",
+                  "duration": 269,
+                  "has_timing": null,
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002eZTio2OT8Yj"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "status": "ambiguous_intro_source_occurrence",
+        "vocalId": 385,
+        "assetbundle": null,
+        "verifiedCut": null,
+        "sourceRecordId": null,
+        "reason": "同录音作者视频早期样本有低信号同相。已核验三份镜音连发行的 YRC，前两句出现位置分歧，至少一个时间标签长 17.350 秒。QQ 105566450 的同文分别是后续另一次主唱；未移用于开场。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 0,
+            "time": [
+              9,
+              16.724750000000007
+            ],
+            "reason": "作者发行原生歌词出现于后续主唱；早期 YRC 同文分布与 9–16.7 秒当前显示并无足够独立锚点。"
+          },
+          {
+            "playbackRow": 1,
+            "time": [
+              16.724750000000007,
+              21.07475000000001
+            ],
+            "reason": "三份同版权 YRC 对开场该句起点差大，并含 17.350 秒标签。"
+          },
+          {
+            "playbackRow": 2,
+            "time": [
+              21.07475000000001,
+              27.9
+            ],
+            "reason": "后续 QRC 记录的原生不协和音不能前移给开头的不同一次。"
+          },
+          {
+            "playbackRow": 3,
+            "time": [
+              31.165,
+              32.57
+            ],
+            "reason": "oh 发声没有独立原生标签。"
+          },
+          {
+            "playbackRow": 4,
+            "time": [
+              36.027,
+              36.521
+            ],
+            "reason": "ah 发声没有独立原生标签。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "105566450",
+            "title": "右肩の蝶 (右肩之蝶)",
+            "artists": [
+              "镜音铃",
+              "镜音连",
+              "のりぴー"
+            ],
+            "album": "EXIT TUNES PRESENTS Vocalogemini feat.鏡音リン、鏡音レン",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002sUECb19IBMN",
+            "duration_seconds": 264,
+            "words_json_path": "sources/105566450/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105566450/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json"
+      }
+    },
+    {
+      "musicId": 179,
+      "title": "炉心融解",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "4890944",
+              "title": "炉心融解",
+              "artists": [
+                "iroha(sasaki)",
+                "鏡音リン"
+              ],
+              "source_url": "https://music.163.com/song?id=4890944",
+              "format": "lrc",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "wordUnits": 0,
+              "yrcPayloadReturned": false,
+              "requestUrl": "https://interfacepc.music.163.com/eapi/song/lyric/v1",
+              "responseCode": 200,
+              "responseSha256": "ba3ae35f7a909f684d14f49685a2b0e09bdd304c1d723c1041141ec63604cb47",
+              "returnedLyricStringLengths": {
+                "lrc": 1213,
+                "yrc": 0,
+                "klyric": 0
+              },
+              "rawEvidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "decision": "line_timing_only",
+              "reason": "同一发行只返回逐句，已有的 QQ 原生版本没有标记独立尖叫或尾部拉长拟声。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "source_unmarked",
+        "vocalId": 393,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0179/source-snapshot/cut-map.json",
+          "sha256": "3925001b22f7e9771307fc2a9b285aa465a234e3934f180e5c7eadd9c580235a",
+          "method": "spectral"
+        },
+        "sourceRecordId": "4890944",
+        "reason": "长尖叫及末尾拟声没有找到同录音原生单元，已核验同唱 QQ 和网易云原声。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 12,
+            "time": [
+              76.635,
+              77.369
+            ],
+            "reason": "长尖叫及末尾拟声没有找到同录音原生单元，已核验同唱 QQ 和网易云原声。"
+          },
+          {
+            "playbackRow": 21,
+            "time": [
+              118.1,
+              132
+            ],
+            "reason": "长尖叫及末尾拟声没有找到同录音原生单元，已核验同唱 QQ 和网易云原声。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "1402606",
+            "title": "炉心融解 (melt down)",
+            "artists": [
+              "镜音铃 (鏡音リン)"
+            ],
+            "album": "EXIT TUNES PRESENTS Vocalostar feat.初音ミク (exit tunes presents vocalostar feat.初音未来)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001v4fWb1Cr0Cu",
+            "duration_seconds": 326,
+            "words_json_path": "sources/1402606/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/1402606/source.words.json"
+          },
+          {
+            "id": "105566454",
+            "title": "炉心融解 (melt down)",
+            "artists": [
+              "镜音铃",
+              "iroha"
+            ],
+            "album": "EXIT TUNES PRESENTS Vocalogemini feat.鏡音リン、鏡音レン",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/0022EMrc32619r",
+            "duration_seconds": 333,
+            "words_json_path": "sources/105566454/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105566454/source.words.json"
+          },
+          {
+            "id": "105573728",
+            "title": "少女A",
+            "artists": [
+              "椎名もた",
+              "镜音铃"
+            ],
+            "album": "生きる (活着)",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/001rIrJh1Gn7Sa",
+            "duration_seconds": 221,
+            "words_json_path": "sources/105573728/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105573728/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth-lookups.json"
+      }
+    },
+    {
+      "musicId": 192,
+      "title": "去り人達のワルツ",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "display_annotation",
+        "vocalId": 444,
+        "assetbundle": null,
+        "verifiedCut": {
+          "path": "/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0192/source-snapshot/cut-map.json",
+          "sha256": "df2cd0301225ea90a69219a9072d09e9986ef30a7a73e97764606cf28fd0271e",
+          "method": "spectral"
+        },
+        "sourceRecordId": "2132468019",
+        "reason": "两个显示词组是章节署名形式；已存 QQ 474802889 未出现独立歌词单位，网易云同版本只返回逐句。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 4,
+            "time": [
+              27.742,
+              30.552
+            ],
+            "reason": "两个显示词组是章节署名形式；已存 QQ 474802889 未出现独立歌词单位，网易云同版本只返回逐句。"
+          },
+          {
+            "playbackRow": 5,
+            "time": [
+              30.552,
+              41.52
+            ],
+            "reason": "两个显示词组是章节署名形式；已存 QQ 474802889 未出现独立歌词单位，网易云同版本只返回逐句。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "474802889",
+            "title": "去り人達のワルツ",
+            "artists": [
+              "mothy",
+              "镜音铃"
+            ],
+            "album": "去り人達のワルツ",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/003FY1on1SyVIi",
+            "duration_seconds": 218,
+            "words_json_path": "sources/474802889/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/474802889/source.words.json"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 199,
+      "title": "ゴーストルール",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "status": "different_vocal_recording",
+        "vocalId": 588,
+        "assetbundle": null,
+        "verifiedCut": null,
+        "sourceRecordId": null,
+        "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。",
+        "restoredRows": [],
+        "remainingRows": [
+          {
+            "playbackRow": 9,
+            "time": [
+              43.105,
+              44.867
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 13,
+            "time": [
+              56.423504,
+              58.501243
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 15,
+            "time": [
+              61.327,
+              64.135
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 17,
+            "time": [
+              65.905,
+              68.573
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 30,
+            "time": [
+              97.704167,
+              99.721886
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 34,
+            "time": [
+              106.73038,
+              108.782111
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 38,
+            "time": [
+              115.973671,
+              117.885351
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 41,
+            "time": [
+              120.727,
+              122.171
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 43,
+            "time": [
+              124.48,
+              127.467
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 45,
+            "time": [
+              129.887,
+              132.734
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          },
+          {
+            "playbackRow": 47,
+            "time": [
+              134.506,
+              137.293
+            ],
+            "reason": "可实际拉取的参考游戏文件是巡音ルカ／MEIKO。已有 QRC 属于初音ミク、Leo/need 或其他组合，未找到当前组合的独立轴。"
+          }
+        ],
+        "candidateArchive": [
+          {
+            "id": "108344848",
+            "title": "ゴーストルール (幽灵法则)",
+            "artists": [
+              "DECO*27",
+              "初音未来"
+            ],
+            "album": "GHOST",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002qDDrz0tDRrA",
+            "duration_seconds": 210,
+            "words_json_path": "sources/108344848/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/108344848/source.words.json"
+          },
+          {
+            "id": "212410000",
+            "title": "ゴーストルール (幽灵法则)",
+            "artists": [
+              "初音未来",
+              "镜音连"
+            ],
+            "album": "",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/000Fil8T30qFbH",
+            "duration_seconds": 264,
+            "words_json_path": "sources/212410000/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/212410000/source.words.json"
+          },
+          {
+            "id": "467443985",
+            "title": "ゴーストルール",
+            "artists": [
+              "Leo/need"
+            ],
+            "album": "Leo/need SEKAI ALBUM vol.2",
+            "source_url": "https://y.qq.com/n/ryqq/songDetail/002HwyVW2oTdec",
+            "duration_seconds": 209,
+            "words_json_path": "sources/467443985/source.words.json",
+            "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443985/source.words.json"
+          }
+        ],
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-publisher-fourth-lookups.json"
+      }
+    }
+  ]
+}
