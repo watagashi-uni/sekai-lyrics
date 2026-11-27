@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-27",
+  "scope": "查询已有部分逐字歌曲的缺口所需独立声乐谱，并区分可见发布与附件实际可得情况。",
+  "songs": [
+    {
+      "musicId": 539,
+      "title": "イレヴンス",
+      "wordTimingSearch": true,
+      "providers": {
+        "cover_score": {
+          "queries": [
+            {
+              "query": "イレヴンス Police Piccadilly UST 配布 Fukas",
+              "status": "ok",
+              "candidateIds": [
+                "FNI_1lGflc8",
+                "9d2372a299",
+                "sm45052106"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "FNI_1lGflc8",
+              "title": "イレヴンス UTAU cover + UST",
+              "artists": [
+                "fukas（转写）",
+                "Police Piccadilly（原曲）"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=FNI_1lGflc8",
+              "format": "视频说明/发布元数据",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "38d698f8de78fed975c62e2566d9c510faf5185659234ecbcd9ffa066a2cf70f",
+              "decision": "reviewed_metadata",
+              "reason": "实际读取发布说明，未从说明取得时间点。转写附件状态另列。"
+            },
+            {
+              "id": "9d2372a299",
+              "title": "イレヴンス / base file",
+              "artists": [
+                "fukas"
+              ],
+              "source_url": "https://ko-fi.com/s/9d2372a299",
+              "format": "标称 UST",
+              "status": "download_http_403",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "download_unavailable",
+              "reason": "公开发布说明的直链请求返回 HTTP 403，网页搜索回到作者主页，未取得附件可核查的逐字单位。"
+            },
+            {
+              "id": "sm45052106",
+              "title": "イレヴンス UTAU cover",
+              "artists": [
+                "fukas"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm45052106",
+              "format": "视频",
+              "status": "search_hit",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "same_cover_publication",
+              "reason": "同一转写的 NicoNico 发布号在 YouTube 说明中列出，逐字附件指向 Ko-fi。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorLyricReview": "reports/word-timing-search-2026-11-27-mid-alternate-recording-sources.json",
+        "review": "此前同录音卡拉 OK 缺少该拟声标记；当前新来源只验证到公开发布说明。"
+      }
+    },
+    {
+      "musicId": 652,
+      "title": "カレシのジュード",
+      "wordTimingSearch": true,
+      "providers": {
+        "cover_score": {
+          "queries": [
+            {
+              "query": "カレシのジュード syudou UST 配布 心汰",
+              "status": "ok",
+              "candidateIds": [
+                "ahzUeUYomcs",
+                "hearts-ust",
+                "sm39182204"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "ahzUeUYomcs",
+              "title": "カレシのジュード UTAU カバー",
+              "artists": [
+                "心汰(m)（转写）",
+                "syudou（原曲）"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=ahzUeUYomcs",
+              "format": "视频说明/发布元数据",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "8d8daaab3ce0d0a5de017950303f37d1d98e70e9c60c4112dd470e3f9feb78e1",
+              "decision": "reviewed_metadata",
+              "reason": "实际读取发布说明，未从说明取得时间点。转写附件状态另列。"
+            },
+            {
+              "id": "hearts-ust",
+              "title": "心汰(m) UST 配布",
+              "artists": [
+                "心汰(m)"
+              ],
+              "source_url": "https://shintamigimi.wixsite.com/hearts-ust",
+              "format": "HTML/作者发布说明",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "14b4e2ce81af19ba03e1193b7fe603fade3246e166e807bd7f0a581359017e63",
+              "decision": "reviewed_metadata",
+              "reason": "作者公开页只有使用条款与部分配布暂停的说明。列表子页返回 HTTP 403 页面，未取得该曲 UST。"
+            },
+            {
+              "id": "sm39182204",
+              "title": "カレシのジュード UTAU カバー",
+              "artists": [
+                "心汰(m)"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm39182204",
+              "format": "视频",
+              "status": "search_hit",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "same_cover_publication",
+              "reason": "同一转写的替代发布，网页检索取得发布号。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "review": "核查现场版之外的公开转写入口，尚无原始歌词单元可核对。"
+      }
+    }
+  ]
+}
