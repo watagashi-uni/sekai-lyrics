@@ -1,0 +1,269 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核《彗惺》第 43 行在实装中的发声及可用原生词界。",
+  "rowIndex": "0-based",
+  "songs": [
+    {
+      "musicId": 755,
+      "title": "初音狂奏曲第01番「彗惺」",
+      "wordTimingSearch": true,
+      "providers": {
+        "web_index": {
+          "queries": [
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" 歌ってみた yomi 初音みく",
+              "status": "ok"
+            },
+            {
+              "query": "\"彗惺\" よみぃ KOUICHI 調声 制作 裏側 vocaloid editor stems 初音狂奏曲",
+              "status": "ok"
+            },
+            {
+              "query": "\"彗惺\" \"もう何度\" lyrics timing karaoke subtitles yomi lrc ass 初音ミク",
+              "status": "ok"
+            }
+          ],
+          "fetched": [],
+          "searchHits": [
+            {
+              "id": "ozqxPI-IODU",
+              "title": "よみぃ《彗惺》游戏直播",
+              "artists": [
+                "よみぃ"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=ozqxPI-IODU",
+              "format": "可玩实况公开索引",
+              "fetched": false,
+              "hasLyricWordUnits": null,
+              "decision": "metadata_only",
+              "reason": "命中作者游玩直播，索引不含制作工程或字幕词点。"
+            }
+          ]
+        },
+        "cytoid": {
+          "queries": [
+            {
+              "query": "初音狂奏曲第01番 彗惺 dyliu.hcg1.nucleus",
+              "requestUrl": "https://cytoid.io/levels/dyliu.hcg1.nucleus",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "dyliu.hcg1.nucleus",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "流星P",
+                "dyliu"
+              ],
+              "source_url": "https://cytoid.io/levels/dyliu.hcg1.nucleus",
+              "format": "level metadata HTML",
+              "pulled": true,
+              "levelPackagePulled": false,
+              "pageSha256": "70267ea5d201a3e5f01eccd57ef3b801cda9f85fd44593d247a8eaa5fd92f15c",
+              "hasLyricWordUnits": null,
+              "storyboarder": null,
+              "decision": "package_requires_service_login",
+              "reason": "已取公开页面，作者元数据未填演出脚本制作者。官方下载流程要求账户和验证码，没有取得谱包。"
+            }
+          ]
+        },
+        "local_vocal_check": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "UVR-MDX-NET-Voc_FT+Systran/faster-whisper-medium",
+              "title": "同唱两音源的独立人声分离和无提示识别",
+              "source_url": "https://github.com/nomadkaraoke/python-audio-separator",
+              "format": "FLAC stems and ASR token intervals",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "modelSha256": "534b2070fcc7df514b13ef660dc8cbb328679c2374d04354a5c42bb14ecce111",
+              "decision": "retained_word_without_verified_original_boundaries",
+              "reason": "实装分轨两次无提示识别到「繰り返し」。识别器输出约 147.44–148.57 秒，作者动画约 147.26 秒起依次显示对应字符，两者的词点差异并不一致。匹配的发行录音及改变裁窗或音高后没复现相同发声边界。可证此词被保留，目前只有可对照的显示和声源，保留逐句。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackRow": 43,
+        "vocalId": 1312,
+        "assetbundle": "vs_0755_01",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0755-video-display-recheck.json",
+          "reports/word-timing-search-2026-11-27-native-0755-unprompted-vocal-check.json",
+          "reports/word-timing-search-2026-11-27-native-0755-terminal-original-publication.json"
+        ],
+        "ffmpegTransforms": "Rubber Band tempo and pitch with preserved formants. Unprompted Japanese medium model, deterministic decode, beam 5.",
+        "stemHashes": [
+          {
+            "recording": "game",
+            "startingGameSeconds": 142,
+            "sha256": "b0e39c8da071aea3f1ac4c46c97749f9e2938a0856f7c62b2732b8a35f888543"
+          },
+          {
+            "recording": "release",
+            "startingGameSeconds": 142,
+            "sha256": "893453564eefeb1ac7574a41de65f5e00a9ab8f9b65d248d77112045b7063063"
+          }
+        ],
+        "trials": [
+          {
+            "part": "first",
+            "source": "game",
+            "window": [
+              145.65,
+              149.75
+            ],
+            "tempo": 1.0,
+            "pitchScale": 1.0,
+            "preview": "あたし 嗚呼 繰り返し 巡った出会いは",
+            "targetHypothesis": [
+              [
+                [
+                  " 繰",
+                  147.53,
+                  147.99,
+                  0.8859
+                ],
+                [
+                  "り",
+                  147.99,
+                  148.05,
+                  0.9566
+                ],
+                [
+                  "返",
+                  148.05,
+                  148.21,
+                  0.9995
+                ],
+                [
+                  "し",
+                  148.21,
+                  148.57,
+                  0.988
+                ]
+              ]
+            ]
+          },
+          {
+            "part": "first",
+            "source": "game",
+            "window": [
+              145.65,
+              149.75
+            ],
+            "tempo": 0.82,
+            "pitchScale": 0.68,
+            "preview": "あたしたまなくてはじめくべてはいわ",
+            "targetHypothesis": []
+          },
+          {
+            "part": "first-short",
+            "source": "game",
+            "window": [
+              146.62,
+              148.55
+            ],
+            "tempo": 0.62,
+            "pitchScale": 0.72,
+            "preview": "オラオラオラオラオラオラオラオラオラオラオラオラオラオラ",
+            "targetHypothesis": []
+          },
+          {
+            "part": "first",
+            "source": "release",
+            "window": [
+              145.65,
+              149.75
+            ],
+            "tempo": 0.82,
+            "pitchScale": 0.68,
+            "preview": "どうしたらいいか知らなくていいわ",
+            "targetHypothesis": []
+          },
+          {
+            "part": "first-short",
+            "source": "release",
+            "window": [
+              146.62,
+              148.55
+            ],
+            "tempo": 0.62,
+            "pitchScale": 0.72,
+            "preview": "Oh my heart, oh my heart, oh my heart,",
+            "targetHypothesis": []
+          },
+          {
+            "part": "first-control",
+            "source": "release",
+            "window": [
+              145.65,
+              149.75
+            ],
+            "tempo": 1.0,
+            "pitchScale": 1.0,
+            "preview": "あたし ああ ああ ああ ああ ああ ああ ああ ああ ああ ああ ああ あ",
+            "targetHypothesis": []
+          },
+          {
+            "part": "first-control",
+            "source": "game",
+            "window": [
+              145.3,
+              150.2
+            ],
+            "tempo": 1.0,
+            "pitchScale": 1.0,
+            "preview": "さたとし ああ 繰り返し 巡って出会い別れで",
+            "targetHypothesis": [
+              [
+                [
+                  " 繰",
+                  147.44,
+                  147.88,
+                  0.8384
+                ],
+                [
+                  "り",
+                  147.88,
+                  148.0,
+                  0.9524
+                ],
+                [
+                  "返",
+                  148.0,
+                  148.18,
+                  0.9976
+                ],
+                [
+                  "し",
+                  148.18,
+                  148.52,
+                  0.9966
+                ]
+              ]
+            ]
+          },
+          {
+            "part": "first-control",
+            "source": "release",
+            "window": [
+              145.3,
+              150.2
+            ],
+            "tempo": 1.0,
+            "pitchScale": 1.0,
+            "preview": "サラトシ / ああああああああああああああああああああああああああああああああああああああ",
+            "targetHypothesis": []
+          }
+        ],
+        "status": "unresolved",
+        "reason": "实装分轨两次无提示识别到「繰り返し」。识别器输出约 147.44–148.57 秒，作者动画约 147.26 秒起依次显示对应字符，两者的词点差异并不一致。匹配的发行录音及改变裁窗或音高后没复现相同发声边界。可证此词被保留，目前只有可对照的显示和声源，保留逐句。",
+        "adoptedRows": []
+      }
+    }
+  ]
+}

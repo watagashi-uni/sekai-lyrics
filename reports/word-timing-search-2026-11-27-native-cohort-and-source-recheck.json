@@ -1,0 +1,285 @@
+{
+  "date": "2026-11-27",
+  "scope": "用现存归档重新检查所有已有逐字歌曲的适用性，并人工复核自动算法略过的若干完整来源。",
+  "baselineCommit": "6ce8c647",
+  "baselineInlineAudit": "reports/word-timing-search-2026-11-27-native-remaining-candidate-audit.json",
+  "initialCohort": "reports/native-word-timing-cohort-2026-11-26.json",
+  "archivalAnalysis": {
+    "inputPlaybackSongsWithWordTiming": 612,
+    "songsWithAutomaticReviewEntries": 280,
+    "sourceStageSnapshotSha256": "9594c39afa50e52a1ff5f4fac493c413c44b6ce25bee5e93d772ec23300507ed",
+    "analysisResultSha256": "6580d202645f7a221e4736732e79a9e91a422612e25dccae3e9aa9535554a14f",
+    "statusCounts": {
+      "requires_recording_or_previous_review": 9,
+      "additionalTimedRows": 0,
+      "additionalUnits": 0,
+      "no_additional_units_verified": 238,
+      "no_selected_native_archive": 28,
+      "no_traceable_active_native_source": 3,
+      "different_game_rendition": 2
+    },
+    "requiresMaintainerVerification": [
+      1,
+      47,
+      256,
+      261,
+      307,
+      542,
+      547,
+      796,
+      802
+    ],
+    "limitation": "自动脚本在现有归档、参考演唱和匹配规则内给出结果。其余已有逐字歌曲仍需结合已保存来源和有效音频，不能将本次零新增预览作为全库没有缺字的证据。"
+  },
+  "songs": [
+    {
+      "musicId": 1,
+      "title": "Tell Your World",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+        "inOriginalNativeCohort": false,
+        "priorAutomaticallyHeldRowCount": 2,
+        "previousLineOnlyRows": [
+          0,
+          13
+        ],
+        "currentLineOnlyRows": [
+          0,
+          13
+        ],
+        "decision": "earlier_cut_candidate_not_audible",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0001-cut-vocal-attack.json",
+          "reports/word-timing-search-2026-11-27-native-0001-exact-archive.json"
+        ],
+        "playbackWordUnitDelta": 0,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    },
+    {
+      "musicId": 47,
+      "title": "メルト",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+        "inOriginalNativeCohort": false,
+        "priorAutomaticallyHeldRowCount": 2,
+        "previousLineOnlyRows": [
+          0,
+          15
+        ],
+        "currentLineOnlyRows": [
+          0,
+          15
+        ],
+        "decision": "native_sources_lack_two_scat_phrases",
+        "evidence": [
+          "reports/word-timing-search-2026-11-26-native-archive.json"
+        ],
+        "playbackWordUnitDelta": 0,
+        "previousInlineCandidatesStillOpen": 0,
+        "archiveVocalizationReview": {
+          "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0047/evidence/round3-outro-off-vocal-comparison/review.json",
+          "sha256": "be25639cfd0220e610ea35a7c50cab08df0870f7398c491c5e2530665340cdf2",
+          "scatGameSeconds": {
+            "0": 10.432,
+            "15": 131.8
+          },
+          "platformSources": [
+            [
+              "qq/1736610.json",
+              "https://y.qq.com/n/ryqq/songDetail/000hQ6qy3aClyU",
+              "23a30584955b55cd22b4bc1c2e8aadda4a2609515f7b90eff98487299d3cebe5"
+            ],
+            [
+              "qq/4822331.json",
+              "https://y.qq.com/n/ryqq/songDetail/001mIbxh07ZNxB",
+              "0b10d3d57be11e2b9c28db9d8c7213e1521c1965de2a733cc97c12e03dcb87f4"
+            ],
+            [
+              "qq/105763789.json",
+              "https://y.qq.com/n/ryqq/songDetail/0034yeOG37ocBA",
+              "8fe189abd5eecbb3c72a13d96eb6e3cddd7223a1debe91fd775ffba9162765dc"
+            ],
+            [
+              "kugou/438085913.json",
+              "https://lyrics.kugou.com/search?keyword=%E3%83%A1%E3%83%AB%E3%83%88+%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF&man=yes&client=pc&duration=183000&ver=1",
+              "14b2e2bf4ea24cd59859092abc13712e23da806b0099c3d216e7659d50ecd93b"
+            ],
+            [
+              "kugou/438081174.json",
+              "https://lyrics.kugou.com/search?keyword=%E3%83%A1%E3%83%AB%E3%83%88+%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF&man=yes&client=pc&duration=183000&ver=1",
+              "4339728fa58878eff1f7714fa21286494d7f75404bb1bb0bb32becc1eeeb6da5"
+            ],
+            [
+              "lrclib/14355272.json",
+              "https://lrclib.net/api/get/14355272",
+              "89263ee1e0deaa066dab3d19272fe19ba66bf93582309c9e6c5826d888fa1fdd"
+            ]
+          ],
+          "reason": "该版两个已确认的拟声缺少归档原生词界。其它正文已有逐字；尾部另一处原项目注记在早先按伴奏分离对照移出。"
+        }
+      }
+    },
+    {
+      "musicId": 256,
+      "title": "ダブルラリアット",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+        "inOriginalNativeCohort": false,
+        "priorAutomaticallyHeldRowCount": 13,
+        "previousLineOnlyRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14,
+          15
+        ],
+        "currentLineOnlyRows": [],
+        "decision": "same_recording_archive_recovered",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0256-double-lariat-ass.json"
+        ],
+        "playbackWordUnitDelta": 245,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    },
+    {
+      "musicId": 261,
+      "title": "星屑ユートピア",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+        "inOriginalNativeCohort": false,
+        "priorAutomaticallyHeldRowCount": 7,
+        "previousLineOnlyRows": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "currentLineOnlyRows": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "decision": "new_same_recording_karaoke_cues",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0261-ending-karaoke.json"
+        ],
+        "playbackWordUnitDelta": 16,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    },
+    {
+      "musicId": 325,
+      "title": "豚になってyeah yeah",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-remaining-candidate-audit.json",
+        "inOriginalNativeCohort": true,
+        "priorAutomaticallyHeldRowCount": 0,
+        "previousLineOnlyRows": [],
+        "currentLineOnlyRows": [],
+        "decision": "adopted_all_five_previous_candidates",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0325-monaka-voice-score.json"
+        ],
+        "playbackWordUnitDelta": 5,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    },
+    {
+      "musicId": 463,
+      "title": "ハッピーチートデー",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-remaining-candidate-audit.json",
+        "inOriginalNativeCohort": true,
+        "priorAutomaticallyHeldRowCount": 1,
+        "previousLineOnlyRows": [
+          15
+        ],
+        "currentLineOnlyRows": [
+          15
+        ],
+        "decision": "candidate_cut_from_playable_vocal",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0463-final-vowel-fade.json"
+        ],
+        "playbackWordUnitDelta": 0,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    },
+    {
+      "musicId": 755,
+      "title": "初音狂奏曲第01番「彗惺」",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-remaining-candidate-audit.json",
+        "inOriginalNativeCohort": true,
+        "priorAutomaticallyHeldRowCount": 2,
+        "previousLineOnlyRows": [
+          43,
+          49
+        ],
+        "currentLineOnlyRows": [
+          43,
+          49
+        ],
+        "decision": "retained_without_independent_word_boundary",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0755-mdx-clock-check.json",
+          "reports/word-timing-search-2026-11-27-native-0755-terminal-original-publication.json"
+        ],
+        "playbackWordUnitDelta": 0,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    },
+    {
+      "musicId": 796,
+      "title": "ジグソーパズル",
+      "wordTimingSearch": false,
+      "providers": {},
+      "archiveReview": {
+        "priorEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+        "inOriginalNativeCohort": false,
+        "priorAutomaticallyHeldRowCount": 3,
+        "previousLineOnlyRows": [
+          3,
+          11,
+          12
+        ],
+        "currentLineOnlyRows": [],
+        "decision": "all_three_gap_rows_filled",
+        "evidence": [
+          "reports/word-timing-search-2026-11-27-native-0796-saffron-score.json"
+        ],
+        "playbackWordUnitDelta": 12,
+        "previousInlineCandidatesStillOpen": 0
+      }
+    }
+  ]
+}

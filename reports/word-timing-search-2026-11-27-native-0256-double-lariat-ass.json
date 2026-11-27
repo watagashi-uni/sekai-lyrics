@@ -1,0 +1,997 @@
+{
+  "date": "2026-11-27",
+  "scope": "复原《ダブルラリアット》同录音游戏剪辑各段的完整原生逐字。",
+  "songs": [
+    {
+      "musicId": 256,
+      "title": "ダブルラリアット",
+      "wordTimingSearch": true,
+      "nextStep": "当前 16 个播放行均已补齐同录音卡拉逐字，双语镜像 20 个分句已同步。",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "105583535",
+              "title": "ダブルラリアット",
+              "artists": [
+                "アゴアニキP",
+                "巡音ルカ"
+              ],
+              "format": "QRC",
+              "nativeSourceUnitCount": 448,
+              "status": "ok",
+              "pulled": true,
+              "decision": "historical_local_clock_replaced",
+              "reason": "归档中此 QRC 经行对照只覆盖原来 3 行，另存的完整词位与后段实际唱次的原生卡拉不同。末行 8 个词位被压在 250ms，现已使用实际对应唱次的完整 ASS。",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0004kymF4KcHPh",
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "nativeSourceBodyRows": 41,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0256/evidence/round2-256/evidence/source.native.raw.json",
+              "rawSha256": "78508ece79bbeed1ba6874919d73b803ed1e393f3eb932bd9c4c9a91957effe0"
+            }
+          ]
+        },
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "site:kara.moe \"Double Lariat\" Agoaniki Megurine Luka karaoke",
+              "status": "ok",
+              "candidateIds": [
+                "0ffaad23-0b23-4b08-9bad-63cab4874d0e",
+                "76da1319-75d2-494d-861f-3aa0d9542a4f"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "76da1319-75d2-494d-861f-3aa0d9542a4f",
+              "title": "ダブルラリアット",
+              "artists": [
+                "アゴアニキP",
+                "巡音ルカ"
+              ],
+              "format": "ASS karaoke",
+              "status": "ok",
+              "pulled": true,
+              "decision": "adopted_additional_units",
+              "reason": "已取原版 On Vocal 原生 ASS，并独立比对五段实际媒体，两个固定偏移均得到同唱同剪确认。采用唱入各音节的显式卡拉单位。",
+              "source_url": "https://kara.moe/downloads/lyrics/76da1319-75d2-494d-861f-3aa0d9542a4f.ass",
+              "recordingUrl": "https://kara.moe/downloads/medias/76da1319-75d2-494d-861f-3aa0d9542a4f.mp4",
+              "hasLyricWordUnits": true,
+              "timingAuthors": [
+                "Uwhipa"
+              ],
+              "rawEvidence": "/tmp/sekai-early-0256/original.ass",
+              "rawSha256": "daad2d4039753436f905e612b7163fef2dd43a694d877f1eea8d60550d3f5de6"
+            }
+          ],
+          "relatedRecords": [
+            {
+              "id": "0ffaad23-0b23-4b08-9bad-63cab4874d0e",
+              "title": "ダブルラリアット",
+              "artists": [
+                "アゴアニキP",
+                "巡音ルカ"
+              ],
+              "source_url": "https://kara.moe/kara/double-lariat/0ffaad23-0b23-4b08-9bad-63cab4874d0e",
+              "format": "Karaoke catalog HTML/JSON",
+              "pulled": true,
+              "hasLyricWordUnits": null,
+              "decision": "off_vocal_points_to_verified_on_vocal_parent",
+              "reason": "副本索引给出同歌曲已实取的 On Vocal 父条目。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ダブルラリアット アゴアニキ 巡音ルカ original audio official YouTube nm6049209 KarenT",
+              "status": "ok",
+              "candidateIds": [
+                "hC8KrIY8qT4",
+                "UFPexxx8zvI"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "hC8KrIY8qT4",
+              "title": "ダブルラリアット",
+              "artists": [
+                "アゴアニキP",
+                "巡音ルカ"
+              ],
+              "format": "WebM / Opus",
+              "status": "ok",
+              "pulled": true,
+              "decision": "same_recording_cut_reference",
+              "reason": "作者录音提供独立两块剪辑对照。逐字原生点取自同唱卡拉 ASS。",
+              "source_url": "https://www.youtube.com/watch?v=hC8KrIY8qT4",
+              "hasLyricWordUnits": false,
+              "rawEvidence": "/tmp/sekai-early-0256/go-author.webm",
+              "rawSha256": "0fc5caabfc8745da78ce2c20c7963f66a2b221b2cb6e444e41a224615616f2cf"
+            },
+            {
+              "id": "UFPexxx8zvI",
+              "title": "ダブルラリアット",
+              "artists": [
+                "アゴアニキP",
+                "巡音ルカ"
+              ],
+              "format": "WebM / Opus",
+              "status": "ok",
+              "pulled": true,
+              "decision": "not_used_for_clock",
+              "reason": "发行 Topic 同曲，但采用同唱的两个实际时间窗均未通过同一波形门槛。本次未以其定位时点。",
+              "source_url": "https://www.youtube.com/watch?v=UFPexxx8zvI",
+              "hasLyricWordUnits": false,
+              "rawEvidence": "/tmp/sekai-early-0256/go-release.webm",
+              "rawSha256": "77939432b1664bd3a18c29a7e7561bec13187f780f72edee4d7c1be29b87b748"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "baseGitCommit": "6ce8c647",
+        "vocalId": 640,
+        "assetbundle": "vs_0256_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0256_01/vs_0256_01.mp3",
+        "gameAudioSha256": "297874e084f4864a279b0435ff69a1618c755c43496ee25e44d11f98d44b20a5",
+        "before": {
+          "playbackRows": 16,
+          "wordTimedRows": 3,
+          "wordUnits": 44,
+          "bilingualWordTimedRows": 0
+        },
+        "after": {
+          "playbackRows": 16,
+          "wordTimedRows": 16,
+          "wordUnits": 289,
+          "bilingualWordTimedRows": 20
+        },
+        "newlyWordTimedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14,
+          15
+        ],
+        "oldRowsRetimedUnderSameClock": [
+          9,
+          10,
+          11
+        ],
+        "wordUnitsNet": 245,
+        "clock": {
+          "windowsSeconds": 3,
+          "sampleRateHz": 3200,
+          "gameMinusOnVocalAssSeconds": [
+            8.22875,
+            -57.858125
+          ],
+          "authorSourceMinusGameSeconds": [
+            -8.288438,
+            57.79875
+          ],
+          "oldStageSourceMinusGameSeconds": [
+            -8.6,
+            57.48
+          ],
+          "oldStageCutGameSeconds": 86.624,
+          "oldStageCutMapSha256": "98ff7660dc4636b75cc623db20bc8e2e4ab8dd04030667479684c90558af9ac9",
+          "oldQrcThreeRowClockOffsetSeconds": -0.254,
+          "method": "在实装音频与实际拉回的卡拉同唱音频间做归一化波形相关。全长作者版独立确认两段实装。",
+          "authorEvidence": [
+            {
+              "medianSourceMinusGameSeconds": -8.288438,
+              "windowCount": 77,
+              "gameWindowFirstStart": 9.0,
+              "gameWindowLastStart": 85.0,
+              "nccMin": 0.624464,
+              "nccMedian": 0.945612,
+              "nccMax": 0.975333,
+              "largestCompetingNcc": 0.526771
+            },
+            {
+              "medianSourceMinusGameSeconds": 57.79875,
+              "windowCount": 57,
+              "gameWindowFirstStart": 86.0,
+              "gameWindowLastStart": 144.0,
+              "nccMin": 0.627394,
+              "nccMedian": 0.813334,
+              "nccMax": 0.895652,
+              "largestCompetingNcc": 0.348167
+            }
+          ],
+          "karaokeEvidence": [
+            {
+              "sourceExcerptStart": 2,
+              "sourceExcerptDuration": 26.0,
+              "decodedWavSha256": "d6f0c50b9d8e72935741c41be63c4e238568c0a736b685aad8eedd4e22776ed8",
+              "audioMatching": [
+                {
+                  "medianSourceMinusGameSeconds": -8.229062,
+                  "windowCount": 23,
+                  "gameWindowFirstStart": 11.0,
+                  "gameWindowLastStart": 33.0,
+                  "nccMin": 0.632578,
+                  "nccMedian": 0.672217,
+                  "nccMax": 0.721942,
+                  "largestCompetingNcc": 0.220934
+                }
+              ],
+              "windows": [
+                {
+                  "targetStart": 9.0,
+                  "sourceMinusTarget": -6.532813,
+                  "correlation": 0.138824,
+                  "alternativeCorrelation": 0.121853
+                },
+                {
+                  "targetStart": 12.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.662832,
+                  "alternativeCorrelation": 0.159266
+                },
+                {
+                  "targetStart": 15.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.686225,
+                  "alternativeCorrelation": 0.185391
+                },
+                {
+                  "targetStart": 18.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.721592,
+                  "alternativeCorrelation": 0.155634
+                },
+                {
+                  "targetStart": 21.0,
+                  "sourceMinusTarget": -8.229062,
+                  "correlation": 0.656414,
+                  "alternativeCorrelation": 0.144191
+                },
+                {
+                  "targetStart": 24.0,
+                  "sourceMinusTarget": -8.229062,
+                  "correlation": 0.656992,
+                  "alternativeCorrelation": 0.165752
+                },
+                {
+                  "targetStart": 27.0,
+                  "sourceMinusTarget": -8.229062,
+                  "correlation": 0.666732,
+                  "alternativeCorrelation": 0.167473
+                },
+                {
+                  "targetStart": 30.0,
+                  "sourceMinusTarget": -8.229062,
+                  "correlation": 0.671992,
+                  "alternativeCorrelation": 0.157916
+                },
+                {
+                  "targetStart": 33.0,
+                  "sourceMinusTarget": -8.229062,
+                  "correlation": 0.685589,
+                  "alternativeCorrelation": 0.167633
+                }
+              ]
+            },
+            {
+              "sourceExcerptStart": 28,
+              "sourceExcerptDuration": 48.0,
+              "decodedWavSha256": "dd352051400443e583640c7d332ddb4692f9475a4de73ce78d3b059186376d70",
+              "audioMatching": [
+                {
+                  "medianSourceMinusGameSeconds": -8.229063,
+                  "windowCount": 44,
+                  "gameWindowFirstStart": 37.0,
+                  "gameWindowLastStart": 80.0,
+                  "nccMin": 0.566431,
+                  "nccMedian": 0.6538010000000001,
+                  "nccMax": 0.732112,
+                  "largestCompetingNcc": 0.247227
+                }
+              ],
+              "windows": [
+                {
+                  "targetStart": 36.0,
+                  "sourceMinusTarget": -3.882187,
+                  "correlation": 0.158614,
+                  "alternativeCorrelation": 0.157295
+                },
+                {
+                  "targetStart": 39.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.713253,
+                  "alternativeCorrelation": 0.203199
+                },
+                {
+                  "targetStart": 42.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.654784,
+                  "alternativeCorrelation": 0.193563
+                },
+                {
+                  "targetStart": 45.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.724958,
+                  "alternativeCorrelation": 0.220942
+                },
+                {
+                  "targetStart": 48.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.70541,
+                  "alternativeCorrelation": 0.198301
+                },
+                {
+                  "targetStart": 51.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.617977,
+                  "alternativeCorrelation": 0.206602
+                },
+                {
+                  "targetStart": 54.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.669832,
+                  "alternativeCorrelation": 0.182844
+                },
+                {
+                  "targetStart": 57.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.632107,
+                  "alternativeCorrelation": 0.173564
+                },
+                {
+                  "targetStart": 60.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.66763,
+                  "alternativeCorrelation": 0.167977
+                },
+                {
+                  "targetStart": 63.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.732112,
+                  "alternativeCorrelation": 0.132346
+                },
+                {
+                  "targetStart": 66.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.631766,
+                  "alternativeCorrelation": 0.098023
+                },
+                {
+                  "targetStart": 69.0,
+                  "sourceMinusTarget": -8.229063,
+                  "correlation": 0.642307,
+                  "alternativeCorrelation": 0.208566
+                },
+                {
+                  "targetStart": 72.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.60112,
+                  "alternativeCorrelation": 0.164177
+                },
+                {
+                  "targetStart": 75.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.577954,
+                  "alternativeCorrelation": 0.223813
+                },
+                {
+                  "targetStart": 78.0,
+                  "sourceMinusTarget": -8.22875,
+                  "correlation": 0.581708,
+                  "alternativeCorrelation": 0.178522
+                }
+              ]
+            },
+            {
+              "sourceExcerptStart": 144,
+              "sourceExcerptDuration": 28.0,
+              "decodedWavSha256": "32210efa8e69ab2f38e5a9d0b005893be4b01b7dcc0f0a61a72245e3ac1e6808",
+              "audioMatching": [
+                {
+                  "medianSourceMinusGameSeconds": 57.858125,
+                  "windowCount": 25,
+                  "gameWindowFirstStart": 87.0,
+                  "gameWindowLastStart": 111.0,
+                  "nccMin": 0.733629,
+                  "nccMedian": 0.812349,
+                  "nccMax": 0.950867,
+                  "largestCompetingNcc": 0.310942
+                }
+              ],
+              "windows": [
+                {
+                  "targetStart": 87.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.733629,
+                  "alternativeCorrelation": 0.139042
+                },
+                {
+                  "targetStart": 90.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.78474,
+                  "alternativeCorrelation": 0.153971
+                },
+                {
+                  "targetStart": 93.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.800632,
+                  "alternativeCorrelation": 0.126367
+                },
+                {
+                  "targetStart": 96.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.749961,
+                  "alternativeCorrelation": 0.135689
+                },
+                {
+                  "targetStart": 99.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.812349,
+                  "alternativeCorrelation": 0.297269
+                },
+                {
+                  "targetStart": 102.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.877832,
+                  "alternativeCorrelation": 0.141717
+                },
+                {
+                  "targetStart": 105.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.950867,
+                  "alternativeCorrelation": 0.18324
+                },
+                {
+                  "targetStart": 108.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.928141,
+                  "alternativeCorrelation": 0.09357
+                },
+                {
+                  "targetStart": 111.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.93278,
+                  "alternativeCorrelation": 0.202647
+                }
+              ]
+            },
+            {
+              "sourceExcerptStart": 173,
+              "sourceExcerptDuration": 20.0,
+              "decodedWavSha256": "9a5dfddfe916381a2007a25bb2af70a7a6855513342202b468bb9ccfdc431768",
+              "audioMatching": [
+                {
+                  "medianSourceMinusGameSeconds": 57.858125,
+                  "windowCount": 17,
+                  "gameWindowFirstStart": 116.0,
+                  "gameWindowLastStart": 132.0,
+                  "nccMin": 0.715496,
+                  "nccMedian": 0.773869,
+                  "nccMax": 0.920982,
+                  "largestCompetingNcc": 0.179209
+                }
+              ],
+              "windows": [
+                {
+                  "targetStart": 115.0,
+                  "sourceMinusTarget": 58.01125,
+                  "correlation": 0.105257,
+                  "alternativeCorrelation": 0.103033
+                },
+                {
+                  "targetStart": 118.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.736887,
+                  "alternativeCorrelation": 0.143834
+                },
+                {
+                  "targetStart": 121.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.773869,
+                  "alternativeCorrelation": 0.179209
+                },
+                {
+                  "targetStart": 124.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.79627,
+                  "alternativeCorrelation": 0.121152
+                },
+                {
+                  "targetStart": 127.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.823664,
+                  "alternativeCorrelation": 0.156151
+                },
+                {
+                  "targetStart": 130.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.715496,
+                  "alternativeCorrelation": 0.098953
+                }
+              ]
+            },
+            {
+              "sourceExcerptStart": 190,
+              "sourceExcerptDuration": 15.0,
+              "decodedWavSha256": "b95101ac7c091c1e8e460b5267758b727075f41078c89b6c92bf3fa96fa95700",
+              "audioMatching": [
+                {
+                  "medianSourceMinusGameSeconds": 57.858125,
+                  "windowCount": 12,
+                  "gameWindowFirstStart": 133.0,
+                  "gameWindowLastStart": 144.0,
+                  "nccMin": 0.948173,
+                  "nccMedian": 0.9511620000000001,
+                  "nccMax": 0.952337,
+                  "largestCompetingNcc": 0.304807
+                }
+              ],
+              "windows": [
+                {
+                  "targetStart": 132.0,
+                  "sourceMinusTarget": 64.840312,
+                  "correlation": 0.296086,
+                  "alternativeCorrelation": 0.247251
+                },
+                {
+                  "targetStart": 135.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.951502,
+                  "alternativeCorrelation": 0.214088
+                },
+                {
+                  "targetStart": 138.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.952276,
+                  "alternativeCorrelation": 0.281276
+                },
+                {
+                  "targetStart": 141.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.950322,
+                  "alternativeCorrelation": 0.216631
+                },
+                {
+                  "targetStart": 144.0,
+                  "sourceMinusTarget": 57.858125,
+                  "correlation": 0.948983,
+                  "alternativeCorrelation": 0.147637
+                }
+              ]
+            }
+          ],
+          "rejectedTopicStrongestWindows": [
+            {
+              "targetStart": 12.0,
+              "sourceMinusTarget": -9.017188,
+              "correlation": 0.614542,
+              "alternativeCorrelation": 0.38854
+            },
+            {
+              "targetStart": 139.0,
+              "sourceMinusTarget": 57.068125,
+              "correlation": 0.595642,
+              "alternativeCorrelation": 0.265378
+            },
+            {
+              "targetStart": 13.0,
+              "sourceMinusTarget": -9.017188,
+              "correlation": 0.576142,
+              "alternativeCorrelation": 0.262553
+            },
+            {
+              "targetStart": 11.0,
+              "sourceMinusTarget": -9.017188,
+              "correlation": 0.563711,
+              "alternativeCorrelation": 0.299524
+            },
+            {
+              "targetStart": 146.0,
+              "sourceMinusTarget": 55.54125,
+              "correlation": 0.555469,
+              "alternativeCorrelation": 0.323007
+            },
+            {
+              "targetStart": 138.0,
+              "sourceMinusTarget": 57.068125,
+              "correlation": 0.553903,
+              "alternativeCorrelation": 0.27203
+            },
+            {
+              "targetStart": 10.0,
+              "sourceMinusTarget": -9.017188,
+              "correlation": 0.51508,
+              "alternativeCorrelation": 0.279522
+            },
+            {
+              "targetStart": 140.0,
+              "sourceMinusTarget": 57.08,
+              "correlation": 0.508814,
+              "alternativeCorrelation": 0.298797
+            }
+          ]
+        },
+        "cueMapping": {
+          "assZeroBasedCommentKaraokeEvents": [
+            {
+              "row": 0,
+              "previouslyWordTimed": false,
+              "events": [
+                0,
+                1
+              ],
+              "gameStart": 9.12875,
+              "gameLastWordEnd": 16.04875,
+              "wordCount": 15,
+              "sourceEventBounds": [
+                [
+                  0.9,
+                  5.02
+                ],
+                [
+                  5.08,
+                  7.82
+                ]
+              ]
+            },
+            {
+              "row": 1,
+              "previouslyWordTimed": false,
+              "events": [
+                2,
+                3
+              ],
+              "gameStart": 16.17875,
+              "gameLastWordEnd": 23.20875,
+              "wordCount": 20,
+              "sourceEventBounds": [
+                [
+                  7.95,
+                  12.02
+                ],
+                [
+                  12.04,
+                  14.98
+                ]
+              ]
+            },
+            {
+              "row": 2,
+              "previouslyWordTimed": false,
+              "events": [
+                4,
+                5
+              ],
+              "gameStart": 37.18875,
+              "gameLastWordEnd": 43.56875,
+              "wordCount": 21,
+              "sourceEventBounds": [
+                [
+                  28.96,
+                  32.3
+                ],
+                [
+                  32.46,
+                  35.34
+                ]
+              ]
+            },
+            {
+              "row": 3,
+              "previouslyWordTimed": false,
+              "events": [
+                6,
+                7
+              ],
+              "gameStart": 44.15875,
+              "gameLastWordEnd": 50.76875,
+              "wordCount": 21,
+              "sourceEventBounds": [
+                [
+                  35.93,
+                  39.27
+                ],
+                [
+                  39.49,
+                  42.54
+                ]
+              ]
+            },
+            {
+              "row": 4,
+              "previouslyWordTimed": false,
+              "events": [
+                8,
+                9
+              ],
+              "gameStart": 50.91875,
+              "gameLastWordEnd": 57.76875,
+              "wordCount": 19,
+              "sourceEventBounds": [
+                [
+                  42.69,
+                  46.34
+                ],
+                [
+                  46.34,
+                  49.54
+                ]
+              ]
+            },
+            {
+              "row": 5,
+              "previouslyWordTimed": false,
+              "events": [
+                10,
+                11
+              ],
+              "gameStart": 57.85875,
+              "gameLastWordEnd": 67.88875,
+              "wordCount": 22,
+              "sourceEventBounds": [
+                [
+                  49.63,
+                  53.26
+                ],
+                [
+                  53.28,
+                  59.66
+                ]
+              ]
+            },
+            {
+              "row": 6,
+              "previouslyWordTimed": false,
+              "events": [
+                12,
+                13
+              ],
+              "gameStart": 68.26875,
+              "gameLastWordEnd": 75.12875,
+              "wordCount": 15,
+              "sourceEventBounds": [
+                [
+                  60.04,
+                  64.1
+                ],
+                [
+                  64.22,
+                  66.9
+                ]
+              ]
+            },
+            {
+              "row": 7,
+              "previouslyWordTimed": false,
+              "events": [
+                14,
+                15
+              ],
+              "gameStart": 75.33875,
+              "gameLastWordEnd": 82.40875,
+              "wordCount": 20,
+              "sourceEventBounds": [
+                [
+                  67.11,
+                  71.14
+                ],
+                [
+                  71.14,
+                  74.18
+                ]
+              ]
+            },
+            {
+              "row": 8,
+              "previouslyWordTimed": false,
+              "events": [
+                28,
+                29
+              ],
+              "gameStart": 89.161875,
+              "gameLastWordEnd": 96.041875,
+              "wordCount": 21,
+              "sourceEventBounds": [
+                [
+                  147.02,
+                  150.26
+                ],
+                [
+                  150.3,
+                  153.9
+                ]
+              ]
+            },
+            {
+              "row": 9,
+              "previouslyWordTimed": true,
+              "events": [
+                30
+              ],
+              "gameStart": 96.091875,
+              "gameLastWordEnd": 102.201875,
+              "wordCount": 12,
+              "sourceEventBounds": [
+                [
+                  153.95,
+                  160.06
+                ]
+              ]
+            },
+            {
+              "row": 10,
+              "previouslyWordTimed": true,
+              "events": [
+                31,
+                32
+              ],
+              "gameStart": 103.101875,
+              "gameLastWordEnd": 109.921875,
+              "wordCount": 12,
+              "sourceEventBounds": [
+                [
+                  160.96,
+                  165.02
+                ],
+                [
+                  165.08,
+                  167.78
+                ]
+              ]
+            },
+            {
+              "row": 11,
+              "previouslyWordTimed": true,
+              "events": [
+                33,
+                34
+              ],
+              "gameStart": 110.041875,
+              "gameLastWordEnd": 116.961875,
+              "wordCount": 20,
+              "sourceEventBounds": [
+                [
+                  167.9,
+                  171.94
+                ],
+                [
+                  172.08,
+                  174.82
+                ]
+              ]
+            },
+            {
+              "row": 12,
+              "previouslyWordTimed": false,
+              "events": [
+                35,
+                36
+              ],
+              "gameStart": 116.991875,
+              "gameLastWordEnd": 123.921875,
+              "wordCount": 14,
+              "sourceEventBounds": [
+                [
+                  174.85,
+                  178.94
+                ],
+                [
+                  178.98,
+                  181.78
+                ]
+              ]
+            },
+            {
+              "row": 13,
+              "previouslyWordTimed": false,
+              "events": [
+                37,
+                38
+              ],
+              "gameStart": 123.921875,
+              "gameLastWordEnd": 130.821875,
+              "wordCount": 22,
+              "sourceEventBounds": [
+                [
+                  181.78,
+                  185.86
+                ],
+                [
+                  185.89,
+                  188.68
+                ]
+              ]
+            },
+            {
+              "row": 14,
+              "previouslyWordTimed": false,
+              "events": [
+                39,
+                40
+              ],
+              "gameStart": 130.851875,
+              "gameLastWordEnd": 137.841875,
+              "wordCount": 15,
+              "sourceEventBounds": [
+                [
+                  188.71,
+                  192.86
+                ],
+                [
+                  192.88,
+                  195.7
+                ]
+              ]
+            },
+            {
+              "row": 15,
+              "previouslyWordTimed": false,
+              "events": [
+                41,
+                42
+              ],
+              "gameStart": 137.841875,
+              "gameLastWordEnd": 145.161875,
+              "wordCount": 20,
+              "sourceEventBounds": [
+                [
+                  195.7,
+                  199.68
+                ],
+                [
+                  199.74,
+                  203.02
+                ]
+              ]
+            }
+          ],
+          "excisedEvents": [
+            16,
+            27
+          ],
+          "oldMalformedTailQrc": {
+            "sourceRow": 43,
+            "events": 8,
+            "sourceMilliseconds": [
+              198959,
+              199209
+            ]
+          },
+          "newFinalTailAss": {
+            "sourceEvent": 42,
+            "nativeSyllables": 9,
+            "sourceSeconds": [
+              199.74,
+              203.02
+            ],
+            "gameSeconds": [
+              141.881875,
+              145.161875
+            ]
+          },
+          "notes": [
+            "仅使用 ASS Comment 中原始 karaoke 前缀的显式音节时长，读取相应渲染行核对。原生音节按已有日文整字/短词连接，未在音节内部补造切点。",
+            "第 15 个 ASS 唱词的 Comment 行窗口比末音节原生时长短，最终 Dialogue 实际覆盖完整末音节。第 32、33 行末音节早于其显示消失时，仍保留原生末音节的尾点。",
+            "第 12 个 ASS 罗马字末助词标成 ga。日文沿用已核对的「は」，保留同唱相应音节的原生边界。",
+            "新的实际首词时刻同时作为 LRC 时间标签，主歌词的对应译文、原有注音和罗马音随行迁移。保留本来的歌词文字、翻译和演唱者。"
+          ]
+        }
+      }
+    }
+  ]
+}

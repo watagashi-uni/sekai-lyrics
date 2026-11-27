@@ -1,0 +1,369 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核旧阶段第13行的声乐剪口和首音。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 1,
+      "title": "Tell Your World",
+      "wordTimingSearch": true,
+      "providers": {
+        "vocaloader": {
+          "queries": [
+            {
+              "query": "Tell Your World livetune UST SVP かなでて",
+              "status": "ok",
+              "candidateIds": [
+                "4154",
+                "4143"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "4154",
+              "title": "Tell Your World",
+              "artists": [
+                "KiotoP"
+              ],
+              "source_url": "https://vocaloader.app/sequences/4154",
+              "format": "SVP",
+              "status": "ok",
+              "pulled": true,
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "sha256": "36671eb5ad69a6a93b1a5571efd879949e19d1afd530dbdf0b9bcf38d1eb2062",
+              "decision": "verified_pitch_identity",
+              "reason": "主轨同次「か」位于谱 162.400–162.600、MIDI 58，随后另一个「な」是 MIDI 63。"
+            },
+            {
+              "id": "4143",
+              "title": "Tell Your World by Kavroom",
+              "artists": [
+                "Kavroom_isVeryVeryOfficial"
+              ],
+              "source_url": "https://vocaloader.app/sequences/4143",
+              "format": "USTX",
+              "status": "ok",
+              "pulled": true,
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "sha256": "b80faf85f34975aecc78a89f3b4bfaffecafdfdea279a73a67f8a044b9e9d0ba",
+              "decision": "verified_pitch_identity",
+              "reason": "主轨同次「か」同样 162.400–162.600、MIDI 58，随后「な」是不同时钟单位。仅使用两谱相合的首音确认原版实际起点。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "4981519",
+              "title": "Tell Your World",
+              "artists": [
+                "初音ミク"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001LZfjV2bLdOu",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "rawSha256": "5dc13d42a75677053280f8cdb963dc5ec1e3e20a40ab1117d0886c284ebce1b2",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0001/evidence/round2-1/evidence/source.native.raw.json",
+              "decision": "held_candidates",
+              "reason": "QQ 4981519 第34行「奏」按旧句时钟为 86.135–86.305 秒，但正式发行同次声乐的首音 MIDI 58 到约 86.46–86.57 秒才清楚出现。该时段游戏已经切入后段，实装分离声乐也未保留同相位的这组音。较早老相宽带峰主要说明伴奏或前声的淡出。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "4n94ukt15qg",
+              "title": "Tell Your World EP",
+              "artists": [
+                "livetune",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=4n94ukt15qg",
+              "format": "official EP audio",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "a6924f7fe037a84c0a1e39b23de994b2c09799da926d3b1442b4cb8ade140ede",
+              "decision": "verified_recording_edit",
+              "reason": "复用已拉取同录音 EP，分别对两个相位与游戏本身做本地分离声乐。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": "reports/word-timing-search-2026-11-27-native-0001-exact-archive.json",
+        "assetbundle": "0001_01",
+        "vocalId": 1,
+        "gameSha256": "44ebac2a25e3cdc74153d1ed6df3f6800bca18ad3f310146eefcdc3a05ebb96a",
+        "previousPlaybackSha256": "41cf7e0b1e730f2a5453e0a54c4160ad3a496cb07bc82d0f5f899510b4a3539f",
+        "stageRow": 13,
+        "displaySeconds": [
+          86.1,
+          86.344
+        ],
+        "qrcRow": 34,
+        "firstNativeWord": {
+          "text": "奏",
+          "start_ms": 164030,
+          "duration_ms": 170,
+          "end_ms": 164200
+        },
+        "nativeProjectedSeconds": [
+          86.135,
+          86.305
+        ],
+        "sourceMinusGameSeconds": [
+          76.893125,
+          105.692813
+        ],
+        "localDecodedWindowLagSeconds": 0.008,
+        "voiceWindowSeconds": 0.042,
+        "voiceCrossfadeMeasurements": [
+          [
+            86.126,
+            0.27562,
+            0.03908
+          ],
+          [
+            86.162,
+            0.36242,
+            0.15139
+          ],
+          [
+            86.198,
+            0.18533,
+            0.01662
+          ],
+          [
+            86.234,
+            0.12615,
+            0.00676
+          ],
+          [
+            86.27,
+            0.11671,
+            0.0045
+          ],
+          [
+            86.306,
+            0.18025,
+            0.00808
+          ],
+          [
+            86.342,
+            0.25433,
+            0.01084
+          ],
+          [
+            86.378,
+            0.06872,
+            0.00248
+          ],
+          [
+            86.414,
+            0.05351,
+            0.00286
+          ],
+          [
+            86.45,
+            0.0702,
+            0.00427
+          ],
+          [
+            86.486,
+            0.07726,
+            0.00816
+          ]
+        ],
+        "voiceCrossfadeColumns": [
+          "gameStart",
+          "outgoingCorrelation",
+          "outgoingGain"
+        ],
+        "pitchWitness": {
+          "columns": [
+            "gameReferenceCoordinate",
+            53,
+            58,
+            60,
+            65,
+            63,
+            75
+          ],
+          "outgoingReference": [
+            [
+              86.4225,
+              0.846,
+              -2.158,
+              0.7075,
+              2.2861,
+              1.3163,
+              0.6821
+            ],
+            [
+              86.4475,
+              2.4176,
+              8.7218,
+              0.8048,
+              4.0891,
+              5.6685,
+              6.5253
+            ],
+            [
+              86.4725,
+              0.1782,
+              13.4496,
+              -0.927,
+              7.1896,
+              9.5594,
+              8.2457
+            ],
+            [
+              86.4975,
+              0.2553,
+              14.0353,
+              0.4152,
+              9.4802,
+              8.9134,
+              7.4247
+            ],
+            [
+              86.5225,
+              -1.1354,
+              13.3837,
+              0.6059,
+              7.8504,
+              5.6726,
+              3.508
+            ],
+            [
+              86.5475,
+              -0.8858,
+              8.1501,
+              -1.3454,
+              4.1309,
+              2.8649,
+              5.5003
+            ],
+            [
+              86.5725,
+              0.9515,
+              7.4077,
+              -0.0388,
+              2.5863,
+              4.5015,
+              3.4384
+            ],
+            [
+              86.5975,
+              -1.7608,
+              1.6562,
+              2.6574,
+              -1.8039,
+              5.2218,
+              3.775
+            ]
+          ],
+          "game": [
+            [
+              86.4225,
+              0.2636,
+              0.2433,
+              0.1033,
+              0.3817,
+              0.274,
+              0.5924
+            ],
+            [
+              86.4475,
+              -0.2605,
+              0.2396,
+              0.7734,
+              -0.4759,
+              0.5699,
+              2.6172
+            ],
+            [
+              86.4725,
+              -1.3167,
+              0.4377,
+              1.6068,
+              -1.0338,
+              1.4552,
+              2.3089
+            ],
+            [
+              86.4975,
+              -1.5925,
+              2.5791,
+              2.0123,
+              -1.5093,
+              1.1462,
+              3.3273
+            ],
+            [
+              86.5225,
+              -0.6007,
+              2.6712,
+              0.1587,
+              -0.5363,
+              0.2768,
+              3.2038
+            ],
+            [
+              86.5475,
+              1.3509,
+              -1.9147,
+              0.5441,
+              1.6877,
+              -0.7495,
+              1.4652
+            ],
+            [
+              86.5725,
+              -4.1702,
+              -0.864,
+              -3.1076,
+              -1.3145,
+              -0.5911,
+              -0.2544
+            ],
+            [
+              86.5975,
+              -0.7813,
+              1.2803,
+              -1.2674,
+              -0.0555,
+              -0.4639,
+              -0.5887
+            ]
+          ],
+          "bothSourcesFirstNote": {
+            "lyric": "か",
+            "midi": 58,
+            "scoreSeconds": [
+              162.4,
+              162.6
+            ]
+          },
+          "outgoingVisiblePitchSeconds": [
+            86.46,
+            86.57
+          ]
+        },
+        "addedWordUnits": 0,
+        "decision": "cut_before_distinct_sung_lyric",
+        "reason": "QQ 4981519 第34行「奏」按旧句时钟为 86.135–86.305 秒，但正式发行同次声乐的首音 MIDI 58 到约 86.46–86.57 秒才清楚出现。该时段游戏已经切入后段，实装分离声乐也未保留同相位的这组音。较早老相宽带峰主要说明伴奏或前声的淡出。"
+      }
+    }
+  ]
+}
