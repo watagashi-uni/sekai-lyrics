@@ -111,7 +111,7 @@
       "method": "ordered exact normalized text; starts agree within 0.3s; non-clamped; end shortened within existing interval; upstream vocal-silence alignment, no independent acoustic verification",
       "lines": [
         {
-          "line": 15,
+          "line": 17,
           "upstreamLine": 15,
           "text": "そうやって確かめていた愛だ",
           "before": [
@@ -125,10 +125,11 @@
           "after": [
             72.00175,
             74.92
-          ]
+          ],
+          "archivedLine": 15
         },
         {
-          "line": 20,
+          "line": 22,
           "upstreamLine": 20,
           "text": "(fuu aaa fuu aaa",
           "before": [
@@ -142,7 +143,8 @@
           "after": [
             88.47,
             90.18
-          ]
+          ],
+          "archivedLine": 20
         }
       ]
     },
@@ -158,9 +160,12 @@
       "assetbundle": null,
       "selectedJobId": "0539-1628-sekai",
       "rows": [
-        15
+        17
       ],
-      "alignmentEvidence": "reports/word-timing-search-2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+      "archivedRows": [
+        15
+      ]
     },
     {
       "usage": "逐字时间轴（补齐）",
@@ -174,9 +179,12 @@
       "assetbundle": null,
       "selectedJobId": "0539-1628-sekai",
       "rows": [
-        15
+        17
       ],
-      "alignmentEvidence": "reports/word-timing-search-2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search-2026-11-26-remaining-standalone.json",
+      "archivedRows": [
+        15
+      ]
     },
     {
       "usage": "逐字时间轴（剪口保留及同源缺词）",
@@ -187,11 +195,49 @@
       "vocalId": 1628,
       "assetbundle": "se_0539_01",
       "rows": [
-        15
+        17
       ],
       "wordUnits": 4,
       "note": "实装约 74–76 秒与同阵容 2DMV 第一遍逐短窗吻合。旧独立 LRC 此处把另一遍对应时间投影到了相同文字，本次为新增词采用同一次演唱原 QRC 第 17 行和紧邻锚点的时钟。原曲其他无词点吟唱保留逐句。 同一句原生「て」恢复其尾部，独立 LRC 从「いた愛だ」继续。",
-      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-0494-0788-retained-phrases.json"
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-0494-0788-retained-phrases.json",
+      "archivedRows": [
+        15
+      ]
+    },
+    {
+      "usage": "逐字时间轴（独立原生拟声声乐谱）",
+      "provider": "EdXD1234",
+      "recordId": "pWs1XIyI",
+      "url": "https://mega.nz/folder/9bdV0DgL#HwByw_myWei6YQkXBi7NyA/folder/wH8xSQzA",
+      "releaseUrl": "https://www.youtube.com/watch?v=L0SI4GDtcF4",
+      "format": "VPR",
+      "vocalId": 1096,
+      "assetbundle": "vs_0539_01",
+      "sharedPlaybackVocalId": 1628,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        19,
+        20,
+        22,
+        23
+      ],
+      "wordUnits": 8,
+      "note": "原生 Ad Libs 和 Ad Libs Harm 逐次分列 fu 及其紧接延音。发行原唱的官方伴奏与谱件提供的伴奏逐字节相同，作者原唱及实装两版本局部音高相符。沿用转写文本与已档分唱，两条档案前奏重现没有独立译文。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-0539-ad-lib-score.json"
+    },
+    {
+      "usage": "歌词文字/分唱/逐句范围（已核档的两个独立前奏唱次）",
+      "provider": "actual_game_phrase_review",
+      "recordId": "0539-1628-sekai",
+      "rows": [
+        2,
+        3
+      ],
+      "note": "沿用旧独立 LRC 的正文及档案各自区间、日野森雫 / MEIKO 分唱；原档两个唱次没有中文译文。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-0539-ad-lib-score.json"
     }
   ]
 }
