@@ -1,0 +1,2345 @@
+{
+  "date": "2026-11-27",
+  "scope": "实装《Surges》五行同时演唱的独立逐字扫色补齐。",
+  "songs": [
+    {
+      "musicId": 632,
+      "title": "Surges",
+      "wordTimingSearch": true,
+      "adoptedWordLines": 5,
+      "adoptedWordUnits": 62,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "Orangestar Surges ニコカラ on vocal IA 初音ミク",
+              "status": "ok",
+              "requestUrl": "https://www.youtube.com/watch?v=2_3vSNwjWJA"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "2_3vSNwjWJA",
+              "title": "【カラオケ】 Surges 【on vocal】",
+              "artists": [
+                "401 *",
+                "Orangestar",
+                "IA",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=2_3vSNwjWJA",
+              "format": "video with two simultaneous color-coded karaoke sweeps",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "29dce72761bdf55b23d9d3c011e296ad7e789cb8b924c7467955adffcbb3cbde",
+              "decision": "adopted_same_playable_vocal",
+              "reason": "逐帧取得五条原唱字幕的实测着色边界，主唱与应答各自独立着色。配合同原唱实装的声相，补进共用逐字。"
+            },
+            {
+              "id": "rkaNKAvksDE",
+              "title": "Orangestar - Surges (feat. IA & 初音ミク) Official Video",
+              "artists": [
+                "Orangestar",
+                "IA",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=rkaNKAvksDE",
+              "format": "official music video with original audio",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "cb707cfdbd435bd3967e10ff2f0bdb83a78d64a74f0cfc8d19228980b5da42d8",
+              "decision": "same_playable_vocal_audio_confirmation",
+              "reason": "片段画面没有逐字字幕，作用是验证同原唱声相与实际歌段。"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "Surges 初音ミク IA ニコカラ onvocal パート",
+              "status": "ok",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm39231466"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm39231466",
+              "title": "【ニコカラ】Surges【onvocal】",
+              "artists": [
+                "Orangestar",
+                "IA",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm39231466",
+              "format": "video with two simultaneous color-coded karaoke sweeps",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "ccd88551d8bf716d49f10c5de5dbdd40602363a5942ee00787eb99ab80a3e593",
+              "decision": "same_playable_vocal_independent_visual_check",
+              "reason": "独立制作的粉色与绿色扫色同时显示，核对五行词序、唱次、同唱区间及字界；约百毫秒的作者间差异独立留档。"
+            }
+          ]
+        },
+        "bowlroll": {
+          "queries": [
+            {
+              "query": "Surges_ust 永遠の初心者 260565",
+              "status": "login_required_for_attachment",
+              "requestUrl": "https://bowlroll.net/file/260565"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "260565",
+              "title": "Surges_ust",
+              "artists": [
+                "永遠の初心者"
+              ],
+              "source_url": "https://bowlroll.net/file/260565",
+              "format": "UST ZIP listed in HTML",
+              "status": "login_required_for_attachment",
+              "fetched": false,
+              "pageFetched": true,
+              "hasLyricWordUnits": null,
+              "pageSha256": "00e961a92a91d528675b2e81e32a6a5b29f7835edd3d1b326ba23923fd0774ed",
+              "decision": "attachment_unverified",
+              "reason": "公开附件页本次通过 HTTP/1.1 返回 200。页面标明下载需要登录，未证实 ZIP 内含哪些逐字音符。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0171-0688-0632-openings.json",
+          "reports/word-timing-search-2026-11-27-native-0603-0717-0759-playable.json"
+        ],
+        "verifiedPlayableVocalId": 1189,
+        "sharedPlaybackVocalId": 1668,
+        "assetbundle": "vs_0632_01",
+        "assetSHA256": "7cc77aa39ef59299c71e89f9ea95ed47e14fd123b8fac290ae0e7a98eae17a70",
+        "assetUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0632_01/vs_0632_01.mp3",
+        "sameRecordedVocalCheck": {
+          "sampleRate": 12000,
+          "windowSeconds": 0.4,
+          "frequencyBandsHz": [
+            [
+              60,
+              220
+            ],
+            [
+              200,
+              900
+            ],
+            [
+              450,
+              2200
+            ],
+            [
+              850,
+              3600
+            ],
+            [
+              1400,
+              5800
+            ]
+          ],
+          "sourceMinusGameSeconds": {
+            "2_3vSNwjWJA": -1.5122,
+            "sm39231466": 1.4998,
+            "rkaNKAvksDE": -1.5548
+          },
+          "bandResultFields": [
+            "sourceMinusGameSeconds",
+            "normalizedCorrelation"
+          ],
+          "windows": [
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 78,
+              "bands": [
+                [
+                  -1.519167,
+                  0.39321
+                ],
+                [
+                  -1.506417,
+                  0.62296
+                ],
+                [
+                  -1.512167,
+                  0.63481
+                ],
+                [
+                  -1.511,
+                  0.27268
+                ],
+                [
+                  -1.511,
+                  0.40114
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 78.5,
+              "bands": [
+                [
+                  -1.515,
+                  0.68813
+                ],
+                [
+                  -1.531167,
+                  0.77848
+                ],
+                [
+                  -1.525417,
+                  0.65154
+                ],
+                [
+                  -1.53,
+                  0.49678
+                ],
+                [
+                  -1.5275,
+                  0.53461
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 79,
+              "bands": [
+                [
+                  -1.5165,
+                  0.70785
+                ],
+                [
+                  -1.51175,
+                  0.76212
+                ],
+                [
+                  -1.4965,
+                  0.54627
+                ],
+                [
+                  -1.51225,
+                  0.32385
+                ],
+                [
+                  -1.51225,
+                  0.28155
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 79.5,
+              "bands": [
+                [
+                  -1.515667,
+                  0.90636
+                ],
+                [
+                  -1.512,
+                  0.49002
+                ],
+                [
+                  -1.51225,
+                  0.76739
+                ],
+                [
+                  -1.51225,
+                  0.61869
+                ],
+                [
+                  -1.51225,
+                  0.52694
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 80,
+              "bands": [
+                [
+                  -1.515667,
+                  0.92175
+                ],
+                [
+                  -1.51175,
+                  0.7656
+                ],
+                [
+                  -1.512167,
+                  0.77754
+                ],
+                [
+                  -1.512167,
+                  0.69294
+                ],
+                [
+                  -1.512167,
+                  0.59369
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 81.5,
+              "bands": [
+                [
+                  -1.515833,
+                  0.96421
+                ],
+                [
+                  -1.511917,
+                  0.85074
+                ],
+                [
+                  -1.512167,
+                  0.84925
+                ],
+                [
+                  -1.512167,
+                  0.85212
+                ],
+                [
+                  -1.512167,
+                  0.5815
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 82,
+              "bands": [
+                [
+                  -1.51575,
+                  0.95924
+                ],
+                [
+                  -1.511917,
+                  0.83623
+                ],
+                [
+                  -1.512167,
+                  0.88653
+                ],
+                [
+                  -1.512167,
+                  0.86016
+                ],
+                [
+                  -1.51225,
+                  0.68027
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 82.5,
+              "bands": [
+                [
+                  -1.515917,
+                  0.93699
+                ],
+                [
+                  -1.511917,
+                  0.35112
+                ],
+                [
+                  -1.512167,
+                  0.42097
+                ],
+                [
+                  -1.512167,
+                  0.64539
+                ],
+                [
+                  -1.512167,
+                  0.49119
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 83.5,
+              "bands": [
+                [
+                  -1.51575,
+                  0.92981
+                ],
+                [
+                  -1.511833,
+                  0.70337
+                ],
+                [
+                  -1.512167,
+                  0.81146
+                ],
+                [
+                  -1.512167,
+                  0.81665
+                ],
+                [
+                  -1.512167,
+                  0.69879
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "kara401.video.webm",
+              "start": 84,
+              "bands": [
+                [
+                  -1.515833,
+                  0.95234
+                ],
+                [
+                  -1.512,
+                  0.72624
+                ],
+                [
+                  -1.512167,
+                  0.5558
+                ],
+                [
+                  -1.512167,
+                  0.59483
+                ],
+                [
+                  -1.51225,
+                  0.48415
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 78,
+              "bands": [
+                [
+                  1.492917,
+                  0.49013
+                ],
+                [
+                  1.50175,
+                  0.62111
+                ],
+                [
+                  1.499833,
+                  0.63481
+                ],
+                [
+                  1.501,
+                  0.29031
+                ],
+                [
+                  1.501,
+                  0.40622
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 78.5,
+              "bands": [
+                [
+                  1.48175,
+                  0.65468
+                ],
+                [
+                  1.496083,
+                  0.77518
+                ],
+                [
+                  1.479,
+                  0.65239
+                ],
+                [
+                  1.482,
+                  0.49123
+                ],
+                [
+                  1.4845,
+                  0.54468
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 79,
+              "bands": [
+                [
+                  1.49575,
+                  0.76656
+                ],
+                [
+                  1.50025,
+                  0.76856
+                ],
+                [
+                  1.50025,
+                  0.54722
+                ],
+                [
+                  1.49975,
+                  0.33472
+                ],
+                [
+                  1.49975,
+                  0.29762
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 79.5,
+              "bands": [
+                [
+                  1.496417,
+                  0.89753
+                ],
+                [
+                  1.5,
+                  0.50049
+                ],
+                [
+                  1.499833,
+                  0.77458
+                ],
+                [
+                  1.49975,
+                  0.63937
+                ],
+                [
+                  1.49975,
+                  0.54233
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 80,
+              "bands": [
+                [
+                  1.496417,
+                  0.91711
+                ],
+                [
+                  1.50025,
+                  0.77565
+                ],
+                [
+                  1.499917,
+                  0.77892
+                ],
+                [
+                  1.499833,
+                  0.70948
+                ],
+                [
+                  1.499833,
+                  0.60562
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 81.5,
+              "bands": [
+                [
+                  1.496167,
+                  0.96975
+                ],
+                [
+                  1.500083,
+                  0.8511
+                ],
+                [
+                  1.499833,
+                  0.85995
+                ],
+                [
+                  1.499833,
+                  0.87738
+                ],
+                [
+                  1.499833,
+                  0.60808
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 82,
+              "bands": [
+                [
+                  1.49625,
+                  0.95917
+                ],
+                [
+                  1.500083,
+                  0.84122
+                ],
+                [
+                  1.499833,
+                  0.89681
+                ],
+                [
+                  1.499833,
+                  0.8662
+                ],
+                [
+                  1.49975,
+                  0.67523
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 82.5,
+              "bands": [
+                [
+                  1.496083,
+                  0.93484
+                ],
+                [
+                  1.500083,
+                  0.34867
+                ],
+                [
+                  1.499833,
+                  0.41926
+                ],
+                [
+                  1.499833,
+                  0.63822
+                ],
+                [
+                  1.499833,
+                  0.48205
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 83.5,
+              "bands": [
+                [
+                  1.496333,
+                  0.94019
+                ],
+                [
+                  1.500167,
+                  0.71092
+                ],
+                [
+                  1.499833,
+                  0.82892
+                ],
+                [
+                  1.499833,
+                  0.82981
+                ],
+                [
+                  1.499833,
+                  0.70378
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "nicokara.video.mp4",
+              "start": 84,
+              "bands": [
+                [
+                  1.496167,
+                  0.95975
+                ],
+                [
+                  1.5,
+                  0.73375
+                ],
+                [
+                  1.499833,
+                  0.57623
+                ],
+                [
+                  1.499833,
+                  0.60093
+                ],
+                [
+                  1.49975,
+                  0.50145
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 78,
+              "bands": [
+                [
+                  -1.55475,
+                  0.93943
+                ],
+                [
+                  -1.55475,
+                  0.98343
+                ],
+                [
+                  -1.55475,
+                  0.97361
+                ],
+                [
+                  -1.55475,
+                  0.92168
+                ],
+                [
+                  -1.55475,
+                  0.91711
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 78.5,
+              "bands": [
+                [
+                  -1.55475,
+                  0.6766
+                ],
+                [
+                  -1.55475,
+                  0.99724
+                ],
+                [
+                  -1.55475,
+                  0.99617
+                ],
+                [
+                  -1.55475,
+                  0.98644
+                ],
+                [
+                  -1.55475,
+                  0.97552
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 79,
+              "bands": [
+                [
+                  -1.55475,
+                  0.95024
+                ],
+                [
+                  -1.55475,
+                  0.98406
+                ],
+                [
+                  -1.55475,
+                  0.93437
+                ],
+                [
+                  -1.55475,
+                  0.89931
+                ],
+                [
+                  -1.55475,
+                  0.88224
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 79.5,
+              "bands": [
+                [
+                  -1.55475,
+                  0.99556
+                ],
+                [
+                  -1.55475,
+                  0.98234
+                ],
+                [
+                  -1.55475,
+                  0.96979
+                ],
+                [
+                  -1.55475,
+                  0.91999
+                ],
+                [
+                  -1.55475,
+                  0.89068
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 80,
+              "bands": [
+                [
+                  -1.554833,
+                  0.9933
+                ],
+                [
+                  -1.55475,
+                  0.98377
+                ],
+                [
+                  -1.55475,
+                  0.95776
+                ],
+                [
+                  -1.55475,
+                  0.88027
+                ],
+                [
+                  -1.55475,
+                  0.80394
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 81.5,
+              "bands": [
+                [
+                  -1.55475,
+                  0.99376
+                ],
+                [
+                  -1.55475,
+                  0.98813
+                ],
+                [
+                  -1.55475,
+                  0.96906
+                ],
+                [
+                  -1.55475,
+                  0.9405
+                ],
+                [
+                  -1.55475,
+                  0.808
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 82,
+              "bands": [
+                [
+                  -1.55475,
+                  0.99383
+                ],
+                [
+                  -1.55475,
+                  0.99128
+                ],
+                [
+                  -1.55475,
+                  0.98296
+                ],
+                [
+                  -1.55475,
+                  0.96956
+                ],
+                [
+                  -1.55475,
+                  0.92396
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 82.5,
+              "bands": [
+                [
+                  -1.55475,
+                  0.99247
+                ],
+                [
+                  -1.55475,
+                  0.98555
+                ],
+                [
+                  -1.55475,
+                  0.97717
+                ],
+                [
+                  -1.55475,
+                  0.95827
+                ],
+                [
+                  -1.55475,
+                  0.92983
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 83.5,
+              "bands": [
+                [
+                  -1.55475,
+                  0.99043
+                ],
+                [
+                  -1.55475,
+                  0.98323
+                ],
+                [
+                  -1.55475,
+                  0.95417
+                ],
+                [
+                  -1.55475,
+                  0.92059
+                ],
+                [
+                  -1.55475,
+                  0.86362
+                ]
+              ]
+            },
+            {
+              "mode": "side",
+              "source": "official.video.webm",
+              "start": 84,
+              "bands": [
+                [
+                  -1.55475,
+                  0.98737
+                ],
+                [
+                  -1.55475,
+                  0.98818
+                ],
+                [
+                  -1.55475,
+                  0.969
+                ],
+                [
+                  -1.55475,
+                  0.95296
+                ],
+                [
+                  -1.55475,
+                  0.92488
+                ]
+              ]
+            }
+          ]
+        },
+        "visualClock": {
+          "frameRate": 30,
+          "thresholds": [
+            0.12,
+            0.95
+          ],
+          "method": "直接读扫色的原始帧时间戳。以同一字幕行的扫色前后像素作为掩膜，测每个字格推进到 12% 和 95% 的相邻两帧稳定变化；下一字开始更早时以其原生边界分割。无按字数拆时间。重叠声部按各自颜色和位置分开。",
+          "maximumAbsoluteOnsetDifferenceSeconds": 0.178333,
+          "sourceVariant": "两个版本音轨都与 IA／初音ミク可玩原唱的同一播放窗对上，字幕分别制版。采用 401* 的同一套帧界以保持每个声部的局部节奏；另一制作提供独立的词界范围及重叠确认。",
+          "frames": {
+            "kara401.video.webm": [
+              {
+                "row": 28,
+                "pixelBox": [
+                  17,
+                  653,
+                  202,
+                  254
+                ],
+                "referenceFrameSeconds": [
+                  77.03,
+                  79.12
+                ]
+              },
+              {
+                "row": 29,
+                "pixelBox": [
+                  45,
+                  657,
+                  304,
+                  352
+                ],
+                "referenceFrameSeconds": [
+                  77.17,
+                  79.42
+                ]
+              },
+              {
+                "row": 30,
+                "pixelBox": [
+                  193,
+                  833,
+                  403,
+                  452
+                ],
+                "referenceFrameSeconds": [
+                  78.15,
+                  80.72
+                ]
+              },
+              {
+                "row": 31,
+                "pixelBox": [
+                  53,
+                  507,
+                  97,
+                  148
+                ],
+                "referenceFrameSeconds": [
+                  80.08,
+                  82.88
+                ]
+              },
+              {
+                "row": 31,
+                "pixelBox": [
+                  451,
+                  800,
+                  196,
+                  247
+                ],
+                "referenceFrameSeconds": [
+                  80.08,
+                  83.1
+                ]
+              },
+              {
+                "row": 32,
+                "pixelBox": [
+                  20,
+                  706,
+                  306,
+                  350
+                ],
+                "referenceFrameSeconds": [
+                  80.12,
+                  82.88
+                ]
+              },
+              {
+                "row": 32,
+                "pixelBox": [
+                  152,
+                  313,
+                  402,
+                  450
+                ],
+                "referenceFrameSeconds": [
+                  82.06,
+                  84.65
+                ]
+              }
+            ],
+            "nicokara.video.mp4": [
+              {
+                "row": 28,
+                "pixelBox": [
+                  22,
+                  505,
+                  236,
+                  278
+                ],
+                "referenceFrameSeconds": [
+                  79.78,
+                  82.13
+                ]
+              },
+              {
+                "row": 29,
+                "pixelBox": [
+                  31,
+                  488,
+                  321,
+                  365
+                ],
+                "referenceFrameSeconds": [
+                  79.78,
+                  82.13
+                ]
+              },
+              {
+                "row": 30,
+                "pixelBox": [
+                  339,
+                  832,
+                  412,
+                  457
+                ],
+                "referenceFrameSeconds": [
+                  81.08,
+                  84.8
+                ]
+              },
+              {
+                "row": 31,
+                "pixelBox": [
+                  28,
+                  653,
+                  237,
+                  279
+                ],
+                "referenceFrameSeconds": [
+                  82.91,
+                  86.2
+                ]
+              },
+              {
+                "row": 32,
+                "pixelBox": [
+                  19,
+                  660,
+                  324,
+                  367
+                ],
+                "referenceFrameSeconds": [
+                  83.45,
+                  86.67
+                ]
+              }
+            ]
+          }
+        },
+        "excludedQrc": {
+          "records": [
+            "321253074",
+            "430626622",
+            "393758921"
+          ],
+          "reason": "这五行三个 QRC 都把原本重叠的两声部串行。此前行的 321253074 仍按原证据使用。"
+        },
+        "displayDecision": "保留歌词、译文、分唱、注音及顺序。仅在实测的字界超出现有行时延展显示起止，让两个同时发声的行可同时高亮，旧逐字未变。",
+        "rows": [
+          {
+            "row": 28,
+            "oldSeconds": [
+              78.709,
+              79.583
+            ],
+            "newSeconds": [
+              78.709,
+              80.5452
+            ],
+            "wordCount": 11,
+            "units": [
+              {
+                "range": [
+                  0,
+                  1
+                ],
+                "primarySourceSeconds": [
+                  77.333,
+                  77.467
+                ],
+                "primaryGlyphX": [
+                  17,
+                  75
+                ],
+                "primaryVisibleFinishSeconds": 77.467,
+                "confirmationSourceOnsetSeconds": 80.3,
+                "confirmationSourceVisibleFinishSeconds": 80.433333,
+                "onsetDifferenceSeconds": 0.045
+              },
+              {
+                "range": [
+                  1,
+                  2
+                ],
+                "primarySourceSeconds": [
+                  77.467,
+                  77.6
+                ],
+                "primaryGlyphX": [
+                  75,
+                  133
+                ],
+                "primaryVisibleFinishSeconds": 77.6,
+                "confirmationSourceOnsetSeconds": 80.433333,
+                "confirmationSourceVisibleFinishSeconds": 80.6,
+                "onsetDifferenceSeconds": 0.045667
+              },
+              {
+                "range": [
+                  2,
+                  3
+                ],
+                "primarySourceSeconds": [
+                  77.633,
+                  77.733
+                ],
+                "primaryGlyphX": [
+                  133,
+                  190
+                ],
+                "primaryVisibleFinishSeconds": 77.733,
+                "confirmationSourceOnsetSeconds": 80.633333,
+                "confirmationSourceVisibleFinishSeconds": 80.733333,
+                "onsetDifferenceSeconds": 0.011667
+              },
+              {
+                "range": [
+                  3,
+                  4
+                ],
+                "primarySourceSeconds": [
+                  77.733,
+                  77.867
+                ],
+                "primaryGlyphX": [
+                  190,
+                  248
+                ],
+                "primaryVisibleFinishSeconds": 77.867,
+                "confirmationSourceOnsetSeconds": 80.733333,
+                "confirmationSourceVisibleFinishSeconds": 80.866667,
+                "onsetDifferenceSeconds": 0.011667
+              },
+              {
+                "range": [
+                  4,
+                  5
+                ],
+                "primarySourceSeconds": [
+                  77.9,
+                  78.133
+                ],
+                "primaryGlyphX": [
+                  248,
+                  306
+                ],
+                "primaryVisibleFinishSeconds": 78.133,
+                "confirmationSourceOnsetSeconds": 80.9,
+                "confirmationSourceVisibleFinishSeconds": 81.2,
+                "onsetDifferenceSeconds": 0.012
+              },
+              {
+                "range": [
+                  5,
+                  6
+                ],
+                "primarySourceSeconds": [
+                  78.133,
+                  78.333
+                ],
+                "primaryGlyphX": [
+                  306,
+                  364
+                ],
+                "primaryVisibleFinishSeconds": 78.333,
+                "confirmationSourceOnsetSeconds": 81.233333,
+                "confirmationSourceVisibleFinishSeconds": 81.4,
+                "onsetDifferenceSeconds": -0.088333
+              },
+              {
+                "range": [
+                  6,
+                  7
+                ],
+                "primarySourceSeconds": [
+                  78.333,
+                  78.467
+                ],
+                "primaryGlyphX": [
+                  364,
+                  422
+                ],
+                "primaryVisibleFinishSeconds": 78.467,
+                "confirmationSourceOnsetSeconds": 81.4,
+                "confirmationSourceVisibleFinishSeconds": 81.5,
+                "onsetDifferenceSeconds": -0.055
+              },
+              {
+                "range": [
+                  7,
+                  8
+                ],
+                "primarySourceSeconds": [
+                  78.5,
+                  78.7
+                ],
+                "primaryGlyphX": [
+                  422,
+                  480
+                ],
+                "primaryVisibleFinishSeconds": 78.7,
+                "confirmationSourceOnsetSeconds": 81.533333,
+                "confirmationSourceVisibleFinishSeconds": 81.7,
+                "onsetDifferenceSeconds": -0.021333
+              },
+              {
+                "range": [
+                  8,
+                  9
+                ],
+                "primarySourceSeconds": [
+                  78.7,
+                  78.833
+                ],
+                "primaryGlyphX": [
+                  480,
+                  537
+                ],
+                "primaryVisibleFinishSeconds": 78.833,
+                "confirmationSourceOnsetSeconds": 81.733333,
+                "confirmationSourceVisibleFinishSeconds": 81.8,
+                "onsetDifferenceSeconds": -0.021333
+              },
+              {
+                "range": [
+                  9,
+                  10
+                ],
+                "primarySourceSeconds": [
+                  78.833,
+                  78.933
+                ],
+                "primaryGlyphX": [
+                  537,
+                  595
+                ],
+                "primaryVisibleFinishSeconds": 78.933,
+                "confirmationSourceOnsetSeconds": 81.833333,
+                "confirmationSourceVisibleFinishSeconds": 81.9,
+                "onsetDifferenceSeconds": 0.011667
+              },
+              {
+                "range": [
+                  10,
+                  11
+                ],
+                "primarySourceSeconds": [
+                  78.967,
+                  79.033
+                ],
+                "primaryGlyphX": [
+                  595,
+                  653
+                ],
+                "primaryVisibleFinishSeconds": 79.033,
+                "confirmationSourceOnsetSeconds": 81.933333,
+                "confirmationSourceVisibleFinishSeconds": 82.0,
+                "onsetDifferenceSeconds": 0.045667
+              }
+            ]
+          },
+          {
+            "row": 29,
+            "oldSeconds": [
+              79.583,
+              80.648
+            ],
+            "newSeconds": [
+              79.2452,
+              80.648
+            ],
+            "wordCount": 11,
+            "units": [
+              {
+                "range": [
+                  1,
+                  2
+                ],
+                "primarySourceSeconds": [
+                  77.733,
+                  77.9
+                ],
+                "primaryGlyphX": [
+                  45,
+                  101
+                ],
+                "primaryVisibleFinishSeconds": 77.9,
+                "confirmationSourceOnsetSeconds": 80.566667,
+                "confirmationSourceVisibleFinishSeconds": 80.766667,
+                "onsetDifferenceSeconds": 0.178333
+              },
+              {
+                "range": [
+                  2,
+                  3
+                ],
+                "primarySourceSeconds": [
+                  77.933,
+                  78.0
+                ],
+                "primaryGlyphX": [
+                  101,
+                  156
+                ],
+                "primaryVisibleFinishSeconds": 78.0,
+                "confirmationSourceOnsetSeconds": 80.8,
+                "confirmationSourceVisibleFinishSeconds": 80.933333,
+                "onsetDifferenceSeconds": 0.145
+              },
+              {
+                "range": [
+                  3,
+                  4
+                ],
+                "primarySourceSeconds": [
+                  78.033,
+                  78.2
+                ],
+                "primaryGlyphX": [
+                  156,
+                  212
+                ],
+                "primaryVisibleFinishSeconds": 78.2,
+                "confirmationSourceOnsetSeconds": 80.966667,
+                "confirmationSourceVisibleFinishSeconds": 81.133333,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  4,
+                  5
+                ],
+                "primarySourceSeconds": [
+                  78.233,
+                  78.333
+                ],
+                "primaryGlyphX": [
+                  212,
+                  268
+                ],
+                "primaryVisibleFinishSeconds": 78.333,
+                "confirmationSourceOnsetSeconds": 81.166667,
+                "confirmationSourceVisibleFinishSeconds": 81.266667,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  5,
+                  6
+                ],
+                "primarySourceSeconds": [
+                  78.333,
+                  78.4
+                ],
+                "primaryGlyphX": [
+                  268,
+                  323
+                ],
+                "primaryVisibleFinishSeconds": 78.4,
+                "confirmationSourceOnsetSeconds": 81.3,
+                "confirmationSourceVisibleFinishSeconds": 81.366667,
+                "onsetDifferenceSeconds": 0.045
+              },
+              {
+                "range": [
+                  6,
+                  7
+                ],
+                "primarySourceSeconds": [
+                  78.433,
+                  78.533
+                ],
+                "primaryGlyphX": [
+                  323,
+                  379
+                ],
+                "primaryVisibleFinishSeconds": 78.533,
+                "confirmationSourceOnsetSeconds": 81.4,
+                "confirmationSourceVisibleFinishSeconds": 81.5,
+                "onsetDifferenceSeconds": 0.045
+              },
+              {
+                "range": [
+                  7,
+                  8
+                ],
+                "primarySourceSeconds": [
+                  78.567,
+                  78.633
+                ],
+                "primaryGlyphX": [
+                  379,
+                  434
+                ],
+                "primaryVisibleFinishSeconds": 78.633,
+                "confirmationSourceOnsetSeconds": 81.5,
+                "confirmationSourceVisibleFinishSeconds": 81.566667,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  8,
+                  9
+                ],
+                "primarySourceSeconds": [
+                  78.633,
+                  78.767
+                ],
+                "primaryGlyphX": [
+                  434,
+                  490
+                ],
+                "primaryVisibleFinishSeconds": 78.767,
+                "confirmationSourceOnsetSeconds": 81.566667,
+                "confirmationSourceVisibleFinishSeconds": 81.7,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  9,
+                  10
+                ],
+                "primarySourceSeconds": [
+                  78.767,
+                  78.867
+                ],
+                "primaryGlyphX": [
+                  490,
+                  546
+                ],
+                "primaryVisibleFinishSeconds": 78.867,
+                "confirmationSourceOnsetSeconds": 81.7,
+                "confirmationSourceVisibleFinishSeconds": 81.8,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  10,
+                  11
+                ],
+                "primarySourceSeconds": [
+                  78.9,
+                  78.967
+                ],
+                "primaryGlyphX": [
+                  546,
+                  601
+                ],
+                "primaryVisibleFinishSeconds": 78.967,
+                "confirmationSourceOnsetSeconds": 81.8,
+                "confirmationSourceVisibleFinishSeconds": 81.9,
+                "onsetDifferenceSeconds": 0.112
+              },
+              {
+                "range": [
+                  11,
+                  12
+                ],
+                "primarySourceSeconds": [
+                  79.0,
+                  79.033
+                ],
+                "primaryGlyphX": [
+                  601,
+                  657
+                ],
+                "primaryVisibleFinishSeconds": 79.033,
+                "confirmationSourceOnsetSeconds": 81.9,
+                "confirmationSourceVisibleFinishSeconds": 81.933333,
+                "onsetDifferenceSeconds": 0.112
+              }
+            ]
+          },
+          {
+            "row": 30,
+            "oldSeconds": [
+              80.648,
+              82.324
+            ],
+            "newSeconds": [
+              80.6452,
+              82.324
+            ],
+            "wordCount": 11,
+            "units": [
+              {
+                "range": [
+                  1,
+                  2
+                ],
+                "primarySourceSeconds": [
+                  79.133,
+                  79.267
+                ],
+                "primaryGlyphX": [
+                  193,
+                  251
+                ],
+                "primaryVisibleFinishSeconds": 79.267,
+                "confirmationSourceOnsetSeconds": 82.033333,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.111667
+              },
+              {
+                "range": [
+                  2,
+                  3
+                ],
+                "primarySourceSeconds": [
+                  79.3,
+                  79.4
+                ],
+                "primaryGlyphX": [
+                  251,
+                  309
+                ],
+                "primaryVisibleFinishSeconds": 79.4,
+                "confirmationSourceOnsetSeconds": 82.2,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.112
+              },
+              {
+                "range": [
+                  3,
+                  4
+                ],
+                "primarySourceSeconds": [
+                  79.4,
+                  79.5
+                ],
+                "primaryGlyphX": [
+                  309,
+                  368
+                ],
+                "primaryVisibleFinishSeconds": 79.5,
+                "confirmationSourceOnsetSeconds": 82.333333,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.078667
+              },
+              {
+                "range": [
+                  4,
+                  5
+                ],
+                "primarySourceSeconds": [
+                  79.533,
+                  79.633
+                ],
+                "primaryGlyphX": [
+                  368,
+                  426
+                ],
+                "primaryVisibleFinishSeconds": 79.633,
+                "confirmationSourceOnsetSeconds": 82.466667,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  5,
+                  6
+                ],
+                "primarySourceSeconds": [
+                  79.633,
+                  79.733
+                ],
+                "primaryGlyphX": [
+                  426,
+                  484
+                ],
+                "primaryVisibleFinishSeconds": 79.733,
+                "confirmationSourceOnsetSeconds": 82.566667,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  6,
+                  7
+                ],
+                "primarySourceSeconds": [
+                  79.767,
+                  79.833
+                ],
+                "primaryGlyphX": [
+                  484,
+                  542
+                ],
+                "primaryVisibleFinishSeconds": 79.833,
+                "confirmationSourceOnsetSeconds": 82.666667,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.112333
+              },
+              {
+                "range": [
+                  7,
+                  8
+                ],
+                "primarySourceSeconds": [
+                  79.833,
+                  79.933
+                ],
+                "primaryGlyphX": [
+                  542,
+                  600
+                ],
+                "primaryVisibleFinishSeconds": 79.933,
+                "confirmationSourceOnsetSeconds": 82.8,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.045
+              },
+              {
+                "range": [
+                  8,
+                  9
+                ],
+                "primarySourceSeconds": [
+                  79.967,
+                  80.067
+                ],
+                "primaryGlyphX": [
+                  600,
+                  658
+                ],
+                "primaryVisibleFinishSeconds": 80.067,
+                "confirmationSourceOnsetSeconds": 82.933333,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.045667
+              },
+              {
+                "range": [
+                  9,
+                  10
+                ],
+                "primarySourceSeconds": [
+                  80.1,
+                  80.3
+                ],
+                "primaryGlyphX": [
+                  658,
+                  717
+                ],
+                "primaryVisibleFinishSeconds": 80.3,
+                "confirmationSourceOnsetSeconds": 83.1,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.012
+              },
+              {
+                "range": [
+                  10,
+                  11
+                ],
+                "primarySourceSeconds": [
+                  80.3,
+                  80.5
+                ],
+                "primaryGlyphX": [
+                  717,
+                  775
+                ],
+                "primaryVisibleFinishSeconds": 80.5,
+                "confirmationSourceOnsetSeconds": 83.266667,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.045333
+              },
+              {
+                "range": [
+                  11,
+                  12
+                ],
+                "primarySourceSeconds": [
+                  80.533,
+                  80.667
+                ],
+                "primaryGlyphX": [
+                  775,
+                  833
+                ],
+                "primaryVisibleFinishSeconds": 80.667,
+                "confirmationSourceOnsetSeconds": 83.5,
+                "confirmationSourceVisibleFinishSeconds": null,
+                "onsetDifferenceSeconds": 0.045
+              }
+            ]
+          },
+          {
+            "row": 31,
+            "oldSeconds": [
+              82.324,
+              82.704
+            ],
+            "newSeconds": [
+              82.324,
+              84.4792
+            ],
+            "wordCount": 14,
+            "units": [
+              {
+                "range": [
+                  1,
+                  2
+                ],
+                "primarySourceSeconds": [
+                  80.867,
+                  80.967
+                ],
+                "primaryGlyphX": [
+                  53,
+                  110
+                ],
+                "primaryVisibleFinishSeconds": 80.967,
+                "confirmationSourceOnsetSeconds": 83.8,
+                "confirmationSourceVisibleFinishSeconds": 83.9,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  2,
+                  3
+                ],
+                "primarySourceSeconds": [
+                  81.0,
+                  81.133
+                ],
+                "primaryGlyphX": [
+                  110,
+                  166
+                ],
+                "primaryVisibleFinishSeconds": 81.133,
+                "confirmationSourceOnsetSeconds": 83.933333,
+                "confirmationSourceVisibleFinishSeconds": 84.1,
+                "onsetDifferenceSeconds": 0.078667
+              },
+              {
+                "range": [
+                  3,
+                  4
+                ],
+                "primarySourceSeconds": [
+                  81.167,
+                  81.233
+                ],
+                "primaryGlyphX": [
+                  166,
+                  223
+                ],
+                "primaryVisibleFinishSeconds": 81.233,
+                "confirmationSourceOnsetSeconds": 84.133333,
+                "confirmationSourceVisibleFinishSeconds": 84.2,
+                "onsetDifferenceSeconds": 0.045667
+              },
+              {
+                "range": [
+                  4,
+                  5
+                ],
+                "primarySourceSeconds": [
+                  81.267,
+                  81.367
+                ],
+                "primaryGlyphX": [
+                  223,
+                  280
+                ],
+                "primaryVisibleFinishSeconds": 81.367,
+                "confirmationSourceOnsetSeconds": 84.2,
+                "confirmationSourceVisibleFinishSeconds": 84.3,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  5,
+                  6
+                ],
+                "primarySourceSeconds": [
+                  81.4,
+                  81.633
+                ],
+                "primaryGlyphX": [
+                  280,
+                  337
+                ],
+                "primaryVisibleFinishSeconds": 81.633,
+                "confirmationSourceOnsetSeconds": 84.366667,
+                "confirmationSourceVisibleFinishSeconds": 84.733333,
+                "onsetDifferenceSeconds": 0.045333
+              },
+              {
+                "range": [
+                  6,
+                  7
+                ],
+                "primarySourceSeconds": [
+                  81.667,
+                  81.767
+                ],
+                "primaryGlyphX": [
+                  337,
+                  394
+                ],
+                "primaryVisibleFinishSeconds": 81.767,
+                "confirmationSourceOnsetSeconds": 84.733333,
+                "confirmationSourceVisibleFinishSeconds": 84.8,
+                "onsetDifferenceSeconds": -0.054333
+              },
+              {
+                "range": [
+                  7,
+                  8
+                ],
+                "primarySourceSeconds": [
+                  81.767,
+                  81.867
+                ],
+                "primaryGlyphX": [
+                  394,
+                  450
+                ],
+                "primaryVisibleFinishSeconds": 81.867,
+                "confirmationSourceOnsetSeconds": 84.8,
+                "confirmationSourceVisibleFinishSeconds": 84.9,
+                "onsetDifferenceSeconds": -0.021
+              },
+              {
+                "range": [
+                  8,
+                  9
+                ],
+                "primarySourceSeconds": [
+                  81.9,
+                  81.933
+                ],
+                "primaryGlyphX": [
+                  450,
+                  507
+                ],
+                "primaryVisibleFinishSeconds": 81.933,
+                "confirmationSourceOnsetSeconds": 84.933333,
+                "confirmationSourceVisibleFinishSeconds": 85.033333,
+                "onsetDifferenceSeconds": -0.021333
+              },
+              {
+                "range": [
+                  9,
+                  10
+                ],
+                "primarySourceSeconds": [
+                  82.033,
+                  82.233
+                ],
+                "primaryGlyphX": [
+                  451,
+                  509
+                ],
+                "primaryVisibleFinishSeconds": 82.233,
+                "confirmationSourceOnsetSeconds": 85.066667,
+                "confirmationSourceVisibleFinishSeconds": 85.233333,
+                "onsetDifferenceSeconds": -0.021667
+              },
+              {
+                "range": [
+                  10,
+                  11
+                ],
+                "primarySourceSeconds": [
+                  82.267,
+                  82.333
+                ],
+                "primaryGlyphX": [
+                  509,
+                  567
+                ],
+                "primaryVisibleFinishSeconds": 82.333,
+                "confirmationSourceOnsetSeconds": 85.233333,
+                "confirmationSourceVisibleFinishSeconds": 85.3,
+                "onsetDifferenceSeconds": 0.045667
+              },
+              {
+                "range": [
+                  11,
+                  12
+                ],
+                "primarySourceSeconds": [
+                  82.367,
+                  82.467
+                ],
+                "primaryGlyphX": [
+                  567,
+                  626
+                ],
+                "primaryVisibleFinishSeconds": 82.467,
+                "confirmationSourceOnsetSeconds": 85.333333,
+                "confirmationSourceVisibleFinishSeconds": 85.433333,
+                "onsetDifferenceSeconds": 0.045667
+              },
+              {
+                "range": [
+                  12,
+                  13
+                ],
+                "primarySourceSeconds": [
+                  82.5,
+                  82.567
+                ],
+                "primaryGlyphX": [
+                  626,
+                  684
+                ],
+                "primaryVisibleFinishSeconds": 82.567,
+                "confirmationSourceOnsetSeconds": 85.433333,
+                "confirmationSourceVisibleFinishSeconds": 85.533333,
+                "onsetDifferenceSeconds": 0.078667
+              },
+              {
+                "range": [
+                  13,
+                  14
+                ],
+                "primarySourceSeconds": [
+                  82.667,
+                  82.9
+                ],
+                "primaryGlyphX": [
+                  684,
+                  742
+                ],
+                "primaryVisibleFinishSeconds": 82.9,
+                "confirmationSourceOnsetSeconds": 85.6,
+                "confirmationSourceVisibleFinishSeconds": 85.8,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  14,
+                  15
+                ],
+                "primarySourceSeconds": [
+                  82.933,
+                  82.967
+                ],
+                "primaryGlyphX": [
+                  742,
+                  800
+                ],
+                "primaryVisibleFinishSeconds": 82.967,
+                "confirmationSourceOnsetSeconds": 85.833333,
+                "confirmationSourceVisibleFinishSeconds": 85.9,
+                "onsetDifferenceSeconds": 0.111667
+              }
+            ]
+          },
+          {
+            "row": 32,
+            "oldSeconds": [
+              82.704,
+              84.541
+            ],
+            "newSeconds": [
+              82.704,
+              84.541
+            ],
+            "wordCount": 15,
+            "units": [
+              {
+                "range": [
+                  0,
+                  1
+                ],
+                "primarySourceSeconds": [
+                  81.233,
+                  81.4
+                ],
+                "primaryGlyphX": [
+                  20,
+                  77
+                ],
+                "primaryVisibleFinishSeconds": 81.4,
+                "confirmationSourceOnsetSeconds": 84.166667,
+                "confirmationSourceVisibleFinishSeconds": 84.333333,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  1,
+                  2
+                ],
+                "primarySourceSeconds": [
+                  81.4,
+                  81.5
+                ],
+                "primaryGlyphX": [
+                  77,
+                  134
+                ],
+                "primaryVisibleFinishSeconds": 81.5,
+                "confirmationSourceOnsetSeconds": 84.366667,
+                "confirmationSourceVisibleFinishSeconds": 84.5,
+                "onsetDifferenceSeconds": 0.045333
+              },
+              {
+                "range": [
+                  2,
+                  3
+                ],
+                "primarySourceSeconds": [
+                  81.533,
+                  81.6
+                ],
+                "primaryGlyphX": [
+                  134,
+                  192
+                ],
+                "primaryVisibleFinishSeconds": 81.6,
+                "confirmationSourceOnsetSeconds": 84.5,
+                "confirmationSourceVisibleFinishSeconds": 84.6,
+                "onsetDifferenceSeconds": 0.045
+              },
+              {
+                "range": [
+                  3,
+                  4
+                ],
+                "primarySourceSeconds": [
+                  81.6,
+                  81.733
+                ],
+                "primaryGlyphX": [
+                  192,
+                  249
+                ],
+                "primaryVisibleFinishSeconds": 81.733,
+                "confirmationSourceOnsetSeconds": 84.6,
+                "confirmationSourceVisibleFinishSeconds": 84.733333,
+                "onsetDifferenceSeconds": 0.012
+              },
+              {
+                "range": [
+                  4,
+                  5
+                ],
+                "primarySourceSeconds": [
+                  81.733,
+                  81.833
+                ],
+                "primaryGlyphX": [
+                  249,
+                  306
+                ],
+                "primaryVisibleFinishSeconds": 81.833,
+                "confirmationSourceOnsetSeconds": 84.733333,
+                "confirmationSourceVisibleFinishSeconds": 84.833333,
+                "onsetDifferenceSeconds": 0.011667
+              },
+              {
+                "range": [
+                  5,
+                  6
+                ],
+                "primarySourceSeconds": [
+                  81.833,
+                  82.033
+                ],
+                "primaryGlyphX": [
+                  306,
+                  363
+                ],
+                "primaryVisibleFinishSeconds": 82.033,
+                "confirmationSourceOnsetSeconds": 84.866667,
+                "confirmationSourceVisibleFinishSeconds": 85.033333,
+                "onsetDifferenceSeconds": -0.021667
+              },
+              {
+                "range": [
+                  6,
+                  7
+                ],
+                "primarySourceSeconds": [
+                  82.033,
+                  82.133
+                ],
+                "primaryGlyphX": [
+                  363,
+                  420
+                ],
+                "primaryVisibleFinishSeconds": 82.133,
+                "confirmationSourceOnsetSeconds": 85.066667,
+                "confirmationSourceVisibleFinishSeconds": 85.066667,
+                "onsetDifferenceSeconds": -0.021667
+              },
+              {
+                "range": [
+                  7,
+                  8
+                ],
+                "primarySourceSeconds": [
+                  82.133,
+                  82.233
+                ],
+                "primaryGlyphX": [
+                  420,
+                  477
+                ],
+                "primaryVisibleFinishSeconds": 82.233,
+                "confirmationSourceOnsetSeconds": 85.066667,
+                "confirmationSourceVisibleFinishSeconds": 85.166667,
+                "onsetDifferenceSeconds": 0.078333
+              },
+              {
+                "range": [
+                  8,
+                  9
+                ],
+                "primarySourceSeconds": [
+                  82.267,
+                  82.367
+                ],
+                "primaryGlyphX": [
+                  477,
+                  534
+                ],
+                "primaryVisibleFinishSeconds": 82.367,
+                "confirmationSourceOnsetSeconds": 85.2,
+                "confirmationSourceVisibleFinishSeconds": 85.3,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  9,
+                  10
+                ],
+                "primarySourceSeconds": [
+                  82.367,
+                  82.467
+                ],
+                "primaryGlyphX": [
+                  534,
+                  592
+                ],
+                "primaryVisibleFinishSeconds": 82.467,
+                "confirmationSourceOnsetSeconds": 85.3,
+                "confirmationSourceVisibleFinishSeconds": 85.4,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  10,
+                  11
+                ],
+                "primarySourceSeconds": [
+                  82.467,
+                  82.567
+                ],
+                "primaryGlyphX": [
+                  592,
+                  649
+                ],
+                "primaryVisibleFinishSeconds": 82.567,
+                "confirmationSourceOnsetSeconds": 85.4,
+                "confirmationSourceVisibleFinishSeconds": 85.533333,
+                "onsetDifferenceSeconds": 0.079
+              },
+              {
+                "range": [
+                  11,
+                  12
+                ],
+                "primarySourceSeconds": [
+                  82.567,
+                  82.633
+                ],
+                "primaryGlyphX": [
+                  649,
+                  706
+                ],
+                "primaryVisibleFinishSeconds": 82.633,
+                "confirmationSourceOnsetSeconds": 85.533333,
+                "confirmationSourceVisibleFinishSeconds": 85.633333,
+                "onsetDifferenceSeconds": 0.045667
+              },
+              {
+                "range": [
+                  12,
+                  13
+                ],
+                "primarySourceSeconds": [
+                  82.7,
+                  82.8
+                ],
+                "primaryGlyphX": [
+                  152,
+                  206
+                ],
+                "primaryVisibleFinishSeconds": 82.8,
+                "confirmationSourceOnsetSeconds": 85.666667,
+                "confirmationSourceVisibleFinishSeconds": 85.766667,
+                "onsetDifferenceSeconds": 0.045333
+              },
+              {
+                "range": [
+                  13,
+                  14
+                ],
+                "primarySourceSeconds": [
+                  82.833,
+                  82.9
+                ],
+                "primaryGlyphX": [
+                  206,
+                  259
+                ],
+                "primaryVisibleFinishSeconds": 82.9,
+                "confirmationSourceOnsetSeconds": 85.733333,
+                "confirmationSourceVisibleFinishSeconds": 85.766667,
+                "onsetDifferenceSeconds": 0.111667
+              },
+              {
+                "range": [
+                  14,
+                  15
+                ],
+                "primarySourceSeconds": [
+                  82.933,
+                  83.0
+                ],
+                "primaryGlyphX": [
+                  259,
+                  313
+                ],
+                "primaryVisibleFinishSeconds": 83.0,
+                "confirmationSourceOnsetSeconds": 85.766667,
+                "confirmationSourceVisibleFinishSeconds": 85.866667,
+                "onsetDifferenceSeconds": 0.178333
+              }
+            ]
+          }
+        ],
+        "remainingUntimedRows": [],
+        "newNativeUnits": 62
+      }
+    }
+  ]
+}
