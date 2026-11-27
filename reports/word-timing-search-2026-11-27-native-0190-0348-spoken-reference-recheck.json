@@ -1,0 +1,765 @@
+{
+  "date": "2026-11-27",
+  "scope": "复查 0190、0348 的口白，以及 0658 剪接显示行的独立逐句参考。",
+  "songs": [
+    {
+      "musicId": 190,
+      "title": "悪ノ娘",
+      "wordTimingSearch": true,
+      "providers": {
+        "piapro": {
+          "queries": [
+            {
+              "query": "mothy 悪ノ娘 カラオケ リマスター",
+              "status": "ok",
+              "candidateIds": [
+                "sjgxgstfm2fg2is4",
+                "JV0q"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sjgxgstfm2fg2is4",
+              "title": "悪ノ娘〖リマスター版〗",
+              "artists": [
+                "mothy",
+                "鏡音リン"
+              ],
+              "format": "作者公开 MP3",
+              "source_url": "https://piapro.jp/content/sjgxgstfm2fg2is4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "2008 年调整版实取。开场两段和第二次命令都有高度相近的实际声纹，可用于辨别实装录音；该下载不包含歌词时间。",
+              "rawEvidence": "/tmp/sekai-early-0658/0190-piapro.mp3",
+              "rawSha256": "9f16d977e3b0cb554c3125febcd4bac062d431030a8eeaa46dd291fe1afd5949"
+            },
+            {
+              "id": "JV0q",
+              "title": "悪ノ娘（カラオケバージョン）",
+              "artists": [
+                "mothy",
+                "鏡音リン"
+              ],
+              "format": "作者公开伴奏 MP3",
+              "source_url": "https://piapro.jp/t/JV0q",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "伴奏可验证口白前后的节拍，但差分不产生可验证逐字时刻。",
+              "rawEvidence": "/tmp/sekai-early-0658/0190-official-instrumental.mp3",
+              "rawSha256": "d5a79881800406de3f470c240070ff2f0a2dd1c2076ae61d65dd58b7520a7b5b"
+            }
+          ]
+        },
+        "typing_tube": {
+          "queries": [
+            {
+              "query": "悪ノ娘 TypingTube 詞軸",
+              "status": "ok",
+              "candidateIds": [
+                "31056"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "31056",
+              "title": "悪ノ娘",
+              "artists": [
+                "mothy",
+                "鏡音リン"
+              ],
+              "format": "TSV 逐句",
+              "source_url": "https://typing-tube.net/movie/show/31056",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "实际取得有笑声的开场和第二次口白；每处是单个整句三列 cue，配的是与实装声音不对应的后期正式视频。",
+              "sourceAudioVideoId": "W77q-kK8iA8",
+              "lyricCueStarts": [
+                7.0,
+                65.7
+              ],
+              "rawEvidence": "/tmp/sekai-early-0658/31056-typing.tsv",
+              "rawSha256": "e4985e4f640187c6f84378b0f9530e05445e4803caabc47b4af83ea0cb434e27"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "悪ノ娘 W77q-kK8iA8 旧归档作者视频字幕",
+              "status": "ok",
+              "candidateIds": [
+                "W77q-kK8iA8"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "W77q-kK8iA8",
+              "title": "悪ノ娘",
+              "artists": [
+                "mothy",
+                "鏡音リン"
+              ],
+              "format": "作者页面附人工 JSON3 字幕",
+              "source_url": "https://www.youtube.com/watch?v=W77q-kK8iA8",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "复核已实取的英文和繁中两份官方视频字幕。均只有句级，英文把笑声和后一句分开，未载词偏移。",
+              "archiveCaptionTracks": [
+                {
+                  "language": "en",
+                  "lyricEvents": 73,
+                  "segmentOffsets": 0,
+                  "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0190/evidence/round3-candidate-actual-spoken-intro/author-manual-en.json3",
+                  "rawSha256": "bfec7c2fd89e16c8e9a8aa17a16bfaa729482e8464f1d0296b91b3c0bffec2df"
+                },
+                {
+                  "language": "zh-TW",
+                  "lyricEvents": 70,
+                  "segmentOffsets": 0,
+                  "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0190/evidence/round3-candidate-actual-spoken-intro/author-manual-zh-TW.json3",
+                  "rawSha256": "9ea6a940ccc8742bc65d92e72af5f256bd0c712808b200bd4c266a273292c537"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorReport": "reports/word-timing-search-2026-11-27-native-0137-0190-0348-archive-edges.json",
+        "vocalId": 442,
+        "gameAssetbundle": "vs_0190_01",
+        "retainedOpeningsAcousticEvidence": {
+          "rawEvidence": "/tmp/sekai-early-0658/0190-speech-wave.json",
+          "rawSha256": "8433fd1d5b41d174637ce55e911bb1e0f6bef2b826a2758b4536d87713517bef"
+        },
+        "gameMaskAndIndependentSources": {
+          "0190-piapro.mp3": [
+            [
+              9.04,
+              -8.576875,
+              0.51532
+            ],
+            [
+              9.47,
+              -8.582604,
+              0.92538
+            ],
+            [
+              9.92,
+              -8.589479,
+              0.83908
+            ],
+            [
+              10.3,
+              -8.5825,
+              0.99271
+            ],
+            [
+              10.6,
+              -8.583854,
+              0.83327
+            ],
+            [
+              10.9,
+              -8.584375,
+              0.97921
+            ],
+            [
+              11.2,
+              -8.584271,
+              0.56459
+            ],
+            [
+              11.5,
+              -8.598646,
+              0.57515
+            ],
+            [
+              66.9,
+              -8.582813,
+              0.7191
+            ],
+            [
+              67.3,
+              -8.585208,
+              0.76904
+            ],
+            [
+              67.65,
+              -8.58125,
+              0.97536
+            ],
+            [
+              68.0,
+              -8.577188,
+              0.44581
+            ],
+            [
+              68.35,
+              -8.582187,
+              0.76534
+            ],
+            [
+              68.65,
+              -8.584375,
+              0.93809
+            ],
+            [
+              69.0,
+              -8.582813,
+              0.81081
+            ],
+            [
+              69.4,
+              -8.582813,
+              0.82626
+            ]
+          ],
+          "0190-author.mp4": [
+            [
+              9.04,
+              -6.601458,
+              0.44039
+            ],
+            [
+              9.47,
+              -6.341146,
+              0.57763
+            ],
+            [
+              9.92,
+              -7.119479,
+              0.56563
+            ],
+            [
+              10.3,
+              -6.603958,
+              0.36169
+            ],
+            [
+              10.6,
+              -6.621979,
+              0.29055
+            ],
+            [
+              10.9,
+              -6.598229,
+              0.82221
+            ],
+            [
+              11.2,
+              4.055938,
+              0.27582
+            ],
+            [
+              11.5,
+              -6.623021,
+              0.37682
+            ],
+            [
+              66.9,
+              -6.607396,
+              0.7592
+            ],
+            [
+              67.3,
+              -6.611354,
+              0.55992
+            ],
+            [
+              67.65,
+              -6.586771,
+              0.79318
+            ],
+            [
+              68.0,
+              -6.619479,
+              0.36235
+            ],
+            [
+              68.35,
+              -13.059479,
+              0.30963
+            ],
+            [
+              68.65,
+              -7.682083,
+              0.35319
+            ],
+            [
+              69.0,
+              -6.607396,
+              0.87067
+            ],
+            [
+              69.4,
+              -6.607396,
+              0.68061
+            ]
+          ],
+          "0190-album.webm": [
+            [
+              9.04,
+              -6.843854,
+              0.57583
+            ],
+            [
+              9.47,
+              -6.849583,
+              0.91379
+            ],
+            [
+              9.92,
+              -6.86,
+              0.83039
+            ],
+            [
+              10.3,
+              -6.850729,
+              0.95401
+            ],
+            [
+              10.6,
+              -6.850833,
+              0.83025
+            ],
+            [
+              10.9,
+              -6.85125,
+              0.97767
+            ],
+            [
+              11.2,
+              -6.85125,
+              0.60944
+            ],
+            [
+              11.5,
+              -6.859583,
+              0.48912
+            ],
+            [
+              66.9,
+              -6.849792,
+              0.46935
+            ],
+            [
+              67.3,
+              -6.850417,
+              0.73005
+            ],
+            [
+              67.65,
+              -6.850104,
+              0.95085
+            ],
+            [
+              68.0,
+              -6.844167,
+              0.5126
+            ],
+            [
+              68.35,
+              -6.849167,
+              0.5926
+            ],
+            [
+              68.65,
+              -6.855208,
+              0.8905
+            ],
+            [
+              69.0,
+              -6.840625,
+              0.46547
+            ],
+            [
+              69.4,
+              -6.84125,
+              0.31363
+            ]
+          ],
+          "0190-remaster.webm": [
+            [
+              9.04,
+              -1.310208,
+              0.27615
+            ],
+            [
+              9.47,
+              -1.725104,
+              0.41767
+            ],
+            [
+              9.92,
+              -2.044583,
+              0.18051
+            ],
+            [
+              10.3,
+              -2.289688,
+              0.34154
+            ],
+            [
+              10.6,
+              -0.701146,
+              0.296
+            ],
+            [
+              10.9,
+              -1.261146,
+              0.25517
+            ],
+            [
+              11.2,
+              3.643542,
+              0.22593
+            ],
+            [
+              11.5,
+              3.238125,
+              0.31569
+            ],
+            [
+              66.9,
+              -1.739479,
+              0.44736
+            ],
+            [
+              67.3,
+              -1.072917,
+              0.27736
+            ],
+            [
+              67.65,
+              -4.914792,
+              0.40124
+            ],
+            [
+              68.0,
+              3.629063,
+              0.24907
+            ],
+            [
+              68.35,
+              3.3475,
+              0.40689
+            ],
+            [
+              68.65,
+              -2.145625,
+              0.40895
+            ],
+            [
+              69.0,
+              -1.739479,
+              0.64576
+            ],
+            [
+              69.4,
+              -1.739479,
+              0.46233
+            ]
+          ]
+        },
+        "optionalAccompanimentEvidence": {
+          "rawEvidence": "/tmp/sekai-early-0658/0190-voicefit.json",
+          "rawSha256": "d84f34a4d592e91f984d49beb99f1f33a235474565f77ee74580996985a1d68d"
+        },
+        "accompanimentWindowMeasures": [
+          [
+            1.3,
+            [
+              0.03675,
+              0.055976
+            ]
+          ],
+          [
+            2,
+            [
+              1.96025,
+              0.088159
+            ]
+          ],
+          [
+            3.0,
+            [
+              -0.014312,
+              0.066504
+            ]
+          ],
+          [
+            3.8,
+            [
+              0.438125,
+              0.679633
+            ]
+          ],
+          [
+            4.5,
+            [
+              0.438125,
+              0.662312
+            ]
+          ],
+          [
+            5.0,
+            [
+              0.438125,
+              0.657618
+            ]
+          ],
+          [
+            6,
+            [
+              0.438062,
+              0.515132
+            ]
+          ],
+          [
+            7,
+            [
+              0.438125,
+              0.671981
+            ]
+          ],
+          [
+            53,
+            [
+              0.438125,
+              0.234449
+            ]
+          ],
+          [
+            54,
+            [
+              0.448313,
+              0.193407
+            ]
+          ],
+          [
+            57.5,
+            [
+              0.438125,
+              0.266994
+            ]
+          ],
+          [
+            58,
+            [
+              0.438063,
+              0.529298
+            ]
+          ],
+          [
+            58.5,
+            [
+              0.438063,
+              0.50293
+            ]
+          ],
+          [
+            59,
+            [
+              0.189375,
+              0.150411
+            ]
+          ],
+          [
+            59.5,
+            [
+              2.402,
+              0.169013
+            ]
+          ],
+          [
+            60,
+            [
+              -2.804063,
+              0.108188
+            ]
+          ],
+          [
+            60.5,
+            [
+              0.438063,
+              0.754103
+            ]
+          ],
+          [
+            61,
+            [
+              0.438125,
+              0.824479
+            ]
+          ],
+          [
+            61.5,
+            [
+              0.438125,
+              0.778005
+            ]
+          ],
+          [
+            62,
+            [
+              0.438063,
+              0.349539
+            ]
+          ],
+          [
+            62.5,
+            [
+              0.438063,
+              0.271091
+            ]
+          ],
+          [
+            63,
+            [
+              0.438125,
+              0.405243
+            ]
+          ]
+        ],
+        "actualGameSpeechEvidence": {
+          "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0190/evidence/round3-candidate-actual-spoken-intro/actual-game-recognition.json",
+          "rawSha256": "32906fdf2cf8e5ae3678d1f2262c94f60c011287c123280013a195b71cdb9c2f"
+        },
+        "rawNativeCandidate": {
+          "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0190/evidence/round3-candidate-actual-spoken-intro/alternate-original-release.qrc.xml",
+          "rawSha256": "6936efb54b849f12b41b9269febf7e436fb99326f618dd24161bea0d6ab27b8d"
+        },
+        "observations": [
+          {
+            "row": 0,
+            "decision": "no_verified_additional_units",
+            "reason": "正式 Piapro 完整原音与游戏开头分音节短窗同相位。旧 QQ 记录不写笑声，命令按已验证一般唱段的统一映射为 10.896–12.145 秒，而早先的游戏声学记录约 10.30–11.88 秒，不以语音记录重新造各字时刻。"
+          },
+          {
+            "row": 13,
+            "decision": "no_verified_additional_units",
+            "reason": "Piapro 及 Evils Theater 的短窗清楚证明同次实际口白。现存 QQ 第13行原生时刻把相连续的多个音节各硬分约20–40ms，与无法在伴奏差分可靠分词的实装不具备有效内轴约束。"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 348,
+      "title": "悪徳のジャッジメント",
+      "wordTimingSearch": true,
+      "providers": {
+        "typing_tube": {
+          "queries": [
+            {
+              "query": "悪徳のジャッジメント TypingTube 詞軸",
+              "status": "ok",
+              "candidateIds": [
+                "31864"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "31864",
+              "title": "悪徳のジャッジメント",
+              "artists": [
+                "mothy",
+                "KAITO"
+              ],
+              "format": "TSV 逐句",
+              "source_url": "https://typing-tube.net/movie/show/31864",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "实际取得同录音 TypingTube 的三列 TSV。播放 14.0 秒一条开场语句，至16.6 秒空白；全文无内部词边界。",
+              "sourceAudioVideoId": "xC_lHFBen5k",
+              "lyricCueStarts": [
+                14.0
+              ],
+              "rawEvidence": "/tmp/sekai-early-0658/31864-typing.tsv",
+              "rawSha256": "fadb64e69ff7721555076b31ec28b6a82ab02820386249e2effec1b70e59dd00"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorReport": "reports/word-timing-search-2026-11-27-native-0137-0190-0348-archive-edges.json",
+        "vocalId": 852,
+        "gameAssetbundle": "vs_0348_01",
+        "observations": [
+          {
+            "row": 0,
+            "decision": "no_verified_additional_units",
+            "reason": "同实装的 2020 正式录音与 TypingTube 文字交叉确认开场短句，但时间只有一个整句，QQ QRC 前段只有标题/署名。"
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 658,
+      "title": "上弦の月",
+      "wordTimingSearch": true,
+      "providers": {
+        "typing_tube": {
+          "queries": [
+            {
+              "query": "上弦の月 TypingTube 詞軸",
+              "status": "ok",
+              "candidateIds": [
+                "29419"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "29419",
+              "title": "上弦の月",
+              "artists": [
+                "黒うさP",
+                "KAITO"
+              ],
+              "format": "TSV 逐句",
+              "source_url": "https://typing-tube.net/movie/show/29419",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "播放 TSV 中，目标行的两个片段位于完整版 152.1、156.2 秒，分别为整句开始。与实装剪段所见一致，无补充可采用时刻。",
+              "sourceAudioVideoId": "-r_sn_pF5Pw",
+              "lyricCueStarts": [
+                152.1,
+                156.2
+              ],
+              "rawEvidence": "/tmp/sekai-early-0658/29419-typing.tsv",
+              "rawSha256": "6a482abdfeb8fd1bd66f5ad5a57c30e3753b6186378849d4304509015791e270"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorReport": "reports/word-timing-search-2026-11-27-native-0658-kaito-qrc-precision.json",
+        "vocalId": 1215,
+        "observations": [
+          {
+            "row": 10,
+            "decision": "source_line_cut",
+            "reason": "独立逐句开始同样落在被删掉的录音范围。"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核已具逐字歌曲的拟声及第二遍英文声部，保存原生时点和同录音分段证据。",
+  "songs": [
+    {
+      "musicId": 439,
+      "title": "一千光年",
+      "wordTimingSearch": true,
+      "adoptedWordLines": 4,
+      "adoptedWordUnits": 16,
+      "providers": {
+        "vocaloader": {
+          "queries": [
+            {
+              "query": "一千光年 KLY-base SOLARIA Ending USTX 第二唱次 vocaloader 1978",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "1978",
+                  "source_url": "https://vocaloader.app/sequences/1978",
+                  "title": "KLY-base",
+                  "artists": [
+                    "B3eperB0ltor132"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1978",
+              "source_url": "https://vocaloader.app/sequences/1978",
+              "title": "KLY-base",
+              "artists": [
+                "B3eperB0ltor132"
+              ],
+              "format": "OpenUTAU USTX 带词声部谱",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_partial",
+              "reason": "原曲双唱次分别有独立部段，重下的谱与远端审核哈希一致。只采用对应第二遍主声部记录，开头两轨保留实际起音重叠，结尾用已核验的音频单元。",
+              "sha256": "3362c5478cd11478cabd45313c0b521b1894019e4a10ea489f99e8964fa9685f",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "一千光年 いよわ uB_jQ8H2Yeg 原声 第二次英语及尾声",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "uB_jQ8H2Yeg",
+                  "source_url": "https://www.youtube.com/watch?v=uB_jQ8H2Yeg",
+                  "title": "一千光年",
+                  "artists": [
+                    "いよわ",
+                    "初音ミク",
+                    "v flower",
+                    "歌愛ユキ",
+                    "GUMI",
+                    "可不",
+                    "星界",
+                    "足立レイ",
+                    "裏命",
+                    "花隈千冬",
+                    "VY1",
+                    "SOLARIA"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "uB_jQ8H2Yeg",
+              "source_url": "https://www.youtube.com/watch?v=uB_jQ8H2Yeg",
+              "title": "一千光年",
+              "artists": [
+                "いよわ",
+                "初音ミク",
+                "v flower",
+                "歌愛ユキ",
+                "GUMI",
+                "可不",
+                "星界",
+                "足立レイ",
+                "裏命",
+                "花隈千冬",
+                "VY1",
+                "SOLARIA"
+              ],
+              "format": "作者 MV 视频及音频",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "matching_original_recording",
+              "reason": "分段波形、声部和原曲视频画面核验。该末段画面未显示逐英词，不把视频算作英语词点。",
+              "sha256": "bc88263b14b03487f7a13489b0c2091ab09e81ee4f856a3fa63e5c1310df14e6",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json"
+            }
+          ]
+        },
+        "kugou": {
+          "queries": [
+            {
+              "query": "一千光年 205685115 原生 KRC 段落对照",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "205685115",
+                  "source_url": null,
+                  "title": "一千光年",
+                  "artists": [
+                    "いよわ",
+                    "初音ミク",
+                    "v flower",
+                    "歌愛ユキ",
+                    "GUMI",
+                    "可不",
+                    "星界",
+                    "足立レイ",
+                    "裏命",
+                    "花隈千冬",
+                    "VY1",
+                    "SOLARIA"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "205685115",
+              "title": "一千光年",
+              "artists": [
+                "いよわ",
+                "初音ミク",
+                "v flower",
+                "歌愛ユキ",
+                "GUMI",
+                "可不",
+                "星界",
+                "足立レイ",
+                "裏命",
+                "花隈千冬",
+                "VY1",
+                "SOLARIA"
+              ],
+              "format": "KRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "existing_first_english_occurrence_only",
+              "reason": "原生词点的两行英文属于已采用的第一遍。第二遍未收录。",
+              "sha256": "aad337237bbaad94a9981619b962d2f43bd623de05bc771e52fbd42974b5215e",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json",
+              "evidence_path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0439/evidence/round3-candidate-late-callouts/evidence/source.krc.txt",
+              "source_url": null
+            }
+          ]
+        },
+        "joysound": {
+          "queries": [
+            {
+              "query": "一千光年 いよわ JOYSOUND 970426 カラオケ 英語",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "970426",
+                  "title": "一千光年",
+                  "artists": [
+                    "いよわ",
+                    "初音ミク",
+                    "v flower",
+                    "歌愛ユキ",
+                    "GUMI",
+                    "可不",
+                    "星界",
+                    "足立レイ",
+                    "裏命",
+                    "花隈千冬",
+                    "VY1",
+                    "SOLARIA"
+                  ],
+                  "source_url": "https://www.joysound.com/web/search/song/970426",
+                  "pulled": true,
+                  "format": "浏览器歌词文字",
+                  "hasLyricWordUnits": false,
+                  "decision": "licensed_text_only",
+                  "reason": "网页文本有英文句子，无实时词点。"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "一千光年 いよわ カラオケ オンガク Piapro AfAo",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "AfAo",
+                  "title": "一千光年",
+                  "artists": [
+                    "いよわ"
+                  ],
+                  "source_url": "https://www.piapro.jp/t/AfAo",
+                  "pulled": false,
+                  "format": "作者伴奏发布页，音频未拉取",
+                  "hasLyricWordUnits": false,
+                  "decision": "instrumental_only",
+                  "reason": "页面标注卡拉 OK，源录音及 USTX 已足以复核头尾。"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "verification": {
+        "vocalId": 977,
+        "assetbundle": "vs_0439_01",
+        "gameSHA256": "1e00ede25dc4604a6b60887230a454936ef21b24a10fb0b526b8311a263fe30b",
+        "historicalScoreReview": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0439/evidence/round3-candidate-late-callouts/evidence/vocal-score-clock-and-observations.json",
+        "historicalScoreReviewSHA256": "d79f1d3a5265a03c47db734a2f33f26131fbf9fc8e39f10eeedded1adfe6b678",
+        "creatorWaveform": [
+          {
+            "filename": "official.mkv",
+            "sha256": "bc88263b14b03487f7a13489b0c2091ab09e81ee4f856a3fa63e5c1310df14e6",
+            "duration": 242.509375,
+            "matches": [
+              [
+                -6.51,
+                79,
+                7.0,
+                85.0,
+                0.7902,
+                -6.511563
+              ],
+              [
+                79.74,
+                24,
+                86.0,
+                114.0,
+                0.6337,
+                79.738438
+              ],
+              [
+                89.74,
+                6,
+                116.0,
+                121.0,
+                0.652,
+                89.738438
+              ],
+              [
+                -10.87,
+                2,
+                103.0,
+                104.0,
+                0.6158,
+                -10.865625
+              ],
+              [
+                -20.87,
+                2,
+                113.0,
+                115.0,
+                0.5693,
+                -20.865938
+              ],
+              [
+                -0.57,
+                1,
+                96.0,
+                96.0,
+                0.6257,
+                -0.574375
+              ],
+              [
+                -19.3,
+                1,
+                112.0,
+                112.0,
+                0.5847,
+                -19.30375
+              ]
+            ],
+            "windows": [
+              {
+                "targetStart": 9.0,
+                "sourceMinusTarget": -6.511563,
+                "correlation": 0.818001,
+                "alternativeCorrelation": 0.667319
+              },
+              {
+                "targetStart": 12.0,
+                "sourceMinusTarget": -6.511563,
+                "correlation": 0.709915,
+                "alternativeCorrelation": 0.523204
+              },
+              {
+                "targetStart": 30.0,
+                "sourceMinusTarget": -6.511563,
+                "correlation": 0.841619,
+                "alternativeCorrelation": 0.35046
+              },
+              {
+                "targetStart": 101.0,
+                "sourceMinusTarget": 79.738438,
+                "correlation": 0.597794,
+                "alternativeCorrelation": 0.440016
+              },
+              {
+                "targetStart": 102.0,
+                "sourceMinusTarget": 79.738438,
+                "correlation": 0.577093,
+                "alternativeCorrelation": 0.551695
+              },
+              {
+                "targetStart": 105.0,
+                "sourceMinusTarget": 79.738438,
+                "correlation": 0.614135,
+                "alternativeCorrelation": 0.573292
+              },
+              {
+                "targetStart": 106.0,
+                "sourceMinusTarget": 79.738438,
+                "correlation": 0.605528,
+                "alternativeCorrelation": 0.555749
+              },
+              {
+                "targetStart": 107.0,
+                "sourceMinusTarget": 79.738438,
+                "correlation": 0.634903,
+                "alternativeCorrelation": 0.535826
+              },
+              {
+                "targetStart": 120.0,
+                "sourceMinusTarget": 89.738438,
+                "correlation": 0.687309,
+                "alternativeCorrelation": 0.43869
+              },
+              {
+                "targetStart": 121.0,
+                "sourceMinusTarget": 89.738438,
+                "correlation": 0.648857,
+                "alternativeCorrelation": 0.304309
+              }
+            ]
+          }
+        ],
+        "scoreTempoBPM": 192,
+        "scoreResolution": 480,
+        "scoreToGameSeconds": [
+          7.675,
+          -78.575,
+          -88.575
+        ],
+        "notes": [
+          {
+            "track": 0,
+            "partPosition": 0,
+            "notes": [
+              {
+                "position": 3360,
+                "duration": 77280,
+                "tone": 58,
+                "lyric": "ra"
+              },
+              {
+                "position": 322320,
+                "duration": 480,
+                "tone": 75,
+                "lyric": "wa"
+              }
+            ]
+          },
+          {
+            "track": 1,
+            "partPosition": 0,
+            "notes": [
+              {
+                "position": 7200,
+                "duration": 69600,
+                "tone": 46,
+                "lyric": "n"
+              }
+            ]
+          },
+          {
+            "track": 34,
+            "partPosition": 276480,
+            "notes": [
+              {
+                "position": 480,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "light"
+              },
+              {
+                "position": 960,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "will"
+              },
+              {
+                "position": 1440,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "lead"
+              },
+              {
+                "position": 1920,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "us"
+              },
+              {
+                "position": 2400,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "to"
+              },
+              {
+                "position": 2880,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "the"
+              },
+              {
+                "position": 3360,
+                "duration": 240,
+                "tone": 61,
+                "lyric": "stage"
+              },
+              {
+                "position": 3600,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "+*"
+              },
+              {
+                "position": 4320,
+                "duration": 480,
+                "tone": 61,
+                "lyric": "some"
+              },
+              {
+                "position": 4800,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "day"
+              },
+              {
+                "position": 5280,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "we'll"
+              },
+              {
+                "position": 5760,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "reach"
+              },
+              {
+                "position": 6240,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "for"
+              },
+              {
+                "position": 6720,
+                "duration": 480,
+                "tone": 59,
+                "lyric": "the"
+              },
+              {
+                "position": 7200,
+                "duration": 480,
+                "tone": 64,
+                "lyric": "stars"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          "Main LA and octave track overlap. Both exact score durations extend past the next displayed lyric; export is bounded by that cue.",
+          "Second SOLARIA part is separate from the first. Only use the second part, including its note extension following stage. The opening article before light has no score event and keeps its display without a word boundary.",
+          "Additional same-cast stem comparisons used UVR locally. The final isolated upsweep uses the archived audible bounds 121.34–121.65; the score supplies its distinct wa pitch event. No generated token durations."
+        ],
+        "rows": {
+          "0": {
+            "text": "(laaa... laaa...)",
+            "words": [
+              {
+                "from": 1,
+                "to": 5,
+                "start": 9.8625,
+                "end": 32.3525
+              },
+              {
+                "from": 9,
+                "to": 13,
+                "start": 12.3625,
+                "end": 32.3525
+              }
+            ]
+          },
+          "30": {
+            "text": "(the light will lead us to the stage.",
+            "words": [
+              {
+                "from": 5,
+                "to": 10,
+                "start": 101.74,
+                "end": 102.05
+              },
+              {
+                "from": 11,
+                "to": 15,
+                "start": 102.05,
+                "end": 102.3625
+              },
+              {
+                "from": 16,
+                "to": 20,
+                "start": 102.3625,
+                "end": 102.675
+              },
+              {
+                "from": 21,
+                "to": 23,
+                "start": 102.675,
+                "end": 102.9875
+              },
+              {
+                "from": 24,
+                "to": 26,
+                "start": 102.9875,
+                "end": 103.3
+              },
+              {
+                "from": 27,
+                "to": 30,
+                "start": 103.3,
+                "end": 103.6125
+              },
+              {
+                "from": 31,
+                "to": 36,
+                "start": 103.6125,
+                "end": 104.08
+              }
+            ]
+          },
+          "31": {
+            "text": "someday we'll reach for the star.)",
+            "words": [
+              {
+                "from": 0,
+                "to": 7,
+                "start": 104.24,
+                "end": 104.8625
+              },
+              {
+                "from": 8,
+                "to": 13,
+                "start": 104.8625,
+                "end": 105.175
+              },
+              {
+                "from": 14,
+                "to": 19,
+                "start": 105.175,
+                "end": 105.4875
+              },
+              {
+                "from": 20,
+                "to": 23,
+                "start": 105.4875,
+                "end": 105.8
+              },
+              {
+                "from": 24,
+                "to": 27,
+                "start": 105.8,
+                "end": 106.1125
+              },
+              {
+                "from": 28,
+                "to": 32,
+                "start": 106.1125,
+                "end": 106.42
+              }
+            ]
+          },
+          "32": {
+            "text": "(uuah!)",
+            "words": [
+              {
+                "from": 1,
+                "to": 5,
+                "start": 121.34,
+                "end": 121.65
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "musicId": 515,
+      "title": "イガク",
+      "wordTimingSearch": true,
+      "adoptedWordLines": 4,
+      "adoptedWordUnits": 4,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "イガク 原口沙輔 重音テト ユ on vocal F38EuG2dAyM GIgGBUqTeh4",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "F38EuG2dAyM",
+                  "source_url": "https://www.youtube.com/watch?v=F38EuG2dAyM",
+                  "title": "イガク - 重音テト",
+                  "artists": [
+                    "原口沙輔",
+                    "重音テト"
+                  ]
+                },
+                {
+                  "id": "GIgGBUqTeh4",
+                  "source_url": "https://www.youtube.com/watch?v=GIgGBUqTeh4",
+                  "title": "【 ニコカラ 】 イガク 【 Onvocal 】",
+                  "artists": [
+                    "原口沙輔",
+                    "重音テト"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "F38EuG2dAyM",
+              "source_url": "https://www.youtube.com/watch?v=F38EuG2dAyM",
+              "title": "イガク - 重音テト",
+              "artists": [
+                "原口沙輔",
+                "重音テト"
+              ],
+              "format": "作者 MV 单字显字及音频",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_verified_occurrences",
+              "reason": "四次各有独立的「ユ！」画面。画面有时先于发声，按同录音局部词声范围确认每次实际高亮。",
+              "sha256": "a3041668afd1590c482664fa3a76a47f9e0a9e00f4ca9316cb33ab08bd374931",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json"
+            },
+            {
+              "id": "GIgGBUqTeh4",
+              "source_url": "https://www.youtube.com/watch?v=GIgGBUqTeh4",
+              "title": "【 ニコカラ 】 イガク 【 Onvocal 】",
+              "artists": [
+                "原口沙輔",
+                "重音テト"
+              ],
+              "format": "on-vocal karaoke video",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "same_recording_support_only",
+              "reason": "同原唱的卡拉 OK 音轨与游戏波形相符；画面切换和显色作交叉复核。使用作者显字及游戏实际声段。",
+              "sha256": "e6764c394016d243d01f6fd99735877edc1d898b5e973e5af966b603493da0ba",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json"
+            }
+          ]
+        }
+      },
+      "verification": {
+        "vocalId": 1072,
+        "assetbundle": "vs_0515_01",
+        "gameSHA256": "b9b6c38813a2425e1b08e04db868dd062f961bd7c2e3561201fcb9188b4c6e7d",
+        "officialVideoFrameRate": "30000/1001",
+        "sourceMinusGameSeconds": -8.97875,
+        "perOccurrence": [
+          {
+            "playbackRow": 0,
+            "authorMVFirstFrameWithGlyph": 12.713,
+            "authorMVFirstFrameWithoutGlyph": 12.946,
+            "visibleMappedGameInterval": [
+              21.69175,
+              21.92475
+            ],
+            "gameAudibleWordInterval": [
+              21.69,
+              21.842
+            ],
+            "sameVoiceSample50msCorrelationWithFirstCall": 0.9942
+          },
+          {
+            "playbackRow": 8,
+            "authorMVFirstFrameWithGlyph": 35.202,
+            "authorMVFirstFrameWithoutGlyph": 35.435,
+            "visibleMappedGameInterval": [
+              44.18075,
+              44.41375
+            ],
+            "gameAudibleWordInterval": [
+              44.278,
+              44.431
+            ],
+            "sameVoiceSample50msCorrelationWithFirstCall": 0.9942
+          },
+          {
+            "playbackRow": 12,
+            "authorMVFirstFrameWithGlyph": 46.513,
+            "authorMVFirstFrameWithoutGlyph": 46.747,
+            "visibleMappedGameInterval": [
+              55.49175,
+              55.72575
+            ],
+            "gameAudibleWordInterval": [
+              55.572,
+              55.717
+            ],
+            "sameVoiceSample50msCorrelationWithFirstCall": 0.9735
+          },
+          {
+            "playbackRow": 24,
+            "authorMVFirstFrameWithGlyph": 80.414,
+            "authorMVFirstFrameWithoutGlyph": 80.647,
+            "visibleMappedGameInterval": [
+              89.39275,
+              89.62575
+            ],
+            "gameAudibleWordInterval": [
+              89.455,
+              89.6
+            ],
+            "sameVoiceSample50msCorrelationWithFirstCall": 0.9485
+          }
+        ],
+        "onsetAndEndBasis": "每处按 MV 确认文本和唱次、保留同一个游戏音频里已有的听校起点，并对开头前景词声的本地 25 毫秒高频活动边界逐次复核至尾音明显回落。MV 图形可早于词声出现约 0–0.10 秒；前后静音和伴奏不算字时间。",
+        "waveform": [
+          {
+            "filename": "official.mkv",
+            "sha256": "a3041668afd1590c482664fa3a76a47f9e0a9e00f4ca9316cb33ab08bd374931",
+            "duration": 120.3375,
+            "matches": [
+              [
+                -8.98,
+                118,
+                9.0,
+                126.0,
+                0.9743,
+                -8.97875
+              ]
+            ],
+            "windows": [
+              {
+                "targetStart": 20.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.978748,
+                "alternativeCorrelation": 0.683499
+              },
+              {
+                "targetStart": 21.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.977382,
+                "alternativeCorrelation": 0.586742
+              },
+              {
+                "targetStart": 22.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.977015,
+                "alternativeCorrelation": 0.719322
+              },
+              {
+                "targetStart": 43.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.965651,
+                "alternativeCorrelation": 0.591603
+              },
+              {
+                "targetStart": 44.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.959264,
+                "alternativeCorrelation": 0.300348
+              },
+              {
+                "targetStart": 54.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.967333,
+                "alternativeCorrelation": 0.45963
+              },
+              {
+                "targetStart": 55.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.969399,
+                "alternativeCorrelation": 0.617
+              },
+              {
+                "targetStart": 88.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.965524,
+                "alternativeCorrelation": 0.477579
+              },
+              {
+                "targetStart": 89.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.973667,
+                "alternativeCorrelation": 0.640117
+              },
+              {
+                "targetStart": 90.0,
+                "sourceMinusTarget": -8.97875,
+                "correlation": 0.977144,
+                "alternativeCorrelation": 0.735913
+              }
+            ]
+          },
+          {
+            "filename": "karaoke.webm",
+            "sha256": "e6764c394016d243d01f6fd99735877edc1d898b5e973e5af966b603493da0ba",
+            "duration": 120.3415625,
+            "matches": [
+              [
+                -8.95,
+                118,
+                9.0,
+                126.0,
+                0.9946,
+                -8.945312
+              ]
+            ],
+            "windows": [
+              {
+                "targetStart": 20.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994741,
+                "alternativeCorrelation": 0.692566
+              },
+              {
+                "targetStart": 21.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.99482,
+                "alternativeCorrelation": 0.606294
+              },
+              {
+                "targetStart": 22.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.995104,
+                "alternativeCorrelation": 0.738744
+              },
+              {
+                "targetStart": 43.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994358,
+                "alternativeCorrelation": 0.576446
+              },
+              {
+                "targetStart": 44.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994528,
+                "alternativeCorrelation": 0.296249
+              },
+              {
+                "targetStart": 54.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994228,
+                "alternativeCorrelation": 0.455164
+              },
+              {
+                "targetStart": 55.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994026,
+                "alternativeCorrelation": 0.618071
+              },
+              {
+                "targetStart": 88.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994291,
+                "alternativeCorrelation": 0.483793
+              },
+              {
+                "targetStart": 89.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994491,
+                "alternativeCorrelation": 0.64782
+              },
+              {
+                "targetStart": 90.0,
+                "sourceMinusTarget": -8.945312,
+                "correlation": 0.994845,
+                "alternativeCorrelation": 0.740454
+              }
+            ]
+          }
+        ],
+        "rows": {
+          "0": {
+            "cueStart": 21.69,
+            "text": "ユ！",
+            "start": 21.69,
+            "end": 22.14475,
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 21.69,
+                "end": 21.842
+              }
+            ]
+          },
+          "8": {
+            "cueStart": 44.278,
+            "text": "ユ！",
+            "start": 44.278,
+            "end": 44.563,
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 44.278,
+                "end": 44.431
+              }
+            ]
+          },
+          "12": {
+            "cueStart": 55.572,
+            "text": "ユ！",
+            "start": 55.572,
+            "end": 55.935,
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 55.572,
+                "end": 55.717
+              }
+            ]
+          },
+          "24": {
+            "cueStart": 89.455,
+            "text": "ユ！",
+            "start": 89.455,
+            "end": 89.859,
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 89.455,
+                "end": 89.6
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
