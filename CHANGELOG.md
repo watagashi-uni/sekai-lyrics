@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为《マトリョシカ》《コスモスパイス》《ドレミファロンド》新增 4 个逐字行、36 个原生字词单元。用作者 MV 恢复四声倒数，用同录音卡拉扫色补齐《コスモスパイス》首句和三处独立叠唱，并分别核对《ドレミファロンド》首尾六次「はい」的实装发声。记录《生命性シンドロウム》《彗惺》《正解》的新候选来源及缺词核验。[倒数](reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json) · [首句及叠唱](reports/word-timing-search-2026-11-27-native-0233-independent-karaoke.json) · [喊声](reports/word-timing-search-2026-11-27-native-0603-karaoke-callouts.json) · [桥段](reports/word-timing-search-2026-11-27-native-0543-album-and-mod-bridge.json) · [末段](reports/word-timing-search-2026-11-27-native-0755-0804-chart-and-karaoke.json)
+
 - 按当前可玩录音复核《Tell Your World》《ODDS＆ENDS》《Miku》《Change me》《ストロボラスト》《インタビュア》和《ラッキー☆オーブ》，从游戏歌词移除 9 条确认被剪掉的旧显示。保留同词的实际唱次与原生逐字。记录《ジェヘナ》英语采样和《ÅMARA(大未来電脳)》口白的新来源核验结果。[实装剪口](reports/word-timing-search-2026-11-27-native-cut-placeholder-removal.json) · [英语采样](reports/word-timing-search-2026-11-27-native-0272-f777-sample-leads.json) · [作者口白工程](reports/word-timing-search-2026-11-27-native-0285-author-speech-project.json)
 
 - 为 6 首歌复核实装歌词，新增 16 行逐字、79 个原生字词单元。《脱法ロック》补开场发声及两遍合唱，《メルト》补齐首尾拟声，《セカイはまだ始まってすらいない》恢复两次各六声叠唱。《イレヴンス》补回开场两遍，并为八个实际唱次同步首声。《好き！雪！本気マジック》采用原作者独立拼读字幕的完整区间。《それでもいいんだよ》移除重复显示和被剪去的旧句，并将保留唱次的逐字同步到双语稿。[脱法ロック](reports/word-timing-search-2026-11-27-native-0021-original-chant-score.json) · [メルト](reports/word-timing-search-2026-11-27-native-0047-melt-scat-ass.json) · [叠唱 Hey](reports/word-timing-search-2026-11-27-native-0051-overlapping-hey-scores.json) · [イレヴンス](reports/word-timing-search-2026-11-27-native-0539-ad-lib-score.json) · [拼读字幕](reports/word-timing-search-2026-11-27-native-0611-sapporo-cue.json) · [剪辑和重复显示](reports/word-timing-search-2026-11-27-native-0274-duplicated-occurrence.json)
