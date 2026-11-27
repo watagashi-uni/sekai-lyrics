@@ -1,0 +1,462 @@
+{
+  "date": "2026-11-27",
+  "scope": "复查游戏原唱与默认录音，在两首重复唱词剪口区分出相、入相和可视歌词单位。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 413,
+      "title": "さよならプリンセス",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "583032619",
+              "title": "さよならプリンセス",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003clRZ84TcTiJ",
+              "format": "QRC",
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/583032619/source.words.json",
+              "sha256": "816d290a202a56bb2c8695160a062bc717b91a6d138c862fd5efc145aae3bd78",
+              "decision": "held_candidates",
+              "reason": "来源有独立的两次原唱。第34行余字落在已淡出的一次，随后相位的同文擦接与现有可视逐字重叠。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "Kai さよならプリンセス 初音ミク composer upload",
+              "requestUrl": "https://www.youtube.com/watch?v=_fmKpimgQq8",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "_fmKpimgQq8",
+              "title": "さよならプリンセス",
+              "artists": [
+                "Kai feat. 初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=_fmKpimgQq8",
+              "format": "WEBM official release audio",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "mediaSha256": "aef60b4cb5d56d2bad89a1aaacc4d312f88431c32aef00f9583a6c4294fc581d",
+              "rawEvidence": "/tmp/sekai-mid-boundaries7/0413-kai.webm",
+              "decision": "recording_reference",
+              "reason": "可玩原唱相邻唱段局部波形比对。"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "Kai さよならプリンセス off vocal 公式 ニコカラ",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm40106097",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm40106097",
+              "title": "さよならプリンセス off vocal",
+              "artists": [
+                "Kai"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm40106097",
+              "format": "MP4 instrumental karaoke video",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "mediaSha256": "e2861f85bf38272e1ab86e913781098b3c43b22bdfc6521d595205072f9b0a2c",
+              "rawEvidence": "/tmp/sekai-mid-boundaries7/0413-kai-inst-kara.mp4",
+              "decision": "recording_reference",
+              "reason": "实拉无主唱卡拉版。其视频用于核对原曲的次序，不能独立证明游戏的剪口。"
+            }
+          ]
+        },
+        "google-drive": {
+          "queries": [
+            {
+              "query": "Kai 视频简介提供的音系素材，核对伴奏与ハモリ",
+              "requestUrl": "https://drive.google.com/drive/folders/13fCOOHvnFi0g0obUIcBx-z2EjCjC__8h",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1X_goM4pnIIBMUU8ZZwJ27wBF4spXWhGg",
+              "title": "さよならプリンセス inst.mp3",
+              "artists": [
+                "Kai"
+              ],
+              "source_url": "https://drive.google.com/file/d/1X_goM4pnIIBMUU8ZZwJ27wBF4spXWhGg/view",
+              "format": "MP3 instrumental stem",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "mediaSha256": "27389081529b078a21b8da0c91fe5151d8edefcffdf1c5b76ccf1e8977da382a",
+              "rawEvidence": "/tmp/sekai-mid-boundaries7/0413-author-inst.mp3",
+              "decision": "recording_reference",
+              "reason": "以公开伴奏作为短窗控制。"
+            },
+            {
+              "id": "1gpU6G7S_GdMmjigH1ezswP_8hPwWigp1",
+              "title": "さよならプリンセス ハモリ.wav",
+              "artists": [
+                "Kai"
+              ],
+              "source_url": "https://drive.google.com/file/d/1gpU6G7S_GdMmjigH1ezswP_8hPwWigp1/view",
+              "format": "WAV harmony stem",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "mediaSha256": "8acf498fa8fe880e2207d7021247a580aa0eb96eaa982a32bfe5156640460ccb",
+              "rawEvidence": "/tmp/sekai-mid-boundaries7/0413-author-harmony.wav",
+              "decision": "recording_reference",
+              "reason": "公开合声文件无歌词单元，校时只得到有限的局部相关。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": "reports/word-timing-search-2026-11-27-native-mid-crossfade-recheck.json",
+        "sampleRate": 16000,
+        "playbackRows": [
+          34,
+          35
+        ],
+        "games": [
+          {
+            "vocalId": 1426,
+            "assetbundle": "se_0413_01",
+            "audioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0413_01/se_0413_01.mp3",
+            "mediaSha256": "44dddf9a5c64d5ad6e5d8125226aaabf1528914e2a1fe08c559b1be53a776118"
+          },
+          {
+            "vocalId": 951,
+            "assetbundle": "vs_0413_01",
+            "audioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0413_01/vs_0413_01.mp3",
+            "mediaSha256": "ace481d532ed77eaec40affe796483cd7c6ffade9e4ed77f77a5b03c2a252d55"
+          }
+        ],
+        "appliedWordUnits": 0,
+        "currentRetainedBoundary": 110.85162,
+        "oldAndNewPhasesSourceMinusGame": {
+          "officialGroupFullRelease": [
+            -8.71625,
+            1.13
+          ],
+          "composerOriginalRelease": [
+            -9.034688,
+            0.813125
+          ]
+        },
+        "sourceGroups": [
+          {
+            "row": 34,
+            "qrcRow": [
+              43,
+              44
+            ],
+            "candidateCount": 9,
+            "decision": "cut_before_candidate_lyrics",
+            "reason": "旧相位在「ン」处衰减，后续旧相位的「セス 愛に酔っている」不能用入相同词替代。"
+          },
+          {
+            "row": 35,
+            "qrcRow": [
+              48
+            ],
+            "candidateCount": 4,
+            "decision": "overlapping_occurrence_already_rendered_once",
+            "qrcIncomingStarts": {
+              "な": 110.153235,
+              "ら": 110.321245,
+              "プ": 110.497256,
+              "リ": 110.641265
+            },
+            "existingSameTextStarts": {
+              "な": 110.199627,
+              "ら": 110.375637,
+              "プ": 110.535647,
+              "リ": 110.647654
+            },
+            "reason": "入相随伴奏控制仍可检出，但四个新词点和旧相同文字相差约 6–54 ms，落在同一组旋律拍上。把入相标作另一逐字行会令第35行比原先早约 0.698 秒显示，玩家会同时看到同一段唱词套两遍高亮。当前可视词序已在既有剪口前后连贯保留一遍。"
+          }
+        ],
+        "virtualPlayablePhaseWindows": [
+          {"gameStart":109.842,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.96664,-0.0005625],[0.813125,0.11519,-0.001]],"weights":[1.02932,0.01826],"combinedFit":0.96671},
+          {"gameStart":110.004,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.9353,0.001],[0.813125,0.09114,-0.001]],"weights":[1.73831,0.00858],"combinedFit":0.93547},
+          {"gameStart":110.112,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.13222,-0.0009375],[0.813125,0.39782,0.0009375]],"weights":[0.25379,0.53453],"combinedFit":0.42063},
+          {"gameStart":110.166,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.44693,-0.000875],[0.813125,0.18668,-0.0008125]],"weights":[0.74492,0.1623],"combinedFit":0.47606},
+          {"gameStart":110.328,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.20149,-0.0008125],[0.813125,0.4228,0.0005625]],"weights":[0.3641,0.54195],"combinedFit":0.47586},
+          {"gameStart":110.436,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.34845,-0.0008125],[0.813125,0.49781,6.25e-05]],"weights":[0.4244,0.78783],"combinedFit":0.58014},
+          {"gameStart":110.598,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.60297,-0.0008125],[0.813125,0.4053,-0.0001875]],"weights":[0.61625,0.63107],"combinedFit":0.72029},
+          {"gameStart":110.706,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.14988,-0.0008125],[0.813125,0.31662,-0.000125]],"weights":[0.29602,0.33562],"combinedFit":0.35524},
+          {"gameStart":110.814,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.20308,-0.0008125],[0.813125,0.30265,-0.0001875]],"weights":[0.27982,0.38025],"combinedFit":0.36307},
+          {"gameStart":110.904,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.08542,-0.001125],[0.813125,0.5242,0.000125]],"weights":[0.07635,0.75803],"combinedFit":0.52625},
+          {"gameStart":111.102,"duration":0.047,"bandHz":[850,5200],"matching":[[-9.034688,0.26236,-0.0005],[0.813125,0.17633,0.0003125]],"weights":[0.34604,0.21041],"combinedFit":0.30734}
+        ],
+        "controlMethod": "立体声带通后在 61 ms 局部同步拟合。每相以同录音全混减去与 Kai 公开伴奏的最小二乘投影作残差。比较全模型与拿掉入相残差的模型。残差可包含伴奏混音差，故不用它声明逐字独奏；默认版对实际全混的相位偏差稳定在约 0.06–0.13 ms。refs 每相给全混、伴奏、合声相关值及对应局部偏移。gain 顺序为两相伴奏、出相残差、入相残差。",
+        "controlArtifact": "/tmp/sekai-mid-boundaries7/local-controls.json",
+        "controlArtifactSha256": "257c80af385fba3d2713950133c00f1887c20f6a9e88bdbe2d5fc7476b4b295e",
+        "selectedInstrumentControlWindows": {
+          "defaultGroup": [
+            {"gameStart":110.155,"band":[850,5200],"refs":[[0.36331,0.47633,0.15015,6e-05,-0.0005,0.00263],[0.6396,0.10165,0.38617,6e-05,-0.00569,0.00662]],"gain":[0.69371,0.041,0.18898,0.35665],"fit":0.71547,"minusIncomingResidual":0.42116},
+            {"gameStart":110.225,"band":[850,5200],"refs":[[0.74571,0.76349,0.09968,6e-05,-0.0005,-0.00112],[0.28538,0.35693,0.11898,0.00013,-0.00063,0.01525]],"gain":[0.76974,0.07158,0.27922,0.29052],"fit":0.85219,"minusIncomingResidual":0.80618},
+            {"gameStart":110.295,"band":[850,5200],"refs":[[0.17422,0.3696,0.15584,6e-05,-0.0005,0.00637],[0.5921,0.16902,0.18785,0.00013,-0.00063,-0.01537]],"gain":[0.82395,0.05758,0.02241,0.37039],"fit":0.70229,"minusIncomingResidual":0.41544},
+            {"gameStart":110.365,"band":[850,5200],"refs":[[0.14826,0.3723,0.29201,-0.00019,-0.0005,0.00287],[0.59598,0.50663,0.11037,0.00013,-0.00063,0.005]],"gain":[-0.25193,0.14216,0.05955,0.37789],"fit":0.64371,"minusIncomingResidual":0.22235},
+            {"gameStart":110.435,"band":[850,5200],"refs":[[0.16508,0.43889,0.11915,6e-05,-0.0005,-0.014],[0.74615,0.21169,0.25229,0.00013,-0.00063,-0.0085]],"gain":[0.71612,0.1285,0.0059,0.54305],"fit":0.88132,"minusIncomingResidual":0.41029},
+            {"gameStart":110.505,"band":[850,5200],"refs":[[0.34113,0.16051,0.12005,6e-05,-0.00419,0.0155],[0.33516,0.36892,0.07957,0.00013,-0.00063,0.01713]],"gain":[0.30082,-0.05726,0.24842,0.33452],"fit":0.55107,"minusIncomingResidual":0.40417},
+            {"gameStart":110.575,"band":[850,5200],"refs":[[0.40654,0.20825,0.08707,6e-05,-0.0025,0.00675],[0.46686,0.26063,0.17063,0.00013,-0.00063,-0.01688]],"gain":[-0.20318,0.03794,0.42337,0.50672],"fit":0.70431,"minusIncomingResidual":0.52889},
+            {"gameStart":110.645,"band":[850,5200],"refs":[[0.63895,0.13195,0.09537,6e-05,-0.00156,0.013],[0.20781,0.23517,0.14235,0.00013,-0.00063,-0.01625]],"gain":[0.07529,0.03749,0.5373,0.19097],"fit":0.67077,"minusIncomingResidual":0.64023},
+            {"gameStart":110.715,"band":[850,5200],"refs":[[0.08338,0.17354,0.23153,0.00081,-0.00119,0.00613],[0.77208,0.26067,0.32924,0.00013,0.00594,0.01675]],"gain":[0.32082,0.39407,0.00774,0.42137],"fit":0.7884,"minusIncomingResidual":0.33498},
+            {"gameStart":110.82,"band":[850,5200],"refs":[[0.15091,0.32205,0.24027,0.00013,-0.0005,0.00875],[0.79099,0.28856,0.23321,0.00013,-0.00063,0.00725]],"gain":[0.23096,0.34431,0.05931,0.59371],"fit":0.80906,"minusIncomingResidual":0.37206},
+            {"gameStart":110.89,"band":[850,5200],"refs":[[0.06746,0.17975,0.19465,0.00019,-0.0005,0.01688],[0.83529,0.40321,0.11894,0.00013,-0.00063,0.00887]],"gain":[-0.04113,0.59726,0.008,0.62842],"fit":0.83823,"minusIncomingResidual":0.39811},
+            {"gameStart":111.065,"band":[850,5200],"refs":[[0.29515,0.4298,0.15101,0.00013,-0.0005,0.00825],[0.88571,0.43194,0.07303,0.00013,-0.00063,-0.01438]],"gain":[0.00875,0.35786,0.04285,0.6014],"fit":0.88734,"minusIncomingResidual":0.43891}
+          ],
+          "alternateMiku": [
+            {"gameStart":110.155,"band":[850,5200],"refs":[[0.34854,0.73253,0.50306,-0.00088,0.00013,-0.00825],[0.12502,0.20046,0.26649,0.00025,0.00013,-0.016]],"gain":[0.94783,-0.00468,0.10276,0.08156],"fit":0.44906,"minusIncomingResidual":0.44226},
+            {"gameStart":110.225,"band":[850,5200],"refs":[[0.73196,0.9277,0.09256,-0.00081,0.00013,0.0045],[0.09501,0.45472,0.14688,0.00162,0.00013,-0.0105]],"gain":[0.93992,-0.04368,0.23983,0.13747],"fit":0.76858,"minusIncomingResidual":0.76601},
+            {"gameStart":110.295,"band":[850,5200],"refs":[[0.13998,0.47797,0.34206,-0.00081,0.00013,0.01263],[0.42507,0.39352,0.38406,-0.00031,0.00013,-0.00275]],"gain":[1.03705,0.09186,-0.04638,0.54785],"fit":0.54582,"minusIncomingResidual":0.34336},
+            {"gameStart":110.365,"band":[850,5200],"refs":[[0.31737,0.64998,0.23921,-0.00088,0.00013,-0.0075],[0.21579,0.56803,0.20524,0.00013,0.00013,-0.00625]],"gain":[0.53937,-0.03352,0.32719,0.30844],"fit":0.4204,"minusIncomingResidual":0.32689},
+            {"gameStart":110.435,"band":[850,5200],"refs":[[0.39372,0.7062,0.33315,-0.00081,0.00013,-0.00962],[0.45284,0.15851,0.22367,6e-05,-0.00075,-0.00537]],"gain":[0.78493,0.04139,0.13734,0.74461],"fit":0.63891,"minusIncomingResidual":0.46946},
+            {"gameStart":110.505,"band":[850,5200],"refs":[[0.80506,0.97726,0.138,-0.00081,0.00013,-0.0145],[0.15215,0.41106,0.21233,-0.00025,0.00013,-0.00625]],"gain":[1.06007,0.15678,0.1536,0.0213],"fit":0.82325,"minusIncomingResidual":0.82319},
+            {"gameStart":110.575,"band":[850,5200],"refs":[[0.74856,0.92297,0.1099,-0.00081,0.00013,-0.00825],[0.32381,0.25435,0.33909,-0.00075,0.00013,-0.00625]],"gain":[0.83158,-0.06629,0.06262,0.4037],"fit":0.83261,"minusIncomingResidual":0.80502},
+            {"gameStart":110.645,"band":[850,5200],"refs":[[0.35373,0.64322,0.33327,-0.00081,0.00013,0.004],[0.3184,0.11496,0.22171,-0.00025,0.00481,-0.00725]],"gain":[0.67113,-0.08764,0.07022,0.3601],"fit":0.60359,"minusIncomingResidual":0.52084},
+            {"gameStart":110.715,"band":[850,5200],"refs":[[0.12903,0.3837,0.4495,-0.00081,0.00013,-0.0025],[0.41567,0.2429,0.61778,-0.00019,0.00162,-0.00063]],"gain":[0.59235,0.06094,0.16253,0.47769],"fit":0.46923,"minusIncomingResidual":0.20859},
+            {"gameStart":110.82,"band":[850,5200],"refs":[[0.18548,0.75722,0.15997,-0.0005,0.00013,-0.00825],[0.14755,0.42122,0.41061,-0.00019,0.00013,-0.005]],"gain":[0.26581,0.19226,0.10569,0.12555],"fit":0.26583,"minusIncomingResidual":0.24734},
+            {"gameStart":110.89,"band":[850,5200],"refs":[[0.07497,0.51716,0.29585,6e-05,0.00013,-0.00588],[0.51923,0.36084,0.48558,0.00013,0.00013,0.0165]],"gain":[0.06304,-0.0767,0.076,0.87266],"fit":0.57503,"minusIncomingResidual":0.08625},
+            {"gameStart":111.065,"band":[850,5200],"refs":[[0.18292,0.47793,0.25633,-0.0005,0.00013,-0.00813],[0.4577,0.48312,0.51726,-0.00081,0.00013,-0.00588]],"gain":[0.35497,-0.081,0.16435,0.82915],"fit":0.59977,"minusIncomingResidual":0.23454}
+          ]
+        },
+        "decision": "保持旧显示句界。经作者伴奏控制和两种实装复核，同文交叉淡入只呈现一次；被剪后半不补。"
+      }
+    },
+    {
+      "musicId": 475,
+      "title": "ちがう!!!",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "580084842",
+              "title": "ちがう!!!",
+              "artists": [
+                "ワンダーランズ×ショウタイム"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003G9NfX4KHPnj",
+              "format": "QRC",
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/580084842/source.words.json",
+              "sha256": "7756e37170d5ea6f15ab253c14e06dc745077fecdf4571b37328b98fca811c96",
+              "decision": "held_candidates",
+              "reason": "实际整曲原生单位经同录音映射，四段候选落在实装剪掉或邻段相似词上。"
+            },
+            {
+              "id": "541595244",
+              "title": "ちがう!!!",
+              "artists": [
+                "ワンダーランズ×ショウタイム;初音ミク"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003AJhjI1fKspf",
+              "format": "QRC",
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/541595244/source.words.json",
+              "sha256": "564c60d0dc5763ab2817ccc8153cada859595535ef59c77666c7cc16ee5a480f",
+              "decision": "held_candidates",
+              "reason": "复核已拉游戏剪辑候选，逐字行各只有一组相应应答，紧邻单位与整曲参考差约 0.1–0.2 秒。不能借该记录的未经实录认证时钟补旧录音的剪口首字。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ちがう!!! プロジェクトセカイ 公式 2DMV",
+              "requestUrl": "https://www.youtube.com/watch?v=A5gW1GloN2Q",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "A5gW1GloN2Q",
+              "title": "ちがう!!!",
+              "artists": [
+                "ワンダーランズ×ショウタイム"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=A5gW1GloN2Q",
+              "format": "WEBM official game edit audio",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "mediaSha256": "272f12c6c871342b25dc99ff6cb710c5615c02dc928d669e3b51b8e40a94c61e",
+              "rawEvidence": "/tmp/sekai-mid-boundaries7/0475-official-game.webm",
+              "decision": "verified_playable_recording",
+              "reason": "默认实装同录音，62–75 与 88–94 秒局部均相符，固定 source−game −5.645313 秒。"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "ちがう!!! カルロス袴田 初音ミク 音街ウナ 原曲",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm30057669",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm30057669",
+              "title": "ちがう!!!",
+              "artists": [
+                "カルロス袴田 feat. 初音ミク・音街ウナ"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm30057669",
+              "format": "official original audio",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "mediaSha256": "877b6189651f032759901d9fb40f9d12eb57d0cfcb8fd486d4a9e5b1efc077b4",
+              "rawEvidence": "/tmp/sekai-root-twentyseven/0475-original.media",
+              "decision": "verified_playable_recording",
+              "reason": "新以可玩原唱独立验证已有默认版四处切换。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": "reports/word-timing-search-2026-11-27-native-mid-distinct-replies-and-readings.json",
+        "appliedWordUnits": 0,
+        "sampleRate": 16000,
+        "games": [
+          {
+            "vocalId": 1461,
+            "assetbundle": "se_0475_01",
+            "audioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0475_01/se_0475_01.mp3",
+            "mediaSha256": "d4b015c9009a1df9f10da6312dff8bb90f3e45f8b71133adfafca8486d90fe13"
+          },
+          {
+            "vocalId": 1013,
+            "assetbundle": "vs_0475_01",
+            "audioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0475_01/vs_0475_01.mp3",
+            "mediaSha256": "8c4573a7840c9dd3108df59b4a66dae5d67f24a097ddb80cdf1d5c18f1f4e35a"
+          }
+        ],
+        "defaultOfficialGameEditComparison": {
+          "sourceMinusGame": -5.645313,
+          "selectedWindowRanges": [
+            [
+              62,
+              75
+            ],
+            [
+              88,
+              94
+            ]
+          ],
+          "minimumCorrelation": 0.95755,
+          "maximumCorrelation": 0.977759,
+          "comparisonArtifact": "/tmp/sekai-mid-boundaries7/comparison.json",
+          "comparisonArtifactSha256": "9f3e980bab734a5cf530138aed7c268d93233e0e4f62be913817168f127aafcc"
+        },
+        "alternatePlayableOriginalPhaseWindows": [
+          {
+            "playbackRows": [
+              22
+            ],
+            "candidateCount": 1,
+            "candidateText": "キ",
+            "candidateGameBounds": [
+              64.414,
+              64.526
+            ],
+            "sourceMinusGame": [
+              7.66875,
+              18.276563
+            ],
+            "windows": [
+              {"gameStart":64.414,"duration":0.047,"bandHz":[850,5200],"matching":[[7.66875,0.85424,0.0],[18.276563,0.07638,-6.25e-05]],"weights":[0.70907,0.01953],"combinedFit":0.85459},
+              {"gameStart":64.468,"duration":0.047,"bandHz":[850,5200],"matching":[[7.66875,0.85591,0.0],[18.276563,0.11034,0.0011875]],"weights":[0.7151,0.03494],"combinedFit":0.85718},
+              {"gameStart":64.522,"duration":0.047,"bandHz":[850,5200],"matching":[[7.66875,0.7671,0.0],[18.276563,0.11294,0.001]],"weights":[0.65534,0.03247],"combinedFit":0.76999},
+              {"gameStart":64.576,"duration":0.047,"bandHz":[850,5200],"matching":[[7.66875,0.84844,0.0],[18.276563,0.13271,0.0003125]],"weights":[0.71704,0.02158],"combinedFit":0.84921},
+              {"gameStart":64.63,"duration":0.047,"bandHz":[850,5200],"matching":[[7.66875,0.81835,0.0],[18.276563,0.25649,-0.00025]],"weights":[0.70401,0.0006],"combinedFit":0.81835},
+              {"gameStart":64.684,"duration":0.047,"bandHz":[850,5200],"matching":[[7.66875,0.17397,0.0001875],[18.276563,0.91666,-6.25e-05]],"weights":[0.02538,0.72028],"combinedFit":0.91706}
+            ],
+            "decision": "候选区间和其后延续同旧相。新相显著进入时该次「キ」已过。"
+          },
+          {
+            "playbackRows": [
+              25,
+              26
+            ],
+            "candidateCount": 10,
+            "sourceMinusGame": [
+              18.276563,
+              87.226875
+            ],
+            "windows": [
+              {"gameStart":73.64,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.94311,-6.25e-05],[87.226875,0.15712,0.000875]],"weights":[0.80931,0.01069],"combinedFit":0.94324},
+              {"gameStart":73.802,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.95713,-6.25e-05],[87.226875,0.26188,-0.0005]],"weights":[0.82731,0.03293],"combinedFit":0.95764},
+              {"gameStart":73.91,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.95971,-6.25e-05],[87.226875,0.15275,0.0005]],"weights":[0.81156,-0.0042],"combinedFit":0.95972},
+              {"gameStart":73.964,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.18169,-6.25e-05],[87.226875,0.75252,-0.000125]],"weights":[0.13334,0.63849],"combinedFit":0.76404},
+              {"gameStart":74.018,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.50993,0.000125],[87.226875,0.8664,-0.000125]],"weights":[0.11339,0.69168],"combinedFit":0.87371},
+              {"gameStart":74.126,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.20279,-6.25e-05],[87.226875,0.83359,-0.000125]],"weights":[0.0269,0.70979],"combinedFit":0.83444},
+              {"gameStart":74.234,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.47144,0.00075],[87.226875,0.87539,-0.000125]],"weights":[0.08805,0.70165],"combinedFit":0.87907},
+              {"gameStart":74.342,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.21104,-6.25e-05],[87.226875,0.80357,-0.000125]],"weights":[0.02405,0.66924],"combinedFit":0.80414},
+              {"gameStart":74.45,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.19744,0.0],[87.226875,0.83564,-0.000125]],"weights":[0.07727,0.67544],"combinedFit":0.83976},
+              {"gameStart":74.558,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.37838,0.0008125],[87.226875,0.85484,-0.000125]],"weights":[0.05137,0.70133],"combinedFit":0.85644},
+              {"gameStart":74.666,"duration":0.047,"bandHz":[850,5200],"matching":[[18.276563,0.1022,0.0004375],[87.226875,0.88223,-0.000125]],"weights":[0.00901,0.75665],"combinedFit":0.8823}
+            ],
+            "decision": "73.94 秒左右从前一次独立切入后一次。第25行后五词和第26行前五词扫描结果都落在同名重复另一侧；不能给相邻两个显示行重复补点。"
+          },
+          {
+            "playbackRows": [
+              28
+            ],
+            "candidateCount": 1,
+            "candidateText": "キ",
+            "candidateGameBounds": [
+              90.863,
+              90.975
+            ],
+            "sourceMinusGame": [
+              87.226875,
+              109.768125
+            ],
+            "windows": [
+              {"gameStart":90.854,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.08857,-0.0009375],[109.768125,0.09999,0.001]],"weights":[0.05651,0.05696],"combinedFit":0.12995},
+              {"gameStart":90.908,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.06381,-0.00025],[109.768125,0.06506,-0.00025]],"weights":[0.04605,0.04719],"combinedFit":0.09048},
+              {"gameStart":90.962,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.07676,0.00075],[109.768125,0.06577,-0.0005625]],"weights":[0.08276,0.06551],"combinedFit":0.10211},
+              {"gameStart":91.016,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.05464,-0.0010625],[109.768125,0.12283,-0.0003125]],"weights":[0.05729,0.18993],"combinedFit":0.13619},
+              {"gameStart":91.07,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.05428,-0.001],[109.768125,0.35262,0.000125]],"weights":[0.04391,0.79622],"combinedFit":0.35517},
+              {"gameStart":91.124,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.04511,-0.0006875],[109.768125,0.50449,0.000125]],"weights":[0.02127,0.72985],"combinedFit":0.5048},
+              {"gameStart":91.178,"duration":0.047,"bandHz":[850,5200],"matching":[[87.226875,0.05516,-0.000875],[109.768125,0.59538,0.000125]],"weights":[0.04567,0.76309],"combinedFit":0.59733}
+            ],
+            "decision": "候选区间内新相不显著，约91.05秒起才持续出现。"
+          }
+        ],
+        "decision": "默认版和可玩原唱均独立支持四处原候选的保留决定。本次没有新增逐字。"
+      }
+    }
+  ]
+}

@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 3 首歌补入 17 个原生逐字单元，新增 1 行逐字。《トリノコシティ》用同阵容发行和实装分离人声复核剪口，补齐「取り残された」的句尾，并恢复实装唱到的下一句及其归档译文、注音和分唱。《KING》补回重叠唱词，《アイリッド》补回剪后保留的「痛」。[トリノコシティ、彗惺](reports/word-timing-search-2026-11-27-native-0242-0755-vocal-clock-review.json) · [KING、威風堂々](reports/word-timing-search-2026-11-27-native-early-vocal-layer-review.json) · [アイリッド、ハローセカイ](reports/word-timing-search-2026-11-27-native-0560-0578-score-and-cut.json) · [两首剪口和重复唱次](reports/word-timing-search-2026-11-27-native-0413-0475-vocal-phase-review.json)
+
 - 为 11 首歌补回 14 个原生逐字单元。《LEMON MELON COOKIE》补回剪口前一遍的「かじ」，《花溺れ》与《アイリッド》按实装保留截到的起音和尾音。分离人声并对照作者伴奏后，确认《君に贈る未来》的候选字音随实装剪辑删掉。整行仍有两处待核验，均在《初音狂奏曲第01番「彗惺」》。 [句尾与唱次](reports/word-timing-search-2026-11-27-native-low-continuous-tail-units.json) · [分轨与剪口](reports/word-timing-search-2026-11-27-native-mid-separated-track-cut-cues.json) · [花溺れ、君に贈る未来](reports/word-timing-search-2026-11-27-native-0557-0802-vocal-edits.json) · [アイリッド](reports/word-timing-search-2026-11-27-native-0560-retained-vowel.json) · [LEMON MELON COOKIE、彗惺](reports/word-timing-search-2026-11-27-native-0709-0755-alternate-edit-evidence.json)
 
 - 为 8 首歌补入 33 个原生逐字单元，新增 2 行逐字。《すきなことだけでいいです》恢复尾段第一次叠唱，《Catch the Wave》补上实装中的「もっと」整词。《エンヴィーベイビー》按原生歌词和独立 LRC 修正最后一遍的「クレイジー」并补齐字点。还有 3 处整行待核对独立词点。 [叠唱](reports/word-timing-search-2026-11-27-native-0367-first-overlapping-reply.json) · [Catch the Wave](reports/word-timing-search-2026-11-27-native-0699-vocal-occurrence.json) · [剪口与唱次](reports/word-timing-search-2026-11-27-native-nearby-edit-instances.json) · [末段核验及整行跟进](reports/word-timing-search-2026-11-27-native-0402-0809-audible-fragments.json)
