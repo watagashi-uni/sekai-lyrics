@@ -4,6 +4,10 @@
 
 ## 2026-11-28
 
+- 《神のまにまに》用同录音卡拉字幕补回尾声前两组合唱，按实唱同步七组合唱词点。《生命性シンドロウム》补上四次括号应答。《正解》补上实装气声「はー」。[神のまにまに](reports/word-timing-search-2026-11-28-0201-choir-and-vocal-lag.json) · [生命性シンドロウム](reports/word-timing-search-2026-11-28-native-0543-bridge-sung-responses.json) · [正解](reports/word-timing-search-2026-11-28-0804-game-breath.json)
+- 按实装校准《RAD DOGS》《Decade》和《METEOR》。核对《RAD DOGS》四个实装演唱版本后移除都已被剪掉的「Hey Yo！」，保留剪接后实际进入的「アー」。[RAD DOGS](reports/word-timing-search-2026-11-28-0101-native-delay.json) · [Decade](reports/word-timing-search-2026-11-28-0319-native-delay.json) · [METEOR](reports/word-timing-search-2026-11-28-0337-exact-release-clock.json)
+- 修正《拝啓ドッペルゲンガー》《妄想アスパルテーム》《ハウトゥー世界征服》已确认偏晚的唱句，余下难辨的快速口白和唱段继续复核。[拝啓ドッペルゲンガー](reports/word-timing-search-2026-11-28-0175-local-delay.json) · [妄想アスパルテーム](reports/word-timing-search-2026-11-28-0544-local-vocal-delays.json) · [ハウトゥー世界征服](reports/word-timing-search-2026-11-28-0672-local-vocal-delays.json)
+- 移除《Ribbon》和《アルカリレットウセイ》剪辑后残留的完整版字幕。《Ribbon》同时用已采用的逐字时间同步五个旧逐句标签。[Ribbon](reports/word-timing-search-2026-11-28-native-0717-retire-faded-line.json) · [アルカリレットウセイ](reports/word-timing-search-2026-11-28-native-0726-retire-cut-display.json)
 - 《ONESELF》用分离人声锁定实装末段的第二遍副歌，补回五句共 46 个原生词点。《君に贈る未来》补回两个实唱词组，移除两个剪口没有保留的字幕。[ONESELF](reports/word-timing-search-2026-11-28-native-0227-isolated-closing-vocals.json) · [君に贈る未来](reports/word-timing-search-2026-11-28-native-0802-voice-groups-and-cuts.json)
 - 按实装校准《ワールズエンド・ダンスホール》《難聴系男子が倒せない》《だんだん早くなる》《人マニア》的时间。《人マニア》补回开场采样和两次独立喊声。《だんだん早くなる》保留 MV 题签的逐句显示。[ワールズエンド・ダンスホール](reports/word-timing-search-2026-11-28-0119-native-yrc-delay.json) · [難聴系男子が倒せない](reports/word-timing-search-2026-11-28-0341-native-delay.json) · [だんだん早くなる](reports/word-timing-search-2026-11-28-0485-native-clock-repair.json) · [人マニア](reports/word-timing-search-2026-11-28-0664-native-phase-callouts.json)
 - 对照实装调整《悪徳のジャッジメント》《番凩》《ハジメテノオト》中已确认偏晚的各句，清除《悪徳のジャッジメント》被剪掉后残留的字幕。其余低置信度的时间继续复核。[悪徳のジャッジメント](reports/word-timing-search-2026-11-28-0348-cut-and-lag.json) · [番凩](reports/word-timing-search-2026-11-28-0403-diva-source-lag.json) · [ハジメテノオト](reports/word-timing-search-2026-11-28-0470-recorded-vocal-lag.json)

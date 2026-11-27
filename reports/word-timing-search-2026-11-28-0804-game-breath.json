@@ -1,0 +1,1003 @@
+{
+  "date": "2026-11-28",
+  "scope": "复核 0804 的唯一逐字缺口及邻段实装延迟。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 804,
+      "title": "正解",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "local_correction_followup",
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "雨良 Amala 正解 feat 重音テト inst off vocal instrumental 配布 正解 雨良 原曲 wpYrUuQgztk",
+              "status": "no_new_matching_backing_source",
+              "candidateIds": [
+                "wpYrUuQgztk"
+              ]
+            },
+            {
+              "query": "雨良 正解 プロセカ はー アカペラ 正解 雨良 インスト カラオケ BPM",
+              "status": "no_new_matching_backing_source",
+              "candidateIds": []
+            },
+            {
+              "query": "复核已实取同剪组唱与卡拉音频的气声",
+              "status": "ok",
+              "candidateIds": [
+                "1q0-nkzCMiI",
+                "mi1CGKuIWUs"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1q0-nkzCMiI",
+              "title": "[GAME VER] 正解 (Seikai) — Vivid BAD SQUAD × 鏡音リン [プロセカ Color Coded Lyrics 歌詞]",
+              "artists": [
+                "Vivid BAD SQUAD",
+                "鏡音リン"
+              ],
+              "uploader": "Yan☆",
+              "source_url": "https://www.youtube.com/watch?v=1q0-nkzCMiI",
+              "format": "MP4 同剪音频及分唱字幕",
+              "status": "ok",
+              "pulled": true,
+              "usedLocalMediaFromPriorFetch": true,
+              "sha256": "2257fa650665b231663ebc3512a8976931eaefd9afdfb5b168d35d73085eeff7",
+              "hasLyricWordUnits": false,
+              "targetUnitAvailable": false,
+              "decision": "adopted_same_cut_audio_clock",
+              "sourceMinusGameSeconds": -8.740438,
+              "reason": "此前已实取；本次用音频逐样本对照。跨目标的 .20s窗相关度约 .976–.995，同一唱次／剪辑连续覆盖目标全段。字幕自身无目标逐字点。"
+            },
+            {
+              "id": "mi1CGKuIWUs",
+              "title": "【ニコカラ】 正解 / Vivid BAD SQUAD offvocal 【プロセカ】",
+              "artists": [
+                "Vivid BAD SQUAD",
+                "鏡音リン"
+              ],
+              "uploader": "チーズなん",
+              "source_url": "https://www.youtube.com/watch?v=mi1CGKuIWUs",
+              "format": "MP4 卡拉烧录歌词及去人声伴奏",
+              "status": "ok",
+              "pulled": true,
+              "usedLocalMediaFromPriorFetch": true,
+              "sha256": "e0ce289f836d8f8a3a1abb2d1ee8bf30266a88330b68d850c2b448a353c5a417",
+              "hasLyricWordUnits": true,
+              "targetUnitAvailable": false,
+              "decision": "adopted_as_backing_discrimination_only",
+              "sourceMinusGameSeconds": -8.65609375,
+              "reason": "此前已实取；本次精细到采样，相同局部伴奏用于区分人声。短气声前与实装相关约 .97，目标达到峰值后降到 .46，衰减末段回升。卡拉着色不含此气声。"
+            }
+          ],
+          "reviewedSavedRecords": [
+            {
+              "id": "wpYrUuQgztk",
+              "title": "正解 / 雨良 Amala feat. 重音テト",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=wpYrUuQgztk",
+              "format": "站点索引的原作者 MV",
+              "status": "already_reviewed",
+              "pulled": false,
+              "hasLyricWordUnits": true,
+              "targetUnitAvailable": false,
+              "decision": "previous_author_mv_review_linked",
+              "reason": "本轮新查询重新索引到已有作者 MV，未发现新增伴奏。该版是重音テト；早先已检查过候选，与本段实装组唱气声的字界无新增证据。",
+              "previousEvidence": "reports/word-timing-search-2026-11-27-native-high-word-overlays.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "assetbundle": "se_0804_01",
+        "vocalId": 2074,
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0804_01/se_0804_01.mp3",
+        "gameAudioSha256": "1567c7b82f2e701792eb957da9c507d10f3a4d9f3d9fa59d1b51b91190f48dec",
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-0755-0804-chart-and-karaoke.json",
+        "previousPlaybackSha256": "eade1dcbbdaec565b3810af972a9ccd5ba3529348bf5d2dd37a62659434df216",
+        "updatedPlaybackSha256": "9ae394201fae2c030c6160d85816d7e89c9a8ab659fb69832030eceeafbba7a6",
+        "previousWordUnits": 493,
+        "currentWordUnits": 494,
+        "timingEvidence": {
+          "source": "HTDemucs 分离实装 110–121 秒的气声窗口",
+          "columns": [
+            "实装中声道高频 RMS",
+            "实装侧声道高频 RMS",
+            "同剪组唱高频 RMS",
+            "卡拉伴奏高频 RMS"
+          ],
+          "sampleRate": 32000,
+          "shortWindowSeconds": 0.02,
+          "matchedAudioRefinements": [
+            [
+              112.6,
+              [
+                -0.000125,
+                0.9950067400932312
+              ],
+              [
+                0.000125,
+                0.9389823079109192
+              ]
+            ],
+            [
+              112.8,
+              [
+                -0.000125,
+                0.9911242723464966
+              ],
+              [
+                0.00015625,
+                0.9186277389526367
+              ]
+            ],
+            [
+              113.0,
+              [
+                -0.000125,
+                0.99102783203125
+              ],
+              [
+                0.00015625,
+                0.9185439348220825
+              ]
+            ],
+            [
+              113.2,
+              [
+                -0.000125,
+                0.9905573725700378
+              ],
+              [
+                0.00015625,
+                0.9512536525726318
+              ]
+            ],
+            [
+              113.4,
+              [
+                -0.000125,
+                0.9807780385017395
+              ],
+              [
+                0.00015625,
+                0.7509199380874634
+              ]
+            ],
+            [
+              113.6,
+              [
+                -0.000125,
+                0.9759686589241028
+              ],
+              [
+                0.00015625,
+                0.6851471662521362
+              ]
+            ],
+            [
+              113.8,
+              [
+                -0.000125,
+                0.9785966873168945
+              ],
+              [
+                0.00015625,
+                0.8411047458648682
+              ]
+            ],
+            [
+              114.0,
+              [
+                -0.000125,
+                0.9729770421981812
+              ],
+              [
+                0.00015625,
+                0.8872194290161133
+              ]
+            ],
+            [
+              114.2,
+              [
+                -0.000125,
+                0.9723571538925171
+              ],
+              [
+                0.00015625,
+                0.7580293416976929
+              ]
+            ]
+          ],
+          "gameBreathWindow": {
+            "bounds": [
+              113.46,
+              113.94
+            ],
+            "wholeUnit": true,
+            "utf16Range": [
+              0,
+              2
+            ],
+            "onset": "目标前 113.44 秒干声 RMS 约 .0087；113.46 秒升至 .0271，113.48 秒升至 .0601。声谱低频气声从约 113.46 秒显现；同唱音轨同步。",
+            "end": "主气声在 113.90–113.94 秒衰减；113.94 秒后的低活动和延响与下一句的独立起声可区分。",
+            "evidenceSecondsInSameCutVideo": [
+              104.719562,
+              105.199562
+            ]
+          },
+          "observations": [
+            {
+              "t": 113.3,
+              "cast": 0.992715,
+              "karaoke": 0.973213,
+              "highRms": [
+                0.0409932,
+                0.0889068,
+                0.0411413,
+                0.0300174
+              ],
+              "stemRms": 0.0009486
+            },
+            {
+              "t": 113.32,
+              "cast": 0.99263,
+              "karaoke": 0.976078,
+              "highRms": [
+                0.0961844,
+                0.0781083,
+                0.0969542,
+                0.0703699
+              ],
+              "stemRms": 0.0018383
+            },
+            {
+              "t": 113.34,
+              "cast": 0.990809,
+              "karaoke": 0.958906,
+              "highRms": [
+                0.0645066,
+                0.1058677,
+                0.065437,
+                0.0480706
+              ],
+              "stemRms": 0.0042494
+            },
+            {
+              "t": 113.36,
+              "cast": 0.992287,
+              "karaoke": 0.974635,
+              "highRms": [
+                0.0398975,
+                0.1041172,
+                0.0403179,
+                0.0317801
+              ],
+              "stemRms": 0.0045021
+            },
+            {
+              "t": 113.38,
+              "cast": 0.994258,
+              "karaoke": 0.978885,
+              "highRms": [
+                0.0368031,
+                0.1073546,
+                0.0331569,
+                0.028647
+              ],
+              "stemRms": 0.0043885
+            },
+            {
+              "t": 113.4,
+              "cast": 0.994532,
+              "karaoke": 0.974782,
+              "highRms": [
+                0.0410802,
+                0.1135047,
+                0.0393033,
+                0.0293475
+              ],
+              "stemRms": 0.0042865
+            },
+            {
+              "t": 113.42,
+              "cast": 0.994865,
+              "karaoke": 0.976972,
+              "highRms": [
+                0.0382272,
+                0.0942543,
+                0.0381426,
+                0.0284165
+              ],
+              "stemRms": 0.0055376
+            },
+            {
+              "t": 113.44,
+              "cast": 0.988233,
+              "karaoke": 0.971352,
+              "highRms": [
+                0.0467772,
+                0.1142821,
+                0.0475695,
+                0.0319876
+              ],
+              "stemRms": 0.0087171
+            },
+            {
+              "t": 113.46,
+              "cast": 0.991047,
+              "karaoke": 0.95034,
+              "highRms": [
+                0.054447,
+                0.104365,
+                0.052728,
+                0.0334923
+              ],
+              "stemRms": 0.0271292
+            },
+            {
+              "t": 113.48,
+              "cast": 0.985403,
+              "karaoke": 0.911371,
+              "highRms": [
+                0.0720186,
+                0.1234392,
+                0.0674381,
+                0.0314072
+              ],
+              "stemRms": 0.0601192
+            },
+            {
+              "t": 113.5,
+              "cast": 0.970295,
+              "karaoke": 0.8203,
+              "highRms": [
+                0.1317101,
+                0.1512972,
+                0.1186389,
+                0.0687353
+              ],
+              "stemRms": 0.0628297
+            },
+            {
+              "t": 113.52,
+              "cast": 0.976114,
+              "karaoke": 0.714485,
+              "highRms": [
+                0.1636672,
+                0.237613,
+                0.1443763,
+                0.1123225
+              ],
+              "stemRms": 0.1357058
+            },
+            {
+              "t": 113.54,
+              "cast": 0.973127,
+              "karaoke": 0.650347,
+              "highRms": [
+                0.1721286,
+                0.2628933,
+                0.1583183,
+                0.1084419
+              ],
+              "stemRms": 0.1910239
+            },
+            {
+              "t": 113.56,
+              "cast": 0.976493,
+              "karaoke": 0.505541,
+              "highRms": [
+                0.1764905,
+                0.2719862,
+                0.1616199,
+                0.1047241
+              ],
+              "stemRms": 0.2157421
+            },
+            {
+              "t": 113.58,
+              "cast": 0.980671,
+              "karaoke": 0.463472,
+              "highRms": [
+                0.1573899,
+                0.2940925,
+                0.1429168,
+                0.0708503
+              ],
+              "stemRms": 0.1997868
+            },
+            {
+              "t": 113.6,
+              "cast": 0.976623,
+              "karaoke": 0.47669,
+              "highRms": [
+                0.1496847,
+                0.2809013,
+                0.1355148,
+                0.0647493
+              ],
+              "stemRms": 0.1881754
+            },
+            {
+              "t": 113.62,
+              "cast": 0.976705,
+              "karaoke": 0.589792,
+              "highRms": [
+                0.1355346,
+                0.2362858,
+                0.1253692,
+                0.0584006
+              ],
+              "stemRms": 0.171051
+            },
+            {
+              "t": 113.64,
+              "cast": 0.980801,
+              "karaoke": 0.655319,
+              "highRms": [
+                0.1378602,
+                0.2616794,
+                0.1261088,
+                0.051997
+              ],
+              "stemRms": 0.1628511
+            },
+            {
+              "t": 113.66,
+              "cast": 0.974362,
+              "karaoke": 0.615712,
+              "highRms": [
+                0.1176179,
+                0.2229515,
+                0.1051175,
+                0.0505711
+              ],
+              "stemRms": 0.1522949
+            },
+            {
+              "t": 113.68,
+              "cast": 0.979468,
+              "karaoke": 0.783734,
+              "highRms": [
+                0.11129,
+                0.2419525,
+                0.0980248,
+                0.0473886
+              ],
+              "stemRms": 0.1286798
+            },
+            {
+              "t": 113.7,
+              "cast": 0.982157,
+              "karaoke": 0.778338,
+              "highRms": [
+                0.1467156,
+                0.2674876,
+                0.1311761,
+                0.097752
+              ],
+              "stemRms": 0.1370512
+            },
+            {
+              "t": 113.72,
+              "cast": 0.971155,
+              "karaoke": 0.593532,
+              "highRms": [
+                0.1484444,
+                0.2254627,
+                0.1336427,
+                0.0773491
+              ],
+              "stemRms": 0.1182209
+            },
+            {
+              "t": 113.74,
+              "cast": 0.968353,
+              "karaoke": 0.627555,
+              "highRms": [
+                0.1330744,
+                0.2377842,
+                0.1247133,
+                0.069627
+              ],
+              "stemRms": 0.1107894
+            },
+            {
+              "t": 113.76,
+              "cast": 0.971064,
+              "karaoke": 0.753892,
+              "highRms": [
+                0.1196946,
+                0.2085133,
+                0.1152401,
+                0.0644889
+              ],
+              "stemRms": 0.1154887
+            },
+            {
+              "t": 113.78,
+              "cast": 0.97555,
+              "karaoke": 0.860583,
+              "highRms": [
+                0.1115394,
+                0.195884,
+                0.1090795,
+                0.0639963
+              ],
+              "stemRms": 0.0871315
+            },
+            {
+              "t": 113.8,
+              "cast": 0.977927,
+              "karaoke": 0.832106,
+              "highRms": [
+                0.1184338,
+                0.2191926,
+                0.1137975,
+                0.0724247
+              ],
+              "stemRms": 0.0890776
+            },
+            {
+              "t": 113.82,
+              "cast": 0.983668,
+              "karaoke": 0.854899,
+              "highRms": [
+                0.1010991,
+                0.1882649,
+                0.1028067,
+                0.063173
+              ],
+              "stemRms": 0.0717828
+            },
+            {
+              "t": 113.84,
+              "cast": 0.982644,
+              "karaoke": 0.897855,
+              "highRms": [
+                0.0857874,
+                0.2213217,
+                0.0835429,
+                0.0553396
+              ],
+              "stemRms": 0.0621526
+            },
+            {
+              "t": 113.86,
+              "cast": 0.98299,
+              "karaoke": 0.890376,
+              "highRms": [
+                0.0961849,
+                0.213043,
+                0.0926694,
+                0.0632761
+              ],
+              "stemRms": 0.0521165
+            },
+            {
+              "t": 113.88,
+              "cast": 0.975815,
+              "karaoke": 0.869176,
+              "highRms": [
+                0.0912451,
+                0.1899679,
+                0.0910772,
+                0.0654841
+              ],
+              "stemRms": 0.0404688
+            },
+            {
+              "t": 113.9,
+              "cast": 0.978273,
+              "karaoke": 0.815613,
+              "highRms": [
+                0.1672814,
+                0.2166862,
+                0.1605682,
+                0.1239951
+              ],
+              "stemRms": 0.0284022
+            },
+            {
+              "t": 113.92,
+              "cast": 0.974441,
+              "karaoke": 0.844302,
+              "highRms": [
+                0.1313822,
+                0.2098736,
+                0.1257449,
+                0.1041397
+              ],
+              "stemRms": 0.022838
+            },
+            {
+              "t": 113.94,
+              "cast": 0.975475,
+              "karaoke": 0.777404,
+              "highRms": [
+                0.1305836,
+                0.2155471,
+                0.1236945,
+                0.0956986
+              ],
+              "stemRms": 0.0311991
+            },
+            {
+              "t": 113.96,
+              "cast": 0.975924,
+              "karaoke": 0.818244,
+              "highRms": [
+                0.1015252,
+                0.2200231,
+                0.0988153,
+                0.0793712
+              ],
+              "stemRms": 0.0314896
+            },
+            {
+              "t": 113.98,
+              "cast": 0.980002,
+              "karaoke": 0.809093,
+              "highRms": [
+                0.1078848,
+                0.2153864,
+                0.110531,
+                0.0780171
+              ],
+              "stemRms": 0.028254
+            },
+            {
+              "t": 114.0,
+              "cast": 0.979922,
+              "karaoke": 0.843709,
+              "highRms": [
+                0.1117275,
+                0.2525047,
+                0.1103233,
+                0.0862991
+              ],
+              "stemRms": 0.0269638
+            },
+            {
+              "t": 114.02,
+              "cast": 0.97702,
+              "karaoke": 0.872541,
+              "highRms": [
+                0.1039111,
+                0.2273154,
+                0.1022189,
+                0.0719989
+              ],
+              "stemRms": 0.0258554
+            },
+            {
+              "t": 114.04,
+              "cast": 0.979659,
+              "karaoke": 0.902945,
+              "highRms": [
+                0.1199659,
+                0.2428353,
+                0.1157039,
+                0.0837824
+              ],
+              "stemRms": 0.0276106
+            },
+            {
+              "t": 114.06,
+              "cast": 0.973482,
+              "karaoke": 0.896445,
+              "highRms": [
+                0.1133343,
+                0.3306044,
+                0.1183633,
+                0.086384
+              ],
+              "stemRms": 0.0310644
+            },
+            {
+              "t": 114.08,
+              "cast": 0.97085,
+              "karaoke": 0.894827,
+              "highRms": [
+                0.1090341,
+                0.314619,
+                0.1094129,
+                0.0871325
+              ],
+              "stemRms": 0.034321
+            },
+            {
+              "t": 114.1,
+              "cast": 0.962898,
+              "karaoke": 0.875999,
+              "highRms": [
+                0.1521163,
+                0.3165326,
+                0.1498686,
+                0.1106981
+              ],
+              "stemRms": 0.0270349
+            }
+          ]
+        },
+        "reviewedRows": [
+          {
+            "row": 30,
+            "status": "added_single_acoustically_delimited_word_unit",
+            "oldLineBounds": [
+              113.48,
+              113.94
+            ],
+            "newLineBounds": [
+              113.46,
+              113.94
+            ]
+          },
+          {
+            "row": 28,
+            "status": "retained_joint_vocal_check",
+            "reason": "混音单句及历史模型把上一句的英文合唱尾音计入本句。把两句连续的日英语音素一起对照实装 94–104 秒人声分离结果，前句末词覆盖了 97.6–98.18 秒，本句可靠词首在 98.238–98.258 秒，现行 98.178 秒不属于需要提前的迟滞。"
+          },
+          {
+            "rows": [
+              26,
+              29,
+              31,
+              32,
+              33
+            ],
+            "status": "retained_small_or_uncertain_difference",
+            "reason": "新测首音相差约 0.01–0.11 秒，其中部分首音置信度不足。"
+          }
+        ],
+        "directAcousticNearbyRows": [
+          {
+            "window": [
+              91.368,
+              95.905
+            ],
+            "separators": false,
+            "observations": [
+              {
+                "row": 26,
+                "start": 92.0405,
+                "end": 95.6805,
+                "initial": 0.002,
+                "mean": 0.526,
+                "presentMinusOnset": 0.0475
+              }
+            ]
+          },
+          {
+            "window": [
+              91.368,
+              95.905
+            ],
+            "separators": true,
+            "observations": [
+              {
+                "row": 26,
+                "start": 92.0405,
+                "end": 95.6805,
+                "initial": 0.002,
+                "mean": 0.526,
+                "presentMinusOnset": 0.0475
+              }
+            ]
+          },
+          {
+            "window": [
+              97.458,
+              102.508
+            ],
+            "separators": false,
+            "observations": [
+              {
+                "row": 28,
+                "start": 97.5905,
+                "end": 102.1705,
+                "initial": 0.706,
+                "mean": 0.403,
+                "presentMinusOnset": 0.5875
+              }
+            ]
+          },
+          {
+            "window": [
+              97.458,
+              102.508
+            ],
+            "separators": true,
+            "observations": [
+              {
+                "row": 28,
+                "start": 97.5905,
+                "end": 102.1705,
+                "initial": 0.706,
+                "mean": 0.413,
+                "presentMinusOnset": 0.5875
+              }
+            ]
+          },
+          {
+            "window": [
+              106.149,
+              108.74799999999999
+            ],
+            "separators": false,
+            "observations": [
+              {
+                "row": 29,
+                "start": 106.9215,
+                "end": 108.3415,
+                "initial": 0.283,
+                "mean": 0.378,
+                "presentMinusOnset": -0.0525
+              }
+            ]
+          },
+          {
+            "window": [
+              106.149,
+              108.74799999999999
+            ],
+            "separators": true,
+            "observations": [
+              {
+                "row": 29,
+                "start": 106.9215,
+                "end": 108.3415,
+                "initial": 0.283,
+                "mean": 0.378,
+                "presentMinusOnset": -0.0525
+              }
+            ]
+          },
+          {
+            "window": [
+              113.605,
+              123.368
+            ],
+            "separators": false,
+            "observations": [
+              {
+                "row": 31,
+                "start": 114.2375,
+                "end": 116.8575,
+                "initial": 0.34,
+                "mean": 0.437,
+                "presentMinusOnset": 0.0875
+              },
+              {
+                "row": 32,
+                "start": 117.3775,
+                "end": 119.9175,
+                "initial": 0.007,
+                "mean": 0.438,
+                "presentMinusOnset": -0.0105
+              },
+              {
+                "row": 33,
+                "start": 120.4375,
+                "end": 123.1975,
+                "initial": 0.609,
+                "mean": 0.447,
+                "presentMinusOnset": 0.1105
+              }
+            ]
+          },
+          {
+            "window": [
+              113.605,
+              123.368
+            ],
+            "separators": true,
+            "observations": [
+              {
+                "row": 31,
+                "start": 114.2375,
+                "end": 116.8575,
+                "initial": 0.34,
+                "mean": 0.438,
+                "presentMinusOnset": 0.0875
+              },
+              {
+                "row": 32,
+                "start": 117.3975,
+                "end": 119.8975,
+                "initial": 0.009,
+                "mean": 0.438,
+                "presentMinusOnset": -0.0305
+              },
+              {
+                "row": 33,
+                "start": 120.4375,
+                "end": 123.1975,
+                "initial": 0.609,
+                "mean": 0.44,
+                "presentMinusOnset": 0.1105
+              }
+            ]
+          }
+        ],
+        "jointPriorAndCurrentVocalCheck": [
+          {
+            "window": [
+              94.885,
+              102.508
+            ],
+            "wordSeparators": false,
+            "observations": [
+              {
+                "row": 27,
+                "start": 94.8975,
+                "end": 98.2575,
+                "initial": 0.005,
+                "lastObservedPhonemeEndTimes": [
+                  98.0975,
+                  98.1375,
+                  98.2375,
+                  98.2575
+                ]
+              },
+              {
+                "row": 28,
+                "start": 98.2575,
+                "end": 102.4775,
+                "initial": 0.486,
+                "lastObservedPhonemeEndTimes": [
+                  102.0975,
+                  102.3975,
+                  102.4375,
+                  102.4775
+                ]
+              }
+            ]
+          },
+          {
+            "window": [
+              94.885,
+              102.508
+            ],
+            "wordSeparators": true,
+            "observations": [
+              {
+                "row": 27,
+                "start": 94.8975,
+                "end": 98.1775,
+                "initial": 0.005,
+                "lastObservedPhonemeEndTimes": [
+                  98.0975,
+                  98.1375,
+                  98.1575,
+                  98.1775
+                ]
+              },
+              {
+                "row": 28,
+                "start": 98.2375,
+                "end": 102.4775,
+                "initial": 0.486,
+                "lastObservedPhonemeEndTimes": [
+                  102.0975,
+                  102.3975,
+                  102.4375,
+                  102.4775
+                ]
+              }
+            ]
+          }
+        ],
+        "playbackAfterSha256": "9ae394201fae2c030c6160d85816d7e89c9a8ab659fb69832030eceeafbba7a6"
+      }
+    }
+  ]
+}
