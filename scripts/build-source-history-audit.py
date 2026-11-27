@@ -123,6 +123,9 @@ def apply_qq_archive_reviews(qrc, batches):
                 continue
             rid = str(record['id'])
             previous = qrc.get(rid, {})
+            # A successful archive lookup adds evidence without changing a prior review's outcome.
+            if record['decision'] == 'historical_candidate' and previous.get('decision') not in (None, 'historical_candidate'):
+                continue
             qrc[rid] = {
                 **previous,
                 'id': rid,
