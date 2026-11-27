@@ -1,0 +1,743 @@
+{
+  "date": "2026-11-28",
+  "scope": "检查《ヒビカセ》现行游戏词轴和两段实唱的差值。",
+  "songs": [
+    {
+      "musicId": 109,
+      "title": "ヒビカセ",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "confirmed_late_pending_mapping",
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "ヒビカセ ギガP 初音ミク ニコカラ on vocal off vocal sm ヒビカセ れをる 2014",
+              "requestUrl": "https://www.nicovideo.jp/search/ヒビカセ%20ニコカラ",
+              "status": "ok",
+              "candidateIds": [
+                "sm24538120",
+                "sm24544710",
+                "sm25316926"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm24538120",
+              "title": "ヒビカセ",
+              "artists": [
+                "ギガ",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm24538120",
+              "format": "MP4 AAC",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "same_vocal_reference_audio",
+              "reason": "实取 2014 原唱卡拉的有声音频。两个剪辑段分别与实装 NCC 中位数 .979 和 .915。用作真实音素验证，未把其字幕状态作为本轮证据。",
+              "sha256": "c63fdea8a72369c9ef98405c89e7f53832482077d23f9ff7b58360dcd30744cd",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-delay-review.json"
+            },
+            {
+              "id": "sm24544710",
+              "title": "ヒビカセ",
+              "artists": [
+                "ギガ",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm24544710",
+              "format": "MP4 AAC",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "same_arrangement_instrumental_control",
+              "reason": "实取同作者伴奏版音频。与有声卡拉保持两个已知区段的同一伴奏时移，在音混求差后可读人声频带。",
+              "sha256": "7b87f43d2083e4c44fc1165d2f177c837f403a8a1116dba7fa347c320bdbbe0b",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-delay-review.json"
+            },
+            {
+              "id": "sm25316926",
+              "title": "ヒビカセ",
+              "artists": [
+                "ギガ",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm25316926",
+              "format": "MKV 原唱扫色",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "rechecked_independent_same_vocal_raster",
+              "reason": "实际取用之前保存的 60fps 同录音卡拉。两个剪辑区段中位 NCC .995 和 .962。重新逐帧抽查正文，并保存了颜色状态跨越的实装投影，不把视觉提前量等同于发声。",
+              "sha256": "da06f6b29fd33984cbd86d5367f4f77d213a529517b97fefdbfc2301daf105ea",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-delay-review.json"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "107586677",
+              "title": "ヒビカセ",
+              "artists": [
+                "ギガ",
+                "REOL",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0046gYJ40tyMNs",
+              "format": "QRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "f66dd6a00555df65ade5bda3690daa20377b7dda2302ec4603ac981d8f17d55a",
+              "decision": "current_source_rechecked",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-delay-review.json",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107586677/source.words.json"
+            }
+          ]
+        },
+        "netease": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "35314234",
+              "title": "ヒビカセ",
+              "artists": [
+                "Giga",
+                "初音ミク"
+              ],
+              "source_url": "https://music.163.com/song?id=35314234",
+              "format": "YRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "existing_cut_alignment_does_not_resolve_native_caption_lead",
+              "evidence": "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json",
+              "reason": "复核归档剪辑映射的时钟确属该网易母带。YRC 部分正文投影同现行轴接近，且末段有旧异常错句，源字点与实唱需要再次独立定位。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "delayReviewStatus": "confirmed_late_pending_mapping",
+        "playbackAfterSha256": "0d5f760816cab80f6ff8f10a66bf6e8a6bf2212edb4e37d397a13c95e24f3ba5",
+        "gameRecording": {
+          "vocalId": 157,
+          "assetbundle": "vs_0109_01",
+          "artists": [
+            "初音ミク"
+          ],
+          "sha256": "b0e50d22068f7a8ec0c3739d4d7e4a457831add62372b4618a0074759e6d794d"
+        },
+        "wavePhaseEvidence": {
+          "0109-mmd-kara.mkv": [
+            {
+              "start": 9.0,
+              "end": 67.0,
+              "offset": -5.490625,
+              "n": 53,
+              "ncc": 0.994771
+            },
+            {
+              "start": 65.0,
+              "end": 123.0,
+              "offset": 133.366562,
+              "n": 53,
+              "ncc": 0.962447
+            }
+          ],
+          "0109-yt-official.mkv": [
+            {
+              "start": 9.0,
+              "end": 67.0,
+              "offset": -5.556563,
+              "n": 53,
+              "ncc": 0.945516
+            },
+            {
+              "start": 65.0,
+              "end": 122.0,
+              "offset": 133.300625,
+              "n": 51,
+              "ncc": 0.923035
+            }
+          ],
+          "sm24538120.mp4": [
+            {
+              "start": 9.0,
+              "end": 67.0,
+              "offset": -5.480313,
+              "n": 53,
+              "ncc": 0.979256
+            },
+            {
+              "start": 65.0,
+              "end": 122.0,
+              "offset": 133.376875,
+              "n": 50,
+              "ncc": 0.914552
+            }
+          ],
+          "sm24544710.mp4": [
+            {
+              "start": 9.0,
+              "end": 54.0,
+              "offset": -5.503438,
+              "n": 31,
+              "ncc": 0.938105
+            },
+            {
+              "start": 62.0,
+              "end": 68.0,
+              "offset": -5.503438,
+              "n": 4,
+              "ncc": 0.8593245
+            },
+            {
+              "start": 89.0,
+              "end": 95.0,
+              "offset": 133.35375,
+              "n": 4,
+              "ncc": 0.8960440000000001
+            },
+            {
+              "start": 103.0,
+              "end": 122.0,
+              "offset": 133.35375,
+              "n": 14,
+              "ncc": 0.9584925
+            }
+          ]
+        },
+        "historicalCtcMedianAudioMinusStoredCueSeconds": -0.41,
+        "directReviewMethod": "解码同录音有声卡拉与原调伴奏的 16 kHz 双轨，以同相位片段拟合 41 个样本有限脉冲响应，然后用中置残差的谱线检查已知文本的入声。此伴奏与有声成品的混响层有差异，只有清楚的词首入声给出范围。另用独立 60fps 画面围住颜色跃迁，记录其原生 PTS。画面擦亮与声学入声为两个观测量。",
+        "observedVoiceSummaries": {
+          "early": {
+            "reviewedVoiceRows": [
+              0,
+              1,
+              4,
+              7
+            ],
+            "voiceDelayBracketMidpointMedian": 0.282526,
+            "voiceDelayBracketMidpointRange": [
+              0.224506,
+              0.399775
+            ]
+          },
+          "late": {
+            "reviewedVoiceRows": [
+              9,
+              13,
+              14,
+              17,
+              19,
+              20
+            ],
+            "voiceDelayBracketMidpointMedian": 0.549524,
+            "voiceDelayBracketMidpointRange": [
+              0.502749,
+              0.579208
+            ]
+          }
+        },
+        "observedRows": [
+          {
+            "row": 0,
+            "currentFirstWord": 38.739775,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              32.667,
+              32.767
+            ],
+            "gameVisualTransitionBracket": [
+              38.157625,
+              38.257625
+            ],
+            "displayMinusVisualBracket": [
+              0.48215,
+              0.58215
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              38.3,
+              38.38
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.359775,
+              0.439775
+            ]
+          },
+          {
+            "row": 1,
+            "currentFirstWord": 42.113728,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              36.15,
+              36.25
+            ],
+            "gameVisualTransitionBracket": [
+              41.640625,
+              41.740625
+            ],
+            "displayMinusVisualBracket": [
+              0.373103,
+              0.473103
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              41.76,
+              41.86
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.253728,
+              0.353728
+            ]
+          },
+          {
+            "row": 2,
+            "currentFirstWord": 45.609789,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              39.433,
+              39.633
+            ],
+            "gameVisualTransitionBracket": [
+              44.923625,
+              45.123625
+            ],
+            "displayMinusVisualBracket": [
+              0.486164,
+              0.686164
+            ]
+          },
+          {
+            "row": 3,
+            "currentFirstWord": 48.662462,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              42.9,
+              43.0
+            ],
+            "gameVisualTransitionBracket": [
+              48.390625,
+              48.490625
+            ],
+            "displayMinusVisualBracket": [
+              0.171837,
+              0.271837
+            ]
+          },
+          {
+            "row": 4,
+            "currentFirstWord": 52.139506,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              46.367,
+              46.467
+            ],
+            "gameVisualTransitionBracket": [
+              51.857625,
+              51.957625
+            ],
+            "displayMinusVisualBracket": [
+              0.181881,
+              0.281881
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              51.86,
+              51.97
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.169506,
+              0.279506
+            ]
+          },
+          {
+            "row": 5,
+            "currentFirstWord": 55.241222,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              49.467,
+              49.567
+            ],
+            "gameVisualTransitionBracket": [
+              54.957625,
+              55.057625
+            ],
+            "displayMinusVisualBracket": [
+              0.183597,
+              0.283597
+            ]
+          },
+          {
+            "row": 6,
+            "currentFirstWord": 59.046553,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              53.283,
+              53.383
+            ],
+            "gameVisualTransitionBracket": [
+              58.773625,
+              58.873625
+            ],
+            "displayMinusVisualBracket": [
+              0.172928,
+              0.272928
+            ]
+          },
+          {
+            "row": 7,
+            "currentFirstWord": 62.211324,
+            "visualSourceMinusGameSeconds": -5.490625,
+            "firstTextColorTransitionFrameBracket": [
+              56.333,
+              56.433
+            ],
+            "gameVisualTransitionBracket": [
+              61.823625,
+              61.923625
+            ],
+            "displayMinusVisualBracket": [
+              0.287699,
+              0.387699
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              61.88,
+              62.02
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.191324,
+              0.331324
+            ]
+          },
+          {
+            "row": 9,
+            "currentFirstWord": 66.331485,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              199.117,
+              199.217
+            ],
+            "gameVisualTransitionBracket": [
+              65.750438,
+              65.850438
+            ],
+            "displayMinusVisualBracket": [
+              0.481047,
+              0.581047
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              65.73,
+              65.87
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.461485,
+              0.601485
+            ],
+            "priorModelReadings": {
+              "jp": 65.78,
+              "mm": 65.8,
+              "ne": 65.61,
+              "wh": 65.74
+            }
+          },
+          {
+            "row": 10,
+            "currentFirstWord": 69.686423,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              202.367,
+              202.467
+            ],
+            "gameVisualTransitionBracket": [
+              69.000438,
+              69.100438
+            ],
+            "displayMinusVisualBracket": [
+              0.585985,
+              0.685985
+            ]
+          },
+          {
+            "row": 11,
+            "currentFirstWord": 73.05237,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              205.833,
+              205.933
+            ],
+            "gameVisualTransitionBracket": [
+              72.466438,
+              72.566438
+            ],
+            "displayMinusVisualBracket": [
+              0.485932,
+              0.585932
+            ]
+          },
+          {
+            "row": 12,
+            "currentFirstWord": 74.770874,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              207.65,
+              207.75
+            ],
+            "gameVisualTransitionBracket": [
+              74.283438,
+              74.383438
+            ],
+            "displayMinusVisualBracket": [
+              0.387436,
+              0.487436
+            ]
+          },
+          {
+            "row": 13,
+            "currentFirstWord": 76.294208,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              209.083,
+              209.183
+            ],
+            "gameVisualTransitionBracket": [
+              75.716438,
+              75.816438
+            ],
+            "displayMinusVisualBracket": [
+              0.47777,
+              0.57777
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              75.64,
+              75.79
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.504208,
+              0.654208
+            ],
+            "priorModelReadings": {
+              "jp": 75.66,
+              "ne": 76.02,
+              "wh": 75.72
+            }
+          },
+          {
+            "row": 14,
+            "currentFirstWord": 80.127564,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              212.817,
+              212.917
+            ],
+            "gameVisualTransitionBracket": [
+              79.450438,
+              79.550438
+            ],
+            "displayMinusVisualBracket": [
+              0.577126,
+              0.677126
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              79.47,
+              79.65
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.477564,
+              0.657564
+            ],
+            "priorModelReadings": {
+              "jp": 79.56,
+              "ne": 79.33,
+              "wh": 79.24
+            }
+          },
+          {
+            "row": 15,
+            "currentFirstWord": 83.362396,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              216.15,
+              216.25
+            ],
+            "gameVisualTransitionBracket": [
+              82.783438,
+              82.883438
+            ],
+            "displayMinusVisualBracket": [
+              0.478958,
+              0.578958
+            ]
+          },
+          {
+            "row": 16,
+            "currentFirstWord": 86.749361,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              219.633,
+              219.733
+            ],
+            "gameVisualTransitionBracket": [
+              86.266438,
+              86.366438
+            ],
+            "displayMinusVisualBracket": [
+              0.382923,
+              0.482923
+            ]
+          },
+          {
+            "row": 17,
+            "currentFirstWord": 89.726968,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              222.417,
+              222.517
+            ],
+            "gameVisualTransitionBracket": [
+              89.050438,
+              89.150438
+            ],
+            "displayMinusVisualBracket": [
+              0.57653,
+              0.67653
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              89.08,
+              89.23
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.496968,
+              0.646968
+            ],
+            "priorModelReadings": {
+              "jp": 89.14,
+              "mm": 89.12,
+              "wh": 89.02
+            }
+          },
+          {
+            "row": 19,
+            "currentFirstWord": 103.182749,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              235.967,
+              236.067
+            ],
+            "gameVisualTransitionBracket": [
+              102.600438,
+              102.700438
+            ],
+            "displayMinusVisualBracket": [
+              0.482311,
+              0.582311
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              102.58,
+              102.78
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.402749,
+              0.602749
+            ],
+            "priorModelReadings": {
+              "jp": 102.66,
+              "mm": 102.68,
+              "wh": 102.22
+            }
+          },
+          {
+            "row": 20,
+            "currentFirstWord": 107.263321,
+            "visualSourceMinusGameSeconds": 133.366562,
+            "firstTextColorTransitionFrameBracket": [
+              240.05,
+              240.15
+            ],
+            "gameVisualTransitionBracket": [
+              106.683438,
+              106.783438
+            ],
+            "displayMinusVisualBracket": [
+              0.479883,
+              0.579883
+            ],
+            "leadVoiceOnsetReviewBracket": [
+              106.68,
+              106.83
+            ],
+            "currentMinusReviewedVoiceBracket": [
+              0.433321,
+              0.583321
+            ],
+            "priorModelReadings": {
+              "jp": 106.74,
+              "mm": 106.78,
+              "wh": 106.5
+            }
+          }
+        ],
+        "archiveNeteaseCutMap": {
+          "recordId": "35314234",
+          "sha256": "03a4e7e9e21ae212db983c20fa24340df114c5a6f60f608c5bcfed202a6d5c33",
+          "segments": [
+            {
+              "target_start": 9.0,
+              "target_end": 65.584,
+              "source_start": 2.92,
+              "source_end": 59.504,
+              "source_minus_target": -6.08,
+              "matched_windows": 28,
+              "median_score": 0.915165,
+              "gain": -0.09453161282932994
+            },
+            {
+              "target_start": 65.584,
+              "target_end": 124.13875,
+              "source_start": 198.344,
+              "source_end": 256.89875,
+              "source_minus_target": 132.76,
+              "matched_windows": 27,
+              "median_score": 0.898354,
+              "gain": -0.0070219126869578525
+            }
+          ]
+        },
+        "excludedRows": [
+          {
+            "row": 8,
+            "reason": "原句分为「…てい」和「いく」，处在 65.584 秒两段切口，避免套用其它逐行延迟。"
+          },
+          {
+            "row": 18,
+            "reason": "该行两组拟声已使用同录音卡拉逐帧定点，保留各自时间。",
+            "evidence": "reports/word-timing-search-2026-11-27-low-native-thirteenth-0109.json"
+          }
+        ],
+        "conclusion": "目前两个主要唱段均有实唱早于现行首字的例子，早段各行不同，后段多处约半秒。现存证据支持确认迟到，细粒度映射仍待校准。",
+        "reproducibility": {
+          "workDirectory": "/tmp/sekai-0109-delay-review",
+          "scripts": [
+            "map.py",
+            "isolate.py",
+            "spec.py",
+            "grid.py"
+          ],
+          "frameGrids": [
+            "color-0.jpg",
+            "color-1.jpg",
+            "color-2.jpg"
+          ],
+          "waveEvidence": "wave.json",
+          "residualSpectra": [
+            "spec-0.jpg",
+            "spec-1.jpg",
+            "spec-2.jpg"
+          ]
+        }
+      }
+    }
+  ]
+}

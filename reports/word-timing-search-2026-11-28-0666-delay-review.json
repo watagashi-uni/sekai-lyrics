@@ -1,0 +1,727 @@
+{
+  "date": "2026-11-28",
+  "scope": "从全库历史延迟候选核验 0666 的当前逐字、专辑实录、剪辑相位和实际起唱。",
+  "songs": [
+    {
+      "musicId": 666,
+      "title": "少女A",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "confirmed_late_pending_mapping",
+      "providers": {
+        "netease": {
+          "queries": [
+            {
+              "query": "少女A 椎名もた 鏡音リン 生きる 33516239（LRC/KLYRIC/YRC）",
+              "requestUrl": "https://music.163.com/api/song/lyric?id=33516239&lv=1&kv=1&tv=-1&yv=1",
+              "status": "ok",
+              "candidateIds": [
+                "33516239"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "33516239",
+              "title": "少女A",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://music.163.com/song?id=33516239",
+              "format": "LRC / YRC",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "72f82e481fb4137a200edde9dab25d66e3eabc9ad3232e712c91b4584c5c1e5e",
+              "hasLyricWordUnits": true,
+              "decision": "verified_partial_retiming_candidate",
+              "reason": "200 响应确实包含 YRC v3（KLYRIC v0 空）；是原批档案所选中《生きる》录音。独立核验前两行和另一主唱行有效；个别后段行有显著差距，末行还有超长末字，暂不整曲采用。",
+              "yrcVersion": 3,
+              "rawTimedRowsIncludingMetadata": 75,
+              "rawNativeUnitsIncludingMetadata": 592
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "105573728",
+              "title": "少女A",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001rIrJh1Gn7Sa",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105573728/source.words.json",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "de2f5b0722883d2e81721ad9931403461dff92dc0ac750eb75687807b3cb832f",
+              "decision": "confirmed_late_existing_projection_and_raw_cues",
+              "reason": "实际取回原存档。现有播放可沿同词同长度对应多数原生单元，但仍比专辑实际波形映射晚 0.25–0.33 秒，一些原始 QRC 行本来就晚于实装实际起唱。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "少女A 椎名もた 生きる 221 秒官方专辑音频／同唱卡拉",
+              "status": "ok",
+              "candidateIds": [
+                "JqO33QER3LI",
+                "AqI97zHMoQw",
+                "xLNt5LlOKXg",
+                "pzQQyMEZSuY",
+                "iKr8ImSyJwY"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "JqO33QER3LI",
+              "title": "少女A",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=JqO33QER3LI",
+              "format": "发行方档案 Opus/WEBM",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "c487b9fe180cfef0de106542ec7dc00605566c612dc872bf19ae126c973300ab",
+              "hasLyricWordUnits": false,
+              "decision": "verified_album_game_recording",
+              "catalogReleaseDate": "2015-03-04",
+              "reason": "发行方确指《生きる》；实际音频 221.5 秒，三个有词剪辑段和两段伴奏都能锁定近单样本的游戏对应相位。"
+            },
+            {
+              "id": "AqI97zHMoQw",
+              "title": "椎名もた(siinamota) - Young Girl A / 少女A",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=AqI97zHMoQw",
+              "format": "MP4/音频和视频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "5105b8eb0325f12b7d929ff09ac686e6949e49a033459a85c5f348aba0c3e4e9",
+              "durationSeconds": 242,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "2013 首次发布的 242 秒音轨；原版视频与当前专辑实装没有连续同波形。"
+            },
+            {
+              "id": "xLNt5LlOKXg",
+              "title": "【 ニコカラ 】 少女A 【 Onvocal 】",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=xLNt5LlOKXg",
+              "format": "MP4/音频和视频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "2c533f082140135c38c2f52c5bc477f2bd2940f50f7a5dcf61b002c0f753c6dd",
+              "durationSeconds": 242,
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_not_adopted",
+              "reason": "原 MV 的卡拉，实际音频 242 秒。与当前专辑实装的多个相邻窗未保持相位。"
+            },
+            {
+              "id": "pzQQyMEZSuY",
+              "title": "【ニコカラOn Vocal】少女A ±０/椎名もた",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=pzQQyMEZSuY",
+              "format": "MP4/音频和视频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "560aa9f628e3d5d815209c271e6536c0ae0dd6efd8683e5934faa2ffba8308e5",
+              "durationSeconds": 242,
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_not_adopted",
+              "reason": "同曲原 MV 卡拉，实际录音仍是 242 秒版本，与专辑实装不同。"
+            },
+            {
+              "id": "iKr8ImSyJwY",
+              "title": "siinamota - Young Girl A (Lyric Video)",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=iKr8ImSyJwY",
+              "format": "MP4/音频和视频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "449f27c085f1b40bbf99273a1646bf679fd8199bfaf35fbc77c44d0e1be20cf3",
+              "durationSeconds": 242,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_not_adopted",
+              "reason": "标题说明写专辑《生きる》，实际视频时长 242.321 秒，持有视频版音轨，未用作专辑剪辑词界。"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "少女A ぽわぽわP ニコカラ",
+              "status": "ok",
+              "candidateIds": [
+                "sm22061366",
+                "sm22063579"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm22061366",
+              "title": "「少女A」椎名もた feat.鏡音リン",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm22061366",
+              "format": "MP4/音频和视频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "31b1b804e0c82d4d1fbbe026ab64f34075c0b306cf84c4740d6c13adfe178b9e",
+              "durationSeconds": 242,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "原始发表，242 秒，与当前专辑实装不同。"
+            },
+            {
+              "id": "sm22063579",
+              "title": "【ニコカラ】 少女A 【On Vocal】",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm22063579",
+              "format": "MP4/音频和视频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "c38db0dc0b23b846d031690a7e29357258a2e97c8e4adac47e1d1bcc795cad45",
+              "durationSeconds": 242,
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_not_adopted",
+              "reason": "2013 年原唱重现的卡拉，242 秒，未取代当前专辑词点。"
+            }
+          ]
+        },
+        "official_stems": {
+          "queries": [
+            {
+              "query": "You meet siinamota Young Girl A official stems",
+              "status": "ok",
+              "candidateIds": [
+                "siinamota-Young-Girl-A-Stem20260929"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "siinamota-Young-Girl-A-Stem20260929",
+              "title": "少女A",
+              "artists": [
+                "椎名もた",
+                "鏡音リン"
+              ],
+              "source_url": "https://you-meet.siinamota.com/#download",
+              "format": "公开 ZIP 分轨／WAV 44.1kHz 24-bit",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_incompatible_clock",
+              "membersVerifiedByFullCrc": [
+                {
+                  "i": 9,
+                  "name": "siinamota-stems-shoujoA-bpm260 /siinamota-stems-shoujoA VO.wav",
+                  "size": 65054876,
+                  "compressedSize": 47532762,
+                  "crc32": "14508a13",
+                  "headerOffset": 18049213,
+                  "compression": 8,
+                  "sha256": "5f8d9d577c0115f7e9fcaa2b4315950a00bcb5b9f3f6c438ec49ab0f3ba8daf1",
+                  "compressedRange": [
+                    18049337,
+                    65582098
+                  ]
+                },
+                {
+                  "i": 23,
+                  "name": "siinamota-stems-shoujoA-bpm260 /KARAOKE/siinamota-stems-shoujoA  KARAOKE.wav",
+                  "size": 65087768,
+                  "compressedSize": 61672427,
+                  "crc32": "c8602cc4",
+                  "headerOffset": 257883356,
+                  "compression": 8,
+                  "sha256": "f0f9af425bc02e011134f14e6dcaf943790c69ca43902cf71d07e1eb97607167",
+                  "compressedRange": [
+                    257883494,
+                    319555920
+                  ]
+                }
+              ],
+              "reason": "公开 ZIP 分段读取声轨及伴奏两个完整成员，并逐个校验 CRC。长度约 245.538 秒；实装邻近窗未找到相位持续匹配，不能当成当前专辑干声。"
+            }
+          ]
+        },
+        "liriqo": {
+          "queries": [
+            {
+              "query": "YouTube 官方专辑 JqO33QER3LI",
+              "requestUrl": "https://api.liriqo-alfarrizi.my.id/v1/lyrics?full=1&v=JqO33QER3LI",
+              "status": "ok",
+              "candidateIds": [
+                "JqO33QER3LI"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "JqO33QER3LI",
+              "title": "少女A",
+              "artists": [
+                "椎名もた"
+              ],
+              "format": "JSON/LRCLIB 和 YouTube 行级来源",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "3dcee82878114ddf3830607f91ba377852a4c22e20064270ba64e73412f5f947",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_no_word_timing",
+              "reason": "实际取得两个 line 级来源，不含可移植的原生字词事件。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "delayReviewStatus": "confirmed_late_pending_mapping",
+        "playbackAfterSha256": "614f420361ca81fb100b2c4c108a0c23d8d95b492d42054725d279f3b495ff6b",
+        "playbackAfterPath": "lyrics/0666/lyrics.json",
+        "currentPlaybackChanged": false,
+        "vocalId": 1223,
+        "assetbundle": "vs_0666_01",
+        "gameAudioSha256": "e20947cf587a1a378838fd5f5cb5616056caa152d997531ce03a7e2068e57127",
+        "nativeRecord": "105573728",
+        "matchingAlbumAudioId": "JqO33QER3LI",
+        "selectionEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/full-catalog/batches/20261110-all-v2/jobs/0666-1223-vocaloid/result.json",
+        "originalCutEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/full-catalog/batches/20261110-all-v2/jobs/0666-1223-vocaloid/output/cut-map.json",
+        "historicalCtc": {
+          "path": "reports/start-calibration-2026-11.json",
+          "storedMedianAudioMinusDisplaySeconds": -0.623,
+          "trustedSamples": 23
+        },
+        "matchingAlbumPhases": [
+          {
+            "phase": 0,
+            "oldApproximateGameSpan": [
+              9.4615,
+              20.544
+            ],
+            "sourceMinusGameSeconds": -9.4184375,
+            "verifiedWindowStarts": [
+              10,
+              12,
+              14,
+              17
+            ],
+            "measuredWindowEvidence": [
+              {
+                "targetStart": 10,
+                "sourceMinusTarget": -9.418438,
+                "correlation": 0.995762,
+                "alternativeCorrelation": 0.429268
+              },
+              {
+                "targetStart": 12,
+                "sourceMinusTarget": -9.418438,
+                "correlation": 0.995215,
+                "alternativeCorrelation": 0.373502
+              },
+              {
+                "targetStart": 14,
+                "sourceMinusTarget": -9.418437,
+                "correlation": 0.99428,
+                "alternativeCorrelation": 0.368356
+              },
+              {
+                "targetStart": 17,
+                "sourceMinusTarget": -9.418437,
+                "correlation": 0.993461,
+                "alternativeCorrelation": 0.689541
+              }
+            ]
+          },
+          {
+            "phase": 1,
+            "oldApproximateGameSpan": [
+              20.544,
+              31.664
+            ],
+            "sourceMinusGameSeconds": -2.03375,
+            "verifiedWindowStarts": [
+              21,
+              23,
+              24,
+              26,
+              28
+            ],
+            "measuredWindowEvidence": [
+              {
+                "targetStart": 21,
+                "sourceMinusTarget": -2.03375,
+                "correlation": 0.952296,
+                "alternativeCorrelation": 0.698934
+              },
+              {
+                "targetStart": 23,
+                "sourceMinusTarget": -2.03375,
+                "correlation": 0.943988,
+                "alternativeCorrelation": 0.459759
+              },
+              {
+                "targetStart": 24,
+                "sourceMinusTarget": -2.03375,
+                "correlation": 0.939965,
+                "alternativeCorrelation": 0.541158
+              },
+              {
+                "targetStart": 26,
+                "sourceMinusTarget": -2.03375,
+                "correlation": 0.94615,
+                "alternativeCorrelation": 0.596113
+              },
+              {
+                "targetStart": 28,
+                "sourceMinusTarget": -2.03375,
+                "correlation": 0.926516,
+                "alternativeCorrelation": 0.554794
+              }
+            ],
+            "currentNativeMinusAlbumMappedQrc": {
+              "candidateUnits": 28,
+              "minimum": -0.060667,
+              "median": 0.249468,
+              "maximum": 0.25086,
+              "note": "以单位拼写、分段附近和相同原生持续时间作近似比对。复唱的重复词仍可能误候选，不能用于逐字固定位移。"
+            }
+          },
+          {
+            "phase": 2,
+            "oldApproximateGameSpan": [
+              31.664,
+              90.624
+            ],
+            "sourceMinusGameSeconds": 12.7353125,
+            "verifiedWindowStarts": [
+              32,
+              34,
+              47,
+              57,
+              73,
+              80,
+              87
+            ],
+            "measuredWindowEvidence": [
+              {
+                "targetStart": 32,
+                "sourceMinusTarget": 12.735312,
+                "correlation": 0.975393,
+                "alternativeCorrelation": 0.655295
+              },
+              {
+                "targetStart": 34,
+                "sourceMinusTarget": 12.735312,
+                "correlation": 0.976676,
+                "alternativeCorrelation": 0.605145
+              },
+              {
+                "targetStart": 47,
+                "sourceMinusTarget": 12.735312,
+                "correlation": 0.971002,
+                "alternativeCorrelation": 0.612744
+              },
+              {
+                "targetStart": 57,
+                "sourceMinusTarget": 12.735313,
+                "correlation": 0.983291,
+                "alternativeCorrelation": 0.543454
+              },
+              {
+                "targetStart": 73,
+                "sourceMinusTarget": 12.735313,
+                "correlation": 0.976961,
+                "alternativeCorrelation": 0.626053
+              },
+              {
+                "targetStart": 80,
+                "sourceMinusTarget": 12.735313,
+                "correlation": 0.983135,
+                "alternativeCorrelation": 0.647635
+              },
+              {
+                "targetStart": 87,
+                "sourceMinusTarget": 12.735313,
+                "correlation": 0.974611,
+                "alternativeCorrelation": 0.513324
+              }
+            ],
+            "currentNativeMinusAlbumMappedQrc": {
+              "candidateUnits": 162,
+              "minimum": -0.131133,
+              "median": 0.27355,
+              "maximum": 0.290739,
+              "note": "以单位拼写、分段附近和相同原生持续时间作近似比对。复唱的重复词仍可能误候选，不能用于逐字固定位移。"
+            }
+          },
+          {
+            "phase": 3,
+            "oldApproximateGameSpan": [
+              90.624,
+              131.304
+            ],
+            "sourceMinusGameSeconds": 73.6584375,
+            "verifiedWindowStarts": [
+              91,
+              98,
+              101,
+              110,
+              118,
+              122,
+              127
+            ],
+            "measuredWindowEvidence": [
+              {
+                "targetStart": 91,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.989687,
+                "alternativeCorrelation": 0.299946
+              },
+              {
+                "targetStart": 98,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.995151,
+                "alternativeCorrelation": 0.692768
+              },
+              {
+                "targetStart": 101,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.994773,
+                "alternativeCorrelation": 0.673629
+              },
+              {
+                "targetStart": 110,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.995493,
+                "alternativeCorrelation": 0.701959
+              },
+              {
+                "targetStart": 118,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.995387,
+                "alternativeCorrelation": 0.629967
+              },
+              {
+                "targetStart": 122,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.995415,
+                "alternativeCorrelation": 0.603528
+              },
+              {
+                "targetStart": 127,
+                "sourceMinusTarget": 73.658437,
+                "correlation": 0.995559,
+                "alternativeCorrelation": 0.576143
+              }
+            ],
+            "currentNativeMinusAlbumMappedQrc": {
+              "candidateUnits": 96,
+              "minimum": -0.137045,
+              "median": 0.325168,
+              "maximum": 0.335011,
+              "note": "以单位拼写、分段附近和相同原生持续时间作近似比对。复唱的重复词仍可能误候选，不能用于逐字固定位移。"
+            }
+          },
+          {
+            "phase": 4,
+            "oldApproximateGameSpan": [
+              131.304,
+              140.46
+            ],
+            "sourceMinusGameSeconds": 81.043125,
+            "verifiedWindowStarts": [
+              132,
+              133,
+              137
+            ],
+            "measuredWindowEvidence": [
+              {
+                "targetStart": 132,
+                "sourceMinusTarget": 81.043125,
+                "correlation": 0.992141,
+                "alternativeCorrelation": 0.566736
+              },
+              {
+                "targetStart": 133,
+                "sourceMinusTarget": 81.043125,
+                "correlation": 0.992264,
+                "alternativeCorrelation": 0.485806
+              },
+              {
+                "targetStart": 137,
+                "sourceMinusTarget": 81.043125,
+                "correlation": 0.994418,
+                "alternativeCorrelation": 0.357446
+              }
+            ]
+          }
+        ],
+        "actualVoiceCheck": {
+          "pipeline": "从实装截取五个 12 秒单独窗，用 htdemucs （CPU 双线程）分离，再用日语 MMS 对比不同窗口与是否加词界。整轨新定界尚待独立验证。",
+          "checkedFirstUnits": [
+            {
+              "row": 0,
+              "textAtFirstUnit": "僕",
+              "currentFirstUnit": 25.263018,
+              "historicalQrcFirstUnitAtRawTime": 22.981,
+              "qrcFirstUnitAfterMeasuredAlbumMapping": 25.01475,
+              "yrcFirstUnitSourceMs": 22620,
+              "yrcFirstUnitAfterMeasuredAlbumMapping": 24.65375,
+              "independentMmsStarts": [
+                24.6125,
+                24.6525
+              ],
+              "independentMmsInitialTokenPeaks": [
+                0.527,
+                0.552
+              ],
+              "currentFirstUnitDelayAgainstMmsRange": [
+                0.610518,
+                0.650518
+              ],
+              "oldPhase": 1
+            },
+            {
+              "row": 1,
+              "textAtFirstUnit": "誰",
+              "currentFirstUnit": 27.181823,
+              "historicalQrcFirstUnitAtRawTime": 24.899,
+              "qrcFirstUnitAfterMeasuredAlbumMapping": 26.93275,
+              "yrcFirstUnitSourceMs": 24390,
+              "yrcFirstUnitAfterMeasuredAlbumMapping": 26.42375,
+              "independentMmsStarts": [
+                26.4725
+              ],
+              "independentMmsInitialTokenPeaks": [
+                0.589,
+                0.598
+              ],
+              "currentFirstUnitDelayAgainstMmsRange": [
+                0.709323,
+                0.709323
+              ],
+              "oldPhase": 1
+            },
+            {
+              "row": 9,
+              "textAtFirstUnit": "捨",
+              "currentFirstUnit": 40.100433,
+              "historicalQrcFirstUnitAtRawTime": 52.566,
+              "qrcFirstUnitAfterMeasuredAlbumMapping": 39.830688,
+              "yrcFirstUnitSourceMs": 52010,
+              "yrcFirstUnitAfterMeasuredAlbumMapping": 39.274687,
+              "independentMmsStarts": [
+                39.3325,
+                39.3425
+              ],
+              "independentMmsInitialTokenPeaks": [
+                0.805,
+                0.823
+              ],
+              "currentFirstUnitDelayAgainstMmsRange": [
+                0.757933,
+                0.767933
+              ],
+              "oldPhase": 2
+            },
+            {
+              "row": 28,
+              "textAtFirstUnit": "近",
+              "currentFirstUnit": 104.035804,
+              "historicalQrcFirstUnitAtRawTime": 177.369,
+              "qrcFirstUnitAfterMeasuredAlbumMapping": 103.710562,
+              "yrcFirstUnitSourceMs": 176920,
+              "yrcFirstUnitAfterMeasuredAlbumMapping": 103.261562,
+              "independentMmsStarts": [
+                103.3625,
+                103.3925
+              ],
+              "independentMmsInitialTokenPeaks": [
+                0.134,
+                0.261
+              ],
+              "currentFirstUnitDelayAgainstMmsRange": [
+                0.643304,
+                0.673304
+              ],
+              "oldPhase": 3
+            },
+            {
+              "row": 29,
+              "textAtFirstUnit": "合",
+              "currentFirstUnit": 106.215718,
+              "historicalQrcFirstUnitAtRawTime": 179.548,
+              "qrcFirstUnitAfterMeasuredAlbumMapping": 105.889562,
+              "yrcFirstUnitSourceMs": 179840,
+              "yrcFirstUnitAfterMeasuredAlbumMapping": 106.181562,
+              "independentMmsStarts": [
+                105.3225,
+                105.3525,
+                105.4025
+              ],
+              "independentMmsInitialTokenPeaks": [
+                0.958,
+                0.959
+              ],
+              "currentFirstUnitDelayAgainstMmsRange": [
+                0.813218,
+                0.893218
+              ],
+              "oldPhase": 3
+            },
+            {
+              "row": 35,
+              "textAtFirstUnit": "僕",
+              "currentFirstUnit": 124.523398,
+              "historicalQrcFirstUnitAtRawTime": 197.848,
+              "qrcFirstUnitAfterMeasuredAlbumMapping": 124.189563,
+              "yrcFirstUnitSourceMs": 197810,
+              "yrcFirstUnitAfterMeasuredAlbumMapping": 124.151562,
+              "independentMmsStarts": [
+                123.8525,
+                123.8725
+              ],
+              "independentMmsInitialTokenPeaks": [
+                0.697
+              ],
+              "currentFirstUnitDelayAgainstMmsRange": [
+                0.650898,
+                0.670898
+              ],
+              "oldPhase": 3
+            }
+          ],
+          "measurements": "分离和音素首点可以证实现行明显延迟。模型在弱起音、快词或复唱处可能跨词；因此把置信度和变化范围合并记录，不从这个结果直接生成逐字时间。"
+        },
+        "decision": "确认延迟。网易云 YRC 可以采用部分强锚点，直接三段重放原 QQ 时间仍偏晚。个别后段 YRC 仍踩不到实唱，复唱和剪口需要再做逐词对应，因此本批未改。"
+      }
+    }
+  ]
+}

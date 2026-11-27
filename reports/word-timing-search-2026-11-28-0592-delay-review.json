@@ -1,0 +1,474 @@
+{
+  "date": "2026-11-28",
+  "scope": "《クイーンオブハート》的实装巡音ルカ分段延迟和现有轴录音核查。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 592,
+      "title": "クイーンオブハート",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "confirmed_late_pending_mapping",
+      "providers": {
+        "public_recording": {
+          "queries": [
+            {
+              "query": "奏音69 クイーンオブハート 巡音ルカ 公式 sm 初音 プロセカ 0592 ゲーム クイーンオブハート",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "royal-scandal-news-378",
+                  "title": "クイーンオブハート / 巡音ルカ 游戏收录公告",
+                  "source_url": "https://royal-scandal.com/news/378/"
+                },
+                {
+                  "id": "sm24056707",
+                  "title": "クイーンオブハート / 奏音69×巡音ルカ",
+                  "source_url": "https://www.nicovideo.jp/watch/sm24056707"
+                }
+              ]
+            },
+            {
+              "query": "\"クイーンオブハート / 巡音ルカ\" 奏音69 Royal Scandal official YouTube queen of hearts Luka mv",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "jbVVlJU3Nqg",
+                  "title": "クイーンオブハート / 巡音ルカ",
+                  "source_url": "https://www.youtube.com/watch?v=jbVVlJU3Nqg",
+                  "via": "https://royal-scandal.com/news/378/"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm24056707",
+              "title": "クイーンオブハート / 巡音ルカ",
+              "artists": [
+                "奏音69",
+                "巡音ルカ"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm24056707",
+              "format": "mp4",
+              "pulled": true,
+              "hasLyricWordUnits": null,
+              "sha256": "b56c1315d29aee38ca650942c1df6412d37f1bd94eba3625aaed17d1c6061737",
+              "decision": "audio_reference_insufficient_sung_wave_overlap",
+              "reason": "仅尾段伴奏候选在阈值内，正唱区没有足够相关窗支持用该上传时钟映射逐字。",
+              "waveBands": [
+                {
+                  "targetWindow": [
+                    123.0,
+                    131.0
+                  ],
+                  "n": 3,
+                  "medianOffset": 94.00375,
+                  "ncc": 0.763322
+                }
+              ]
+            },
+            {
+              "id": "jbVVlJU3Nqg",
+              "title": "クイーンオブハート / 巡音ルカ",
+              "artists": [
+                "奏音69",
+                "巡音ルカ"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=jbVVlJU3Nqg",
+              "format": "webm",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "4a27955e6f53e390bfcb2b1be29dba91086792c60b163e16c7f48bc6ec73d5d6",
+              "decision": "audio_reference_insufficient_sung_wave_overlap",
+              "reason": "仅尾段伴奏候选在阈值内，正唱区没有足够相关窗支持用该上传时钟映射逐字。",
+              "waveBands": [
+                {
+                  "targetWindow": [
+                    123.0,
+                    131.0
+                  ],
+                  "n": 3,
+                  "medianOffset": 93.960938,
+                  "ncc": 0.75228
+                }
+              ]
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "226865920",
+              "title": "クイーンオブハート (红心皇后)",
+              "artists": [
+                "奏音69",
+                "luz"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002tL5ki2u7hro",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/226865920/source.words.json",
+              "payloadSha256": "5e2e73af4f3f77b720f69d18cef5d74a0e5c30f71487b4118f3dba2e9f81c23d",
+              "decision": "current_cross_recording_replacement_pending",
+              "reason": "当时采用的记录明确是奏音69／luz。当前实装为巡音ルカ，实测现有字点在各主唱区段晚约四成秒，先留作可追溯的现行来源，等待完成同录音替换。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackAfterSha256": "1f38a55e75c8254a2a7ba193dd0bd70c08090eaae5b418436296a670970c9c04",
+        "vocalId": 1149,
+        "assetbundle": "vs_0592_01",
+        "gameUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0592_01/vs_0592_01.mp3",
+        "gameAudioSha256": "f289f3c9133030acbe71ca5607930e1c09213e0bcfeebeeae80f01f54b4d2e43",
+        "gameReviewMethod": "UVR-MDX-NET-Voc_FT 分离保留绝对时间的首、中、尾三个片段，按 16 kHz 频谱的明确辅音和新谐波估计，先核对实际有逐字的行。波形比对使用 3.2 kHz，3 秒窗。",
+        "samples": [
+          {
+            "row": 0,
+            "clock": "word",
+            "currentStart": 30.503117,
+            "voiceOnsetBounds": [
+              29.79,
+              29.825
+            ],
+            "oldDelayBounds": [
+              0.678117,
+              0.713117
+            ]
+          },
+          {
+            "row": 1,
+            "clock": "word",
+            "currentStart": 32.033332,
+            "voiceOnsetBounds": [
+              31.603,
+              31.635
+            ],
+            "oldDelayBounds": [
+              0.398332,
+              0.430332
+            ]
+          },
+          {
+            "row": 3,
+            "clock": "word",
+            "currentStart": 37.874153,
+            "voiceOnsetBounds": [
+              37.5,
+              37.54
+            ],
+            "oldDelayBounds": [
+              0.334153,
+              0.374153
+            ]
+          },
+          {
+            "row": 5,
+            "clock": "word",
+            "currentStart": 42.234765,
+            "voiceOnsetBounds": [
+              41.816,
+              41.857
+            ],
+            "oldDelayBounds": [
+              0.377765,
+              0.418765
+            ]
+          },
+          {
+            "row": 13,
+            "clock": "word",
+            "currentStart": 70.358717,
+            "voiceOnsetBounds": [
+              69.98,
+              70.02
+            ],
+            "oldDelayBounds": [
+              0.338717,
+              0.378717
+            ]
+          },
+          {
+            "row": 14,
+            "clock": "word",
+            "currentStart": 74.419288,
+            "voiceOnsetBounds": [
+              73.984,
+              74.025
+            ],
+            "oldDelayBounds": [
+              0.394288,
+              0.435288
+            ]
+          },
+          {
+            "row": 18,
+            "clock": "word",
+            "currentStart": 99.035803,
+            "voiceOnsetBounds": [
+              98.575,
+              98.623
+            ],
+            "oldDelayBounds": [
+              0.412803,
+              0.460803
+            ]
+          },
+          {
+            "row": 20,
+            "clock": "word",
+            "currentStart": 103.015362,
+            "voiceOnsetBounds": [
+              102.575,
+              102.615
+            ],
+            "oldDelayBounds": [
+              0.400362,
+              0.440362
+            ]
+          }
+        ],
+        "sampledWordDelayMedianSeconds": 0.41456,
+        "decision": "实装巡音ルカ抽测三个区段均有字点偏晚。首句行标签在 29.720 秒，逐字高亮却在 30.503 秒才开始，实唱约 29.79–29.82 秒。当前逐字来自 luz 录音，完整逐字重映射待核。",
+        "independentMmsCrossCheck": {
+          "method": "对实装分离人声作 MMS 强制对齐。仅记录起始词元的置信度与两个分词配置下的结果，供声谱证据交叉使用。",
+          "events": [
+            {
+              "window": [
+                29.3,
+                36.3
+              ],
+              "withWordSeparators": false,
+              "rows": [
+                {
+                  "row": 0,
+                  "current": 30.503117,
+                  "start": 29.7925,
+                  "late": 0.710617,
+                  "initialTokenPeak": 0.568
+                },
+                {
+                  "row": 1,
+                  "current": 32.033332,
+                  "start": 31.5725,
+                  "late": 0.460832,
+                  "initialTokenPeak": 0.535
+                },
+                {
+                  "row": 2,
+                  "current": 34.413666,
+                  "start": 33.8725,
+                  "late": 0.541166,
+                  "initialTokenPeak": 0.606
+                }
+              ]
+            },
+            {
+              "window": [
+                29.3,
+                36.3
+              ],
+              "withWordSeparators": true,
+              "rows": [
+                {
+                  "row": 0,
+                  "current": 30.503117,
+                  "start": 29.7925,
+                  "late": 0.710617,
+                  "initialTokenPeak": 0.568
+                },
+                {
+                  "row": 1,
+                  "current": 32.033332,
+                  "start": 31.5725,
+                  "late": 0.460832,
+                  "initialTokenPeak": 0.535
+                },
+                {
+                  "row": 2,
+                  "current": 34.413666,
+                  "start": 33.8725,
+                  "late": 0.541166,
+                  "initialTokenPeak": 0.606
+                }
+              ]
+            },
+            {
+              "window": [
+                33.5,
+                42.7
+              ],
+              "withWordSeparators": false,
+              "rows": [
+                {
+                  "row": 4,
+                  "current": 40.284491,
+                  "start": 39.7725,
+                  "late": 0.511991,
+                  "initialTokenPeak": 0.658
+                }
+              ]
+            },
+            {
+              "window": [
+                33.5,
+                42.7
+              ],
+              "withWordSeparators": true,
+              "rows": [
+                {
+                  "row": 4,
+                  "current": 40.284491,
+                  "start": 39.7725,
+                  "late": 0.511991,
+                  "initialTokenPeak": 0.658
+                }
+              ]
+            },
+            {
+              "window": [
+                66.0,
+                74.1
+              ],
+              "withWordSeparators": false,
+              "rows": [
+                {
+                  "row": 13,
+                  "current": 70.358717,
+                  "start": 69.9925,
+                  "late": 0.366217,
+                  "initialTokenPeak": 0.782
+                }
+              ]
+            },
+            {
+              "window": [
+                66.0,
+                74.1
+              ],
+              "withWordSeparators": true,
+              "rows": [
+                {
+                  "row": 13,
+                  "current": 70.358717,
+                  "start": 69.9925,
+                  "late": 0.366217,
+                  "initialTokenPeak": 0.782
+                }
+              ]
+            },
+            {
+              "window": [
+                97.5,
+                107.9
+              ],
+              "withWordSeparators": false,
+              "rows": [
+                {
+                  "row": 18,
+                  "current": 99.035803,
+                  "start": 98.5925,
+                  "late": 0.443303,
+                  "initialTokenPeak": 0.686
+                },
+                {
+                  "row": 19,
+                  "current": 101.00508,
+                  "start": 100.5525,
+                  "late": 0.45258,
+                  "initialTokenPeak": 0.873
+                },
+                {
+                  "row": 20,
+                  "current": 103.015362,
+                  "start": 102.5925,
+                  "late": 0.422862,
+                  "initialTokenPeak": 0.735
+                }
+              ]
+            },
+            {
+              "window": [
+                97.5,
+                107.9
+              ],
+              "withWordSeparators": true,
+              "rows": [
+                {
+                  "row": 18,
+                  "current": 99.035803,
+                  "start": 98.5925,
+                  "late": 0.443303,
+                  "initialTokenPeak": 0.686
+                },
+                {
+                  "row": 19,
+                  "current": 101.00508,
+                  "start": 100.5725,
+                  "late": 0.43258,
+                  "initialTokenPeak": 0.873
+                },
+                {
+                  "row": 20,
+                  "current": 103.015362,
+                  "start": 102.5925,
+                  "late": 0.422862,
+                  "initialTokenPeak": 0.735
+                }
+              ]
+            },
+            {
+              "window": [
+                102.5,
+                111.8
+              ],
+              "withWordSeparators": false,
+              "rows": [
+                {
+                  "row": 20,
+                  "current": 103.015362,
+                  "start": 102.5525,
+                  "late": 0.462862,
+                  "initialTokenPeak": 0.67
+                },
+                {
+                  "row": 21,
+                  "current": 108.425122,
+                  "start": 107.9925,
+                  "late": 0.432622,
+                  "initialTokenPeak": 0.704
+                }
+              ]
+            },
+            {
+              "window": [
+                102.5,
+                111.8
+              ],
+              "withWordSeparators": true,
+              "rows": [
+                {
+                  "row": 20,
+                  "current": 103.015362,
+                  "start": 102.5525,
+                  "late": 0.462862,
+                  "initialTokenPeak": 0.67
+                },
+                {
+                  "row": 21,
+                  "current": 108.425122,
+                  "start": 108.0325,
+                  "late": 0.392622,
+                  "initialTokenPeak": 0.704
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
