@@ -1,0 +1,627 @@
+{
+  "date": "2026-11-27",
+  "scope": "复查原作者后续发行、公开分轨目录及 0444 短回声的实际录音关系。",
+  "songs": [
+    {
+      "musicId": 444,
+      "title": "心泥夢(syndrome)",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "心泥夢 syndrome 宮守文学 VSQX UST SVP MIDI 初音ミク 良すぎるから 歌唱 データ ボーカル",
+              "candidateIds": [
+                "vwxhYIPI8pc",
+                "Hc4uBAj9p04"
+              ],
+              "status": "ok"
+            },
+            {
+              "query": "宮守文学 心泥夢 シンドローム 制作 解説 プロジェクト ファイル 動画 どうしましょう",
+              "candidateIds": [],
+              "status": "no_matching_public_score"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vwxhYIPI8pc",
+              "source_url": "https://www.youtube.com/watch?v=vwxhYIPI8pc",
+              "title": "宮守文学ベストMix 2025【作業用メドレー】",
+              "artists": [
+                "宮守文学",
+                "初音ミク"
+              ],
+              "format": "MP4／M4A／JSON3 自動字幕",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "same_vocal_excerpt_without_independent_lyric_units",
+              "reason": "实拉作者精选混音画面、声音和日语自动字幕。45.60–46.62 秒对应游戏 r14，画面为同一插画的角落小屏幕，未给独立歌词词点；游戏 r62 未在该混音中取得局部波形同相位。自动字幕只是错字和音乐占位。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0444-0583-0560-publisher-residuals.json",
+              "audioSha256": "1ea225de564f08288a167998f78e82aa64d88fea599bf46bae61c11af940c5ee",
+              "videoSha256": "3f960dc045d6f7ddfeb3a3f0a6c0d9555831f1c7547f69161b46126fde774d9d",
+              "humanSubtitleKinds": [
+                "live_chat"
+              ],
+              "automaticCaptions": [
+                {
+                  "recordKind": "automatic_speech_recognition",
+                  "rawFormat": "JSON3",
+                  "sha256": "7d542f5d8e18135e3bbc7f35f28f9f61b8489ed4bfeea9fa7678eed2df9ad576",
+                  "eventCount": 1254,
+                  "windowMs": [
+                    45601,
+                    46622
+                  ],
+                  "events": [
+                    {
+                      "startMs": 41320,
+                      "durationMs": 8120,
+                      "segmentCount": 11,
+                      "focusExact": false,
+                      "musicOnly": false
+                    },
+                    {
+                      "startMs": 45480,
+                      "durationMs": 7200,
+                      "segmentCount": 11,
+                      "focusExact": false,
+                      "musicOnly": false
+                    }
+                  ]
+                },
+                {
+                  "recordKind": "automatic_speech_recognition",
+                  "rawFormat": "JSON3",
+                  "sha256": "7d542f5d8e18135e3bbc7f35f28f9f61b8489ed4bfeea9fa7678eed2df9ad576",
+                  "eventCount": 1254,
+                  "windowMs": [
+                    169438,
+                    171381
+                  ],
+                  "events": [
+                    {
+                      "startMs": 168336,
+                      "durationMs": 2020,
+                      "segmentCount": 1,
+                      "focusExact": false,
+                      "musicOnly": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "official_score": {
+          "queries": [
+            {
+              "query": "Shindoromu Miyamori Bungaku 心泥夢 vocal synth UST MIDI VPR VSQX downloadable vocal tracks",
+              "candidateIds": [],
+              "status": "no_matching_public_score"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "baseCommit": "0f0999fc",
+        "gameVocalId": 982,
+        "gameAssetbundle": "vs_0444_01",
+        "rows": [
+          14,
+          62
+        ],
+        "previousReports": [
+          "reports/word-timing-search-2026-11-27-native-0227-0444-release-rechecks.json",
+          "reports/word-timing-search-2026-11-27-native-0444-0583-terminal-score.json",
+          "reports/word-timing-search-2026-11-27-mid-cut-variants-and-picture.json"
+        ],
+        "newEarlyEchoTest": {
+          "gameLeadWindow": [
+            38.27,
+            39.189
+          ],
+          "candidateEchoCue": [
+            39.29,
+            40.31
+          ],
+          "sampleRate": 24000,
+          "compareWindowSeconds": 0.16,
+          "searchDelaySeconds": [
+            0.863,
+            1.183
+          ],
+          "instrumentalId": "U-bD",
+          "instrumentalAlignSourceMinusGameSeconds": -5.566562,
+          "measurementColumns": [
+            "referenceStartSec",
+            "winningDelaySec",
+            "winningSignedCorrelation",
+            "signedCorrelationAt1p023Sec"
+          ],
+          "measurements": {
+            "mono 300-3800": [
+              [
+                38.27,
+                1.1815,
+                0.1241,
+                -0.0442
+              ],
+              [
+                38.42,
+                0.972625,
+                0.2314,
+                -0.0036
+              ],
+              [
+                38.56,
+                1.129042,
+                -0.0734,
+                0.0219
+              ],
+              [
+                38.7,
+                0.986792,
+                0.4716,
+                0.1775
+              ],
+              [
+                38.84,
+                0.974583,
+                0.8561,
+                0.0965
+              ],
+              [
+                38.94,
+                0.977333,
+                0.8682,
+                -0.088
+              ]
+            ],
+            "mono 850-4400": [
+              [
+                38.27,
+                0.975583,
+                0.2026,
+                0.0103
+              ],
+              [
+                38.42,
+                1.018792,
+                0.233,
+                -0.0675
+              ],
+              [
+                38.56,
+                1.01625,
+                -0.3168,
+                -0.1742
+              ],
+              [
+                38.7,
+                0.972375,
+                0.4568,
+                0.103
+              ],
+              [
+                38.84,
+                0.971917,
+                0.7335,
+                -0.148
+              ],
+              [
+                38.94,
+                0.977333,
+                0.8211,
+                -0.1875
+              ]
+            ],
+            "side 300-3800": [
+              [
+                38.27,
+                1.002292,
+                -0.0905,
+                -0.0037
+              ],
+              [
+                38.42,
+                0.911625,
+                0.2351,
+                -0.0116
+              ],
+              [
+                38.56,
+                0.914458,
+                -0.0798,
+                0.0323
+              ],
+              [
+                38.7,
+                0.982625,
+                0.2493,
+                0.0549
+              ],
+              [
+                38.84,
+                0.974333,
+                0.9072,
+                0.1631
+              ],
+              [
+                38.94,
+                0.98075,
+                0.8774,
+                0.2539
+              ]
+            ],
+            "side 850-4400": [
+              [
+                38.27,
+                1.00225,
+                -0.1549,
+                -0.0146
+              ],
+              [
+                38.42,
+                0.9235,
+                -0.1431,
+                -0.0047
+              ],
+              [
+                38.56,
+                0.965708,
+                -0.1252,
+                -0.0298
+              ],
+              [
+                38.7,
+                0.984625,
+                0.4746,
+                0.0551
+              ],
+              [
+                38.84,
+                0.976458,
+                0.8763,
+                0.2535
+              ],
+              [
+                38.94,
+                0.98075,
+                0.8841,
+                0.3667
+              ]
+            ]
+          },
+          "result": "扣除作者正式伴奏后检查多频段、左右与立体声差分。强相关集中在词尾，前半各窗弱且无统一相位，无法判定整个独立回声由主唱原始单元整体平移。"
+        },
+        "newPublisherWaveform": {
+          "sampleRate": 3200,
+          "windowsSeconds": 3,
+          "windows": [
+            {
+              "targetStart": 9.0,
+              "sourceMinusTarget": 6.309062,
+              "correlation": 0.589223,
+              "alternativeCorrelation": 0.370624
+            },
+            {
+              "targetStart": 10.0,
+              "sourceMinusTarget": 6.309062,
+              "correlation": 0.70025,
+              "alternativeCorrelation": 0.312691
+            },
+            {
+              "targetStart": 11.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.664413,
+              "alternativeCorrelation": 0.255269
+            },
+            {
+              "targetStart": 12.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.710156,
+              "alternativeCorrelation": 0.369127
+            },
+            {
+              "targetStart": 13.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.706075,
+              "alternativeCorrelation": 0.442929
+            },
+            {
+              "targetStart": 36.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.866578,
+              "alternativeCorrelation": 0.183252
+            },
+            {
+              "targetStart": 37.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.872988,
+              "alternativeCorrelation": 0.171509
+            },
+            {
+              "targetStart": 38.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.898108,
+              "alternativeCorrelation": 0.309223
+            },
+            {
+              "targetStart": 39.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.91718,
+              "alternativeCorrelation": 0.335419
+            },
+            {
+              "targetStart": 40.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.925301,
+              "alternativeCorrelation": 0.324125
+            },
+            {
+              "targetStart": 41.0,
+              "sourceMinusTarget": 6.31125,
+              "correlation": 0.919455,
+              "alternativeCorrelation": 0.375675
+            },
+            {
+              "targetStart": 160.0,
+              "sourceMinusTarget": -118.566563,
+              "correlation": 0.391563,
+              "alternativeCorrelation": 0.273999
+            },
+            {
+              "targetStart": 161.0,
+              "sourceMinusTarget": -118.566563,
+              "correlation": 0.257308,
+              "alternativeCorrelation": 0.202514
+            },
+            {
+              "targetStart": 162.0,
+              "sourceMinusTarget": -147.819687,
+              "correlation": 0.270167,
+              "alternativeCorrelation": 0.250037
+            },
+            {
+              "targetStart": 163.0,
+              "sourceMinusTarget": -147.819687,
+              "correlation": 0.283097,
+              "alternativeCorrelation": 0.261954
+            },
+            {
+              "targetStart": 164.0,
+              "sourceMinusTarget": -147.820625,
+              "correlation": 0.267653,
+              "alternativeCorrelation": 0.256716
+            },
+            {
+              "targetStart": 165.0,
+              "sourceMinusTarget": -148.408437,
+              "correlation": 0.124122,
+              "alternativeCorrelation": 0.110256
+            }
+          ],
+          "frameIndices": [
+            1348,
+            1362,
+            1370,
+            1380,
+            1397,
+            5078,
+            5107,
+            5137
+          ],
+          "frameRate": "30000/1001",
+          "framesSha256": "98cf56697d352630f69d0c44f85b240973a662f220f9e7e3b6973fb13ef1210a",
+          "result": "r14 附近定位稳定 +6.311250 秒；r62 窗所有峰低于 0.40，且峰散在错段。两处都没有来自这份发布的可用逐字。"
+        }
+      },
+      "adopted": false
+    },
+    {
+      "musicId": 583,
+      "title": "アクセラレイト",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "アクセラレイト 吉田夜世 VOCALOID ボーカル MIDI VSQX 調声 プロセカ game size 扉は放たれた",
+              "candidateIds": [
+                "qkAKmANIHDs",
+                "1IWq9v0jjw5zb7LTzr-PRGVJJd-X7tdUo"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "qkAKmANIHDs",
+              "source_url": "https://www.youtube.com/watch?v=qkAKmANIHDs",
+              "title": "アクセラレイト - 初音ミク[吉田夜世]",
+              "artists": [
+                "吉田夜世",
+                "初音ミク"
+              ],
+              "format": "发行说明／JSON3 自動字幕",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "no_word_units_in_target",
+              "reason": "实际取回上传内容的发布说明和日语字幕。人工轨只有直播回放聊天。说明列出三次目标句；自动字幕在实装剪后对应的原曲尾部无歌词事件。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0444-0583-0560-publisher-residuals.json",
+              "descriptionOccurrences": 3,
+              "humanSubtitleKinds": [
+                "live_chat"
+              ],
+              "automaticCaptions": {
+                "recordKind": "automatic_speech_recognition",
+                "rawFormat": "JSON3",
+                "sha256": "76fc976332a28cd8c2b2059ec67e55a8f6e77dd9d2a16da701bf8e91a33b9d8c",
+                "eventCount": 74,
+                "windowMs": [
+                  185077,
+                  191000
+                ],
+                "events": [
+                  {
+                    "startMs": 177390,
+                    "durationMs": 12359,
+                    "segmentCount": 1,
+                    "focusExact": false,
+                    "musicOnly": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "official_score": {
+          "queries": [
+            {
+              "query": "アクセラレイト 吉田夜世 off vocal ドラムとそれ以外 ボーカル分轨 ustx",
+              "candidateIds": [
+                "1IWq9v0jjw5zb7LTzr-PRGVJJd-X7tdUo"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1IWq9v0jjw5zb7LTzr-PRGVJJd-X7tdUo",
+              "source_url": "https://drive.google.com/drive/folders/1IWq9v0jjw5zb7LTzr-PRGVJJd-X7tdUo",
+              "title": "アクセラレイト — off vocal・二次創作等利用規約",
+              "artists": [
+                "吉田夜世",
+                "初音ミク"
+              ],
+              "format": "公开文件夹目录 HTML",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "instrumental_parts_only",
+              "reason": "实际下载作者公开附件目录。三条 WAV 分别为全伴奏、仅鼓、无鼓，另有利用规约；目录未提供声乐工程或人声素材。全伴奏文件此前已实际下载验证，本轮未重复下载三条 WAV。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0444-0583-0560-publisher-residuals.json",
+              "folderSha256": "8df6c786ce9f16e8355bcc2b5bb1c27a2148d5633d0e12350d5deca7f5908234",
+              "publicEntries": [
+                {
+                  "fileId": "1RUXf2xJb4fmdjl88OA65hQIGqNDajvjI",
+                  "filename": "Accelerate_offvo2mix_BPM170(DrumsOnly).wav"
+                },
+                {
+                  "fileId": "1utdRR_yBm7ux3awWwtphWOXLMOvN0BTF",
+                  "filename": "Accelerate_offvo2mix_BPM170(NoDrums).wav"
+                },
+                {
+                  "fileId": "1QA8v5VXiDQKmyl7w0VVCczP656clhiRK",
+                  "filename": "Accelerate_offvo2mix_BPM170.wav"
+                },
+                {
+                  "fileId": "1lG7ai1L59yo57J2gVr_fnpk9UzOYxFMQ",
+                  "filename": "利用規約.txt"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "baseCommit": "0f0999fc",
+        "row": 29,
+        "gameCueSeconds": [
+          102.0005,
+          109.09975
+        ],
+        "priorMappedOriginalAudioStartSeconds": 185.07675,
+        "previousReport": "reports/word-timing-search-2026-11-27-native-0444-0583-terminal-score.json",
+        "disposition": "作者附件及独立发行字幕均无该尾段声乐词点；现有可编辑工程的最晚唱次在剪后伴奏时段以前。"
+      },
+      "adopted": false
+    },
+    {
+      "musicId": 560,
+      "title": "アイリッド",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "ぬゆり アイリッド 焼却して命を使い切って MIDI VSQX ゲームサイズ ボーカル 公式 inst",
+              "candidateIds": [
+                "Pr4OUUAXbZI"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Pr4OUUAXbZI",
+              "source_url": "https://www.youtube.com/watch?v=Pr4OUUAXbZI",
+              "title": "ぬゆり - アイリッド / flower : EYELID",
+              "artists": [
+                "ぬゆり",
+                "flower"
+              ],
+              "format": "作者发行说明／JSON3 自動字幕",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "other_recording_without_target_native_units",
+              "reason": "实拉作者 flower 版的日语字幕。无手工轨，目标完整版句附近的自动识别含同音误写，说明仅链接单一 MP3 伴奏。这是不同录音。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0444-0583-0560-publisher-residuals.json",
+              "humanSubtitleKinds": [],
+              "automaticCaptions": {
+                "recordKind": "automatic_speech_recognition",
+                "rawFormat": "JSON3",
+                "sha256": "223b85d74ba6938f4f79c684e987d57506d66324b5ebf157157760ee29a60e22",
+                "eventCount": 82,
+                "windowMs": [
+                  101000,
+                  108000
+                ],
+                "events": [
+                  {
+                    "startMs": 94040,
+                    "durationMs": 11200,
+                    "segmentCount": 7,
+                    "focusExact": false,
+                    "musicOnly": false
+                  },
+                  {
+                    "startMs": 98840,
+                    "durationMs": 10440,
+                    "segmentCount": 8,
+                    "focusExact": false,
+                    "musicOnly": false
+                  },
+                  {
+                    "startMs": 105240,
+                    "durationMs": 4040,
+                    "segmentCount": 3,
+                    "focusExact": false,
+                    "musicOnly": false
+                  }
+                ]
+              },
+              "attachmentId": "w4jd6ob80tj63yxbsnfb1"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "baseCommit": "0f0999fc",
+        "row": 19,
+        "gameCueSeconds": [
+          64.2215,
+          67.4645
+        ],
+        "previousReport": "reports/word-timing-search-2026-11-27-native-0415-0560-0583-cut-and-score.json",
+        "disposition": "完整录音出版源仅提供文本附近自动识别，原有 QRC 和 VPR 已证实对应完整版被剪段，仍无新实装证据。"
+      },
+      "adopted": false
+    }
+  ]
+}

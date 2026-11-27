@@ -1,0 +1,1885 @@
+{
+  "date": "2026-11-27",
+  "scope": "检查 0492 的三个实装唱次、原生 QRC 和独立声乐谱，修正主词映射并恢复两次应答。",
+  "songs": [
+    {
+      "musicId": 492,
+      "title": "私は雨",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "私は雨 25時、ナイトコードで。 鏡音レン だれ(だれだれ) 保存されたQRC",
+              "candidateIds": [
+                "485348918"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "485348918",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0012XXPl0oRb7U",
+              "title": "私は雨 (我即是雨)",
+              "artists": [
+                "25時、ナイトコードで。",
+                "鏡音レン"
+              ],
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "同一默认录音的已拉文件第 20 行逐字列明主唱及两个应答。采用未映射的四个原生字并纠正首词绑定。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "befd782a8815da221526a71d009800ebc57ace115dc018440b76beb52f433b48",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/485348918/source.words.json"
+            }
+          ]
+        },
+        "cover_score": {
+          "queries": [
+            {
+              "query": "私は雨 重音テト BV15c8RzKEZe VSQX 配布 ver. SEKAI",
+              "candidateIds": [
+                "BV15c8RzKEZe",
+                "OQ2ZisjjFGM",
+                "sF8i9baUEdU",
+                "lKw3ACzT",
+                "lHZj2D5Y",
+                "MLp0VSBR"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "lKw3ACzT",
+              "source_url": "https://www.youtube.com/watch?v=OQ2ZisjjFGM",
+              "title": "我是雨 完整覆盖的 VSQx",
+              "artists": [
+                "VOCALOID ALL ⭐️ STARS",
+                "稲葉曇"
+              ],
+              "format": "VSQx",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "confirms_native_QRC_occurrences",
+              "reason": "读取可编辑工程，主唱一声、合声两声分别独立着谱。只用于对照原生 QRC 的语音归属。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "a41ee54de3a35c89a72e0ace3be9b14cf5c9ec26686e92568c9f49874dfa9820",
+              "fileDistribution": "https://www.youtube.com/watch?v=OQ2ZisjjFGM"
+            },
+            {
+              "id": "lHZj2D5Y",
+              "source_url": "https://www.youtube.com/watch?v=sF8i9baUEdU",
+              "title": "Watashi wa ame.vsqx",
+              "artists": [
+                "VOCALOID ALL ⭐️ STARS",
+                "稲葉曇"
+              ],
+              "format": "VSQx",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "confirms_native_QRC_occurrences",
+              "reason": "读取可编辑工程，主唱一声、合声两声分别独立着谱。只用于对照原生 QRC 的语音归属。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "8e2a8cda5a5a0c06a32a6e05a6ef1857d28cba4a74d10f9dd8c4a3b718e72d6a",
+              "fileDistribution": "https://mega.nz/folder/BaxxVbaD#OAqLn0VPcNRY5UIGdBFjLA"
+            },
+            {
+              "id": "MLp0VSBR",
+              "source_url": "https://www.youtube.com/watch?v=sF8i9baUEdU",
+              "title": "Watashi wa ame edit.vsqx",
+              "artists": [
+                "VOCALOID ALL ⭐️ STARS",
+                "稲葉曇"
+              ],
+              "format": "VSQx",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "confirms_native_QRC_occurrences",
+              "reason": "读取可编辑工程，主唱一声、合声两声分别独立着谱。只用于对照原生 QRC 的语音归属。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "2e37e83e09e41fdf6bdf302ad71d25c8f4e29eb7e9b6df9b2d1708446ab3ad1f",
+              "fileDistribution": "https://mega.nz/folder/BaxxVbaD#OAqLn0VPcNRY5UIGdBFjLA"
+            },
+            {
+              "id": "FfR1jbCa",
+              "source_url": "https://www.youtube.com/watch?v=sF8i9baUEdU",
+              "title": "私は雨_oke SEKAI.wav",
+              "artists": [
+                "VOCALOID ALL ⭐️ STARS",
+                "稲葉曇"
+              ],
+              "format": "WAV",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "recording_corroboration_only",
+              "reason": "实拉发布目录内的游戏剪辑伴奏，借此隔离默认实装人声。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "6814d367ca569e21c88e71177e57f0a8ccb1a86c019041a417e0b6b57583c8dc",
+              "fileDistribution": "https://mega.nz/folder/BaxxVbaD#OAqLn0VPcNRY5UIGdBFjLA"
+            }
+          ]
+        },
+        "bilibili": {
+          "queries": [
+            {
+              "query": "BV15c8RzKEZe 我是雨 重音テトSV VSQX",
+              "candidateIds": [
+                "BV15c8RzKEZe"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "BV15c8RzKEZe",
+              "source_url": "https://www.bilibili.com/video/BV15c8RzKEZe/",
+              "title": "【重音テトSV】我是雨 / 私は雨（Full ver.）【稻葉曇】【Synthesizer V カバー】",
+              "artists": [
+                "枫笙ノ咒",
+                "重音テト"
+              ],
+              "format": "视频元数据 JSON",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "links_actual_score",
+              "reason": "实际读取视频说明，链接到 OQ2ZisjjFGM 的可下载 VSQx 并经追踪取得两套谱。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "c03d8ff27f38648a1c5bb1b7ef3ff91fab20a639ed77f813ac7d945cf55c12d2"
+            }
+          ]
+        },
+        "publisher": {
+          "queries": [
+            {
+              "query": "稲葉曇 私は雨 だれ 公開分轨 2DMV 歌愛ユキ 鏡音レン",
+              "candidateIds": [
+                "EEk4JGzqoFg",
+                "91E_W8JhSjs",
+                "15UYe4ODIegVvrhT2PclO1Ky3BjgCcjHl"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "EEk4JGzqoFg",
+              "source_url": "https://www.youtube.com/watch?v=EEk4JGzqoFg",
+              "title": "稲葉曇『私は雨』Vo. 歌愛ユキ",
+              "artists": [
+                "inabakumori"
+              ],
+              "format": "MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "exact_playable_vocal_recording",
+              "reason": "与可玩歌愛ユキ在目标固定 +8.583438 秒的游戏时钟定位关系，转看画面只是主唱整行。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "d462ce4b6c9c01d414517137c539df01fc1ce90b14328250986e276b9f325e36"
+            },
+            {
+              "id": "91E_W8JhSjs",
+              "source_url": "https://www.youtube.com/watch?v=91E_W8JhSjs",
+              "title": "私は雨 / 25時、ナイトコードで。 × 鏡音レン",
+              "artists": [
+                "プロジェクトセカイ カラフルステージ! feat. 初音ミク"
+              ],
+              "format": "MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "exact_default_vocal_recording",
+              "reason": "与默认可玩录音直接吻合，主词逐步显现；两个发光区域没有写出第三个独立应答。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "935abe566bf25af0bc2c184f3c60efc8561f7d4c6ecf46a8115a07302b92e343"
+            },
+            {
+              "id": "15UYe4ODIegVvrhT2PclO1Ky3BjgCcjHl",
+              "source_url": "https://drive.google.com/file/d/15UYe4ODIegVvrhT2PclO1Ky3BjgCcjHl/view",
+              "title": "私は雨 — 公式ボーカル",
+              "artists": [
+                "稲葉曇",
+                "歌愛ユキ",
+                "初音ミク"
+              ],
+              "format": "WAV",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "recording_corroboration_only",
+              "reason": "下载公开人声文件与伴奏。可对应实际 VS 歌唱，清楚区分三次发音，具体字元采用既有 QRC。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "folder": "https://drive.google.com/drive/folders/1wokkCAMhrIQWqmQQsD_3ozrS2nOEvHft",
+              "vocalSha256": "4349bdd0839ed36962f6d404a416304290c1fd688d149f6b9d44a8b0db1d51f2",
+              "instrumentalSha256": "86b1fe45295a4a4bbe09d6398e75287ddae076eeeaa84543194f208078b55838"
+            }
+          ]
+        },
+        "bowlroll": {
+          "queries": [
+            {
+              "query": "私は雨 だれ だれ おけみみ UST 配布",
+              "candidateIds": [
+                "317195"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "317195",
+              "source_url": "https://bowlroll.net/file/317195",
+              "title": "私は雨_ust",
+              "artists": [
+                "おけみみ"
+              ],
+              "format": "HTML／UST ZIP 下载表单",
+              "status": "public_form_failed",
+              "pulled": false,
+              "hasLyricWordUnits": false,
+              "decision": "download_authentication_required",
+              "reason": "读取公开页面；公开表单未提供下载凭证，空填查询失败，未取得工程。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "pageSha256": "e039c451dc84c3798fddb45f7bbe0936d5b4d2994ddbc9f8bfb4823631843ddf"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "私は雨 おけみみ 宵雨らいな だれ 合声 UST",
+              "candidateIds": [
+                "jb9wCEH5DTc",
+                "8XL-r0jLomY"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "jb9wCEH5DTc",
+              "source_url": "https://www.youtube.com/watch?v=jb9wCEH5DTc",
+              "title": "ゆっくり霊夢が私は雨を歌ってくれたそうです【ust配布】",
+              "artists": [
+                "おけみみ"
+              ],
+              "format": "MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "cover_audio_reference_only",
+              "reason": "实拉 UST 的合成示例，仅用于确认发布资料，无可映射的实装词点。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "605ec22ce8c0a83ead8f0b7a5628da2a961d0928edee3530863f9739c46db984"
+            },
+            {
+              "id": "8XL-r0jLomY",
+              "source_url": "https://www.youtube.com/watch?v=8XL-r0jLomY",
+              "title": "【宵雨らいな-Storm-（ベータ版）】私は雨【UTAUカバー】",
+              "artists": [
+                "Raina"
+              ],
+              "format": "MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "cover_audio_reference_only",
+              "reason": "实拉 UST 的合成示例，仅用于确认发布资料，无可映射的实装词点。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "5cccab7a1279345b9e18e72923f4ed7e496c8fabe071a810e230030697690107"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "私は雨 ばにらあいす 黯冥ダスト UST",
+              "candidateIds": [
+                "sm43680466"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm43680466",
+              "source_url": "https://www.nicovideo.jp/watch/sm43680466",
+              "title": "【黯冥ダスト】私は雨【UTAUカバー】",
+              "artists": [
+                "ばにらあいす"
+              ],
+              "format": "MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "cover_score_not_linked",
+              "reason": "取回合成翻唱，说明未列公开工程文件。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "716052a03f77aee83a31bb7906bf7f744c60fed51edec9eb8cad993a064f792e"
+            }
+          ]
+        },
+        "color_lyrics": {
+          "queries": [
+            {
+              "query": "私は雨 だれ だれ 鏡音レン プロセカ 歌詞 パート分け",
+              "candidateIds": [
+                "12848916241",
+                "ywn1zv7er7"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "12848916241",
+              "source_url": "https://ameblo.jp/prsk-utwr/entry-12848916241.html",
+              "title": "【プロセカ】私は雨　歌詞パート分け",
+              "artists": [
+                "プロセカ パート分け"
+              ],
+              "format": "HTML",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "corroborates_two_chorus_repeats",
+              "reason": "实拉独立默认阵容的游戏分唱稿。该处正文归镜音レン，待核括注只有两次。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "81fd3d6a53b8fefd8d0b687f8a067900276b04a1e86e80e53d99349f138d2351"
+            },
+            {
+              "id": "ywn1zv7er7",
+              "source_url": "https://www.marumaru-x.com/japanese-song/play-ywn1zv7er7",
+              "title": "私は雨",
+              "artists": [
+                "25時、ナイトコードで。",
+                "鏡音レン"
+              ],
+              "format": "HTML",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "lead_text_only",
+              "reason": "实拉跟唱页面，目标文只写一次主唱正文。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+              "sha256": "18666dd3684719561787748dbe238ac4e138cadb568b89e27722aeb13445c55b"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "row": 12,
+        "baseCommit": "0f0999fc",
+        "beforePlaybackSha256": "102c9ed51d75f51f54402e7a59b6b6e42f96c225ef4448bb66ef328a515abcf6",
+        "previousEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+        "oldDisplayText": "だれ (だれ だれ だれ) かのようには",
+        "oldTranslation": "无法像 (某人 某人 某人) 那样",
+        "oldRomaji": "dare- (dare dare dare) -ka no you ni wa",
+        "oldBilingualSegments": [
+          {
+            "text": "だれ ",
+            "performerIds": [
+              "歌唱者-23"
+            ],
+            "ruby": [
+              {
+                "text": "だれ "
+              }
+            ]
+          },
+          {
+            "text": "(だれ だれ だれ) ",
+            "performerIds": [
+              "歌唱者-17"
+            ],
+            "ruby": [
+              {
+                "text": "(だれ だれ だれ) "
+              }
+            ]
+          },
+          {
+            "text": "かのようには",
+            "performerIds": [
+              "歌唱者-23"
+            ],
+            "ruby": [
+              {
+                "text": "かのようには"
+              }
+            ]
+          }
+        ],
+        "correctedDisplayText": "だれ (だれ だれ) かのようには",
+        "correctedTranslation": "无法像 (某人 某人) 那样",
+        "correctedRomaji": "dare (dare dare) kano you ni wa",
+        "gameDisplayBounds": [
+          66.913336,
+          69.393899
+        ],
+        "oldMisassignedLeadUnits": [
+          {
+            "from": 0,
+            "to": 1,
+            "start": 67.697514,
+            "end": 67.889558
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "start": 67.889558,
+            "end": 68.161619
+          }
+        ],
+        "correctedLeadUnits": [
+          {
+            "from": 0,
+            "to": 1,
+            "start": 66.913336,
+            "end": 67.113381
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "start": 67.113381,
+            "end": 67.313427
+          }
+        ],
+        "twoVerifiedEchoes": [
+          {
+            "from": 4,
+            "to": 5,
+            "start": 67.313427,
+            "end": 67.513472
+          },
+          {
+            "from": 5,
+            "to": 6,
+            "start": 67.513472,
+            "end": 67.697514
+          },
+          {
+            "from": 7,
+            "to": 8,
+            "start": 67.697514,
+            "end": 67.889558
+          },
+          {
+            "from": 8,
+            "to": 9,
+            "start": 67.889558,
+            "end": 68.161619
+          }
+        ],
+        "remainingMainWords": {
+          "timingPreserved": true,
+          "displayOffsetChange": -3
+        },
+        "nativeRows": 20,
+        "rawQrcUnits": [
+          {
+            "text": "だ",
+            "start_ms": 58554,
+            "duration_ms": 200,
+            "end_ms": 58754,
+            "end_is_explicit": true,
+            "gap_before_ms": null
+          },
+          {
+            "text": "れ",
+            "start_ms": 58754,
+            "duration_ms": 200,
+            "end_ms": 58954,
+            "end_is_explicit": true,
+            "gap_before_ms": 0
+          },
+          {
+            "text": "だ",
+            "start_ms": 58954,
+            "duration_ms": 200,
+            "end_ms": 59154,
+            "end_is_explicit": true,
+            "gap_before_ms": 0
+          },
+          {
+            "text": "れ",
+            "start_ms": 59154,
+            "duration_ms": 184,
+            "end_ms": 59338,
+            "end_is_explicit": true,
+            "gap_before_ms": 0
+          },
+          {
+            "text": "だ",
+            "start_ms": 59338,
+            "duration_ms": 192,
+            "end_ms": 59530,
+            "end_is_explicit": true,
+            "gap_before_ms": 0
+          },
+          {
+            "text": "れ",
+            "start_ms": 59530,
+            "duration_ms": 272,
+            "end_ms": 59802,
+            "end_is_explicit": true,
+            "gap_before_ms": 0
+          },
+          {
+            "text": "か",
+            "start_ms": 59802,
+            "duration_ms": 216,
+            "end_ms": 60018,
+            "end_is_explicit": true,
+            "gap_before_ms": 0
+          }
+        ],
+        "rawQrcClock": {
+          "rate": 1.0002269985049113,
+          "offsetSeconds": 8.346044390980534,
+          "anchorCount": 8,
+          "maxAnchorResidualSeconds": 0.0
+        },
+        "transcription": {
+          "tempoBpm": 144,
+          "ticksPerQuarter": 480,
+          "columns": [
+            "startTick",
+            "endTick",
+            "lyric",
+            "phonemes",
+            "midiNote"
+          ],
+          "files": {
+            "lKw3ACzT": {
+              "filename": "我是雨 完整覆盖的 VSQx",
+              "publisherVideoId": "OQ2ZisjjFGM",
+              "sha256": "a41ee54de3a35c89a72e0ace3be9b14cf5c9ec26686e92568c9f49874dfa9820",
+              "units": {
+                "vocal": [
+                  [
+                    75480,
+                    75540,
+                    "da",
+                    "d a",
+                    66
+                  ],
+                  [
+                    75540,
+                    75570,
+                    "-",
+                    "-",
+                    66
+                  ],
+                  [
+                    75570,
+                    75660,
+                    "a",
+                    "a",
+                    68
+                  ],
+                  [
+                    75660,
+                    75720,
+                    "-",
+                    "-",
+                    68
+                  ],
+                  [
+                    75720,
+                    75900,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    75900,
+                    75960,
+                    "-",
+                    "-",
+                    66
+                  ],
+                  [
+                    76920,
+                    77040,
+                    "ka",
+                    "k a",
+                    59
+                  ],
+                  [
+                    77040,
+                    77160,
+                    "-",
+                    "-",
+                    59
+                  ],
+                  [
+                    77160,
+                    77280,
+                    "no",
+                    "n o",
+                    59
+                  ]
+                ],
+                "harm": [
+                  [
+                    75480,
+                    75540,
+                    "da",
+                    "d a",
+                    63
+                  ],
+                  [
+                    75540,
+                    75570,
+                    "-",
+                    "-",
+                    63
+                  ],
+                  [
+                    75570,
+                    75660,
+                    "a",
+                    "a",
+                    64
+                  ],
+                  [
+                    75660,
+                    75720,
+                    "-",
+                    "-",
+                    64
+                  ],
+                  [
+                    75720,
+                    75900,
+                    "re",
+                    "4 e",
+                    61
+                  ],
+                  [
+                    75900,
+                    75960,
+                    "-",
+                    "-",
+                    61
+                  ],
+                  [
+                    76920,
+                    77040,
+                    "ka",
+                    "k a",
+                    59
+                  ],
+                  [
+                    77040,
+                    77160,
+                    "-",
+                    "-",
+                    59
+                  ],
+                  [
+                    77160,
+                    77280,
+                    "no",
+                    "n o",
+                    59
+                  ]
+                ],
+                "L": [
+                  [
+                    75960,
+                    76140,
+                    "da",
+                    "d a",
+                    64
+                  ],
+                  [
+                    76140,
+                    76200,
+                    "-",
+                    "-",
+                    64
+                  ],
+                  [
+                    76200,
+                    76350,
+                    "re",
+                    "4 e",
+                    63
+                  ],
+                  [
+                    76350,
+                    76380,
+                    "-",
+                    "-",
+                    63
+                  ],
+                  [
+                    76380,
+                    76440,
+                    "*",
+                    "*",
+                    63
+                  ],
+                  [
+                    76440,
+                    76620,
+                    "da",
+                    "d a",
+                    64
+                  ],
+                  [
+                    76620,
+                    76680,
+                    "-",
+                    "-",
+                    64
+                  ],
+                  [
+                    76680,
+                    76860,
+                    "re",
+                    "4 e",
+                    63
+                  ],
+                  [
+                    76860,
+                    76920,
+                    "-",
+                    "-",
+                    63
+                  ]
+                ],
+                "cho": [
+                  [
+                    75960,
+                    76140,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    76140,
+                    76200,
+                    "-",
+                    "-",
+                    68
+                  ],
+                  [
+                    76200,
+                    76350,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    76350,
+                    76380,
+                    "-",
+                    "-",
+                    66
+                  ],
+                  [
+                    76380,
+                    76440,
+                    "*",
+                    "*",
+                    66
+                  ],
+                  [
+                    76440,
+                    76620,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    76620,
+                    76680,
+                    "-",
+                    "-",
+                    68
+                  ],
+                  [
+                    76680,
+                    76860,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    76860,
+                    76920,
+                    "-",
+                    "-",
+                    66
+                  ]
+                ],
+                "R": [
+                  [
+                    75960,
+                    76140,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    76140,
+                    76200,
+                    "-",
+                    "-",
+                    73
+                  ],
+                  [
+                    76200,
+                    76350,
+                    "re",
+                    "4 e",
+                    71
+                  ],
+                  [
+                    76350,
+                    76380,
+                    "-",
+                    "-",
+                    71
+                  ],
+                  [
+                    76380,
+                    76440,
+                    "*",
+                    "*",
+                    71
+                  ],
+                  [
+                    76440,
+                    76620,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    76620,
+                    76680,
+                    "-",
+                    "-",
+                    73
+                  ],
+                  [
+                    76680,
+                    76860,
+                    "re",
+                    "4 e",
+                    71
+                  ],
+                  [
+                    76860,
+                    76920,
+                    "-",
+                    "-",
+                    71
+                  ]
+                ]
+              }
+            },
+            "lHZj2D5Y": {
+              "filename": "Watashi wa ame.vsqx",
+              "publisherVideoId": "sF8i9baUEdU",
+              "sha256": "8e2a8cda5a5a0c06a32a6e05a6ef1857d28cba4a74d10f9dd8c4a3b718e72d6a",
+              "units": {
+                "vocal": [
+                  [
+                    75480,
+                    75720,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    75720,
+                    75960,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    76920,
+                    77160,
+                    "ka",
+                    "k a",
+                    59
+                  ],
+                  [
+                    77160,
+                    77400,
+                    "no",
+                    "n o",
+                    59
+                  ]
+                ],
+                "harm": [
+                  [
+                    75480,
+                    75720,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    75720,
+                    75960,
+                    "re",
+                    "4 e",
+                    71
+                  ],
+                  [
+                    76920,
+                    77160,
+                    "ka",
+                    "k a",
+                    63
+                  ],
+                  [
+                    77160,
+                    77400,
+                    "no",
+                    "n o",
+                    63
+                  ]
+                ],
+                "cho": [
+                  [
+                    75960,
+                    76200,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    76200,
+                    76440,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    76440,
+                    76680,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    76680,
+                    76920,
+                    "re",
+                    "4 e",
+                    66
+                  ]
+                ],
+                "L": [
+                  [
+                    75960,
+                    76200,
+                    "da",
+                    "d a",
+                    64
+                  ],
+                  [
+                    76200,
+                    76440,
+                    "re",
+                    "4 e",
+                    63
+                  ],
+                  [
+                    76440,
+                    76680,
+                    "da",
+                    "d a",
+                    64
+                  ],
+                  [
+                    76680,
+                    76920,
+                    "re",
+                    "4 e",
+                    63
+                  ]
+                ],
+                "R": [
+                  [
+                    75960,
+                    76200,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    76200,
+                    76440,
+                    "re",
+                    "4 e",
+                    71
+                  ],
+                  [
+                    76440,
+                    76680,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    76680,
+                    76920,
+                    "re",
+                    "4 e",
+                    71
+                  ]
+                ]
+              }
+            },
+            "MLp0VSBR": {
+              "filename": "Watashi wa ame edit.vsqx",
+              "publisherVideoId": "sF8i9baUEdU",
+              "sha256": "2e37e83e09e41fdf6bdf302ad71d25c8f4e29eb7e9b6df9b2d1708446ab3ad1f",
+              "units": {
+                "vocal": [
+                  [
+                    75480,
+                    75540,
+                    "da",
+                    "d a",
+                    66
+                  ],
+                  [
+                    75540,
+                    75570,
+                    "-",
+                    "-",
+                    66
+                  ],
+                  [
+                    75570,
+                    75660,
+                    "a",
+                    "a",
+                    68
+                  ],
+                  [
+                    75660,
+                    75720,
+                    "-",
+                    "-",
+                    68
+                  ],
+                  [
+                    75720,
+                    75900,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    75900,
+                    75960,
+                    "-",
+                    "-",
+                    66
+                  ],
+                  [
+                    76920,
+                    77040,
+                    "ka",
+                    "k a",
+                    59
+                  ],
+                  [
+                    77040,
+                    77160,
+                    "-",
+                    "-",
+                    59
+                  ],
+                  [
+                    77160,
+                    77280,
+                    "no",
+                    "n o",
+                    59
+                  ]
+                ],
+                "harm": [
+                  [
+                    75480,
+                    75540,
+                    "da",
+                    "d a",
+                    63
+                  ],
+                  [
+                    75540,
+                    75570,
+                    "-",
+                    "-",
+                    63
+                  ],
+                  [
+                    75570,
+                    75660,
+                    "a",
+                    "a",
+                    64
+                  ],
+                  [
+                    75660,
+                    75720,
+                    "-",
+                    "-",
+                    64
+                  ],
+                  [
+                    75720,
+                    75900,
+                    "re",
+                    "4 e",
+                    61
+                  ],
+                  [
+                    75900,
+                    75960,
+                    "-",
+                    "-",
+                    61
+                  ],
+                  [
+                    76920,
+                    77040,
+                    "ka",
+                    "k a",
+                    59
+                  ],
+                  [
+                    77040,
+                    77160,
+                    "-",
+                    "-",
+                    59
+                  ],
+                  [
+                    77160,
+                    77280,
+                    "no",
+                    "n o",
+                    59
+                  ]
+                ],
+                "L": [
+                  [
+                    75960,
+                    76140,
+                    "da",
+                    "d a",
+                    64
+                  ],
+                  [
+                    76140,
+                    76200,
+                    "-",
+                    "-",
+                    64
+                  ],
+                  [
+                    76200,
+                    76350,
+                    "re",
+                    "4 e",
+                    63
+                  ],
+                  [
+                    76350,
+                    76380,
+                    "-",
+                    "-",
+                    63
+                  ],
+                  [
+                    76380,
+                    76440,
+                    "*",
+                    "*",
+                    63
+                  ],
+                  [
+                    76440,
+                    76620,
+                    "da",
+                    "d a",
+                    64
+                  ],
+                  [
+                    76620,
+                    76680,
+                    "-",
+                    "-",
+                    64
+                  ],
+                  [
+                    76680,
+                    76860,
+                    "re",
+                    "4 e",
+                    63
+                  ],
+                  [
+                    76860,
+                    76920,
+                    "-",
+                    "-",
+                    63
+                  ]
+                ],
+                "cho": [
+                  [
+                    75960,
+                    76140,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    76140,
+                    76200,
+                    "-",
+                    "-",
+                    68
+                  ],
+                  [
+                    76200,
+                    76350,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    76350,
+                    76380,
+                    "-",
+                    "-",
+                    66
+                  ],
+                  [
+                    76380,
+                    76440,
+                    "*",
+                    "*",
+                    66
+                  ],
+                  [
+                    76440,
+                    76620,
+                    "da",
+                    "d a",
+                    68
+                  ],
+                  [
+                    76620,
+                    76680,
+                    "-",
+                    "-",
+                    68
+                  ],
+                  [
+                    76680,
+                    76860,
+                    "re",
+                    "4 e",
+                    66
+                  ],
+                  [
+                    76860,
+                    76920,
+                    "-",
+                    "-",
+                    66
+                  ]
+                ],
+                "R": [
+                  [
+                    75960,
+                    76140,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    76140,
+                    76200,
+                    "-",
+                    "-",
+                    73
+                  ],
+                  [
+                    76200,
+                    76350,
+                    "re",
+                    "4 e",
+                    71
+                  ],
+                  [
+                    76350,
+                    76380,
+                    "-",
+                    "-",
+                    71
+                  ],
+                  [
+                    76380,
+                    76440,
+                    "*",
+                    "*",
+                    71
+                  ],
+                  [
+                    76440,
+                    76620,
+                    "da",
+                    "d a",
+                    73
+                  ],
+                  [
+                    76620,
+                    76680,
+                    "-",
+                    "-",
+                    73
+                  ],
+                  [
+                    76680,
+                    76860,
+                    "re",
+                    "4 e",
+                    71
+                  ],
+                  [
+                    76860,
+                    76920,
+                    "-",
+                    "-",
+                    71
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "gameAndMedia": {
+          "defaultGameVocalId": 1468,
+          "defaultAssetbundle": "se_0492_01",
+          "defaultGameSha256": "ba303e21281e58647a28e98b9d2e3f58498f368d9525a6897027ab8e1e0291be",
+          "virtualSingerVocalId": 1030,
+          "virtualSingerAssetbundle": "vs_0492_01",
+          "virtualSingerGameSha256": "686920dca1c22664c8a80f347440768f4a36c49082f5651c365d43d5a6abe3a0",
+          "authorVideoVsGameWindows": [
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.96592,
+              "alternativeCorrelation": 0.613586
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.969554,
+              "alternativeCorrelation": 0.54691
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.971729,
+              "alternativeCorrelation": 0.576675
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.972949,
+              "alternativeCorrelation": 0.575563
+            },
+            {
+              "targetStart": 69.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.972974,
+              "alternativeCorrelation": 0.664364
+            },
+            {
+              "targetStart": 70.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.973858,
+              "alternativeCorrelation": 0.623003
+            },
+            {
+              "targetStart": 71.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.972762,
+              "alternativeCorrelation": 0.621806
+            }
+          ],
+          "authorWavAndGameWindows": [
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.63077,
+              "alternativeCorrelation": 0.442808
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.641946,
+              "alternativeCorrelation": 0.406012
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.656253,
+              "alternativeCorrelation": 0.412184
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.658176,
+              "alternativeCorrelation": 0.406106
+            },
+            {
+              "targetStart": 69.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.64455,
+              "alternativeCorrelation": 0.432774
+            },
+            {
+              "targetStart": 70.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.640068,
+              "alternativeCorrelation": 0.423369
+            },
+            {
+              "targetStart": 71.0,
+              "sourceMinusTarget": -8.583438,
+              "correlation": 0.620411,
+              "alternativeCorrelation": 0.457678
+            }
+          ],
+          "defaultVideoGameWindows": [
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.946354,
+              "alternativeCorrelation": 0.616482
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.946487,
+              "alternativeCorrelation": 0.549004
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.94786,
+              "alternativeCorrelation": 0.537159
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.947874,
+              "alternativeCorrelation": 0.490426
+            },
+            {
+              "targetStart": 69.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.949397,
+              "alternativeCorrelation": 0.579984
+            },
+            {
+              "targetStart": 70.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.945441,
+              "alternativeCorrelation": 0.584414
+            },
+            {
+              "targetStart": 71.0,
+              "sourceMinusTarget": -8.564063,
+              "correlation": 0.938981,
+              "alternativeCorrelation": 0.594012
+            }
+          ],
+          "defaultVisualFrameRate": 24,
+          "defaultVisualNotes": "在 PTS 58.58 秒附近出现正文字幕，58.71 秒起有背景光球。光球没有可识别歌词，也没有第四次唱词的单独视觉定位。",
+          "defaultIsolatedAcoustics": {
+            "sampleRate": 24000,
+            "backingMinusGameSec": -8.039292,
+            "backingFileId": "FfR1jbCa",
+            "alignmentColumns": [
+              "channel",
+              "band",
+              "gameWindowStart",
+              "backingMinusGame",
+              "correlation"
+            ],
+            "alignments": [
+              [
+                "mid",
+                "all",
+                65.0,
+                -8.039292,
+                0.78319
+              ],
+              [
+                "mid",
+                "all",
+                66.0,
+                -8.039292,
+                0.73708
+              ],
+              [
+                "mid",
+                "all",
+                67.0,
+                -8.039292,
+                0.78606
+              ],
+              [
+                "mid",
+                "all",
+                68.0,
+                -8.039292,
+                0.71646
+              ],
+              [
+                "mid",
+                "all",
+                69.0,
+                -8.039292,
+                0.73813
+              ],
+              [
+                "mid",
+                "low",
+                65.0,
+                -8.039292,
+                0.93298
+              ],
+              [
+                "mid",
+                "low",
+                66.0,
+                -8.039292,
+                0.97179
+              ],
+              [
+                "mid",
+                "low",
+                67.0,
+                -8.03925,
+                0.93212
+              ],
+              [
+                "mid",
+                "low",
+                68.0,
+                -8.039375,
+                0.83323
+              ],
+              [
+                "mid",
+                "low",
+                69.0,
+                -8.039292,
+                0.96349
+              ],
+              [
+                "mid",
+                "high",
+                65.0,
+                -8.039292,
+                0.58366
+              ],
+              [
+                "mid",
+                "high",
+                66.0,
+                -8.039292,
+                0.48888
+              ],
+              [
+                "mid",
+                "high",
+                67.0,
+                -8.039292,
+                0.682
+              ],
+              [
+                "mid",
+                "high",
+                68.0,
+                -8.03925,
+                0.5711
+              ],
+              [
+                "mid",
+                "high",
+                69.0,
+                -8.039292,
+                0.49737
+              ]
+            ],
+            "residualWindowMeasurements": [
+              {
+                "bounds": [
+                  66.913336,
+                  67.313427
+                ],
+                "residualRms": 0.193007,
+                "peaksHz": [
+                  [
+                    331.05,
+                    -28.48
+                  ],
+                  [
+                    553.71,
+                    -31.53
+                  ],
+                  [
+                    1245.12,
+                    -31.7
+                  ],
+                  [
+                    829.1,
+                    -32.39
+                  ],
+                  [
+                    278.32,
+                    -33.03
+                  ],
+                  [
+                    662.11,
+                    -33.53
+                  ],
+                  [
+                    410.16,
+                    -34.2
+                  ],
+                  [
+                    811.52,
+                    -36.26
+                  ],
+                  [
+                    495.12,
+                    -37.6
+                  ],
+                  [
+                    1116.21,
+                    -38.79
+                  ]
+                ]
+              },
+              {
+                "bounds": [
+                  67.313427,
+                  67.697514
+                ],
+                "residualRms": 0.201033,
+                "peaksHz": [
+                  [
+                    741.21,
+                    -28.68
+                  ],
+                  [
+                    996.09,
+                    -31.67
+                  ],
+                  [
+                    372.07,
+                    -31.99
+                  ],
+                  [
+                    975.59,
+                    -33.69
+                  ],
+                  [
+                    410.16,
+                    -34.01
+                  ],
+                  [
+                    328.12,
+                    -35.51
+                  ],
+                  [
+                    1110.35,
+                    -36.0
+                  ],
+                  [
+                    1491.21,
+                    -37.58
+                  ],
+                  [
+                    1321.29,
+                    -37.96
+                  ],
+                  [
+                    495.12,
+                    -38.93
+                  ]
+                ]
+              },
+              {
+                "bounds": [
+                  67.697514,
+                  68.161619
+                ],
+                "residualRms": 0.166607,
+                "peaksHz": [
+                  [
+                    275.39,
+                    -29.77
+                  ],
+                  [
+                    328.12,
+                    -33.04
+                  ],
+                  [
+                    990.23,
+                    -36.58
+                  ],
+                  [
+                    829.1,
+                    -36.66
+                  ],
+                  [
+                    656.25,
+                    -37.41
+                  ],
+                  [
+                    372.07,
+                    -37.77
+                  ],
+                  [
+                    416.02,
+                    -37.79
+                  ],
+                  [
+                    553.71,
+                    -39.35
+                  ],
+                  [
+                    741.21,
+                    -40.62
+                  ],
+                  [
+                    240.23,
+                    -40.89
+                  ]
+                ]
+              },
+              {
+                "bounds": [
+                  68.161619,
+                  68.377668
+                ],
+                "residualRms": 0.184985,
+                "peaksHz": [
+                  [
+                    278.32,
+                    -25.22
+                  ],
+                  [
+                    990.23,
+                    -34.92
+                  ],
+                  [
+                    559.57,
+                    -36.84
+                  ],
+                  [
+                    1491.21,
+                    -37.71
+                  ],
+                  [
+                    1081.05,
+                    -38.09
+                  ],
+                  [
+                    375.0,
+                    -38.33
+                  ],
+                  [
+                    1142.58,
+                    -38.65
+                  ],
+                  [
+                    1034.18,
+                    -39.04
+                  ],
+                  [
+                    1016.6,
+                    -39.05
+                  ],
+                  [
+                    1060.55,
+                    -39.88
+                  ]
+                ]
+              }
+            ],
+            "spectrogramSha256": "fd16e6c5a93bd06a93b7eb5b8a131988e5464784b137534c3c08f7b7f2ca4499",
+            "method": "固定伴奏时钟，按左右声道局部最小二乘拟合并扣除伴奏。三个候选窗内各有连续音节轨迹，与 QRC 和谱件的三次发音吻合。"
+          }
+        },
+        "lrcMirror": "原文 LRC 以及增强 LRC 已有相同的三个唱次及四个应答字；本轮同步中文 LRC 的应答次数。",
+        "decision": "保留三个可核发音，正文一声后有两次实际回答；去除分唱歌词中的重复计数。旧正文错误绑定的是第二次应答，绝对时间原样用于正确的应答字。",
+        "oldPlaybackSegments": [
+          {
+            "text": "だれ ",
+            "performerIds": [
+              "歌唱者-23"
+            ]
+          },
+          {
+            "text": "(だれ だれ だれ) ",
+            "performerIds": [
+              "歌唱者-17"
+            ]
+          },
+          {
+            "text": "かのようには",
+            "performerIds": [
+              "歌唱者-23"
+            ]
+          }
+        ]
+      },
+      "adopted": true,
+      "adoptedRows": [
+        12
+      ],
+      "adoptionEvidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json",
+      "maintenanceReview": {
+        "recordId": "485348918",
+        "decision": "adopted_additional_units",
+        "reason": "按同录音 QRC 的三次原生「だれ」，将主唱移回第一声并补齐两个应答。默认实装声轨和分唱复核均支持此次修正。",
+        "source_url": "https://y.qq.com/n/ryqq/songDetail/0012XXPl0oRb7U",
+        "evidence": "reports/word-timing-search-2026-11-27-native-0492-native-dare.json"
+      }
+    }
+  ]
+}

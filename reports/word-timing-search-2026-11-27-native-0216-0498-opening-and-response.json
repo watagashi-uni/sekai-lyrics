@@ -1,0 +1,565 @@
+{
+  "date": "2026-11-27",
+  "scope": "实装前奏独立呼声与第二段源文件应答时点",
+  "songs": [
+    {
+      "musicId": 216,
+      "title": "ルカルカ★ナイトフィーバー",
+      "wordTimingSearch": true,
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "ルカルカ★ナイトフィーバー ニコカラ ダメダメよ フォウッ",
+              "status": "ok",
+              "candidateIds": [
+                "sm6158433",
+                "sm6119955"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm6158433",
+              "title": "【ニコカラ】ルカルカ★ナイトフィーバー【巡音ルカ】",
+              "artists": [
+                "samfree",
+                "巡音ルカ"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm6158433",
+              "status": "ok",
+              "format": "MP4 滚动卡拉字幕",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "2009 年卡拉用独立滚动字幕标出开场的「フォウッ！」。作曲者的录音与卡拉伴奏都含同一个声样，三者在实际呼声窗等偏移互相校验。使用原画着色的起止帧，保留「ダメダメよ」原词点。",
+              "pulled": true,
+              "sha256": "db1f4cf75041ea1ff68efd7db732061cf38e4fbea81ba10a421ada76f80d9fd4"
+            },
+            {
+              "id": "sm6119955",
+              "title": "巡音ルカ「ルカルカ★ナイトフィーバー」【オリジナル曲】",
+              "artists": [
+                "samfree",
+                "巡音ルカ"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm6119955",
+              "status": "ok",
+              "format": "MP4 作者原作",
+              "hasLyricWordUnits": false,
+              "decision": "same_vocal_sample_confirmation",
+              "reason": "原作者公开影像用于核对同一个呼声的声纹，在片头没有单独定时字幕。",
+              "pulled": true,
+              "sha256": "fd131ca8b32654a530db691cfe414840b5e9f284bf1249d20382514bb4f6673c"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "107669200",
+              "title": "ルカルカ★ナイトフィーバー (露卡露卡★狂欢之夜)",
+              "artists": [
+                "巡音流歌 (巡音ルカ)"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000DtOGU3mPnIG",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107669200/source.words.json",
+              "sha256": "c290d3179338164476b934f651849e7f5165c100aef0afe138116b9c1d40bd6c",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "decision": "partial_use",
+              "reason": "同一个前奏中的「ダメダメよ」五个原生单元沿用；该 QRC 未标出独立 Woo。",
+              "priorEvidence": [
+                "reports/word-timing-search-2026-11-16-0216-remap.json"
+              ]
+            }
+          ]
+        },
+        "score_catalog": {
+          "queries": [
+            {
+              "query": "ルカルカ★ナイトフィーバー woo opening samfree MIDI karaoke",
+              "status": "metadata_only",
+              "candidateIds": [
+                "205617",
+                "145091"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "205617",
+              "source_url": "https://www.midishow.com/en/midi/lukaluka-night-fever-midi-download-205617",
+              "title": "ルカルカ★ナイトフィーバー／LUKALUKA★NIGHT FEVER",
+              "artists": [
+                "samfree（原曲）"
+              ],
+              "format": "MIDI 发布页",
+              "status": "metadata_only",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "not_adopted",
+              "reason": "查到该谱的公开索引。本批已从同一声样的滚动字幕取得起止，未拉谱。"
+            },
+            {
+              "id": "145091",
+              "source_url": "https://www.joysound.com/web/search/song/145091",
+              "title": "ルカルカ★ナイトフィーバー",
+              "artists": [
+                "samfree",
+                "巡音ルカ"
+              ],
+              "format": "卡拉记录索引",
+              "status": "metadata_only",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "not_adopted",
+              "reason": "索引给出发行号，未取得原生逐字数据。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameAssetbundle": "vs_0216_01",
+        "vocalId": 532,
+        "gameSha256": "14ccd2ca0a6eb8040f959f2cf0df35bf3a2dfa5c84e3dc44977fcd38d2e2871e",
+        "sourceMinusGameSeconds": -6.810125,
+        "sourceFrameRate": 30,
+        "sourceVisualChangingFrames": [
+          3.566666666666667,
+          3.8666666666666667
+        ],
+        "markType": "开头先出现黑边字幕，起点用首字首次转紫帧，终点用最后字与符号都转紫的首帧。",
+        "windowMatches": {
+          "gameToKaraoke": [
+            {
+              "targetStart": 10.46,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": -6.810125,
+              "ncc": 0.82389
+            },
+            {
+              "targetStart": 10.61,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": -6.810125,
+              "ncc": 0.83776
+            },
+            {
+              "targetStart": 10.78,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": -6.810062,
+              "ncc": 0.70458
+            }
+          ],
+          "gameToComposer": [
+            {
+              "targetStart": 10.46,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": -8.927437,
+              "ncc": 0.83424
+            },
+            {
+              "targetStart": 10.61,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": -8.927437,
+              "ncc": 0.83795
+            },
+            {
+              "targetStart": 10.78,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": -8.927437,
+              "ncc": 0.68222
+            }
+          ],
+          "composerToKaraoke": [
+            {
+              "targetStart": 1.65,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": 2.117375,
+              "ncc": 0.97172
+            },
+            {
+              "targetStart": 1.8,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": 2.117375,
+              "ncc": 0.95739
+            },
+            {
+              "targetStart": 2.0,
+              "windowSeconds": 0.18,
+              "bandHz": [
+                450,
+                3400
+              ],
+              "shift": 2.117313,
+              "ncc": 0.80547
+            }
+          ]
+        },
+        "playbackRow": 0,
+        "sourceText": "フォウッ！",
+        "wordUnits": [
+          {
+            "from": 8,
+            "to": 11,
+            "start": 10.376792,
+            "end": 10.676792
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 498,
+      "title": "はしる! とおく! とどく!",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "601942540",
+              "title": "はしる! とおく! とどく!",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003UrmMs4O5FHa",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/601942540/source.words.json",
+              "sha256": "826739145972795d6e44f78f1c05891d4629a0de3f1eb76b6bd67f7ec0cdf3c3",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "decision": "adopted_additional_units",
+              "reason": "保存的同实装 QRC 第 54 行有独立的「ワン・モア！」逐字，前一行原生时钟和现有正文九个起止点逐项一致。官方同录音 2DMV 在同一唱次独立打出这句。双语行尾延至真实呼声结束，并沿用独立 LRC 已保存的原生时间。",
+              "reviewedSourceRows": [
+                53,
+                54
+              ]
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "はしる! とおく! とどく! 薄塩指数 ワン・モア 2DMV",
+              "status": "ok",
+              "candidateIds": [
+                "Rz_UKkElk9U",
+                "qtvp9N2vvvo",
+                "X2EyJbzIHbs",
+                "hjBU-Ng5Y9A"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Rz_UKkElk9U",
+              "title": "はしる! とおく! とどく! / MORE MORE JUMP！ × 初音ミク",
+              "artists": [
+                "MORE MORE JUMP！",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=Rz_UKkElk9U",
+              "status": "ok",
+              "format": "官方 2DMV 独立标签",
+              "hasLyricWordUnits": true,
+              "decision": "confirms_same_occurrence",
+              "reason": "保存的同实装 QRC 第 54 行有独立的「ワン・モア！」逐字，前一行原生时钟和现有正文九个起止点逐项一致。官方同录音 2DMV 在同一唱次独立打出这句。双语行尾延至真实呼声结束，并沿用独立 LRC 已保存的原生时间。",
+              "pulled": true,
+              "sha256": "538d4d3f261018ffa924f30e7feabd2d906ed2bc4583d924c4df62c71cc0aeb8"
+            },
+            {
+              "id": "qtvp9N2vvvo",
+              "title": "【Project Sekai】[中文字幕] はしる! とおく! とどく! / MORE MORE JUMP！ × 初音ミク #はしるとおくとどく  #MMJ文字幕",
+              "artists": [
+                "MORE MORE JUMP！",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=qtvp9N2vvvo",
+              "status": "ok",
+              "format": "官方 2DMV 附中文译文",
+              "hasLyricWordUnits": true,
+              "decision": "corroborates_cue_text",
+              "reason": "同一实装发行的画面保留独立应答，时间以 QRC 的原生词点为准。",
+              "pulled": true,
+              "sha256": "95127a05f844df7192b4c21cc639c1b2f8ca12320ffc35fb9b69118b94a28cce"
+            },
+            {
+              "id": "X2EyJbzIHbs",
+              "title": "Hashiru! Tooku! Todoku! All Members Mirror Dance Practice Project Sekai はしる! とおく! とどく!",
+              "artists": [
+                "MORE MORE JUMP！",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=X2EyJbzIHbs",
+              "status": "ok",
+              "format": "MP4 编舞示范",
+              "hasLyricWordUnits": false,
+              "decision": "not_used",
+              "reason": "检索页关联此舞蹈示范，画面无原生歌词时间。",
+              "pulled": true,
+              "sha256": "3a22f164d3ce10405f816a590343e72fb682cd0ca8541c1592982f6feff5e0bb"
+            },
+            {
+              "id": "hjBU-Ng5Y9A",
+              "title": "はしる! とおく! とどく! (feat. 重音テト)",
+              "artists": [
+                "薄塩指数",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=hjBU-Ng5Y9A",
+              "status": "ok",
+              "format": "作者单曲音频",
+              "hasLyricWordUnits": false,
+              "decision": "alternative_recording",
+              "reason": "同时拉取重音テト版，当前采用默认实装阵容对应的原生来源。",
+              "pulled": true,
+              "sha256": "62ca95dfe0f13719a9c3da409d12e7004289d81a45a0bddc45f4cad7133dc015"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameAssetbundle": "se_0498_01",
+        "vocalId": 1534,
+        "gameSha256": "30c30354c7d54a0f75fedb81e87bcbbb14548dffecf36afac42a7db8d5ffa153",
+        "sourceCue": {
+          "sourceRow": 54,
+          "sourceMS": [
+            118602,
+            119342
+          ],
+          "sourceWords": [
+            {
+              "text": "ワ",
+              "start_ms": 118602,
+              "duration_ms": 240,
+              "end_ms": 118842,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            {
+              "text": "ン",
+              "start_ms": 118842,
+              "duration_ms": 20,
+              "end_ms": 118862,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            },
+            {
+              "text": "・",
+              "start_ms": 118862,
+              "duration_ms": 10,
+              "end_ms": 118872,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            },
+            {
+              "text": "モ",
+              "start_ms": 118872,
+              "duration_ms": 460,
+              "end_ms": 119332,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            },
+            {
+              "text": "ア",
+              "start_ms": 119332,
+              "duration_ms": 10,
+              "end_ms": 119342,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            },
+            {
+              "text": "！",
+              "start_ms": 119342,
+              "duration_ms": 0,
+              "end_ms": 119342,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            }
+          ],
+          "qrcToGameOffsetSeconds": -37.1345,
+          "matchedPriorWords": [
+            [
+              "ど",
+              116152,
+              116292,
+              79.0175,
+              79.1575
+            ],
+            [
+              "こ",
+              116292,
+              116602,
+              79.1575,
+              79.4675
+            ],
+            [
+              "ま",
+              116602,
+              116792,
+              79.4675,
+              79.6575
+            ],
+            [
+              "で",
+              116792,
+              116962,
+              79.6575,
+              79.8275
+            ],
+            [
+              "も",
+              116962,
+              117192,
+              79.8275,
+              80.0575
+            ],
+            [
+              "飛",
+              117192,
+              117642,
+              80.0575,
+              80.5075
+            ],
+            [
+              "ん",
+              117642,
+              117942,
+              80.5075,
+              80.8075
+            ],
+            [
+              "で",
+              117942,
+              118212,
+              80.8075,
+              81.0775
+            ],
+            [
+              "く",
+              118212,
+              118562,
+              81.0775,
+              81.4275
+            ]
+          ]
+        },
+        "sameRecordingVideo": {
+          "offset": 38.89,
+          "matches": [
+            {
+              "targetStart": 79.0,
+              "sourceMinusTarget": 38.89,
+              "correlation": 0.870919,
+              "alternativeCorrelation": 0.488647
+            },
+            {
+              "targetStart": 80.0,
+              "sourceMinusTarget": 38.89,
+              "correlation": 0.903828,
+              "alternativeCorrelation": 0.462124
+            },
+            {
+              "targetStart": 81.0,
+              "sourceMinusTarget": 38.89,
+              "correlation": 0.909848,
+              "alternativeCorrelation": 0.438851
+            },
+            {
+              "targetStart": 82.0,
+              "sourceMinusTarget": 38.89,
+              "correlation": 0.913725,
+              "alternativeCorrelation": 0.612007
+            },
+            {
+              "targetStart": 83.0,
+              "sourceMinusTarget": 38.89,
+              "correlation": 0.903534,
+              "alternativeCorrelation": 0.582093
+            }
+          ],
+          "visualFrames": [
+            120.416667,
+            121.083333
+          ]
+        },
+        "playbackRow": 13,
+        "priorRowEnd": 81.7995,
+        "newRowEnd": 82.2075,
+        "enhancedLrcCueAlreadyTimed": "01:21.446",
+        "nativeUnits": [
+          {
+            "from": 22,
+            "to": 23,
+            "start": 81.4675,
+            "end": 81.7075
+          },
+          {
+            "from": 23,
+            "to": 24,
+            "start": 81.7075,
+            "end": 81.7275
+          },
+          {
+            "from": 24,
+            "to": 25,
+            "start": 81.7275,
+            "end": 81.7375
+          },
+          {
+            "from": 25,
+            "to": 26,
+            "start": 81.7375,
+            "end": 82.1975
+          },
+          {
+            "from": 26,
+            "to": 27,
+            "start": 82.1975,
+            "end": 82.2075
+          }
+        ]
+      }
+    }
+  ]
+}
