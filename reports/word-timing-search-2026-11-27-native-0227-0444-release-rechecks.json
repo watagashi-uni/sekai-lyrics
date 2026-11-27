@@ -1,0 +1,567 @@
+{
+  "date": "2026-11-27",
+  "scope": "实际读取原始 QRC 并核对原版发行、独立游戏尺寸影像及作者字幕。",
+  "songs": [
+    {
+      "musicId": 227,
+      "title": "ONESELF",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "375441875",
+              "title": "ONESELF",
+              "artists": [
+                "Twinfield",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001G34nO4V8eUp",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "525f4588b6f44f05c71016e9122521019a623d548bb92ab5d3f5722e1a20d0d1",
+              "hasLyricWordUnits": true,
+              "decision": "retained_existing_word_units",
+              "reason": "重新从 yokohama 实拉原生 QRC，正文对应时钟沿用已核验记录；目标各段与这份源的可用范围见下方逐段核对。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/375441875/source.words.json"
+            }
+          ]
+        },
+        "publisher": {
+          "queries": [
+            {
+              "query": "ONESELF Twinfield Bandcamp 官方字幕/游戏剪辑音轨",
+              "status": "ok",
+              "candidateIds": [
+                "oneself",
+                "hEj5ztCi_-c"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "oneself",
+              "title": "ONESELF",
+              "artists": [
+                "Twinfield",
+                "初音ミク"
+              ],
+              "source_url": "https://twinfieldnex.bandcamp.com/track/oneself",
+              "format": "静态歌词/作者发行页",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "097d8bb8abca5ab919fe38469e8aee52a8b3829487e33e4baa230e6a911a7ba3",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_text_only",
+              "reason": "实际取得公开发行页，长版中有不同写法的两遍正文。网页歌词只有文字，无对应游戏末段的原生字词时间。"
+            },
+            {
+              "id": "hEj5ztCi_-c",
+              "title": "ONESELF",
+              "artists": [
+                "Twinfield",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=hEj5ztCi_-c",
+              "format": "正式发行音频",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "256016682c93b4ca507c8ae3f89232d5962cb750e7b0d067574b7d9f075a5a27",
+              "hasLyricWordUnits": false,
+              "decision": "recording_clock_confirmation",
+              "reason": "实拉正式长版重测。接近游戏目标的伴奏峰落在长版 110 秒附近；与 QRC 中该遍原生唱词的发生位置不同。"
+            }
+          ]
+        },
+        "piano_cover": {
+          "queries": [
+            {
+              "query": "ONESELF Twinfield ゲームサイズ ピアノ 初音ミク 末段歌词",
+              "status": "ok",
+              "candidateIds": [
+                "DVRRiTNNL28"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "DVRRiTNNL28",
+              "title": "ONESELF [Game Size] (piano)",
+              "artists": [
+                "Twinfield（原曲）"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=DVRRiTNNL28",
+              "format": "MP4/钢琴琴键动画",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "0b749c878a820465969854b446d1b0a292ba4eab6446b86d1f5451f689f465c5",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "实际拉取游戏尺寸钢琴版本，末段只有琴键和分层音符动画，无歌词词点。音轨为钢琴重新演奏。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameVocalId": 562,
+        "remainingRows": [
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "retainedEvidence": "reports/word-timing-search-2026-11-27-native-0227-0269-0336-voice-overlays.json",
+        "qrcTargetSpellingOccurrences": [
+          {
+            "row": 25,
+            "text": "愛されたいから",
+            "sourceMs": [
+              63539,
+              64923
+            ],
+            "nativeUnitCount": 7
+          },
+          {
+            "row": 26,
+            "text": "どうしても歌いたい",
+            "sourceMs": [
+              64923,
+              66402
+            ],
+            "nativeUnitCount": 9
+          },
+          {
+            "row": 27,
+            "text": "焦がれて枯れた",
+            "sourceMs": [
+              66618,
+              67798
+            ],
+            "nativeUnitCount": 7
+          },
+          {
+            "row": 28,
+            "text": "声をあげたメーデー",
+            "sourceMs": [
+              67798,
+              69377
+            ],
+            "nativeUnitCount": 9
+          },
+          {
+            "row": 29,
+            "text": "秒速で過ぎてく急逝",
+            "sourceMs": [
+              69378,
+              70847
+            ],
+            "nativeUnitCount": 9
+          },
+          {
+            "row": 30,
+            "text": "遍く瞳の救難信号",
+            "sourceMs": [
+              70848,
+              72294
+            ],
+            "nativeUnitCount": 8
+          },
+          {
+            "row": 58,
+            "text": "愛されたいから",
+            "sourceMs": [
+              179703,
+              181136
+            ],
+            "nativeUnitCount": 7
+          },
+          {
+            "row": 59,
+            "text": "どうしても歌いたい",
+            "sourceMs": [
+              181136,
+              182510
+            ],
+            "nativeUnitCount": 9
+          },
+          {
+            "row": 60,
+            "text": "焦がれて枯れた声をあげた生命",
+            "sourceMs": [
+              182717,
+              185556
+            ],
+            "nativeUnitCount": 13
+          },
+          {
+            "row": 61,
+            "text": "秒速で過ぎてく急逝",
+            "sourceMs": [
+              185556,
+              186773
+            ],
+            "nativeUnitCount": 9
+          },
+          {
+            "row": 62,
+            "text": "遍く瞳の救援信号",
+            "sourceMs": [
+              186981,
+              190142
+            ],
+            "nativeUnitCount": 8
+          }
+        ],
+        "officialAudio": {
+          "gameSHA256": "6152463356a9ce91103a58110c212cd33cff5c327398654873ae16194177752a",
+          "sourceSHA256": "256016682c93b4ca507c8ae3f89232d5962cb750e7b0d067574b7d9f075a5a27",
+          "sampleRate": 3200,
+          "windowSeconds": 3,
+          "matchedBands": [],
+          "selectedWindows": [
+            {
+              "targetStart": 113.0,
+              "sourceMinusTarget": -8.685313,
+              "correlation": 0.365587,
+              "alternativeCorrelation": 0.359774
+            },
+            {
+              "targetStart": 116.0,
+              "sourceMinusTarget": 118.656563,
+              "correlation": 0.392291,
+              "alternativeCorrelation": 0.26149
+            },
+            {
+              "targetStart": 118.0,
+              "sourceMinusTarget": -8.719687,
+              "correlation": 0.268056,
+              "alternativeCorrelation": 0.172757
+            },
+            {
+              "targetStart": 119.0,
+              "sourceMinusTarget": -8.719687,
+              "correlation": 0.301519,
+              "alternativeCorrelation": 0.193841
+            },
+            {
+              "targetStart": 120.0,
+              "sourceMinusTarget": -8.7175,
+              "correlation": 0.347988,
+              "alternativeCorrelation": 0.206231
+            },
+            {
+              "targetStart": 121.0,
+              "sourceMinusTarget": -8.717813,
+              "correlation": 0.396325,
+              "alternativeCorrelation": 0.169762
+            },
+            {
+              "targetStart": 124.0,
+              "sourceMinusTarget": -8.717813,
+              "correlation": 0.239736,
+              "alternativeCorrelation": 0.162468
+            },
+            {
+              "targetStart": 126.0,
+              "sourceMinusTarget": -8.717813,
+              "correlation": 0.316882,
+              "alternativeCorrelation": 0.203685
+            },
+            {
+              "targetStart": 128.0,
+              "sourceMinusTarget": 39.958125,
+              "correlation": 0.18948,
+              "alternativeCorrelation": 0.186475
+            }
+          ]
+        },
+        "pianoGameAudio": {
+          "gameSHA256": "6152463356a9ce91103a58110c212cd33cff5c327398654873ae16194177752a",
+          "sourceSHA256": "0b749c878a820465969854b446d1b0a292ba4eab6446b86d1f5451f689f465c5",
+          "sampleRate": 3200,
+          "windowSeconds": 3,
+          "matchedBands": [],
+          "selectedWindows": [
+            {
+              "targetStart": 116.0,
+              "sourceMinusTarget": -7.912813,
+              "correlation": 0.154462,
+              "alternativeCorrelation": 0.128692
+            },
+            {
+              "targetStart": 119.0,
+              "sourceMinusTarget": -8.066562,
+              "correlation": 0.184358,
+              "alternativeCorrelation": 0.172236
+            },
+            {
+              "targetStart": 121.0,
+              "sourceMinusTarget": -9.617188,
+              "correlation": 0.187642,
+              "alternativeCorrelation": 0.165233
+            },
+            {
+              "targetStart": 124.0,
+              "sourceMinusTarget": -121.265938,
+              "correlation": 0.153751,
+              "alternativeCorrelation": 0.147568
+            },
+            {
+              "targetStart": 126.0,
+              "sourceMinusTarget": -10.93125,
+              "correlation": 0.18255,
+              "alternativeCorrelation": 0.173309
+            }
+          ]
+        },
+        "disposition": "同词全版 QRC 两遍都有各自原生单元。游戏可核验的尾段音频在发行版另一时间段，游戏尺寸钢琴影像没有独立歌词单位，未采用。"
+      }
+    },
+    {
+      "musicId": 444,
+      "title": "心泥夢(syndrome)",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "448639138",
+              "title": "心泥夢 (syndrome)",
+              "artists": [
+                "宮守文学",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0034rl6v4XsXl5",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "f7c695f487a8522b1367d91fcb091f8b4dee78cffff5768e66eda84f5dfd8750",
+              "hasLyricWordUnits": true,
+              "decision": "retained_existing_word_units",
+              "reason": "重新从 yokohama 实拉原生 QRC，正文对应时钟沿用已核验记录；目标各段与这份源的可用范围见下方逐段核对。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/448639138/source.words.json"
+            }
+          ]
+        },
+        "publisher": {
+          "queries": [
+            {
+              "query": "宮守文学 心泥夢(syndrome) 良すぎるから どうしましょう 制作人视频 独立字幕",
+              "status": "ok",
+              "candidateIds": [
+                "Hc4uBAj9p04",
+                "3822"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Hc4uBAj9p04",
+              "title": "心泥夢(syndrome) / Miyamori Bungaku feat.Hatsune Miku",
+              "artists": [
+                "宮守文学",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=Hc4uBAj9p04",
+              "format": "MP4/作者动画字幕",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "a6422e3e42945bcd07f02b70ecafc1ee58e2f27e1fce2fe0a1df56872f94e8bc",
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_not_adopted",
+              "reason": "原版有正文的逐段字形出现。首目标时间前已经出现完整「ここは居心地が良すぎるから」，目标时间只推进下一段英文。尾段画面为连续移动的多排淡色罗马字背景，没有独立显示两次问句的起止。"
+            },
+            {
+              "id": "3822",
+              "title": "心泥夢(syndrome)",
+              "artists": [
+                "宮守文学",
+                "初音ミク"
+              ],
+              "source_url": "https://karent.jp/album/3822",
+              "format": "正式发行目录/静态歌词页",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "06da12f2596f29ac87f7b4d82a5d0efe3e6b164fa366f4fa7ef2a5e2b7a43321",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_metadata",
+              "reason": "实际读取制作人发行目录。仅有发行资料和歌词入口，无字词时钟。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameVocalId": 982,
+        "gameAssetbundle": "vs_0444_01",
+        "remainingRows": [
+          14,
+          62
+        ],
+        "existingEvidence": "reports/word-timing-search-2026-11-27-mid-native-speech-and-chorus-frames.json",
+        "shortUtteranceCueSeconds": [
+          [
+            39.29,
+            40.31
+          ],
+          [
+            163.127,
+            165.07
+          ]
+        ],
+        "nativeMarkerLocations": [
+          {
+            "row": 16,
+            "text": "ここは居心地が良すぎるから",
+            "sourceMs": [
+              28375,
+              30326
+            ],
+            "nativeUnitCount": 13
+          },
+          {
+            "row": 66,
+            "text": "どうしましょう",
+            "sourceMs": [
+              112637,
+              113582
+            ],
+            "nativeUnitCount": 7
+          },
+          {
+            "row": 68,
+            "text": "どうしましょう どうしましょう",
+            "sourceMs": [
+              117597,
+              119294
+            ],
+            "nativeUnitCount": 15
+          },
+          {
+            "row": 70,
+            "text": "どうしましょう",
+            "sourceMs": [
+              120366,
+              121262
+            ],
+            "nativeUnitCount": 7
+          },
+          {
+            "row": 73,
+            "text": "どうしましょう どうしましょう",
+            "sourceMs": [
+              125430,
+              127046
+            ],
+            "nativeUnitCount": 15
+          },
+          {
+            "row": 75,
+            "text": "どうしましょう",
+            "sourceMs": [
+              128230,
+              129078
+            ],
+            "nativeUnitCount": 7
+          }
+        ],
+        "publisherClockMatch": {
+          "gameSHA256": "d6a6b609fb2681130da54ea417b9af02ce6f2aaa59473f51c5245c759a6649bb",
+          "sourceSHA256": "a6422e3e42945bcd07f02b70ecafc1ee58e2f27e1fce2fe0a1df56872f94e8bc",
+          "sampleRate": 3200,
+          "windowSeconds": 3,
+          "matchedBands": [
+            {
+              "target_start": 9.0,
+              "target_end": 167.0,
+              "source_start": 0.6374999999999993,
+              "source_end": 158.6375,
+              "source_minus_target": -8.3625,
+              "matched_windows": 147,
+              "median_score": 0.845026,
+              "min_peak_margin": 0.05560599999999993
+            }
+          ],
+          "selectedWindows": [
+            {
+              "targetStart": 37.0,
+              "sourceMinusTarget": -8.362813,
+              "correlation": 0.796896,
+              "alternativeCorrelation": 0.169963
+            },
+            {
+              "targetStart": 38.0,
+              "sourceMinusTarget": -8.362813,
+              "correlation": 0.850949,
+              "alternativeCorrelation": 0.315865
+            },
+            {
+              "targetStart": 39.0,
+              "sourceMinusTarget": -8.362813,
+              "correlation": 0.883352,
+              "alternativeCorrelation": 0.336815
+            },
+            {
+              "targetStart": 40.0,
+              "sourceMinusTarget": -8.362813,
+              "correlation": 0.885433,
+              "alternativeCorrelation": 0.348231
+            },
+            {
+              "targetStart": 161.0,
+              "sourceMinusTarget": -8.3625,
+              "correlation": 0.653923,
+              "alternativeCorrelation": 0.291932
+            },
+            {
+              "targetStart": 162.0,
+              "sourceMinusTarget": -8.3625,
+              "correlation": 0.66443,
+              "alternativeCorrelation": 0.274735
+            },
+            {
+              "targetStart": 163.0,
+              "sourceMinusTarget": -8.3625,
+              "correlation": 0.659679,
+              "alternativeCorrelation": 0.367586
+            },
+            {
+              "targetStart": 164.0,
+              "sourceMinusTarget": -8.3625,
+              "correlation": 0.686782,
+              "alternativeCorrelation": 0.297796
+            },
+            {
+              "targetStart": 165.0,
+              "sourceMinusTarget": -9.67625,
+              "correlation": 0.183755,
+              "alternativeCorrelation": 0.175453
+            }
+          ]
+        },
+        "publisherVideoObservations": [
+          {
+            "sourceSeconds": [
+              29.1,
+              33.1
+            ],
+            "targetRow": 14,
+            "result": "主唱的完整字幕停留，只有英语字形和下一行继续出现。"
+          },
+          {
+            "sourceSeconds": [
+              153.75,
+              156.85
+            ],
+            "targetRow": 62,
+            "result": "罗马字多排以同一种背景与图稿滑动，不能绑定两个独立起点。"
+          }
+        ],
+        "disposition": "源 QRC 中目标同词属于其他实际位置。保留唯一实装录音两行现有的逐句显示。"
+      }
+    }
+  ]
+}

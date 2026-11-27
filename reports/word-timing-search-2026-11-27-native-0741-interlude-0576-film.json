@@ -1,0 +1,1183 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "c4ba51e0",
+  "scope": "核对同一实装录音间奏实际长声及电影预告的念白署名。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 741,
+      "title": "アイ・メイカー！",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "アイ・メイカー！ Crypton 39ch jMEw5D74WQg あ 間奏",
+              "status": "ok",
+              "candidateIds": [
+                "jMEw5D74WQg",
+                "JFaFwxfytVE"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "jMEw5D74WQg",
+              "title": "アイ・メイカー！ / マキシウキョウ feat. MEIKO",
+              "artists": [
+                "マキシウキョウ",
+                "MEIKO"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=jMEw5D74WQg",
+              "fetched": true,
+              "format": "author MV original word glyph with aligned audio",
+              "hasLyricWordUnits": true,
+              "sha256": "069faaf133d4299bd5daa9d88c6f59b50f696e77b01bea3d424b5ee6b39d1aaf",
+              "decision": "adopted_verified_retained_vocal",
+              "reason": "复用已取得的作者完整 MV。现有 music... 起始段实际有「あ」字块，与游戏中保留的同一次长声匹配。画面较声学事件提前，端点用实装剪界和可观测声纹截止。"
+            },
+            {
+              "id": "JFaFwxfytVE",
+              "title": "アイ・メイカー！-Instrumental-",
+              "artists": [
+                "マキシウキョウ"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=JFaFwxfytVE",
+              "fetched": true,
+              "format": "label instrumental audio",
+              "hasLyricWordUnits": false,
+              "sha256": "0a32837d6673114f29921b2beeeb441dfd42264b013b61843274e663a3c47e51",
+              "decision": "control_for_vocal_end",
+              "reason": "同正式发行伴奏。独立喊声的基频及二次谐波在目标窗口显著高于相邻的伴奏，至源 110.270 秒衰落到背景。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "复核同录音已保存 QRC 611770044 的间奏保留段（不再搜索或请求平台）",
+              "status": "archived_source_reviewed",
+              "candidateIds": [
+                "611770044"
+              ]
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "611770044",
+              "row": 22,
+              "decision": "hold_unrelated_long_qrc_units",
+              "reason": "109.282–117.674 的「や」是下一句异常长单元，不是当前独立「あ」。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0686-0741-0804-original-events.json",
+          "reports/word-timing-search-2026-11-27-native-high-provider-rechecks.json"
+        ],
+        "priorPlaybackSha256": "53486ad6d3ecb4fb89b5c7341047ee6983881b3ba765d4509a44ed6d92815010",
+        "gameVocalId": 1298,
+        "gameAssetbundle": "vs_0741_01",
+        "gameMediaSha256": "d83f31e44a0f4f54be2501c49e833d9b527b5250d8a7d33c95971515fd973ecb",
+        "archivedQrc": {
+          "id": "611770044",
+          "path": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/611770044/source.words.json",
+          "sha256": "07b3ae19e3eae548c08477861f8bee8247cd133c94546b3712868519d6e9ee58",
+          "adoptedQrcUnits": 0,
+          "conflictingUnits": [
+            {
+              "text": "や",
+              "startMs": 109282,
+              "endMs": 117674
+            },
+            {
+              "text": "っ",
+              "startMs": 117674,
+              "endMs": 126067
+            },
+            {
+              "text": "と",
+              "startMs": 126067,
+              "endMs": 134490
+            }
+          ]
+        },
+        "cutChecks": {
+          "frequencyBandHz": [
+            450,
+            4900
+          ],
+          "windowSeconds": 0.024,
+          "columns": [
+            "gameStartSeconds",
+            "previousSourceLagAndNcc",
+            "nextSourceLagAndNcc"
+          ],
+          "gameWindows": [
+            [
+              66.31,
+              [
+                10.4475,
+                0.837929
+              ],
+              [
+                42.881875,
+                0.198667
+              ]
+            ],
+            [
+              66.34,
+              [
+                10.4475,
+                0.857715
+              ],
+              [
+                42.880188,
+                0.497554
+              ]
+            ],
+            [
+              66.37,
+              [
+                10.4475,
+                0.660961
+              ],
+              [
+                42.878625,
+                0.297531
+              ]
+            ],
+            [
+              66.39,
+              [
+                10.4475,
+                0.236245
+              ],
+              [
+                42.879875,
+                0.773421
+              ]
+            ],
+            [
+              66.4,
+              [
+                10.447312,
+                0.148439
+              ],
+              [
+                42.879875,
+                0.83431
+              ]
+            ],
+            [
+              66.41,
+              [
+                10.447438,
+                0.225485
+              ],
+              [
+                42.879875,
+                0.901081
+              ]
+            ],
+            [
+              66.42,
+              [
+                10.447438,
+                0.196733
+              ],
+              [
+                42.879875,
+                0.913073
+              ]
+            ],
+            [
+              66.43,
+              [
+                10.447375,
+                0.184139
+              ],
+              [
+                42.879875,
+                0.918626
+              ]
+            ],
+            [
+              66.44,
+              [
+                10.447438,
+                0.233426
+              ],
+              [
+                42.879875,
+                0.914966
+              ]
+            ],
+            [
+              66.46,
+              [
+                10.44875,
+                0.157985
+              ],
+              [
+                42.879875,
+                0.913916
+              ]
+            ],
+            [
+              66.48,
+              [
+                10.445938,
+                0.108612
+              ],
+              [
+                42.879875,
+                0.927205
+              ]
+            ],
+            [
+              69.8,
+              [
+                42.879875,
+                0.905617
+              ],
+              [
+                53.258312,
+                0.236589
+              ]
+            ],
+            [
+              69.85,
+              [
+                42.879875,
+                0.941529
+              ],
+              [
+                53.25825,
+                0.165967
+              ]
+            ],
+            [
+              69.9,
+              [
+                42.879875,
+                0.928864
+              ],
+              [
+                53.26025,
+                0.292648
+              ]
+            ],
+            [
+              69.92,
+              [
+                42.879875,
+                0.920424
+              ],
+              [
+                53.259312,
+                0.272078
+              ]
+            ],
+            [
+              69.94,
+              [
+                42.879875,
+                0.910269
+              ],
+              [
+                53.259312,
+                0.390783
+              ]
+            ],
+            [
+              69.96,
+              [
+                42.879938,
+                0.607403
+              ],
+              [
+                53.258312,
+                0.579424
+              ]
+            ],
+            [
+              69.98,
+              [
+                42.87975,
+                0.203577
+              ],
+              [
+                53.258312,
+                0.930464
+              ]
+            ],
+            [
+              70.0,
+              [
+                42.880625,
+                0.211899
+              ],
+              [
+                53.258312,
+                0.942052
+              ]
+            ]
+          ],
+          "firstRetainedSourceLagSeconds": 42.879875,
+          "secondRetainedSourceLagSeconds": 53.25825,
+          "representativeLongWindows": [
+            [
+              66.0,
+              42.88,
+              0.822487
+            ],
+            [
+              67.0,
+              42.88,
+              0.924222
+            ],
+            [
+              69.0,
+              53.258437,
+              0.749202
+            ],
+            [
+              70.0,
+              53.258437,
+              0.897651
+            ],
+            [
+              75.0,
+              53.258125,
+              0.933066
+            ],
+            [
+              79.0,
+              53.258125,
+              0.740021
+            ]
+          ]
+        },
+        "vocalChecks": {
+          "earliestVisibleGlyphFrameMs": 109200,
+          "previousFrameMs": 109167,
+          "firstDetectedVocalBracketSeconds": [
+            109.3,
+            109.32
+          ],
+          "lastDetectedVocalBracketSeconds": [
+            110.26,
+            110.28
+          ],
+          "estimatedEndSeconds": 110.27,
+          "instrumentalMinusAuthorSeconds": 0.012,
+          "method": "在相同的 24 kHz 采样率下连续解码三个音轨。比较 40 ms Hann 窗中的 680–875 Hz 基频与 1360–1750 Hz 二次谐波。用于复核发声终止，同时检查前后伴奏及绝对剪辑时钟。频率与谱峰分贝为独立样本，用以界定已保留的人声，不作单元内部推算。",
+          "tracks": [
+            "作者有唱版",
+            "作者伴奏",
+            "按单一增益相减的残差",
+            "实装"
+          ],
+          "bandPeaks": [
+            {
+              "sourceSeconds": 109.3,
+              "alignedGameSeconds": 66.420125,
+              "spectralPeaks": [
+                [
+                  [
+                    720.7,
+                    24.6
+                  ],
+                  [
+                    1535.2,
+                    29.7
+                  ],
+                  [
+                    1968.8,
+                    32.7
+                  ]
+                ],
+                [
+                  [
+                    691.4,
+                    23.3
+                  ],
+                  [
+                    1470.7,
+                    23.1
+                  ],
+                  [
+                    2238.3,
+                    23.3
+                  ]
+                ],
+                [
+                  [
+                    685.5,
+                    22.1
+                  ],
+                  [
+                    1541.0,
+                    29.0
+                  ],
+                  [
+                    1974.6,
+                    32.5
+                  ]
+                ],
+                [
+                  [
+                    773.4,
+                    27.6
+                  ],
+                  [
+                    1535.2,
+                    24.2
+                  ],
+                  [
+                    1974.6,
+                    28.5
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 109.32,
+              "alignedGameSeconds": 66.440125,
+              "spectralPeaks": [
+                [
+                  [
+                    703.1,
+                    34.5
+                  ],
+                  [
+                    1418.0,
+                    43.0
+                  ],
+                  [
+                    2044.9,
+                    33.3
+                  ]
+                ],
+                [
+                  [
+                    820.3,
+                    18.6
+                  ],
+                  [
+                    1494.1,
+                    26.4
+                  ],
+                  [
+                    1980.5,
+                    30.8
+                  ]
+                ],
+                [
+                  [
+                    703.1,
+                    34.2
+                  ],
+                  [
+                    1418.0,
+                    43.0
+                  ],
+                  [
+                    2103.5,
+                    33.6
+                  ]
+                ],
+                [
+                  [
+                    703.1,
+                    30.8
+                  ],
+                  [
+                    1418.0,
+                    38.5
+                  ],
+                  [
+                    2044.9,
+                    28.5
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 109.8,
+              "alignedGameSeconds": 66.920125,
+              "spectralPeaks": [
+                [
+                  [
+                    703.1,
+                    35.5
+                  ],
+                  [
+                    1406.2,
+                    42.3
+                  ],
+                  [
+                    2097.7,
+                    32.0
+                  ]
+                ],
+                [
+                  [
+                    785.2,
+                    28.2
+                  ],
+                  [
+                    1505.9,
+                    29.2
+                  ],
+                  [
+                    2285.2,
+                    25.9
+                  ]
+                ],
+                [
+                  [
+                    703.1,
+                    36.0
+                  ],
+                  [
+                    1406.2,
+                    42.9
+                  ],
+                  [
+                    2103.5,
+                    31.6
+                  ]
+                ],
+                [
+                  [
+                    703.1,
+                    30.5
+                  ],
+                  [
+                    1406.2,
+                    38.1
+                  ],
+                  [
+                    2103.5,
+                    27.8
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 110.25,
+              "alignedGameSeconds": 67.370125,
+              "spectralPeaks": [
+                [
+                  [
+                    750.0,
+                    37.1
+                  ],
+                  [
+                    1476.6,
+                    32.9
+                  ],
+                  [
+                    2267.6,
+                    33.3
+                  ]
+                ],
+                [
+                  [
+                    873.0,
+                    30.3
+                  ],
+                  [
+                    1382.8,
+                    31.4
+                  ],
+                  [
+                    2291.0,
+                    32.0
+                  ]
+                ],
+                [
+                  [
+                    744.1,
+                    36.9
+                  ],
+                  [
+                    1388.7,
+                    34.0
+                  ],
+                  [
+                    2162.1,
+                    29.7
+                  ]
+                ],
+                [
+                  [
+                    750.0,
+                    32.9
+                  ],
+                  [
+                    1476.6,
+                    28.7
+                  ],
+                  [
+                    2267.6,
+                    29.3
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 110.26,
+              "alignedGameSeconds": 67.380125,
+              "spectralPeaks": [
+                [
+                  [
+                    738.3,
+                    30.8
+                  ],
+                  [
+                    1464.8,
+                    28.1
+                  ],
+                  [
+                    2273.4,
+                    33.7
+                  ]
+                ],
+                [
+                  [
+                    791.0,
+                    26.0
+                  ],
+                  [
+                    1382.8,
+                    26.9
+                  ],
+                  [
+                    2279.3,
+                    34.1
+                  ]
+                ],
+                [
+                  [
+                    738.3,
+                    31.4
+                  ],
+                  [
+                    1377.0,
+                    30.1
+                  ],
+                  [
+                    2314.5,
+                    28.2
+                  ]
+                ],
+                [
+                  [
+                    779.3,
+                    27.6
+                  ],
+                  [
+                    1377.0,
+                    24.2
+                  ],
+                  [
+                    2273.4,
+                    29.8
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 110.27,
+              "alignedGameSeconds": 67.390125,
+              "spectralPeaks": [
+                [
+                  [
+                    791.0,
+                    29.5
+                  ],
+                  [
+                    1605.5,
+                    23.8
+                  ],
+                  [
+                    2285.2,
+                    32.9
+                  ]
+                ],
+                [
+                  [
+                    785.2,
+                    29.7
+                  ],
+                  [
+                    1459.0,
+                    23.4
+                  ],
+                  [
+                    2279.3,
+                    32.7
+                  ]
+                ],
+                [
+                  [
+                    873.0,
+                    24.2
+                  ],
+                  [
+                    1388.7,
+                    24.7
+                  ],
+                  [
+                    2291.0,
+                    27.8
+                  ]
+                ],
+                [
+                  [
+                    791.0,
+                    26.2
+                  ],
+                  [
+                    1593.8,
+                    18.2
+                  ],
+                  [
+                    2285.2,
+                    28.6
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 110.28,
+              "alignedGameSeconds": 67.400125,
+              "spectralPeaks": [
+                [
+                  [
+                    773.4,
+                    32.1
+                  ],
+                  [
+                    1494.1,
+                    29.7
+                  ],
+                  [
+                    1980.5,
+                    30.8
+                  ]
+                ],
+                [
+                  [
+                    773.4,
+                    32.2
+                  ],
+                  [
+                    1546.9,
+                    28.5
+                  ],
+                  [
+                    1986.3,
+                    31.4
+                  ]
+                ],
+                [
+                  [
+                    779.3,
+                    25.2
+                  ],
+                  [
+                    1494.1,
+                    26.9
+                  ],
+                  [
+                    1968.8,
+                    23.4
+                  ]
+                ],
+                [
+                  [
+                    773.4,
+                    28.0
+                  ],
+                  [
+                    1494.1,
+                    24.6
+                  ],
+                  [
+                    1980.5,
+                    26.9
+                  ]
+                ]
+              ]
+            },
+            {
+              "sourceSeconds": 110.3,
+              "alignedGameSeconds": 67.420125,
+              "spectralPeaks": [
+                [
+                  [
+                    791.0,
+                    29.5
+                  ],
+                  [
+                    1447.3,
+                    25.6
+                  ],
+                  [
+                    2255.9,
+                    30.5
+                  ]
+                ],
+                [
+                  [
+                    873.0,
+                    28.9
+                  ],
+                  [
+                    1746.1,
+                    26.9
+                  ],
+                  [
+                    2255.9,
+                    30.9
+                  ]
+                ],
+                [
+                  [
+                    791.0,
+                    24.0
+                  ],
+                  [
+                    1371.1,
+                    25.6
+                  ],
+                  [
+                    2349.6,
+                    23.6
+                  ]
+                ],
+                [
+                  [
+                    791.0,
+                    25.8
+                  ],
+                  [
+                    1740.2,
+                    22.2
+                  ],
+                  [
+                    2250.0,
+                    26.2
+                  ]
+                ]
+              ]
+            }
+          ],
+          "retainedGameMatchExamples": [
+            {
+              "gameStart": 66.44,
+              "gameEnd": 66.77,
+              "measurements": [
+                {
+                  "band": [
+                    150,
+                    6500
+                  ],
+                  "videoMinusGameAndNcc": [
+                    42.879875,
+                    0.933717
+                  ],
+                  "instrumentalMinusGameAndNcc": [
+                    42.891875,
+                    0.317651
+                  ],
+                  "instrumentalMinusVideoAndNcc": [
+                    0.012,
+                    0.280897
+                  ]
+                },
+                {
+                  "band": [
+                    450,
+                    4000
+                  ],
+                  "videoMinusGameAndNcc": [
+                    42.879875,
+                    0.947397
+                  ],
+                  "instrumentalMinusGameAndNcc": [
+                    42.891875,
+                    0.208648
+                  ],
+                  "instrumentalMinusVideoAndNcc": [
+                    0.012,
+                    0.180692
+                  ]
+                }
+              ]
+            },
+            {
+              "gameStart": 66.75,
+              "gameEnd": 67.08,
+              "measurements": [
+                {
+                  "band": [
+                    150,
+                    6500
+                  ],
+                  "videoMinusGameAndNcc": [
+                    42.879875,
+                    0.938795
+                  ],
+                  "instrumentalMinusGameAndNcc": [
+                    42.891875,
+                    0.292916
+                  ],
+                  "instrumentalMinusVideoAndNcc": [
+                    0.012,
+                    0.273874
+                  ]
+                },
+                {
+                  "band": [
+                    450,
+                    4000
+                  ],
+                  "videoMinusGameAndNcc": [
+                    42.879875,
+                    0.950926
+                  ],
+                  "instrumentalMinusGameAndNcc": [
+                    42.891875,
+                    0.205188
+                  ],
+                  "instrumentalMinusVideoAndNcc": [
+                    0.012,
+                    0.191294
+                  ]
+                }
+              ]
+            },
+            {
+              "gameStart": 67.25,
+              "gameEnd": 67.58,
+              "measurements": [
+                {
+                  "band": [
+                    150,
+                    6500
+                  ],
+                  "videoMinusGameAndNcc": [
+                    42.879875,
+                    0.898168
+                  ],
+                  "instrumentalMinusGameAndNcc": [
+                    42.891875,
+                    0.599578
+                  ],
+                  "instrumentalMinusVideoAndNcc": [
+                    0.012,
+                    0.554862
+                  ]
+                },
+                {
+                  "band": [
+                    450,
+                    4000
+                  ],
+                  "videoMinusGameAndNcc": [
+                    42.879875,
+                    0.919281
+                  ],
+                  "instrumentalMinusGameAndNcc": [
+                    42.891875,
+                    0.57613
+                  ],
+                  "instrumentalMinusVideoAndNcc": [
+                    0.012,
+                    0.545095
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "rowDispositions": [
+          {
+            "previousPlaybackRow": 20,
+            "newPlaybackRow": 20,
+            "text": "あ",
+            "gameRangeSeconds": [
+              66.424,
+              67.39
+            ],
+            "sourceRangeRepresentedSeconds": [
+              109.303875,
+              110.269875
+            ],
+            "decision": "adopted_retained_native_vocal",
+            "wordUnits": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 66.424,
+                "end": 67.39
+              }
+            ],
+            "musicPrompt": {
+              "newPlaybackRow": 21,
+              "timeRangeSeconds": [
+                67.39,
+                80.587
+              ],
+              "text": "music..."
+            },
+            "note": "同一发声只添加一个连续单元，不采用早于剪界的原片首帧。不增加已有译文中没有的拟声译文，按现行罗马音脚本生成 a。"
+          }
+        ],
+        "newNativeUnits": 1,
+        "newWordTimedRows": 1,
+        "remainingLineOnlyRows": [
+          21
+        ]
+      }
+    },
+    {
+      "musicId": 576,
+      "title": "ファイアダンス",
+      "wordTimingSearch": true,
+      "providers": {
+        "film_preview": {
+          "queries": [
+            {
+              "query": "ファイアダンス 劇場版 17 秒公式先行 DECO Giga WgF2zZ80no",
+              "status": "ok",
+              "candidateIds": [
+                "1874651830170595742"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1874651830170595742",
+              "title": "劇場版ユニット楽曲「ファイアダンス」",
+              "artists": [
+                "Vivid BAD SQUAD",
+                "DECO*27",
+                "Giga"
+              ],
+              "source_url": "https://x.com/pjsekai_movie/status/1874651830170595742",
+              "fetched": true,
+              "format": "official film audio preview video",
+              "hasLyricWordUnits": false,
+              "sha256": "c78a6295f71314456321d46885b6c2a0a4f33d29f459a37afcbdbf5f10f845a0",
+              "decision": "reviewed_credit_without_independent_word_timing",
+              "reason": "实取 17 秒电影官号试听，与实装 1553 开头录音对应。两个名字是先后出现并静态保持的制作署名。目标喊声处画面只有原先保持的 Giga 署名间歇闪动，没有独立 DECO/Giga 词点。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ファイアダンス DECO Giga 署名音 サンプル isolate vocal only cover",
+              "status": "candidate_media_found",
+              "candidateIds": [
+                "L-9pbmFrb48"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "L-9pbmFrb48",
+              "title": "【VOCAL ONLY】#ファイアダンス／DECO*27様 × Giga様 - 歌わせて頂きました",
+              "artists": [
+                "KOMAINU.",
+                "DECO*27",
+                "Giga"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=L-9pbmFrb48",
+              "fetched": true,
+              "format": "independent a cappella cover short video",
+              "hasLyricWordUnits": false,
+              "sha256": "dbc0fdaf9872ea58d4aa469988519afa4051950ae621d0e1e03167bb079df47d",
+              "decision": "reviewed_different_vocal_take",
+              "reason": "实取独立翻唱短片。音频是翻唱本身，说明无单独招牌采样或声乐谱可使用。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-mid-alt-vocal-cue-tail.json",
+          "reports/word-timing-search-2026-11-27-mid-alternate-recording-sources.json"
+        ],
+        "gameVocalId": 1553,
+        "gameAssetbundle": "se_0576_01",
+        "gameMediaSha256": "fc703d1cb7e4960cacd83787a1abf8cd822e674eb0ffd2eaeed70aa174d8fcd5",
+        "matchedGameAndFilmPreview": {
+          "sourceMinusGameSeconds": -7.650313,
+          "columns": [
+            "gameWindowStart",
+            "fullNcc"
+          ],
+          "threeSecondWindows": [
+            [
+              13.0,
+              0.762328
+            ],
+            [
+              14.0,
+              0.872947
+            ],
+            [
+              15.0,
+              0.88246
+            ],
+            [
+              16.0,
+              0.88493
+            ],
+            [
+              17.0,
+              0.874659
+            ],
+            [
+              18.0,
+              0.847243
+            ]
+          ],
+          "sourceSecondsInspected": [
+            7.9,
+            8.67
+          ]
+        },
+        "rowDispositions": [
+          {
+            "playbackRow": 3,
+            "text": "(DECO Giga)",
+            "gameRangeSeconds": [
+              15.7075,
+              16.16
+            ],
+            "mappedPreviewRangeSeconds": [
+              8.057187,
+              8.509687
+            ],
+            "decision": "hold_missing_verified_word_units",
+            "reason": "官方电影试听与实装同一声音窗口。现有镜头是 Giga 的 Arrangement 署名，名字的播放处没有各词独立的变化。"
+          }
+        ],
+        "remainingLineOnlyRows": [
+          3
+        ]
+      }
+    }
+  ]
+}

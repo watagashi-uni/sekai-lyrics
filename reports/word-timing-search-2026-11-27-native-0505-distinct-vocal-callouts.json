@@ -1,0 +1,3744 @@
+{
+  "date": "2026-11-27",
+  "scope": "检索コールボーイ独立喊声，核对五处实际同录音的独立短语时间。",
+  "songs": [
+    {
+      "musicId": 505,
+      "title": "コールボーイ",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "コールボーイ Vivid BAD SQUAD 歌詞 ねぇんだよ クソが パート別 [DAILY SEKAI]",
+              "status": "ok",
+              "candidateIds": [
+                "bEFOIcdxSsQ"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "bEFOIcdxSsQ",
+              "source_url": "https://www.youtube.com/watch?v=bEFOIcdxSsQ",
+              "title": "[프로세카] 콜보이(コールボーイ) - Vivid BAD SQUAD 비비배스 × 하츠네 미쿠 파트별가사 Color Coded Lyrics",
+              "artists": [
+                "DAILY SEKAI",
+                "Vivid BAD SQUAD",
+                "初音ミク"
+              ],
+              "format": "MP4 / baked color-coded lyric cues",
+              "pulled": true,
+              "status": "ok",
+              "sha256": "aed688b01f19d29ba114fbcc0967370a443f128f37cd95ace334eeb0b25286d5",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_original_phrase_cues",
+              "reason": "实取同一游戏录音，字幕及歌手角色颜色分别切换到五次独立实唱插话。只使用这些小词组原生出现与消失的时刻。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json",
+              "fixedGameToVideoOffsetSeconds": -8.9659375,
+              "adoptedRows": [
+                13,
+                16,
+                23,
+                26,
+                28
+              ],
+              "captionUnit": "同一次声部切换中的完整短语"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "コールボーイ syudou 掛け声 UST 改 こけし煎餅",
+              "status": "ok",
+              "candidateIds": [
+                "sm34965860",
+                "sm34963017"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm34965860",
+              "source_url": "https://www.nicovideo.jp/watch/sm34965860",
+              "title": "【鹿音ゾン】コールボーイ【UTAUカバー+ust配布あり】05/05修正",
+              "artists": [
+                "こけし煎餅",
+                "鹿音ゾン",
+                "サザ音ランド"
+              ],
+              "format": "UST ZIP",
+              "pulled": true,
+              "status": "ok",
+              "sha256": "e367a3655f307d32601ea4790a6a7fcc298362168a69e1d803612286d9ef5d03",
+              "hasLyricWordUnits": true,
+              "decision": "adlibs_transcription_not_precise_for_playable_clip",
+              "reason": "实取 05/05 修正版四轨工程；挂声轨有独立歌词和刻度，但说明特别指出部分挂声听不清且为鹿音ゾン单独编写。实测挂声局部音高峰与正文确认的统一时钟不符，不据此拆各字。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json",
+              "originalDownloadId": "kokesenbeeust/4",
+              "downloadUrl": "https://ux.getuploader.com/kokesenbeeust/download/4",
+              "tracks": [
+                "0:オク下",
+                "1:掛け声",
+                "3:メイン",
+                "4:ハモリ"
+              ],
+              "chantedTrackSha256": "4249d74f49f87d408f1ebcd9526c2f4729e81b64bf4b83922dbbe0a9826c2e28",
+              "readmeSha256": "ea8acdc9550c8fdd3ee6c0bc44204aa818e34bbc1ae32e2b5c4d44c5c1360a05"
+            },
+            {
+              "id": "sm34963017",
+              "source_url": "https://www.nicovideo.jp/watch/sm34963017",
+              "title": "【初音ミク】コールボーイ【syudou】",
+              "artists": [
+                "syudou",
+                "初音ミク"
+              ],
+              "format": "MP4/AAC",
+              "pulled": true,
+              "status": "ok",
+              "sha256": "2ee4efffaf6504cc157e7cdda4a67593eed4261be10982b057f1270924622675",
+              "hasLyricWordUnits": false,
+              "decision": "original_audio_identity_reference",
+              "reason": "与可玩初音未来版两段声学关系稳定。用来核验原工程与实装，未把原唱的不同发声套到默认团体版。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json"
+            }
+          ]
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "コールボーイ syudou offvocal カラオケ",
+              "status": "ok",
+              "candidateIds": [
+                "C_lr"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "C_lr",
+              "source_url": "https://piapro.jp/t/C_lr",
+              "title": "コールボーイ(カラオケ)",
+              "artists": [
+                "syudou"
+              ],
+              "format": "MP3",
+              "pulled": true,
+              "status": "ok",
+              "sha256": "8478208d2de114dc85fada2e731ff79c02847621c034bd7cb5ecf1bbde0d7616",
+              "hasLyricWordUnits": false,
+              "decision": "original_instrumental_control",
+              "reason": "公开原调卡拉 OK 伴奏。原录音窗 −0.044062 秒，用来复核原声转录的音高；文本及独立字点由同录音字幕提供。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "baseCommit": "c4ba51e0",
+        "beforeFileHashes": {
+          "lyrics.json": "aa96edd9bafcadd9b2d1ecbb320a415c27677c9eabbf1391d6e4660394b0ec57",
+          "game.bilingual.json": "70528572d573b374691b6694ba3a3027441003c593cb08165c25cb5088c89e95",
+          "game.lrc": "750174a9ce0bf8f14a3d5f70f42d4931491dc87fad2e7964af1f61fadb4ff556",
+          "game.zh-CN.lrc": "e6583ecf3ef43fed8b1500e70882b930d162830d24f8cdf8891a4980aa256d68",
+          "game.enhanced.lrc": "2671d72e182d3dd879f4eacccb8e68e2cdac79fc71489b98ee24b003b4c38867"
+        },
+        "gameAssets": [
+          {
+            "vocalId": 1514,
+            "assetbundle": "se_0505_01",
+            "sha256": "e3512faf02edb59016002b4c8a6b179c3a8b777c7889f478e2237ea2cf86c270"
+          },
+          {
+            "vocalId": 1062,
+            "assetbundle": "vs_0505_01",
+            "sha256": "8213fab9ab7c23a29d4a8a916e133f8625a1532762b5baefa1ab56fa4ae8ad36"
+          }
+        ],
+        "partialWordUnitsFoundInParenthesesInitially": 12,
+        "gameClock": {
+          "vbsCaptionMinusGameSeconds": -8.9659375,
+          "originalRecordingPhaseOffsets": [
+            -7.855,
+            67.007188
+          ],
+          "localWaveformSampleRate": 16000,
+          "localWaveformWindowLength": 0.18,
+          "localWaveformColumns": [
+            "gameStart",
+            "[offset, correlation] left and right"
+          ],
+          "selectedLongWindows": {
+            "orig-vs": [
+              {
+                "targetStart": 60.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.806884,
+                "alternativeCorrelation": 0.661672
+              },
+              {
+                "targetStart": 61.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.778767,
+                "alternativeCorrelation": 0.613002
+              },
+              {
+                "targetStart": 63.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.763301,
+                "alternativeCorrelation": 0.440103
+              },
+              {
+                "targetStart": 65.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.762442,
+                "alternativeCorrelation": 0.402387
+              },
+              {
+                "targetStart": 68.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.832521,
+                "alternativeCorrelation": 0.547449
+              },
+              {
+                "targetStart": 70.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.809097,
+                "alternativeCorrelation": 0.488669
+              },
+              {
+                "targetStart": 73.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.759606,
+                "alternativeCorrelation": 0.436629
+              },
+              {
+                "targetStart": 76.0,
+                "sourceMinusTarget": -7.855,
+                "correlation": 0.816058,
+                "alternativeCorrelation": 0.474548
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": 53.79625,
+                "correlation": 0.749015,
+                "alternativeCorrelation": 0.61056
+              },
+              {
+                "targetStart": 98.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.747054,
+                "alternativeCorrelation": 0.474763
+              },
+              {
+                "targetStart": 100.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.724993,
+                "alternativeCorrelation": 0.512938
+              },
+              {
+                "targetStart": 103.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.696885,
+                "alternativeCorrelation": 0.417771
+              },
+              {
+                "targetStart": 106.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.727961,
+                "alternativeCorrelation": 0.521097
+              },
+              {
+                "targetStart": 109.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.710755,
+                "alternativeCorrelation": 0.520962
+              },
+              {
+                "targetStart": 112.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.737733,
+                "alternativeCorrelation": 0.435617
+              },
+              {
+                "targetStart": 115.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.729266,
+                "alternativeCorrelation": 0.412736
+              },
+              {
+                "targetStart": 117.0,
+                "sourceMinusTarget": 67.007188,
+                "correlation": 0.725389,
+                "alternativeCorrelation": 0.3924
+              },
+              {
+                "targetStart": 120.0,
+                "sourceMinusTarget": 75.814688,
+                "correlation": 0.828529,
+                "alternativeCorrelation": 0.801174
+              }
+            ],
+            "color-se": [
+              {
+                "targetStart": 60.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.980873,
+                "alternativeCorrelation": 0.652138
+              },
+              {
+                "targetStart": 61.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.98009,
+                "alternativeCorrelation": 0.623492
+              },
+              {
+                "targetStart": 63.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.977642,
+                "alternativeCorrelation": 0.588303
+              },
+              {
+                "targetStart": 65.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.977098,
+                "alternativeCorrelation": 0.566967
+              },
+              {
+                "targetStart": 68.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.981006,
+                "alternativeCorrelation": 0.563651
+              },
+              {
+                "targetStart": 70.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.979659,
+                "alternativeCorrelation": 0.53172
+              },
+              {
+                "targetStart": 73.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.979898,
+                "alternativeCorrelation": 0.471294
+              },
+              {
+                "targetStart": 76.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.977994,
+                "alternativeCorrelation": 0.535038
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.982042,
+                "alternativeCorrelation": 0.623117
+              },
+              {
+                "targetStart": 98.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.980212,
+                "alternativeCorrelation": 0.641929
+              },
+              {
+                "targetStart": 100.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.977233,
+                "alternativeCorrelation": 0.563487
+              },
+              {
+                "targetStart": 103.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.978841,
+                "alternativeCorrelation": 0.558499
+              },
+              {
+                "targetStart": 106.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.975671,
+                "alternativeCorrelation": 0.526672
+              },
+              {
+                "targetStart": 109.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.975943,
+                "alternativeCorrelation": 0.549592
+              },
+              {
+                "targetStart": 112.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.979517,
+                "alternativeCorrelation": 0.450296
+              },
+              {
+                "targetStart": 115.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.978529,
+                "alternativeCorrelation": 0.481036
+              },
+              {
+                "targetStart": 117.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.976838,
+                "alternativeCorrelation": 0.501502
+              },
+              {
+                "targetStart": 120.0,
+                "sourceMinusTarget": -8.965938,
+                "correlation": 0.988667,
+                "alternativeCorrelation": 0.7545
+              }
+            ]
+          }
+        },
+        "videoFrameRead": {
+          "rate": 29.969997391077484,
+          "method": "用 640×360 成品字幕中底部色块的模板像素比较。从视频流实际 PTS 读取第一次进入及离开半可见阈值的帧，不按字数拆分。颜色按演唱者切换，目标短句均有独立单词块。",
+          "visibilityDetails": {
+            "13": {
+              "frameProbe": {
+                "firstFrame": 1646,
+                "lastFrame": 1669,
+                "firstPTS": 54.921,
+                "lastPTS": 55.689,
+                "followingPTS": 55.722
+              },
+              "templatePixelCount": 5164,
+              "affinity": [
+                [
+                  54.387726,
+                  0.0224
+                ],
+                [
+                  54.421092,
+                  0.0224
+                ],
+                [
+                  54.454459,
+                  0.0224
+                ],
+                [
+                  54.487826,
+                  0.0224
+                ],
+                [
+                  54.521193,
+                  0.0224
+                ],
+                [
+                  54.554559,
+                  0.0224
+                ],
+                [
+                  54.587926,
+                  0.0232
+                ],
+                [
+                  54.621293,
+                  0.0224
+                ],
+                [
+                  54.654659,
+                  0.0224
+                ],
+                [
+                  54.688026,
+                  0.0224
+                ],
+                [
+                  54.721393,
+                  0.0224
+                ],
+                [
+                  54.75476,
+                  0.0225
+                ],
+                [
+                  54.788126,
+                  0.0224
+                ],
+                [
+                  54.821493,
+                  0.0226
+                ],
+                [
+                  54.85486,
+                  0.0225
+                ],
+                [
+                  54.888226,
+                  0.4113
+                ],
+                [
+                  54.921593,
+                  0.7549
+                ],
+                [
+                  54.95496,
+                  0.9355
+                ],
+                [
+                  54.988326,
+                  1.0
+                ],
+                [
+                  55.021693,
+                  1.0
+                ],
+                [
+                  55.05506,
+                  1.0
+                ],
+                [
+                  55.088427,
+                  1.0
+                ],
+                [
+                  55.121793,
+                  1.0
+                ],
+                [
+                  55.15516,
+                  1.0
+                ],
+                [
+                  55.188527,
+                  1.0
+                ],
+                [
+                  55.221893,
+                  1.0
+                ],
+                [
+                  55.25526,
+                  1.0
+                ],
+                [
+                  55.288627,
+                  1.0
+                ],
+                [
+                  55.321993,
+                  1.0
+                ],
+                [
+                  55.35536,
+                  1.0
+                ],
+                [
+                  55.388727,
+                  1.0
+                ],
+                [
+                  55.422094,
+                  1.0
+                ],
+                [
+                  55.45546,
+                  1.0
+                ],
+                [
+                  55.488827,
+                  1.0
+                ],
+                [
+                  55.522194,
+                  1.0
+                ],
+                [
+                  55.55556,
+                  1.0
+                ],
+                [
+                  55.588927,
+                  1.0
+                ],
+                [
+                  55.622294,
+                  1.0
+                ],
+                [
+                  55.655661,
+                  0.9243
+                ],
+                [
+                  55.689027,
+                  0.7204
+                ],
+                [
+                  55.722394,
+                  0.397
+                ],
+                [
+                  55.755761,
+                  -0.0222
+                ],
+                [
+                  55.789127,
+                  -0.0223
+                ],
+                [
+                  55.822494,
+                  -0.0225
+                ],
+                [
+                  55.855861,
+                  -0.0225
+                ],
+                [
+                  55.889227,
+                  -0.0225
+                ],
+                [
+                  55.922594,
+                  -0.0225
+                ],
+                [
+                  55.955961,
+                  -0.0225
+                ],
+                [
+                  55.989328,
+                  -0.0223
+                ],
+                [
+                  56.022694,
+                  -0.0224
+                ],
+                [
+                  56.056061,
+                  -0.0224
+                ],
+                [
+                  56.089428,
+                  -0.0224
+                ],
+                [
+                  56.122794,
+                  -0.0224
+                ],
+                [
+                  56.156161,
+                  -0.0224
+                ],
+                [
+                  56.189528,
+                  -0.0224
+                ],
+                [
+                  56.222894,
+                  -0.0224
+                ],
+                [
+                  56.256261,
+                  -0.0224
+                ],
+                [
+                  56.289628,
+                  -0.0224
+                ],
+                [
+                  56.322995,
+                  -0.0224
+                ],
+                [
+                  56.356361,
+                  -0.0224
+                ],
+                [
+                  56.389728,
+                  -0.0224
+                ]
+              ]
+            },
+            "16": {
+              "frameProbe": {
+                "firstFrame": 1910,
+                "lastFrame": 1931,
+                "firstPTS": 63.73,
+                "lastPTS": 64.431,
+                "followingPTS": 64.465
+              },
+              "templatePixelCount": 5426,
+              "affinity": [
+                [
+                  62.796135,
+                  -0.1468
+                ],
+                [
+                  62.829502,
+                  -0.1468
+                ],
+                [
+                  62.862868,
+                  -0.1468
+                ],
+                [
+                  62.896235,
+                  -0.1468
+                ],
+                [
+                  62.929602,
+                  -0.1468
+                ],
+                [
+                  62.962968,
+                  -0.1468
+                ],
+                [
+                  62.996335,
+                  -0.1468
+                ],
+                [
+                  63.029702,
+                  -0.1468
+                ],
+                [
+                  63.063069,
+                  -0.1468
+                ],
+                [
+                  63.096435,
+                  -0.1468
+                ],
+                [
+                  63.129802,
+                  -0.1468
+                ],
+                [
+                  63.163169,
+                  -0.1468
+                ],
+                [
+                  63.196535,
+                  -0.1468
+                ],
+                [
+                  63.229902,
+                  -0.1468
+                ],
+                [
+                  63.263269,
+                  -0.1468
+                ],
+                [
+                  63.296635,
+                  -0.1468
+                ],
+                [
+                  63.330002,
+                  -0.1468
+                ],
+                [
+                  63.363369,
+                  -0.1468
+                ],
+                [
+                  63.396736,
+                  -0.1468
+                ],
+                [
+                  63.430102,
+                  -0.1468
+                ],
+                [
+                  63.463469,
+                  -0.1468
+                ],
+                [
+                  63.496836,
+                  -0.1468
+                ],
+                [
+                  63.530202,
+                  -0.1468
+                ],
+                [
+                  63.563569,
+                  -0.1468
+                ],
+                [
+                  63.596936,
+                  -0.1468
+                ],
+                [
+                  63.630303,
+                  -0.1468
+                ],
+                [
+                  63.663669,
+                  -0.1441
+                ],
+                [
+                  63.697036,
+                  0.2718
+                ],
+                [
+                  63.730403,
+                  0.7191
+                ],
+                [
+                  63.763769,
+                  0.925
+                ],
+                [
+                  63.797136,
+                  0.9952
+                ],
+                [
+                  63.830503,
+                  0.9952
+                ],
+                [
+                  63.863869,
+                  1.0
+                ],
+                [
+                  63.897236,
+                  1.0
+                ],
+                [
+                  63.930603,
+                  1.0
+                ],
+                [
+                  63.96397,
+                  1.0
+                ],
+                [
+                  63.997336,
+                  1.0
+                ],
+                [
+                  64.030703,
+                  1.0
+                ],
+                [
+                  64.06407,
+                  1.0
+                ],
+                [
+                  64.097436,
+                  1.0
+                ],
+                [
+                  64.130803,
+                  1.0
+                ],
+                [
+                  64.16417,
+                  1.0
+                ],
+                [
+                  64.197536,
+                  1.0
+                ],
+                [
+                  64.230903,
+                  1.0
+                ],
+                [
+                  64.26427,
+                  1.0
+                ],
+                [
+                  64.297637,
+                  1.0
+                ],
+                [
+                  64.331003,
+                  1.0
+                ],
+                [
+                  64.36437,
+                  0.9376
+                ],
+                [
+                  64.397737,
+                  0.7784
+                ],
+                [
+                  64.431103,
+                  0.5089
+                ],
+                [
+                  64.46447,
+                  0.1467
+                ],
+                [
+                  64.497837,
+                  0.1468
+                ],
+                [
+                  64.531203,
+                  0.1468
+                ],
+                [
+                  64.56457,
+                  0.1468
+                ],
+                [
+                  64.597937,
+                  0.1468
+                ],
+                [
+                  64.631304,
+                  0.1468
+                ],
+                [
+                  64.66467,
+                  0.1468
+                ],
+                [
+                  64.698037,
+                  0.1468
+                ],
+                [
+                  64.731404,
+                  0.1468
+                ],
+                [
+                  64.76477,
+                  0.1468
+                ],
+                [
+                  64.798137,
+                  0.1467
+                ],
+                [
+                  64.831504,
+                  0.1468
+                ],
+                [
+                  64.864871,
+                  0.1468
+                ],
+                [
+                  64.898237,
+                  0.1467
+                ],
+                [
+                  64.931604,
+                  0.1468
+                ],
+                [
+                  64.964971,
+                  0.1467
+                ],
+                [
+                  64.998337,
+                  0.1468
+                ],
+                [
+                  65.031704,
+                  0.1467
+                ],
+                [
+                  65.065071,
+                  0.1468
+                ],
+                [
+                  65.098437,
+                  0.1467
+                ],
+                [
+                  65.131804,
+                  0.1468
+                ],
+                [
+                  65.165171,
+                  0.1467
+                ],
+                [
+                  65.198538,
+                  0.1468
+                ]
+              ]
+            },
+            "23": {
+              "frameProbe": {
+                "firstFrame": 2801,
+                "lastFrame": 2825,
+                "firstPTS": 93.46,
+                "lastPTS": 94.261,
+                "followingPTS": 94.294
+              },
+              "templatePixelCount": 6432,
+              "affinity": [
+                [
+                  92.792801,
+                  0.0181
+                ],
+                [
+                  92.826168,
+                  0.0181
+                ],
+                [
+                  92.859534,
+                  0.0181
+                ],
+                [
+                  92.892901,
+                  0.0144
+                ],
+                [
+                  92.926268,
+                  0.0153
+                ],
+                [
+                  92.959634,
+                  0.0151
+                ],
+                [
+                  92.993001,
+                  0.0151
+                ],
+                [
+                  93.026368,
+                  0.0151
+                ],
+                [
+                  93.059734,
+                  0.015
+                ],
+                [
+                  93.093101,
+                  0.0151
+                ],
+                [
+                  93.126468,
+                  0.015
+                ],
+                [
+                  93.159835,
+                  0.0151
+                ],
+                [
+                  93.193201,
+                  0.015
+                ],
+                [
+                  93.226568,
+                  0.0151
+                ],
+                [
+                  93.259935,
+                  0.0151
+                ],
+                [
+                  93.293301,
+                  0.015
+                ],
+                [
+                  93.326668,
+                  0.0151
+                ],
+                [
+                  93.360035,
+                  0.0154
+                ],
+                [
+                  93.393402,
+                  0.0155
+                ],
+                [
+                  93.426768,
+                  0.3973
+                ],
+                [
+                  93.460135,
+                  0.7665
+                ],
+                [
+                  93.493502,
+                  0.9389
+                ],
+                [
+                  93.526868,
+                  0.9998
+                ],
+                [
+                  93.560235,
+                  0.9998
+                ],
+                [
+                  93.593602,
+                  0.9999
+                ],
+                [
+                  93.626968,
+                  1.0
+                ],
+                [
+                  93.660335,
+                  1.0
+                ],
+                [
+                  93.693702,
+                  1.0
+                ],
+                [
+                  93.727069,
+                  1.0
+                ],
+                [
+                  93.760435,
+                  1.0
+                ],
+                [
+                  93.793802,
+                  1.0
+                ],
+                [
+                  93.827169,
+                  1.0
+                ],
+                [
+                  93.860535,
+                  1.0
+                ],
+                [
+                  93.893902,
+                  1.0
+                ],
+                [
+                  93.927269,
+                  1.0
+                ],
+                [
+                  93.960635,
+                  1.0
+                ],
+                [
+                  93.994002,
+                  1.0
+                ],
+                [
+                  94.027369,
+                  1.0
+                ],
+                [
+                  94.060736,
+                  1.0
+                ],
+                [
+                  94.094102,
+                  1.0
+                ],
+                [
+                  94.127469,
+                  1.0
+                ],
+                [
+                  94.160836,
+                  1.0
+                ],
+                [
+                  94.194202,
+                  0.9998
+                ],
+                [
+                  94.227569,
+                  0.9245
+                ],
+                [
+                  94.260936,
+                  0.7355
+                ],
+                [
+                  94.294303,
+                  0.4097
+                ],
+                [
+                  94.327669,
+                  -0.0174
+                ],
+                [
+                  94.361036,
+                  -0.0175
+                ],
+                [
+                  94.394403,
+                  -0.0177
+                ],
+                [
+                  94.427769,
+                  -0.0179
+                ],
+                [
+                  94.461136,
+                  -0.0177
+                ],
+                [
+                  94.494503,
+                  -0.0179
+                ],
+                [
+                  94.527869,
+                  -0.018
+                ],
+                [
+                  94.561236,
+                  -0.018
+                ],
+                [
+                  94.594603,
+                  -0.018
+                ],
+                [
+                  94.62797,
+                  -0.018
+                ],
+                [
+                  94.661336,
+                  -0.0179
+                ],
+                [
+                  94.694703,
+                  -0.0181
+                ]
+              ]
+            },
+            "26": {
+              "frameProbe": {
+                "firstFrame": 3060,
+                "lastFrame": 3091,
+                "firstPTS": 102.102,
+                "lastPTS": 103.137,
+                "followingPTS": 103.17
+              },
+              "templatePixelCount": 5366,
+              "affinity": [
+                [
+                  101.50151,
+                  -0.0022
+                ],
+                [
+                  101.534877,
+                  -0.0025
+                ],
+                [
+                  101.568244,
+                  -0.0025
+                ],
+                [
+                  101.60161,
+                  -0.0025
+                ],
+                [
+                  101.634977,
+                  -0.0026
+                ],
+                [
+                  101.668344,
+                  -0.0026
+                ],
+                [
+                  101.701711,
+                  -0.0026
+                ],
+                [
+                  101.735077,
+                  -0.0026
+                ],
+                [
+                  101.768444,
+                  -0.0025
+                ],
+                [
+                  101.801811,
+                  -0.0026
+                ],
+                [
+                  101.835177,
+                  -0.0025
+                ],
+                [
+                  101.868544,
+                  -0.0026
+                ],
+                [
+                  101.901911,
+                  -0.0025
+                ],
+                [
+                  101.935277,
+                  -0.0026
+                ],
+                [
+                  101.968644,
+                  -0.0015
+                ],
+                [
+                  102.002011,
+                  -0.0022
+                ],
+                [
+                  102.035378,
+                  -0.0022
+                ],
+                [
+                  102.068744,
+                  0.4536
+                ],
+                [
+                  102.102111,
+                  0.7494
+                ],
+                [
+                  102.135478,
+                  0.9378
+                ],
+                [
+                  102.168844,
+                  1.0
+                ],
+                [
+                  102.202211,
+                  1.0
+                ],
+                [
+                  102.235578,
+                  1.0
+                ],
+                [
+                  102.268945,
+                  1.0
+                ],
+                [
+                  102.302311,
+                  1.0
+                ],
+                [
+                  102.335678,
+                  1.0
+                ],
+                [
+                  102.369045,
+                  1.0
+                ],
+                [
+                  102.402411,
+                  1.0
+                ],
+                [
+                  102.435778,
+                  1.0
+                ],
+                [
+                  102.469145,
+                  0.9999
+                ],
+                [
+                  102.502511,
+                  1.0
+                ],
+                [
+                  102.535878,
+                  1.0
+                ],
+                [
+                  102.569245,
+                  0.9999
+                ],
+                [
+                  102.602612,
+                  1.0
+                ],
+                [
+                  102.635978,
+                  0.9999
+                ],
+                [
+                  102.669345,
+                  0.9999
+                ],
+                [
+                  102.702712,
+                  0.9999
+                ],
+                [
+                  102.736078,
+                  0.9999
+                ],
+                [
+                  102.769445,
+                  0.9999
+                ],
+                [
+                  102.802812,
+                  0.9999
+                ],
+                [
+                  102.836178,
+                  0.9999
+                ],
+                [
+                  102.869545,
+                  0.9999
+                ],
+                [
+                  102.902912,
+                  0.9998
+                ],
+                [
+                  102.936279,
+                  1.0
+                ],
+                [
+                  102.969645,
+                  0.9999
+                ],
+                [
+                  103.003012,
+                  0.9999
+                ],
+                [
+                  103.036379,
+                  0.9999
+                ],
+                [
+                  103.069745,
+                  0.9999
+                ],
+                [
+                  103.103112,
+                  0.9307
+                ],
+                [
+                  103.136479,
+                  0.7344
+                ],
+                [
+                  103.169845,
+                  0.4193
+                ],
+                [
+                  103.203212,
+                  0.0024
+                ],
+                [
+                  103.236579,
+                  0.0024
+                ],
+                [
+                  103.269946,
+                  0.0024
+                ],
+                [
+                  103.303312,
+                  0.0024
+                ],
+                [
+                  103.336679,
+                  0.0024
+                ],
+                [
+                  103.370046,
+                  0.0023
+                ],
+                [
+                  103.403412,
+                  0.0023
+                ],
+                [
+                  103.436779,
+                  0.0023
+                ],
+                [
+                  103.470146,
+                  0.0022
+                ],
+                [
+                  103.503513,
+                  0.0022
+                ],
+                [
+                  103.536879,
+                  0.0022
+                ],
+                [
+                  103.570246,
+                  0.0022
+                ],
+                [
+                  103.603613,
+                  0.0022
+                ],
+                [
+                  103.636979,
+                  0.0022
+                ]
+              ]
+            },
+            "28": {
+              "frameProbe": {
+                "firstFrame": 3206,
+                "lastFrame": 3221,
+                "firstPTS": 106.973,
+                "lastPTS": 107.474,
+                "followingPTS": 107.507
+              },
+              "templatePixelCount": 1724,
+              "affinity": [
+                [
+                  106.639983,
+                  0.048
+                ],
+                [
+                  106.673349,
+                  0.048
+                ],
+                [
+                  106.706716,
+                  0.048
+                ],
+                [
+                  106.740083,
+                  0.048
+                ],
+                [
+                  106.773449,
+                  0.048
+                ],
+                [
+                  106.806816,
+                  0.048
+                ],
+                [
+                  106.840183,
+                  0.0467
+                ],
+                [
+                  106.87355,
+                  0.0464
+                ],
+                [
+                  106.906916,
+                  0.0464
+                ],
+                [
+                  106.940283,
+                  0.4916
+                ],
+                [
+                  106.97365,
+                  0.7661
+                ],
+                [
+                  107.007016,
+                  0.9422
+                ],
+                [
+                  107.040383,
+                  1.0
+                ],
+                [
+                  107.07375,
+                  1.0
+                ],
+                [
+                  107.107116,
+                  1.0
+                ],
+                [
+                  107.140483,
+                  1.0
+                ],
+                [
+                  107.17385,
+                  1.0
+                ],
+                [
+                  107.207217,
+                  1.0
+                ],
+                [
+                  107.240583,
+                  1.0
+                ],
+                [
+                  107.27395,
+                  1.0
+                ],
+                [
+                  107.307317,
+                  0.9999
+                ],
+                [
+                  107.340683,
+                  1.0
+                ],
+                [
+                  107.37405,
+                  1.0
+                ],
+                [
+                  107.407417,
+                  1.0
+                ],
+                [
+                  107.440783,
+                  0.9362
+                ],
+                [
+                  107.47415,
+                  0.7187
+                ],
+                [
+                  107.507517,
+                  0.3936
+                ],
+                [
+                  107.540884,
+                  -0.0479
+                ],
+                [
+                  107.57425,
+                  -0.0478
+                ],
+                [
+                  107.607617,
+                  -0.0478
+                ],
+                [
+                  107.640984,
+                  -0.0478
+                ],
+                [
+                  107.67435,
+                  -0.0478
+                ],
+                [
+                  107.707717,
+                  -0.0478
+                ],
+                [
+                  107.741084,
+                  -0.0478
+                ],
+                [
+                  107.77445,
+                  -0.0478
+                ],
+                [
+                  107.807817,
+                  -0.0479
+                ],
+                [
+                  107.841184,
+                  -0.0479
+                ],
+                [
+                  107.874551,
+                  -0.0479
+                ],
+                [
+                  107.907917,
+                  -0.0478
+                ],
+                [
+                  107.941284,
+                  -0.0478
+                ],
+                [
+                  107.974651,
+                  -0.0478
+                ],
+                [
+                  108.008017,
+                  -0.0478
+                ],
+                [
+                  108.041384,
+                  -0.0478
+                ],
+                [
+                  108.074751,
+                  -0.0478
+                ],
+                [
+                  108.108118,
+                  -0.0478
+                ],
+                [
+                  108.141484,
+                  -0.0478
+                ],
+                [
+                  108.174851,
+                  -0.0478
+                ],
+                [
+                  108.208218,
+                  -0.0478
+                ],
+                [
+                  108.241584,
+                  -0.0478
+                ],
+                [
+                  108.274951,
+                  -0.0479
+                ],
+                [
+                  108.308318,
+                  -0.048
+                ],
+                [
+                  108.341684,
+                  -0.048
+                ],
+                [
+                  108.375051,
+                  -0.048
+                ],
+                [
+                  108.408418,
+                  -0.048
+                ],
+                [
+                  108.441785,
+                  -0.048
+                ],
+                [
+                  108.475151,
+                  -0.048
+                ],
+                [
+                  108.508518,
+                  -0.048
+                ],
+                [
+                  108.541885,
+                  -0.048
+                ]
+              ]
+            }
+          }
+        },
+        "ustPitchCheck": {
+          "mainTrackBpm": 218,
+          "rawAdlibBlocks": {
+            "firstChorus": {
+              "originalToGame": -7.855,
+              "candidateScoreSpan": [
+                40.1,
+                60.5
+              ],
+              "rawAdlibs": [
+                [
+                  81600,
+                  82560,
+                  "- ふ",
+                  72,
+                  46.7889908,
+                  47.3394495
+                ],
+                [
+                  90240,
+                  90660,
+                  "- く",
+                  53,
+                  51.7431193,
+                  51.983945
+                ],
+                [
+                  90660,
+                  90960,
+                  "- そ",
+                  63,
+                  51.983945,
+                  52.1559633
+                ],
+                [
+                  90960,
+                  91680,
+                  "o が",
+                  66,
+                  52.1559633,
+                  52.5688073
+                ],
+                [
+                  96000,
+                  96180,
+                  "- は",
+                  59,
+                  55.0458716,
+                  55.1490826
+                ],
+                [
+                  96320,
+                  96560,
+                  "- へ",
+                  55,
+                  55.2293578,
+                  55.3669725
+                ],
+                [
+                  96560,
+                  96720,
+                  "a ほ",
+                  51,
+                  55.3669725,
+                  55.4587156
+                ],
+                [
+                  96720,
+                  96960,
+                  "a は",
+                  48,
+                  55.4587156,
+                  55.5963303
+                ],
+                [
+                  96960,
+                  97360,
+                  "a は",
+                  44,
+                  55.5963303,
+                  55.8256881
+                ],
+                [
+                  98880,
+                  99360,
+                  "- ふ",
+                  72,
+                  56.6972477,
+                  56.9724771
+                ],
+                [
+                  105760,
+                  106080,
+                  "- け",
+                  62,
+                  60.6422018,
+                  60.8256881
+                ],
+                [
+                  106080,
+                  106240,
+                  "e こ",
+                  65,
+                  60.8256881,
+                  60.9174312
+                ],
+                [
+                  106560,
+                  106720,
+                  "- え",
+                  62,
+                  61.1009174,
+                  61.1926606
+                ],
+                [
+                  107200,
+                  107360,
+                  "n あ",
+                  56,
+                  61.4678899,
+                  61.559633
+                ]
+              ]
+            },
+            "lastChorus": {
+              "originalToGame": 67.007188,
+              "candidateScoreSpan": [
+                151.8,
+                174.0
+              ],
+              "rawAdlibs": [
+                [
+                  272640,
+                  273040,
+                  "- ね",
+                  56,
+                  156.3302752,
+                  156.559633
+                ],
+                [
+                  273040,
+                  273280,
+                  "e ん",
+                  48,
+                  156.559633,
+                  156.6972477
+                ],
+                [
+                  273280,
+                  273440,
+                  "n だ",
+                  48,
+                  156.6972477,
+                  156.7889908
+                ],
+                [
+                  273440,
+                  273920,
+                  "- よ",
+                  53,
+                  156.7889908,
+                  157.0642202
+                ],
+                [
+                  279360,
+                  279760,
+                  "- ふ",
+                  80,
+                  160.1834862,
+                  160.412844
+                ],
+                [
+                  288000,
+                  288320,
+                  "- く",
+                  60,
+                  165.1376147,
+                  165.3211009
+                ],
+                [
+                  288320,
+                  288560,
+                  "u そ",
+                  70,
+                  165.3211009,
+                  165.4587156
+                ],
+                [
+                  288640,
+                  289240,
+                  "- が",
+                  60,
+                  165.5045872,
+                  165.8486239
+                ],
+                [
+                  294240,
+                  294480,
+                  "- は",
+                  68,
+                  168.7155963,
+                  168.853211
+                ],
+                [
+                  294480,
+                  294640,
+                  "a は",
+                  65,
+                  168.853211,
+                  168.9449541
+                ],
+                [
+                  294720,
+                  294880,
+                  "- は",
+                  61,
+                  168.9908257,
+                  169.0825688
+                ],
+                [
+                  294880,
+                  295040,
+                  "a は",
+                  59,
+                  169.0825688,
+                  169.1743119
+                ],
+                [
+                  296640,
+                  296960,
+                  "- ふ",
+                  70,
+                  170.0917431,
+                  170.2752294
+                ],
+                [
+                  301440,
+                  301680,
+                  "- は",
+                  58,
+                  172.8440367,
+                  172.9816514
+                ],
+                [
+                  301680,
+                  301840,
+                  "a は",
+                  53,
+                  172.9816514,
+                  173.0733945
+                ],
+                [
+                  301840,
+                  302000,
+                  "a は",
+                  50,
+                  173.0733945,
+                  173.1651376
+                ],
+                [
+                  302080,
+                  302240,
+                  "- は",
+                  49,
+                  173.2110092,
+                  173.3027523
+                ],
+                [
+                  302400,
+                  302560,
+                  "- は",
+                  54,
+                  173.3944954,
+                  173.4862385
+                ],
+                [
+                  302640,
+                  303200,
+                  "- は",
+                  54,
+                  173.5321101,
+                  173.853211
+                ]
+              ]
+            }
+          },
+          "pitchContrastDefinition": "各刻谱音级强度减去相邻两半音均值；在原录音及对应游戏轨重复核对。",
+          "testedPitchWindows": {
+            "org-voc": [
+              {
+                "window": [
+                  40.1,
+                  47.3
+                ],
+                "track": "main",
+                "notes": 29,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    13.25,
+                    0.65691
+                  ],
+                  [
+                    13.135,
+                    0.53079
+                  ],
+                  [
+                    12.7,
+                    0.50073
+                  ],
+                  [
+                    13.365,
+                    0.47334
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  47.3,
+                  60.5
+                ],
+                "track": "main",
+                "notes": 55,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    13.26,
+                    0.69568
+                  ],
+                  [
+                    13.145,
+                    0.49658
+                  ],
+                  [
+                    13.82,
+                    0.44909
+                  ],
+                  [
+                    13.375,
+                    0.4427
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  46.7,
+                  47.4
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    12.765,
+                    1.15387
+                  ],
+                  [
+                    13.005,
+                    0.98094
+                  ],
+                  [
+                    12.88,
+                    0.93761
+                  ],
+                  [
+                    12.65,
+                    0.8383
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  51.7,
+                  52.6
+                ],
+                "track": "call",
+                "notes": 3,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    11.06,
+                    0.36244
+                  ],
+                  [
+                    12.75,
+                    0.2172
+                  ],
+                  [
+                    11.175,
+                    0.19042
+                  ],
+                  [
+                    11.62,
+                    0.189
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  55,
+                  56
+                ],
+                "track": "call",
+                "notes": 5,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    11.265,
+                    0.27813
+                  ],
+                  [
+                    11.0,
+                    0.201
+                  ],
+                  [
+                    12.675,
+                    0.1738
+                  ],
+                  [
+                    13.525,
+                    0.14888
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  56.6,
+                  57
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    11.085,
+                    0.74904
+                  ],
+                  [
+                    13.98,
+                    0.51861
+                  ],
+                  [
+                    11.59,
+                    0.50855
+                  ],
+                  [
+                    11.2,
+                    0.43503
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  60.6,
+                  61.56
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    12.545,
+                    0.32024
+                  ],
+                  [
+                    12.995,
+                    0.26551
+                  ],
+                  [
+                    11.915,
+                    0.2384
+                  ],
+                  [
+                    12.43,
+                    0.2318
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  151.8,
+                  164.5
+                ],
+                "track": "main",
+                "notes": 66,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    13.255,
+                    0.72034
+                  ],
+                  [
+                    12.705,
+                    0.5772
+                  ],
+                  [
+                    13.805,
+                    0.53308
+                  ],
+                  [
+                    13.14,
+                    0.53157
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  164.5,
+                  174
+                ],
+                "track": "main",
+                "notes": 26,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    13.235,
+                    0.69131
+                  ],
+                  [
+                    13.35,
+                    0.56378
+                  ],
+                  [
+                    13.12,
+                    0.44236
+                  ],
+                  [
+                    13.89,
+                    0.36472
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  156.3,
+                  157.1
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    11.935,
+                    0.33595
+                  ],
+                  [
+                    12.815,
+                    0.27557
+                  ],
+                  [
+                    12.05,
+                    0.26412
+                  ],
+                  [
+                    11.815,
+                    0.2576
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  160.1,
+                  160.5
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    11.315,
+                    0.44116
+                  ],
+                  [
+                    12.35,
+                    0.1772
+                  ],
+                  [
+                    11.43,
+                    0.14147
+                  ],
+                  [
+                    11.73,
+                    0.11525
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  165,
+                  165.9
+                ],
+                "track": "call",
+                "notes": 3,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    12.145,
+                    0.40967
+                  ],
+                  [
+                    12.02,
+                    0.39834
+                  ],
+                  [
+                    11.905,
+                    0.3123
+                  ],
+                  [
+                    12.565,
+                    0.26646
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  168.7,
+                  169.2
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    12.07,
+                    0.21357
+                  ],
+                  [
+                    12.98,
+                    0.17519
+                  ],
+                  [
+                    12.375,
+                    0.17367
+                  ],
+                  [
+                    13.995,
+                    0.16475
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  170.0,
+                  170.3
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    13.945,
+                    0.49937
+                  ],
+                  [
+                    11.09,
+                    0.42888
+                  ],
+                  [
+                    12.51,
+                    0.32998
+                  ],
+                  [
+                    12.395,
+                    0.30349
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  172.8,
+                  173.86
+                ],
+                "track": "call",
+                "notes": 6,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    11.625,
+                    0.27369
+                  ],
+                  [
+                    12.385,
+                    0.22891
+                  ],
+                  [
+                    11.77,
+                    0.19776
+                  ],
+                  [
+                    11.885,
+                    0.17333
+                  ]
+                ]
+              }
+            ],
+            "vs-voc": [
+              {
+                "window": [
+                  40.1,
+                  47.3
+                ],
+                "track": "main",
+                "notes": 29,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    21.1,
+                    0.56354
+                  ],
+                  [
+                    20.97,
+                    0.43175
+                  ],
+                  [
+                    20.555,
+                    0.4096
+                  ],
+                  [
+                    21.22,
+                    0.37045
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  47.3,
+                  60.5
+                ],
+                "track": "main",
+                "notes": 55,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    21.115,
+                    0.63044
+                  ],
+                  [
+                    20.995,
+                    0.42154
+                  ],
+                  [
+                    21.67,
+                    0.38404
+                  ],
+                  [
+                    20.555,
+                    0.36373
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  46.7,
+                  47.4
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    20.615,
+                    0.98931
+                  ],
+                  [
+                    20.825,
+                    0.841
+                  ],
+                  [
+                    20.495,
+                    0.73622
+                  ],
+                  [
+                    20.945,
+                    0.53748
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  51.7,
+                  52.6
+                ],
+                "track": "call",
+                "notes": 3,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    20.62,
+                    0.28828
+                  ],
+                  [
+                    19.465,
+                    0.25496
+                  ],
+                  [
+                    21.145,
+                    0.18904
+                  ],
+                  [
+                    19.0,
+                    0.16633
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  55,
+                  56
+                ],
+                "track": "call",
+                "notes": 5,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    19.14,
+                    0.21882
+                  ],
+                  [
+                    21.39,
+                    0.18495
+                  ],
+                  [
+                    21.63,
+                    0.18169
+                  ],
+                  [
+                    20.5,
+                    0.12071
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  56.6,
+                  57
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    21.95,
+                    0.75032
+                  ],
+                  [
+                    19.0,
+                    0.67153
+                  ],
+                  [
+                    19.5,
+                    0.47261
+                  ],
+                  [
+                    21.83,
+                    0.46048
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  60.6,
+                  61.56
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    20.475,
+                    0.36131
+                  ],
+                  [
+                    20.325,
+                    0.31033
+                  ],
+                  [
+                    21.225,
+                    0.29257
+                  ],
+                  [
+                    19.415,
+                    0.26625
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  151.8,
+                  164.5
+                ],
+                "track": "main",
+                "notes": 66,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.75,
+                    0.68947
+                  ],
+                  [
+                    -54.295,
+                    0.58199
+                  ],
+                  [
+                    -53.895,
+                    0.55073
+                  ],
+                  [
+                    -53.2,
+                    0.54907
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  164.5,
+                  174
+                ],
+                "track": "main",
+                "notes": 26,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.78,
+                    0.64347
+                  ],
+                  [
+                    -53.665,
+                    0.54488
+                  ],
+                  [
+                    -53.895,
+                    0.43161
+                  ],
+                  [
+                    -53.095,
+                    0.39363
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  156.3,
+                  157.1
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -55.095,
+                    0.35096
+                  ],
+                  [
+                    -54.98,
+                    0.30311
+                  ],
+                  [
+                    -54.255,
+                    0.2723
+                  ],
+                  [
+                    -55.21,
+                    0.26263
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  160.1,
+                  160.5
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -54.95,
+                    0.13853
+                  ],
+                  [
+                    -54.665,
+                    0.11347
+                  ],
+                  [
+                    -55.16,
+                    0.08296
+                  ],
+                  [
+                    -54.52,
+                    0.06574
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  165,
+                  165.9
+                ],
+                "track": "call",
+                "notes": 3,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -54.995,
+                    0.44407
+                  ],
+                  [
+                    -54.825,
+                    0.41465
+                  ],
+                  [
+                    -54.695,
+                    0.25535
+                  ],
+                  [
+                    -55.17,
+                    0.25486
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  168.7,
+                  169.2
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -55.39,
+                    0.20292
+                  ],
+                  [
+                    -54.975,
+                    0.19853
+                  ],
+                  [
+                    -54.41,
+                    0.19332
+                  ],
+                  [
+                    -53.005,
+                    0.18818
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  170.0,
+                  170.3
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.065,
+                    0.48318
+                  ],
+                  [
+                    -53.18,
+                    0.38916
+                  ],
+                  [
+                    -54.5,
+                    0.3181
+                  ],
+                  [
+                    -54.615,
+                    0.23992
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  172.8,
+                  173.86
+                ],
+                "track": "call",
+                "notes": 6,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -55.365,
+                    0.23097
+                  ],
+                  [
+                    -55.135,
+                    0.22481
+                  ],
+                  [
+                    -54.56,
+                    0.18148
+                  ],
+                  [
+                    -55.25,
+                    0.14058
+                  ]
+                ]
+              }
+            ],
+            "se": [
+              {
+                "window": [
+                  40.1,
+                  47.3
+                ],
+                "track": "main",
+                "notes": 29,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    21.13,
+                    0.56426
+                  ],
+                  [
+                    20.97,
+                    0.53486
+                  ],
+                  [
+                    20.5,
+                    0.44817
+                  ],
+                  [
+                    20.62,
+                    0.39494
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  47.3,
+                  60.5
+                ],
+                "track": "main",
+                "notes": 55,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    21.12,
+                    0.66105
+                  ],
+                  [
+                    20.97,
+                    0.54256
+                  ],
+                  [
+                    21.665,
+                    0.45824
+                  ],
+                  [
+                    20.42,
+                    0.44574
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  46.7,
+                  47.4
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    20.58,
+                    1.27879
+                  ],
+                  [
+                    20.75,
+                    1.06519
+                  ],
+                  [
+                    20.46,
+                    0.95726
+                  ],
+                  [
+                    20.87,
+                    0.89754
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  51.7,
+                  52.6
+                ],
+                "track": "call",
+                "notes": 3,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    20.555,
+                    0.18835
+                  ],
+                  [
+                    19.46,
+                    0.15356
+                  ],
+                  [
+                    20.205,
+                    0.11669
+                  ],
+                  [
+                    19.73,
+                    0.07935
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  55,
+                  56
+                ],
+                "track": "call",
+                "notes": 5,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    19.13,
+                    0.24011
+                  ],
+                  [
+                    20.485,
+                    0.1821
+                  ],
+                  [
+                    21.375,
+                    0.15483
+                  ],
+                  [
+                    19.38,
+                    0.14549
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  56.6,
+                  57
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    21.89,
+                    0.93371
+                  ],
+                  [
+                    19.0,
+                    0.90038
+                  ],
+                  [
+                    19.45,
+                    0.53156
+                  ],
+                  [
+                    21.77,
+                    0.47395
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  60.6,
+                  61.56
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    20.355,
+                    0.42362
+                  ],
+                  [
+                    20.48,
+                    0.41855
+                  ],
+                  [
+                    19.4,
+                    0.29952
+                  ],
+                  [
+                    19.805,
+                    0.29175
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  151.8,
+                  164.5
+                ],
+                "track": "main",
+                "notes": 66,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.76,
+                    0.68928
+                  ],
+                  [
+                    -53.88,
+                    0.59821
+                  ],
+                  [
+                    -54.315,
+                    0.56692
+                  ],
+                  [
+                    -53.205,
+                    0.54722
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  164.5,
+                  174
+                ],
+                "track": "main",
+                "notes": 26,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.745,
+                    0.65795
+                  ],
+                  [
+                    -53.86,
+                    0.52941
+                  ],
+                  [
+                    -53.63,
+                    0.40698
+                  ],
+                  [
+                    -53.08,
+                    0.33801
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  156.3,
+                  157.1
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -54.785,
+                    0.34016
+                  ],
+                  [
+                    -55.38,
+                    0.31407
+                  ],
+                  [
+                    -53.005,
+                    0.31154
+                  ],
+                  [
+                    -54.3,
+                    0.30203
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  160.1,
+                  160.5
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -54.57,
+                    0.18474
+                  ],
+                  [
+                    -53.325,
+                    0.17872
+                  ],
+                  [
+                    -54.685,
+                    0.1514
+                  ],
+                  [
+                    -54.91,
+                    0.06414
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  165,
+                  165.9
+                ],
+                "track": "call",
+                "notes": 3,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -54.99,
+                    0.42926
+                  ],
+                  [
+                    -54.845,
+                    0.30681
+                  ],
+                  [
+                    -54.645,
+                    0.29356
+                  ],
+                  [
+                    -55.105,
+                    0.27599
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  168.7,
+                  169.2
+                ],
+                "track": "call",
+                "notes": 4,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.005,
+                    0.23828
+                  ],
+                  [
+                    -54.935,
+                    0.22356
+                  ],
+                  [
+                    -55.365,
+                    0.2175
+                  ],
+                  [
+                    -54.075,
+                    0.17524
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  170.0,
+                  170.3
+                ],
+                "track": "call",
+                "notes": 1,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -53.01,
+                    0.40158
+                  ],
+                  [
+                    -54.46,
+                    0.29408
+                  ],
+                  [
+                    -53.375,
+                    0.24077
+                  ],
+                  [
+                    -54.855,
+                    0.23535
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  172.8,
+                  173.86
+                ],
+                "track": "call",
+                "notes": 6,
+                "transpose": 0,
+                "peaks": [
+                  [
+                    -55.145,
+                    0.24592
+                  ],
+                  [
+                    -55.385,
+                    0.20977
+                  ],
+                  [
+                    -55.03,
+                    0.16598
+                  ],
+                  [
+                    -55.27,
+                    0.16255
+                  ]
+                ]
+              }
+            ]
+          },
+          "decision": "正文音符的游戏相位在第一段约 +21.11 秒、末段约 −53.76 秒，挂声轨每处峰值不支持同一时钟。仅把不同挂声文字可核对的部分当本次核验旁证。"
+        },
+        "adoptedRows": [
+          {
+            "row": 13,
+            "currentLyric": "ねぇんだよ",
+            "sourceCaption": "ねぇんだよ",
+            "gameUnit": {
+              "from": 15,
+              "to": 20,
+              "start": 63.886938,
+              "end": 64.687938
+            },
+            "oldRowEnd": 64.52,
+            "newRowEnd": 64.687938,
+            "sampleFrameSha256": "19d23e1e4a0370a2607b1592d3b43e86b5e4e09360800c4b7faf7ba59afd9941",
+            "visibleCue": {
+              "firstFrame": 1646,
+              "lastFrame": 1669,
+              "firstPTS": 54.921,
+              "lastPTS": 55.689,
+              "followingPTS": 55.722
+            },
+            "audioAtCue": [
+              [
+                63.786938,
+                [
+                  [
+                    -8.965875,
+                    0.991595
+                  ],
+                  [
+                    -8.965875,
+                    0.992255
+                  ]
+                ]
+              ],
+              [
+                63.886938,
+                [
+                  [
+                    -8.965875,
+                    0.992226
+                  ],
+                  [
+                    -8.965875,
+                    0.992289
+                  ]
+                ]
+              ],
+              [
+                64.153937,
+                [
+                  [
+                    -8.965875,
+                    0.993998
+                  ],
+                  [
+                    -8.965875,
+                    0.994118
+                  ]
+                ]
+              ],
+              [
+                64.497938,
+                [
+                  [
+                    -8.965875,
+                    0.992418
+                  ],
+                  [
+                    -8.965875,
+                    0.994273
+                  ]
+                ]
+              ],
+              [
+                64.687938,
+                [
+                  [
+                    -8.965875,
+                    0.994258
+                  ],
+                  [
+                    -8.965875,
+                    0.995103
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "row": 16,
+            "currentLyric": "クソ が",
+            "sourceCaption": "クソが！",
+            "gameUnit": {
+              "from": 19,
+              "to": 23,
+              "start": 72.695937,
+              "end": 73.430937
+            },
+            "oldRowEnd": 73.39087,
+            "newRowEnd": 73.430937,
+            "sampleFrameSha256": "d4aeffdb77db57d7e9f0acac0ba7fd456d2e8aaee5e305d6793eb8413d7c4e10",
+            "visibleCue": {
+              "firstFrame": 1910,
+              "lastFrame": 1931,
+              "firstPTS": 63.73,
+              "lastPTS": 64.431,
+              "followingPTS": 64.465
+            },
+            "audioAtCue": [
+              [
+                72.595938,
+                [
+                  [
+                    -8.965875,
+                    0.991462
+                  ],
+                  [
+                    -8.965875,
+                    0.992885
+                  ]
+                ]
+              ],
+              [
+                72.695937,
+                [
+                  [
+                    -8.965875,
+                    0.991341
+                  ],
+                  [
+                    -8.965875,
+                    0.991893
+                  ]
+                ]
+              ],
+              [
+                72.940938,
+                [
+                  [
+                    -8.965875,
+                    0.991071
+                  ],
+                  [
+                    -8.965875,
+                    0.991764
+                  ]
+                ]
+              ],
+              [
+                73.240938,
+                [
+                  [
+                    -8.965875,
+                    0.992881
+                  ],
+                  [
+                    -8.965875,
+                    0.992895
+                  ]
+                ]
+              ],
+              [
+                73.430937,
+                [
+                  [
+                    -8.965875,
+                    0.992222
+                  ],
+                  [
+                    -8.965875,
+                    0.993409
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "row": 23,
+            "currentLyric": "ねぇんだよ",
+            "sourceCaption": "ねぇんだよ！",
+            "gameUnit": {
+              "from": 15,
+              "to": 20,
+              "start": 102.425937,
+              "end": 103.259937
+            },
+            "oldRowEnd": 103.135,
+            "newRowEnd": 103.259937,
+            "sampleFrameSha256": "00bf6a61a79ee16f0a45f5f7a876330a981ec589da856aa8d4ab596bc4991960",
+            "visibleCue": {
+              "firstFrame": 2801,
+              "lastFrame": 2825,
+              "firstPTS": 93.46,
+              "lastPTS": 94.261,
+              "followingPTS": 94.294
+            },
+            "audioAtCue": [
+              [
+                102.325937,
+                [
+                  [
+                    -8.965875,
+                    0.990036
+                  ],
+                  [
+                    -8.965875,
+                    0.990269
+                  ]
+                ]
+              ],
+              [
+                102.425937,
+                [
+                  [
+                    -8.965875,
+                    0.99251
+                  ],
+                  [
+                    -8.965875,
+                    0.991794
+                  ]
+                ]
+              ],
+              [
+                102.703937,
+                [
+                  [
+                    -8.965875,
+                    0.992929
+                  ],
+                  [
+                    -8.965875,
+                    0.993589
+                  ]
+                ]
+              ],
+              [
+                103.069937,
+                [
+                  [
+                    -8.965875,
+                    0.992763
+                  ],
+                  [
+                    -8.965875,
+                    0.994072
+                  ]
+                ]
+              ],
+              [
+                103.259937,
+                [
+                  [
+                    -8.965875,
+                    0.991938
+                  ],
+                  [
+                    -8.965875,
+                    0.993103
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "row": 26,
+            "currentLyric": "クソ が よ",
+            "sourceCaption": "クソがよ！",
+            "gameUnit": {
+              "from": 17,
+              "to": 23,
+              "start": 111.067937,
+              "end": 112.135937
+            },
+            "oldRowEnd": 111.95275,
+            "newRowEnd": 112.135937,
+            "sampleFrameSha256": "3d0deeea54bb8fc223782e61808a4dfa386cb257c8f5c44952eb3a1dc5ea1409",
+            "visibleCue": {
+              "firstFrame": 3060,
+              "lastFrame": 3091,
+              "firstPTS": 102.102,
+              "lastPTS": 103.137,
+              "followingPTS": 103.17
+            },
+            "audioAtCue": [
+              [
+                110.967938,
+                [
+                  [
+                    -8.965875,
+                    0.992893
+                  ],
+                  [
+                    -8.965875,
+                    0.99431
+                  ]
+                ]
+              ],
+              [
+                111.067937,
+                [
+                  [
+                    -8.965875,
+                    0.991751
+                  ],
+                  [
+                    -8.965875,
+                    0.992586
+                  ]
+                ]
+              ],
+              [
+                111.423937,
+                [
+                  [
+                    -8.965875,
+                    0.992804
+                  ],
+                  [
+                    -8.965875,
+                    0.992945
+                  ]
+                ]
+              ],
+              [
+                111.945937,
+                [
+                  [
+                    -8.965875,
+                    0.992685
+                  ],
+                  [
+                    -8.965875,
+                    0.994259
+                  ]
+                ]
+              ],
+              [
+                112.135937,
+                [
+                  [
+                    -8.965875,
+                    0.991245
+                  ],
+                  [
+                    -8.965875,
+                    0.991355
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "row": 28,
+            "currentLyric": "はっ",
+            "sourceCaption": "あぁん！？",
+            "gameUnit": {
+              "from": 12,
+              "to": 14,
+              "start": 115.938937,
+              "end": 116.472938
+            },
+            "oldRowEnd": 120.58,
+            "newRowEnd": 120.58,
+            "sampleFrameSha256": "ad7d7f3e034a21ea7c1a41556c2d9f831fb7dab1584d2cfaba02c9edca304091",
+            "visibleCue": {
+              "firstFrame": 3206,
+              "lastFrame": 3221,
+              "firstPTS": 106.973,
+              "lastPTS": 107.474,
+              "followingPTS": 107.507
+            },
+            "audioAtCue": [
+              [
+                115.838938,
+                [
+                  [
+                    -8.965875,
+                    0.994007
+                  ],
+                  [
+                    -8.965875,
+                    0.994194
+                  ]
+                ]
+              ],
+              [
+                115.938937,
+                [
+                  [
+                    -8.965875,
+                    0.993544
+                  ],
+                  [
+                    -8.965875,
+                    0.993887
+                  ]
+                ]
+              ],
+              [
+                116.116937,
+                [
+                  [
+                    -8.965875,
+                    0.985623
+                  ],
+                  [
+                    -8.965875,
+                    0.991412
+                  ]
+                ]
+              ],
+              [
+                116.282938,
+                [
+                  [
+                    -8.965875,
+                    0.991115
+                  ],
+                  [
+                    -8.965875,
+                    0.992713
+                  ]
+                ]
+              ],
+              [
+                116.472938,
+                [
+                  [
+                    -8.965875,
+                    0.990228
+                  ],
+                  [
+                    -8.965875,
+                    0.9906
+                  ]
+                ]
+              ]
+            ]
+          }
+        ],
+        "sourceTranscriptionDecision": "row 28 画面把同一个有独立词块和歌手颜色的句间吼声写作「あぁん！？」；时间对应唯一单独插入片段，播放采用现有「はっ？」的读法。问号不参与高亮。",
+        "remainingGroups": [
+          {
+            "row": 14,
+            "text": "woo!",
+            "reason": "画面没有独立拟声词块，公开工程的单音局部峰不在正文校准处。"
+          },
+          {
+            "row": 17,
+            "text": "あはは！",
+            "reason": "彩色字幕未单列，工程的多个笑声音符与实装无法用唯一时钟对应。"
+          },
+          {
+            "row": 18,
+            "text": "woo / uh oh",
+            "reason": "彩色字幕只有正文。前半声谱对应不唯一，后半附近还有剪辑切点。"
+          },
+          {
+            "row": 24,
+            "text": "woohoo!",
+            "reason": "字幕不单列短呼，末段工程只有模糊对应单音。"
+          },
+          {
+            "row": 27,
+            "text": "あはは！",
+            "reason": "未取到该重复的独立可靠时间，避免用前一次的笑声。"
+          },
+          {
+            "row": 28,
+            "text": "行尾あはは！",
+            "reason": "该部分非本次采用的中间吼声。工程有多个笑声节，视频未单列时间。"
+          }
+        ],
+        "lrcProjection": "两个 JSON 补入同一行内时间。把相同括注与对应真实词点投影到独立日文 LRC 的五个位置，保留原分句起点和译文。",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-26-full-native-split-formatting.json",
+          "reports/word-timing-search-2026-11-26-native-archive.json"
+        ],
+        "lrcCueMapping": [
+          {
+            "playbackRow": 13,
+            "gameLrcCue": "01:01.567",
+            "insertedDisplay": "（ねぇんだよ）"
+          },
+          {
+            "playbackRow": 16,
+            "gameLrcCue": "01:12.109",
+            "insertedDisplay": "（クソ が）"
+          },
+          {
+            "playbackRow": 23,
+            "gameLrcCue": "01:39.975",
+            "insertedDisplay": "（ねぇんだよ）"
+          },
+          {
+            "playbackRow": 26,
+            "gameLrcCue": "01:48.921",
+            "insertedDisplay": "（クソ が よ）"
+          },
+          {
+            "playbackRow": 28,
+            "gameLrcCue": "01:55.158",
+            "insertedDisplay": "（はっ？）"
+          }
+        ]
+      }
+    }
+  ]
+}
