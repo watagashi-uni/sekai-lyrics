@@ -1,0 +1,313 @@
+{
+  "date": "2026-11-27",
+  "scope": "采用与实装原唱各自匹配的两次字幕转色。",
+  "songs": [
+    {
+      "musicId": 703,
+      "title": "バイオレンストリガー",
+      "wordTimingSearch": true,
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "バイオレンストリガー 八王子P 初音ミク ニコカラ on-vocal ああ",
+              "status": "ok",
+              "candidateIds": [
+                "sm34363036",
+                "sm35552172"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm34363036",
+              "title": "【ニコカラ】バイオレンストリガー《八王子P》(On Vocal)±0",
+              "artists": [
+                "八王子P",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm34363036",
+              "format": "MP4/卡拉字幕",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "b06aad4b8c547dc3daf2b36b6c7a701db3428030f889729b86b2f145114f5986",
+              "nativeLyricWordUnits": 4,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "初音ミク原唱实装与 on vocal 片源两段固定偏移。分别读对应两个「ああ」，并按显示对应「嗚呼」。"
+            },
+            {
+              "id": "sm35552172",
+              "title": "【ニコカラ】バイオレンストリガー《八王子P》(On Vocal)±0",
+              "artists": [
+                "八王子P",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm35552172",
+              "format": "MP4/卡拉字幕",
+              "status": "ok",
+              "pulled": true,
+              "sha256": "fa74cce4c6ec3f78373da44f0dca29f82605babb73dbbda6546a9e7fb2c5f637",
+              "nativeLyricWordUnits": null,
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_not_adopted",
+              "reason": "该号片源未得到连续同录音波形。采用时间匹配的 sm34363036。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorPlaybackSha256": "3a8ac9662a49750fe2756f323ea906bf422a9b2d1236250d1de7eb2e4f4eb18d",
+        "gameAudioSha256": "2431e653411ab031dab93484558d962801463ea606a4b547e3ba02e6875451de",
+        "sourceGameVocalId": 1260,
+        "sharedPlaybackVocalId": 1774,
+        "frameSelection": "用每个字在静止未着色与满色帧中共同检出的模板像素读转色。连续两帧超过 14% 作为起点，86% 为完成或以同一字幕中下一个实际转色帧限定，同帧全亮保留该显示帧。",
+        "clockEvidence": {
+          "nativeReleaseBands": [
+            {
+              "target_start": 8.0,
+              "target_end": 21.0,
+              "source_start": 0.3043750000000003,
+              "source_end": 13.304375,
+              "source_minus_target": -7.695625,
+              "matched_windows": 11,
+              "median_score": 0.910428,
+              "min_peak_margin": 0.14024100000000006
+            },
+            {
+              "target_start": 26.0,
+              "target_end": 60.0,
+              "source_start": 18.304375,
+              "source_end": 52.304375,
+              "source_minus_target": -7.695625,
+              "matched_windows": 32,
+              "median_score": 0.92651,
+              "min_peak_margin": 0.12191399999999997
+            },
+            {
+              "target_start": 66.0,
+              "target_end": 74.0,
+              "source_start": 58.304375,
+              "source_end": 66.304375,
+              "source_minus_target": -7.695625,
+              "matched_windows": 4,
+              "median_score": 0.9006365000000001,
+              "min_peak_margin": 0.05220200000000008
+            },
+            {
+              "target_start": 81.0,
+              "target_end": 99.0,
+              "source_start": 132.079687,
+              "source_end": 150.079687,
+              "source_minus_target": 51.079687,
+              "matched_windows": 16,
+              "median_score": 0.970267,
+              "min_peak_margin": 0.367664
+            },
+            {
+              "target_start": 97.0,
+              "target_end": 143.0,
+              "source_start": 157.875625,
+              "source_end": 203.875625,
+              "source_minus_target": 60.875625,
+              "matched_windows": 44,
+              "median_score": 0.9848015,
+              "min_peak_margin": 0.08197299999999996
+            }
+          ],
+          "comparedRejectedReleaseBands": []
+        },
+        "rows": [
+          {
+            "row": 19,
+            "text": "（嗚呼）",
+            "before": [
+              81.765,
+              86.315
+            ],
+            "after": [
+              81.48698,
+              86.315
+            ],
+            "sourceVideoMinusGameSeconds": 51.079687,
+            "videoFrameRate": [
+              30,
+              1
+            ],
+            "sourceTrack": {
+              "boxes": [
+                [
+                  48,
+                  82,
+                  234,
+                  269
+                ],
+                [
+                  83,
+                  113,
+                  234,
+                  269
+                ]
+              ],
+              "templateInactive": [
+                132.1,
+                132.45
+              ],
+              "templateActive": [
+                134.7,
+                135.3
+              ],
+              "search": [
+                132.42,
+                134.6
+              ],
+              "events": [
+                {
+                  "glyph": 0,
+                  "boundsFrames": [
+                    3977,
+                    3995
+                  ],
+                  "activePixelsAtBounds": [
+                    7,
+                    40
+                  ],
+                  "plateauPixels": 44.0,
+                  "mappedFrames": [
+                    3977,
+                    3995
+                  ]
+                },
+                {
+                  "glyph": 1,
+                  "boundsFrames": [
+                    4003,
+                    4011
+                  ],
+                  "activePixelsAtBounds": [
+                    7,
+                    36
+                  ],
+                  "plateauPixels": 41.0,
+                  "mappedFrames": [
+                    4003,
+                    4011
+                  ]
+                }
+              ]
+            },
+            "nativeUnits": [
+              {
+                "from": 1,
+                "to": 2,
+                "start": 81.48698,
+                "end": 82.08698
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 82.353646,
+                "end": 82.620313
+              }
+            ]
+          },
+          {
+            "row": 30,
+            "text": "（嗚呼）",
+            "before": [
+              129.592,
+              133.891
+            ],
+            "after": [
+              129.757708,
+              133.891
+            ],
+            "sourceVideoMinusGameSeconds": 60.875625,
+            "videoFrameRate": [
+              30,
+              1
+            ],
+            "sourceTrack": {
+              "boxes": [
+                [
+                  461,
+                  496,
+                  292,
+                  327
+                ],
+                [
+                  497,
+                  529,
+                  292,
+                  327
+                ]
+              ],
+              "templateInactive": [
+                190.0,
+                190.35
+              ],
+              "templateActive": [
+                192.0,
+                192.7
+              ],
+              "search": [
+                190.25,
+                191.9
+              ],
+              "events": [
+                {
+                  "glyph": 0,
+                  "boundsFrames": [
+                    5719,
+                    5721
+                  ],
+                  "activePixelsAtBounds": [
+                    42,
+                    63
+                  ],
+                  "plateauPixels": 71.0,
+                  "mappedFrames": [
+                    5719,
+                    5721
+                  ]
+                },
+                {
+                  "glyph": 1,
+                  "boundsFrames": [
+                    5724,
+                    5728
+                  ],
+                  "activePixelsAtBounds": [
+                    23,
+                    101
+                  ],
+                  "plateauPixels": 113.0,
+                  "mappedFrames": [
+                    5724,
+                    5728
+                  ]
+                }
+              ]
+            },
+            "nativeUnits": [
+              {
+                "from": 1,
+                "to": 2,
+                "start": 129.757708,
+                "end": 129.824375
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 129.924375,
+                "end": 130.057708
+              }
+            ]
+          }
+        ],
+        "newWordTimedRows": 2,
+        "newNativeUnits": 4
+      }
+    }
+  ]
+}
