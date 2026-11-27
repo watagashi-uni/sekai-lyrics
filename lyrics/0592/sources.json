@@ -35,12 +35,14 @@
       "note": "renditions/vocaloid/version"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴（已替换）",
       "provider": "QQ音乐",
       "recordId": "226865920",
       "url": "https://y.qq.com/n/ryqq/songDetail/002tL5ki2u7hro",
       "license": null,
-      "note": "qrc"
+      "note": "历史来源为奏音69／luz 录音的 QRC。实装巡音ル卡同录音逐字轴已替换该条时间。",
+      "history": true,
+      "replacementEvidence": "reports/word-timing-search-2026-11-28-0592-native-remap.json"
     },
     {
       "usage": "时间轴",
@@ -69,12 +71,12 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史时间轴（已替换）",
       "provider": "QQ音乐",
       "recordId": "226865920",
       "url": "https://y.qq.com/n/ryqq/songDetail/002tL5ki2u7hro",
       "license": null,
-      "note": "按当前默认游戏录音的既有映射补入已保存的原生单元。保留来源的分词、停顿及游戏剪辑边界。",
+      "note": "历史来源为奏音69／luz 录音的 QRC。实装巡音ル卡同录音逐字轴已替换该条时间。",
       "format": "qrc",
       "vocalId": 1149,
       "assetbundle": null,
@@ -82,7 +84,57 @@
       "rows": [
         15
       ],
-      "alignmentEvidence": "reports/word-timing-search-2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+      "history": true,
+      "replacementEvidence": "reports/word-timing-search-2026-11-28-0592-native-remap.json"
+    },
+    {
+      "usage": "逐句时间和逐字时间",
+      "provider": "YouTube／PNYニコカラ",
+      "recordId": "7Afs-qk1klk",
+      "url": "https://www.youtube.com/watch?v=7Afs-qk1klk",
+      "license": null,
+      "format": "karaoke_video_sweep",
+      "vocalId": 1149,
+      "assetbundle": "vs_0592_01",
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "note": "巡音ルカ与实装同录音。按 30 fps 读取逐字高亮，使用实装分离人声复核并校准字幕预亮。两遍副歌逐段独立映射。82.664 秒剪接前的末词保留实际存在的片段。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0592-native-remap.json"
+    },
+    {
+      "usage": "逐句和逐字时间交叉核验",
+      "provider": "Niconico／ともかどん",
+      "recordId": "sm24067420",
+      "url": "https://www.nicovideo.jp/watch/sm24067420",
+      "license": null,
+      "format": "karaoke_video_sweep",
+      "vocalId": 1149,
+      "assetbundle": "vs_0592_01",
+      "note": "独立巡音ルカ on-vocal 字幕逐帧核对原版可视单元、重复段和剪接两侧。2014 年版更早预亮，成品采用 2025 年字幕经实装校准的读数。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0592-native-remap.json"
     }
   ]
 }
