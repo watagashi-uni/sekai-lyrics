@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-27",
+  "scope": "核对《彗惺》两处仍只有逐句轴的唱词。",
+  "songs": [
+    {
+      "musicId": 755,
+      "title": "初音狂奏曲第01番「彗惺」",
+      "wordTimingSearch": true,
+      "providers": {
+        "web_index": {
+          "queries": [
+            {"query": "\"彗惺\" よみぃ 歌詞 字幕 MAD カラオケ \"繰り返し\" 初音ミク", "status": "ok"},
+            {"query": "\"初音狂奏曲第01番\" \"彗惺\" synced lyrics Music PetitLyrics Spotify", "status": "ok"},
+            {"query": "\"彗惺\" よみぃ 初音ミク karaoké lyrics subtitles 繰り返し 好き 人生", "status": "ok"}
+          ],
+          "fetched": [],
+          "searchHits": [
+            {
+              "id": "2Msjw6UPgPQbocMAdo3zbM",
+              "source_url": "https://open.spotify.com/album/2Msjw6UPgPQbocMAdo3zbM",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": ["よみぃ", "初音ミク"],
+              "format": "发行目录索引",
+              "fetched": false,
+              "hasLyricWordUnits": null,
+              "decision": "catalog_hit_without_lyric_payload",
+              "reason": "只验证发行条目。没有请求 Spotify 账号内的逐字接口。"
+            },
+            {
+              "id": "mi26060908",
+              "source_url": "https://utaten.com/lyric/mi26060908/",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": ["よみぃ", "初音ミク"],
+              "format": "网页文字和注音索引",
+              "fetched": false,
+              "hasLyricWordUnits": false,
+              "decision": "indexed_as_text_with_ruby",
+              "reason": "索引中可见歌词及读音，未取得任何同步数据。"
+            },
+            {
+              "id": "L8CBnmANw6o",
+              "source_url": "https://www.youtube.com/watch?v=L8CBnmANw6o",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": ["よみぃ", "初音ミク"],
+              "format": "发行方提供的单曲索引",
+              "fetched": false,
+              "hasLyricWordUnits": null,
+              "decision": "known_catalog_reference",
+              "reason": "同一发行条目见前批调查，本次未再次取音频或字幕。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "jro_ogZGNus",
+              "source_url": "https://www.youtube.com/watch?v=jro_ogZGNus",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": ["よみぃ", "初音ミク"],
+              "format": "作者 MV 的烧录歌词画面",
+              "pulled": true,
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "sha256": "9527568570a1858a7a4b5d51aee1f09b3a240e076e2988a16415e3ad09bb6ec0",
+              "decision": "animated_display_without_verified_word_clock",
+              "reason": "第 43 行单字依次出现在画面上，几次发声对齐结果不能验证该动画与口型同步。第 49 行两个词组在同一个画面切入。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "vocalId": 1312,
+        "frameRate": 30,
+        "approximateMvMinusGameSeconds": 34.94375,
+        "row43": {
+          "playbackRow": 43,
+          "observedVisibleFirstPtsSeconds": [["繰", 182.2], ["り", 182.433], ["返し", 182.7]],
+          "gameSecondsAtFirstVisibleKuri": 147.25625,
+          "previousMmsMixedReleaseStartClusterSeconds": [147.3425, 147.3825],
+          "decision": "画面显示与已测局部声音边界相差约 0.09–0.13 秒，音频模型在切窗与分轨之间仍有分歧，整行保留逐句。"
+        },
+        "row49": {
+          "playbackRow": 49,
+          "decision": "动画同帧展示整句，原 QQ 和酷狗词点晚于该行，当前证据仍未能验证独立词界。"
+        },
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0242-0755-vocal-clock-review.json",
+          "reports/word-timing-search-2026-11-27-native-0709-0755-alternate-edit-evidence.json",
+          "reports/word-timing-search-2026-11-27-native-0755-0811-secondary-karaoke.json"
+        ],
+        "adoptedRows": []
+      }
+    }
+  ]
+}
