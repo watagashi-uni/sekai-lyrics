@@ -4,6 +4,9 @@
 
 ## 2026-11-28
 
+- 按实装人声修正《合成するミライ》《レイヤーノート》《陽だまりのセツナ》《Palette》的偏晚时间，分别核对剪辑前后。补回《陽だまりのセツナ》剪口的「伝うよ」，清除《レイヤーノート》剪口多出的「か」。[两处分段校时](reports/word-timing-search-2026-11-28-0512-0532-native-lag.json) · [陽だまりのセツナ、Palette](reports/word-timing-search-2026-11-28-0314-0824-delay-repair.json)
+- 《クイーンオブハート》改用同一巡音ルカ录音的逐字高亮，按实装声部校时，并补回剪口保留的英语词组。[逐行校准记录](reports/word-timing-search-2026-11-28-0592-native-remap.json)
+- 为《心泥夢》《傀儡のうつつ》补入实装可确认的回声和气声时间，为《アイ・メイカー！》补回转场后的「やっと」。《オブソミート》移除纯伴奏尾奏中的重复字幕。[逐曲核验](reports/word-timing-search-2026-11-28-native-0444-0735-0784-echo-and-outro.json)
 - 《スター》的「どこまでも行こう！」采用读音「ゆこう」，同步注音和罗马音。[复核记录](reports/word-timing-search-2026-11-28-0570-reading.json)
 - 按实装人声校准《ヒビカセ》《少女A》的分段逐字轴。两首均修复了剪口残句，《少女A》使用同录音网易云 YRC 及核对过的 QQ 单元。[ヒビカセ](reports/word-timing-search-2026-11-28-0109-native-remap.json) · [少女A](reports/word-timing-search-2026-11-28-0666-native-delay-repair.json)
 - 为《KING》《ダイジョブですか？》《PaⅢ.SENSATION》《トレジャーガーデン》《レム》及另外三首补回逐字。清理已证实被剪掉的显示残行，保留同一实装的各次唱段。[尾句](reports/word-timing-search-2026-11-28-native-0138-0487-outros.json) · [剪辑](reports/word-timing-search-2026-11-28-native-0137-0195-0583-cuts.json) · [拟声](reports/word-timing-search-2026-11-28-native-0686-0765-stems-and-karaoke.json) · [早段](reports/word-timing-search-2026-11-28-native-0295-0271-nico-openings.json) · [重叠与尾声](reports/word-timing-search-2026-11-28-native-0387-0444-physical-occurrences.json)
