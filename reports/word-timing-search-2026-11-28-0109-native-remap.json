@@ -1,0 +1,5460 @@
+{
+  "date": "2026-11-28",
+  "scope": "复核《ヒビカセ》初音ミク实装音频，逐句校准现用原生 QRC，并修正剪辑前被分开的末词。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 109,
+      "title": "ヒビカセ",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "clock_corrected",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "107586677",
+              "title": "ヒビカセ (让其响彻)",
+              "artists": [
+                "ギガ",
+                "REOL",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0046gYJ40tyMNs",
+              "format": "qrc",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "hash": "f66dd6a00555df65ade5bda3690daa20377b7dda2302ec4603ac981d8f17d55a",
+              "nativeSourceUnitCount": 556,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/107586677/source.words.json",
+              "decision": "adopted_recalibrated_existing_units",
+              "reason": "现行歌词的同唱原生 QRC，按实装声学锚点校准各句时钟，保留所有采用单元的原生顺序。",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-native-remap.json"
+            },
+            {
+              "id": "105537637",
+              "title": "ヒビカセ (让其响彻)",
+              "artists": [
+                "初音未来 (初音ミク)"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000sN4Rj0MP9hg",
+              "format": "qrc",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "hash": "40af81d637886c885b02bc2ff0543d4149f0c129cde2d8744e0bd268506d9fb3",
+              "nativeSourceUnitCount": 556,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105537637/source.words.json",
+              "decision": "alternate_release_not_adopted",
+              "reason": "已取 2014 合集历史 QRC，部分词点和分句与现用 2016 合集不同。没有此记录的已核对发行音轨，因此沿用经实装人声逐行核验的 QRC。",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-native-remap.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ヒビカセ ギガ REOL 初音ミク マジカルミライ 2016 official album ヒビカセ topic 4:20",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "elMXZGJp9Qg",
+                  "url": "https://www.youtube.com/watch?v=elMXZGJp9Qg",
+                  "decision": "official_album_crossfade_metadata_only"
+                }
+              ]
+            },
+            {
+              "query": "ヒビカセ No title+ Giga Hatsune Miku Provided to YouTube by TuneCore Japan ヒビカセ topic",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "f_2PqUwdijI",
+                  "url": "https://www.youtube.com/watch?v=f_2PqUwdijI"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "f_2PqUwdijI",
+              "title": "ヒビカセ",
+              "artists": [
+                "Giga",
+                "Reol",
+                "初音ミク"
+              ],
+              "format": "WebM Opus",
+              "source_url": "https://www.youtube.com/watch?v=f_2PqUwdijI",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "f2b504ae1566df45eedfcfda10b922b0cd9eae7925000105f58c8686f79bcae8",
+              "decision": "adopted_independent_wave_and_splice_reference",
+              "reason": "The Orchard 发布 No title＋，两段与实装均高相关，独立确定剪辑相位。它的时钟不代替 QQ 歌词发行的原生时钟。",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-native-remap.json"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "sm25723571",
+              "title": "【ニコカラ】ヒビカセ【haffman様MMD PV Ver】おんぼ",
+              "artists": [
+                "ギガ",
+                "初音ミク"
+              ],
+              "format": "MKV 60fps 原唱扫色",
+              "source_url": "https://www.nicovideo.jp/watch/sm25723571",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "da06f6b29fd33984cbd86d5367f4f77d213a529517b97fefdbfc2301daf105ea",
+              "decision": "existing_interjection_timing_preserved_plus_visual_crosscheck",
+              "reason": "原报告中 60fps 独立扫色视频误标为底片 sm25316926，实际保存文件及上传信息对应 sm25723571。历次记录的数值可沿用，两组拟声的 95.116438 / 98.366438 秒保持原样。",
+              "evidence": "reports/word-timing-search-2026-11-28-0109-delay-review.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "delayReviewStatus": "clock_corrected",
+        "sourceFileRef": "lyrics/0109/sources.json",
+        "playbackBeforeSha256": "0d5f760816cab80f6ff8f10a66bf6e8a6bf2212edb4e37d397a13c95e24f3ba5",
+        "playbackAfterSha256": "6d1e52e94e5cb59227a7bef88c605a2db3a1b59afbd4dbddbdf9ccc7a63a6621",
+        "previousReview": "reports/word-timing-search-2026-11-28-0109-delay-review.json",
+        "additionalRelatedEvidence": [
+          "reports/word-timing-search-2026-11-27-low-native-thirteenth-0109.json",
+          "reports/word-timing-search-2026-11-27-low-native-sixth-lookups.json"
+        ],
+        "acousticMethod": "两段原版发行各以已保存的实装 MP3 做 3.2 kHz 三秒滑窗相关。每句在实装混合音轨和已有同唱卡拉减伴奏上作 16 kHz MMS FA 音素对齐，测试有无词间分隔符。过滤边窗、低置信音素和不一致锚点后，按句内声学锚点、已核原唱扫色和相邻句顺序确定平移值。导出字间隔直接来自原生整数毫秒 QRC，模型仅核对局部时钟。",
+        "clockMethod": "每行以 game = qrc_ms / 1000 + newOffsetGameMinusQrc 重投，处理 QRC 的局部发声差异时用逐行实测校准。phase A 的句尾取该次完整原生行并限制于物理剪辑，phase B 的同词唱段不拿来代替它。",
+        "acousticInputs": {
+          "game": {
+            "assetbundle": "vs_0109_01",
+            "vocalId": 157,
+            "sha256": "b0e50d22068f7a8ec0c3739d4d7e4a457831add62372b4618a0074759e6d794d"
+          },
+          "sameVocalResidual": {
+            "on": "sm24538120",
+            "off": "sm24544710",
+            "phaseReferences": [
+              [
+                34.480313,
+                65.480313
+              ],
+              [
+                62.623125,
+                113.623125
+              ]
+            ],
+            "sha256": {
+              "sm24538120": "c63fdea8a72369c9ef98405c89e7f53832482077d23f9ff7b58360dcd30744cd",
+              "sm24544710": "7b87f43d2083e4c44fc1165d2f177c837f403a8a1116dba7fa347c320bdbbe0b"
+            }
+          }
+        },
+        "albumAudioPhaseMatches": [
+          {
+            "start": 11.0,
+            "end": 67.0,
+            "offset": -10.429375,
+            "n": 52,
+            "ncc": 0.9978275
+          },
+          {
+            "start": 65.0,
+            "end": 122.0,
+            "offset": 128.427812,
+            "n": 52,
+            "ncc": 0.992093
+          }
+        ],
+        "phaseStats": {
+          "early": {
+            "unitsChecked": 69,
+            "medianOldDelay": 0.309086,
+            "medianNewDelay": -0.006725
+          },
+          "late": {
+            "unitsChecked": 111,
+            "medianOldDelay": 0.456955,
+            "medianNewDelay": -0.030104
+          }
+        },
+        "clippedTail": {
+          "verifiedPhysicalCut": 65.584,
+          "previousRows": [
+            {
+              "previousPlaybackRow": 7,
+              "newPlaybackRow": 7,
+              "qqNativeRowIndex": 11,
+              "oldWordCount": 12,
+              "newWordCount": 13
+            },
+            {
+              "previousPlaybackRow": 8,
+              "decision": "删除剪口后重复的「い」，把真实存在的「く」归回前次唱段。",
+              "oldWordCount": 2
+            }
+          ],
+          "waveComparison28ms": [
+            [
+              65.52,
+              0.98048,
+              0.55267
+            ],
+            [
+              65.53,
+              0.97817,
+              0.53538
+            ],
+            [
+              65.54,
+              0.97593,
+              0.4882
+            ],
+            [
+              65.55,
+              0.97309,
+              0.45098
+            ],
+            [
+              65.56,
+              0.9214,
+              0.33926
+            ],
+            [
+              65.57,
+              0.94411,
+              0.76618
+            ],
+            [
+              65.58,
+              0.95909,
+              0.93756
+            ],
+            [
+              65.59,
+              0.99249,
+              0.97903
+            ],
+            [
+              65.6,
+              0.98998,
+              0.97233
+            ],
+            [
+              65.61,
+              0.98489,
+              0.95551
+            ],
+            [
+              65.62,
+              0.97437,
+              0.92865
+            ],
+            [
+              65.63,
+              0.96078,
+              0.90017
+            ],
+            [
+              65.64,
+              0.94043,
+              0.85994
+            ],
+            [
+              65.65,
+              0.92499,
+              0.86015
+            ],
+            [
+              65.66,
+              0.93334,
+              0.87525
+            ],
+            [
+              65.67,
+              0.94064,
+              0.89366
+            ],
+            [
+              65.68,
+              0.94,
+              0.88798
+            ],
+            [
+              65.69,
+              0.94216,
+              0.89796
+            ],
+            [
+              65.7,
+              0.95316,
+              0.92136
+            ],
+            [
+              65.71,
+              0.95641,
+              0.92717
+            ],
+            [
+              65.72,
+              0.93924,
+              0.90195
+            ],
+            [
+              65.73,
+              0.92241,
+              0.89158
+            ],
+            [
+              65.74,
+              0.62262,
+              0.90576
+            ],
+            [
+              65.75,
+              0.41658,
+              0.93259
+            ],
+            [
+              65.76,
+              0.28798,
+              0.9383
+            ],
+            [
+              65.77,
+              0.33391,
+              0.93722
+            ]
+          ],
+          "gameVoiceBeforeSplice": {
+            "soundK": 65.3125,
+            "soundEnd": 65.5325,
+            "contextStart": 61.5,
+            "contextEnd": 69.05,
+            "briefEvidence": "前一唱段的 /i/ 和 /ku/ 在剪接前连续可辨。65.54 秒开始的另一窗主要识别忘れないでね，剪口后给「いく」的强制词元后验分别约 .013 和 .000。"
+          },
+          "afterDisplayStart": 65.781485
+        },
+        "preservedInterjectionGroups": {
+          "previousRow": 18,
+          "currentRow": 17,
+          "starts": [
+            95.116438,
+            98.366438
+          ],
+          "source": "sm25723571"
+        },
+        "coverage": {
+          "playbackOldRows": 21,
+          "playbackNewRows": 20,
+          "oldUnits": 197,
+          "newUnits": 196
+        },
+        "remappedRows": [
+          {
+            "previousPlaybackRow": 0,
+            "playbackRow": 0,
+            "qqNativeRowIndex": 4,
+            "newOffsetGameMinusQrc": 5.994775,
+            "firstWordAdvanceSeconds": 0.35,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  32395,
+                  32561
+                ],
+                "game": [
+                  38.389775,
+                  38.555775
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  32561,
+                  32736
+                ],
+                "game": [
+                  38.555775,
+                  38.730775
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  32736,
+                  33103
+                ],
+                "game": [
+                  38.730775,
+                  39.097775
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  33103,
+                  33342
+                ],
+                "game": [
+                  39.097775,
+                  39.336775
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  33342,
+                  33640
+                ],
+                "game": [
+                  39.336775,
+                  39.634775
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  33640,
+                  34061
+                ],
+                "game": [
+                  39.634775,
+                  40.055775
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  34061,
+                  34348
+                ],
+                "game": [
+                  40.055775,
+                  40.342775
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  34348,
+                  34579
+                ],
+                "game": [
+                  40.342775,
+                  40.573775
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  34579,
+                  34917
+                ],
+                "game": [
+                  40.573775,
+                  40.911775
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  34917,
+                  35380
+                ],
+                "game": [
+                  40.911775,
+                  41.374775
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 10,
+              "medianOld": 0.329657,
+              "medianNew": -0.020725,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 38.3225,
+                  "voiceModelRange": [
+                    38.3125,
+                    38.3325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.417275,
+                  "newDelay": 0.067275
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 38.5825,
+                  "voiceModelRange": [
+                    38.5725,
+                    38.5925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.32342,
+                  "newDelay": -0.026725
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 38.7825,
+                  "voiceModelRange": [
+                    38.7725,
+                    38.7925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.298573,
+                  "newDelay": -0.051725
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 39.1125,
+                  "voiceModelRange": [
+                    39.1125,
+                    39.1125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.335895,
+                  "newDelay": -0.014725
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 39.3125,
+                  "voiceModelRange": [
+                    39.3125,
+                    39.3125
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.375104,
+                  "newDelay": 0.024275
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 39.6325,
+                  "voiceModelRange": [
+                    39.6325,
+                    39.6325
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.353365,
+                  "newDelay": 0.002275
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 40.0625,
+                  "voiceModelRange": [
+                    40.0525,
+                    40.0725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.344734,
+                  "newDelay": -0.006725
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 40.4525,
+                  "voiceModelRange": [
+                    40.4525,
+                    40.4525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.241986,
+                  "newDelay": -0.109725
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 40.6725,
+                  "voiceModelRange": [
+                    40.6725,
+                    40.6725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.253188,
+                  "newDelay": -0.098725
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 41.0325,
+                  "voiceModelRange": [
+                    41.0325,
+                    41.0325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.231484,
+                  "newDelay": -0.120725
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 1,
+            "playbackRow": 1,
+            "qqNativeRowIndex": 5,
+            "newOffsetGameMinusQrc": 6.067728,
+            "firstWordAdvanceSeconds": 0.28,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  35766,
+                  35927
+                ],
+                "game": [
+                  41.833728,
+                  41.994728
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  35927,
+                  36142
+                ],
+                "game": [
+                  41.994728,
+                  42.209728
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  36142,
+                  36368
+                ],
+                "game": [
+                  42.209728,
+                  42.435728
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  36368,
+                  36649
+                ],
+                "game": [
+                  42.435728,
+                  42.716728
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  36649,
+                  37002
+                ],
+                "game": [
+                  42.716728,
+                  43.069728
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  37002,
+                  37377
+                ],
+                "game": [
+                  43.069728,
+                  43.444728
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  37377,
+                  37600
+                ],
+                "game": [
+                  43.444728,
+                  43.667728
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  37600,
+                  37991
+                ],
+                "game": [
+                  43.667728,
+                  44.058728
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  37991,
+                  38650
+                ],
+                "game": [
+                  44.058728,
+                  44.717728
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  38650,
+                  38953
+                ],
+                "game": [
+                  44.717728,
+                  45.020728
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 10,
+              "medianOld": 0.260238,
+              "medianNew": -0.021272,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 41.7725,
+                  "voiceModelRange": [
+                    41.7725,
+                    41.7725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.341228,
+                  "newDelay": 0.061228
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 41.9925,
+                  "voiceModelRange": [
+                    41.9925,
+                    41.9925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.28237,
+                  "newDelay": 0.002228
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 42.1825,
+                  "voiceModelRange": [
+                    42.1725,
+                    42.2325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.307558,
+                  "newDelay": 0.027228
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 42.4725,
+                  "voiceModelRange": [
+                    42.4325,
+                    42.5325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.243756,
+                  "newDelay": -0.036772
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 42.7525,
+                  "voiceModelRange": [
+                    42.7325,
+                    42.7725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.245002,
+                  "newDelay": -0.035772
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 43.0725,
+                  "voiceModelRange": [
+                    43.0725,
+                    43.1325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.278311,
+                  "newDelay": -0.002772
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 43.4525,
+                  "voiceModelRange": [
+                    43.4125,
+                    43.4725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.27364,
+                  "newDelay": -0.007772
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 43.7025,
+                  "voiceModelRange": [
+                    43.6925,
+                    43.7125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.246835,
+                  "newDelay": -0.034772
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 44.1225,
+                  "voiceModelRange": [
+                    44.1125,
+                    44.1325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.218178,
+                  "newDelay": -0.063772
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 44.7825,
+                  "voiceModelRange": [
+                    44.7525,
+                    44.7925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.217756,
+                  "newDelay": -0.064772
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 2,
+            "playbackRow": 2,
+            "qqNativeRowIndex": 6,
+            "newOffsetGameMinusQrc": 6.010789,
+            "firstWordAdvanceSeconds": 0.34,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  39259,
+                  39433
+                ],
+                "game": [
+                  45.269789,
+                  45.443789
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  39433,
+                  39602
+                ],
+                "game": [
+                  45.443789,
+                  45.612789
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  39602,
+                  39791
+                ],
+                "game": [
+                  45.612789,
+                  45.801789
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  39791,
+                  40039
+                ],
+                "game": [
+                  45.801789,
+                  46.049789
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  40039,
+                  40214
+                ],
+                "game": [
+                  46.049789,
+                  46.224789
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  40214,
+                  40389
+                ],
+                "game": [
+                  46.224789,
+                  46.399789
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  40389,
+                  40867
+                ],
+                "game": [
+                  46.399789,
+                  46.877789
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  40867,
+                  41410
+                ],
+                "game": [
+                  46.877789,
+                  47.420789
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  41410,
+                  41627
+                ],
+                "game": [
+                  47.420789,
+                  47.637789
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  41627,
+                  41858
+                ],
+                "game": [
+                  47.637789,
+                  47.868789
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  41858,
+                  42298
+                ],
+                "game": [
+                  47.868789,
+                  48.308789
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 11,
+              "medianOld": 0.329755,
+              "medianNew": -0.010711,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 45.2025,
+                  "voiceModelRange": [
+                    45.1725,
+                    45.2125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.407289,
+                  "newDelay": 0.067289
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 45.4325,
+                  "voiceModelRange": [
+                    45.4125,
+                    45.4325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.351442,
+                  "newDelay": 0.011289
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 45.6525,
+                  "voiceModelRange": [
+                    45.6325,
+                    45.6525
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.30059,
+                  "newDelay": -0.039711
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 45.8125,
+                  "voiceModelRange": [
+                    45.8125,
+                    45.8325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.329755,
+                  "newDelay": -0.010711
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 45.9725,
+                  "voiceModelRange": [
+                    45.9525,
+                    45.9725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.417973,
+                  "newDelay": 0.077289
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 46.1725,
+                  "voiceModelRange": [
+                    46.1725,
+                    46.1725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.393126,
+                  "newDelay": 0.052289
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 46.4825,
+                  "voiceModelRange": [
+                    46.4725,
+                    46.4925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.258279,
+                  "newDelay": -0.082711
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 46.9325,
+                  "voiceModelRange": [
+                    46.9125,
+                    46.9525
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.286698,
+                  "newDelay": -0.054711
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 47.5425,
+                  "voiceModelRange": [
+                    47.5325,
+                    47.5525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.220174,
+                  "newDelay": -0.121711
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 47.6725,
+                  "voiceModelRange": [
+                    47.6725,
+                    47.6925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.307364,
+                  "newDelay": -0.034711
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 47.8725,
+                  "voiceModelRange": [
+                    47.8525,
+                    47.9325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.338567,
+                  "newDelay": -0.003711
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 3,
+            "playbackRow": 3,
+            "qqNativeRowIndex": 7,
+            "newOffsetGameMinusQrc": 6.043462,
+            "firstWordAdvanceSeconds": 0.31,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  42309,
+                  42717
+                ],
+                "game": [
+                  48.352462,
+                  48.760462
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  42717,
+                  43938
+                ],
+                "game": [
+                  48.760462,
+                  49.981462
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  43938,
+                  44137
+                ],
+                "game": [
+                  49.981462,
+                  50.180462
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  44137,
+                  44704
+                ],
+                "game": [
+                  50.180462,
+                  50.747462
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  44704,
+                  45175
+                ],
+                "game": [
+                  50.747462,
+                  51.218462
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  45175,
+                  45465
+                ],
+                "game": [
+                  51.218462,
+                  51.508462
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  45465,
+                  45776
+                ],
+                "game": [
+                  51.508462,
+                  51.819462
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 7,
+              "medianOld": 0.379564,
+              "medianNew": 0.067962,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 48.4025,
+                  "voiceModelRange": [
+                    48.3525,
+                    48.4325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.259962,
+                  "newDelay": -0.050038
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 48.8325,
+                  "voiceModelRange": [
+                    48.8125,
+                    48.8725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.238319,
+                  "newDelay": -0.072038
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 49.8525,
+                  "voiceModelRange": [
+                    49.7925,
+                    49.9125
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.440389,
+                  "newDelay": 0.128962
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 50.1125,
+                  "voiceModelRange": [
+                    50.0925,
+                    50.1525
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.379564,
+                  "newDelay": 0.067962
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 50.7625,
+                  "voiceModelRange": [
+                    50.7125,
+                    50.7725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.29706,
+                  "newDelay": -0.015038
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 51.1425,
+                  "voiceModelRange": [
+                    51.1125,
+                    51.2325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.388473,
+                  "newDelay": 0.075962
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 51.4225,
+                  "voiceModelRange": [
+                    51.4125,
+                    51.4325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.398727,
+                  "newDelay": 0.085962
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 4,
+            "playbackRow": 4,
+            "qqNativeRowIndex": 8,
+            "newOffsetGameMinusQrc": 6.036506,
+            "firstWordAdvanceSeconds": 0.32,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  45783,
+                  46507
+                ],
+                "game": [
+                  51.819506,
+                  52.543506
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  46507,
+                  47227
+                ],
+                "game": [
+                  52.543506,
+                  53.263506
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  47227,
+                  47661
+                ],
+                "game": [
+                  53.263506,
+                  53.697506
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  47661,
+                  48324
+                ],
+                "game": [
+                  53.697506,
+                  54.360506
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  48324,
+                  48725
+                ],
+                "game": [
+                  54.360506,
+                  54.761506
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 4,
+              "medianOld": 0.344639,
+              "medianNew": 0.024006,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 51.8225,
+                  "voiceModelRange": [
+                    51.8125,
+                    51.8325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.317006,
+                  "newDelay": -0.002994
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 53.2125,
+                  "voiceModelRange": [
+                    53.2125,
+                    53.3325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.372271,
+                  "newDelay": 0.051006
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 53.6425,
+                  "voiceModelRange": [
+                    53.6325,
+                    53.6525
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.376652,
+                  "newDelay": 0.055006
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 54.3925,
+                  "voiceModelRange": [
+                    54.3725,
+                    54.4125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.290233,
+                  "newDelay": -0.031994
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 5,
+            "playbackRow": 5,
+            "qqNativeRowIndex": 9,
+            "newOffsetGameMinusQrc": 6.019222,
+            "firstWordAdvanceSeconds": 0.34,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  48882,
+                  49257
+                ],
+                "game": [
+                  54.901222,
+                  55.276222
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  49257,
+                  49657
+                ],
+                "game": [
+                  55.276222,
+                  55.676222
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  49657,
+                  49911
+                ],
+                "game": [
+                  55.676222,
+                  55.930222
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  49911,
+                  50318
+                ],
+                "game": [
+                  55.930222,
+                  56.337222
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  50318,
+                  50699
+                ],
+                "game": [
+                  56.337222,
+                  56.718222
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  50699,
+                  51170
+                ],
+                "game": [
+                  56.718222,
+                  57.189222
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  51170,
+                  51385
+                ],
+                "game": [
+                  57.189222,
+                  57.404222
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  51385,
+                  51580
+                ],
+                "game": [
+                  57.404222,
+                  57.599222
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  51580,
+                  51980
+                ],
+                "game": [
+                  57.599222,
+                  57.999222
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  51980,
+                  52251
+                ],
+                "game": [
+                  57.999222,
+                  58.270222
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  52251,
+                  52673
+                ],
+                "game": [
+                  58.270222,
+                  58.692222
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 11,
+              "medianOld": 0.347314,
+              "medianNew": 0.005722,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 55.0125,
+                  "voiceModelRange": [
+                    54.9725,
+                    55.0125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.228722,
+                  "newDelay": -0.111278
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 55.2525,
+                  "voiceModelRange": [
+                    55.2325,
+                    55.2925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.36405,
+                  "newDelay": 0.023722
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 55.7125,
+                  "voiceModelRange": [
+                    55.7125,
+                    55.7125
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.304401,
+                  "newDelay": -0.036278
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 55.9125,
+                  "voiceModelRange": [
+                    55.8925,
+                    55.9325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.358623,
+                  "newDelay": 0.017722
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 56.2525,
+                  "voiceModelRange": [
+                    56.2525,
+                    56.2725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.42598,
+                  "newDelay": 0.084722
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 56.7125,
+                  "voiceModelRange": [
+                    56.6925,
+                    56.7325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.347314,
+                  "newDelay": 0.005722
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 57.3025,
+                  "voiceModelRange": [
+                    57.2725,
+                    57.3325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.228726,
+                  "newDelay": -0.113278
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 57.4025,
+                  "voiceModelRange": [
+                    57.3725,
+                    57.4125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.343915,
+                  "newDelay": 0.001722
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 57.6325,
+                  "voiceModelRange": [
+                    57.6325,
+                    57.6325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.309086,
+                  "newDelay": -0.033278
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 57.9625,
+                  "voiceModelRange": [
+                    57.9525,
+                    57.9925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.379436,
+                  "newDelay": 0.036722
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 58.2225,
+                  "voiceModelRange": [
+                    58.2125,
+                    58.2725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.390674,
+                  "newDelay": 0.047722
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 6,
+            "playbackRow": 6,
+            "qqNativeRowIndex": 10,
+            "newOffsetGameMinusQrc": 6.012553,
+            "firstWordAdvanceSeconds": 0.35,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  52684,
+                  53571
+                ],
+                "game": [
+                  58.696553,
+                  59.583553
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  53571,
+                  54162
+                ],
+                "game": [
+                  59.583553,
+                  60.174553
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  54162,
+                  54515
+                ],
+                "game": [
+                  60.174553,
+                  60.527553
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  54515,
+                  55089
+                ],
+                "game": [
+                  60.527553,
+                  61.101553
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  55089,
+                  55481
+                ],
+                "game": [
+                  61.101553,
+                  61.493553
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 5,
+              "medianOld": 0.354053,
+              "medianNew": 0.004053,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 58.6925,
+                  "voiceModelRange": [
+                    58.6725,
+                    58.7125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.354053,
+                  "newDelay": 0.004053
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 59.5525,
+                  "voiceModelRange": [
+                    59.5125,
+                    59.5625
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.38183,
+                  "newDelay": 0.031053
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 60.1575,
+                  "voiceModelRange": [
+                    60.1425,
+                    60.1725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.368348,
+                  "newDelay": 0.017053
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 60.5325,
+                  "voiceModelRange": [
+                    60.4725,
+                    60.5425
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.346658,
+                  "newDelay": -0.004947
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 61.2525,
+                  "voiceModelRange": [
+                    61.2125,
+                    61.2825
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualEarly"
+                  ],
+                  "oldDelay": 0.201161,
+                  "newDelay": -0.150947
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 7,
+            "playbackRow": 7,
+            "qqNativeRowIndex": 11,
+            "newOffsetGameMinusQrc": 6.095324,
+            "firstWordAdvanceSeconds": 0.27,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  55846,
+                  56252
+                ],
+                "game": [
+                  61.941324,
+                  62.347324
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  56252,
+                  56443
+                ],
+                "game": [
+                  62.347324,
+                  62.538324
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  56443,
+                  56715
+                ],
+                "game": [
+                  62.538324,
+                  62.810324
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  56715,
+                  57060
+                ],
+                "game": [
+                  62.810324,
+                  63.155324
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  57060,
+                  57491
+                ],
+                "game": [
+                  63.155324,
+                  63.586324
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  57491,
+                  57754
+                ],
+                "game": [
+                  63.586324,
+                  63.849324
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  57754,
+                  58015
+                ],
+                "game": [
+                  63.849324,
+                  64.110324
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  58015,
+                  58279
+                ],
+                "game": [
+                  64.110324,
+                  64.374324
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  58279,
+                  58478
+                ],
+                "game": [
+                  64.374324,
+                  64.573324
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  58478,
+                  58679
+                ],
+                "game": [
+                  64.573324,
+                  64.774324
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  58679,
+                  58934
+                ],
+                "game": [
+                  64.774324,
+                  65.029324
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  58934,
+                  59237
+                ],
+                "game": [
+                  65.029324,
+                  65.332324
+                ]
+              },
+              {
+                "index": 12,
+                "nativeMilliseconds": [
+                  59237,
+                  59572
+                ],
+                "game": [
+                  65.332324,
+                  65.584
+                ]
+              }
+            ],
+            "basis": "尾部该次实唱保有一个完整的「いく」，首段原生 QRC 同一次完整行复投，末字只延伸到实装剪口。",
+            "voiceCrossCheck": {
+              "unitsChecked": 11,
+              "medianOld": 0.25813,
+              "medianNew": -0.014176,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 61.9075,
+                  "voiceModelRange": [
+                    61.8925,
+                    61.9225
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.303824,
+                  "newDelay": 0.033824
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 62.4475,
+                  "voiceModelRange": [
+                    62.4325,
+                    62.4625
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.17018,
+                  "newDelay": -0.100176
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 62.5775,
+                  "voiceModelRange": [
+                    62.5725,
+                    62.5825
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.231347,
+                  "newDelay": -0.039176
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 62.7375,
+                  "voiceModelRange": [
+                    62.7325,
+                    62.7425
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.343585,
+                  "newDelay": 0.072824
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 63.1075,
+                  "voiceModelRange": [
+                    63.1025,
+                    63.1125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.318888,
+                  "newDelay": 0.047824
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 63.5975,
+                  "voiceModelRange": [
+                    63.5925,
+                    63.6025
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.260265,
+                  "newDelay": -0.011176
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 63.8075,
+                  "voiceModelRange": [
+                    63.7925,
+                    63.8225
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.313496,
+                  "newDelay": 0.041824
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 64.3975,
+                  "voiceModelRange": [
+                    64.3725,
+                    64.4225
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.248956,
+                  "newDelay": -0.023176
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 64.5875,
+                  "voiceModelRange": [
+                    64.5725,
+                    64.6025
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.25813,
+                  "newDelay": -0.014176
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 64.7925,
+                  "voiceModelRange": [
+                    64.7925,
+                    64.7925
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.254306,
+                  "newDelay": -0.018176
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 65.2025,
+                  "voiceModelRange": [
+                    65.0125,
+                    65.2025
+                  ],
+                  "samples": 3,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.09953,
+                  "newDelay": -0.173176
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 9,
+            "playbackRow": 8,
+            "qqNativeRowIndex": 48,
+            "newOffsetGameMinusQrc": -132.899515,
+            "firstWordAdvanceSeconds": 0.55,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  198681,
+                  198992
+                ],
+                "game": [
+                  65.781485,
+                  66.092485
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  198992,
+                  199175
+                ],
+                "game": [
+                  66.092485,
+                  66.275485
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  199175,
+                  199358
+                ],
+                "game": [
+                  66.275485,
+                  66.458485
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  199358,
+                  199557
+                ],
+                "game": [
+                  66.458485,
+                  66.657485
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  199557,
+                  199788
+                ],
+                "game": [
+                  66.657485,
+                  66.888485
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  199788,
+                  200259
+                ],
+                "game": [
+                  66.888485,
+                  67.359485
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  200259,
+                  200466
+                ],
+                "game": [
+                  67.359485,
+                  67.566485
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  200466,
+                  200658
+                ],
+                "game": [
+                  67.566485,
+                  67.758485
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  200658,
+                  200872
+                ],
+                "game": [
+                  67.758485,
+                  67.972485
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  200872,
+                  201087
+                ],
+                "game": [
+                  67.972485,
+                  68.187485
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  201087,
+                  201566
+                ],
+                "game": [
+                  68.187485,
+                  68.666485
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  201566,
+                  202021
+                ],
+                "game": [
+                  68.666485,
+                  69.121485
+                ]
+              }
+            ],
+            "basis": "剪口后实际声学入声与多处相邻原生单元共同约束；源文字在结束词与本句之间留有天然间隔。",
+            "voiceCrossCheck": {
+              "unitsChecked": 12,
+              "medianOld": 0.461767,
+              "medianNew": -0.089015,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 65.7125,
+                  "voiceModelRange": [
+                    65.7125,
+                    65.7125
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.618985,
+                  "newDelay": 0.068985
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 66.1925,
+                  "voiceModelRange": [
+                    66.1925,
+                    66.1925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.450258,
+                  "newDelay": -0.100015
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 66.4025,
+                  "voiceModelRange": [
+                    66.3925,
+                    66.4125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.423418,
+                  "newDelay": -0.127015
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 66.5425,
+                  "voiceModelRange": [
+                    66.5325,
+                    66.5525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.466579,
+                  "newDelay": -0.084015
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 66.7325,
+                  "voiceModelRange": [
+                    66.7325,
+                    66.7325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.475753,
+                  "newDelay": -0.075015
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 66.9825,
+                  "voiceModelRange": [
+                    66.9725,
+                    66.9925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.456955,
+                  "newDelay": -0.094015
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 67.4425,
+                  "voiceModelRange": [
+                    67.4325,
+                    67.4525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.468368,
+                  "newDelay": -0.083015
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 67.6925,
+                  "voiceModelRange": [
+                    67.6925,
+                    67.6925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.42555,
+                  "newDelay": -0.126015
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 67.8725,
+                  "voiceModelRange": [
+                    67.8725,
+                    67.8725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.437718,
+                  "newDelay": -0.114015
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 68.0825,
+                  "voiceModelRange": [
+                    68.0725,
+                    68.0925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.441905,
+                  "newDelay": -0.110015
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 68.2325,
+                  "voiceModelRange": [
+                    68.2325,
+                    68.2325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.507094,
+                  "newDelay": -0.045015
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 68.7325,
+                  "voiceModelRange": [
+                    68.7125,
+                    68.7725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.486513,
+                  "newDelay": -0.066015
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 10,
+            "playbackRow": 9,
+            "qqNativeRowIndex": 49,
+            "newOffsetGameMinusQrc": -132.836577,
+            "firstWordAdvanceSeconds": 0.49,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  202033,
+                  202392
+                ],
+                "game": [
+                  69.196423,
+                  69.555423
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  202392,
+                  202687
+                ],
+                "game": [
+                  69.555423,
+                  69.850423
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  202687,
+                  202870
+                ],
+                "game": [
+                  69.850423,
+                  70.033423
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  202870,
+                  203045
+                ],
+                "game": [
+                  70.033423,
+                  70.208423
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  203045,
+                  203224
+                ],
+                "game": [
+                  70.208423,
+                  70.387423
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  203224,
+                  203391
+                ],
+                "game": [
+                  70.387423,
+                  70.554423
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  203391,
+                  203574
+                ],
+                "game": [
+                  70.554423,
+                  70.737423
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  203574,
+                  203701
+                ],
+                "game": [
+                  70.737423,
+                  70.864423
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  203701,
+                  203828
+                ],
+                "game": [
+                  70.864423,
+                  70.991423
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  203828,
+                  204083
+                ],
+                "game": [
+                  70.991423,
+                  71.246423
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  204083,
+                  204338
+                ],
+                "game": [
+                  71.246423,
+                  71.501423
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  204338,
+                  204640
+                ],
+                "game": [
+                  71.501423,
+                  71.803423
+                ]
+              },
+              {
+                "index": 12,
+                "nativeMilliseconds": [
+                  204640,
+                  204951
+                ],
+                "game": [
+                  71.803423,
+                  72.114423
+                ]
+              },
+              {
+                "index": 13,
+                "nativeMilliseconds": [
+                  204951,
+                  205382
+                ],
+                "game": [
+                  72.114423,
+                  72.545423
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 11,
+              "medianOld": 0.41448,
+              "medianNew": -0.078077,
+              "exampleChecks": [
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 69.4025,
+                  "voiceModelRange": [
+                    69.3925,
+                    69.4125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.643237,
+                  "newDelay": 0.152923
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 69.9525,
+                  "voiceModelRange": [
+                    69.9525,
+                    69.9725
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.571656,
+                  "newDelay": 0.080923
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 70.1725,
+                  "voiceModelRange": [
+                    70.1725,
+                    70.1725
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.526809,
+                  "newDelay": 0.035923
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 70.4925,
+                  "voiceModelRange": [
+                    70.4725,
+                    70.5125
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.385966,
+                  "newDelay": -0.105077
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 70.7125,
+                  "voiceModelRange": [
+                    70.6925,
+                    70.7325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.333113,
+                  "newDelay": -0.158077
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 70.8725,
+                  "voiceModelRange": [
+                    70.8725,
+                    70.9125
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.356273,
+                  "newDelay": -0.135077
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 71.1525,
+                  "voiceModelRange": [
+                    71.1525,
+                    71.1925
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.330496,
+                  "newDelay": -0.161077
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 71.3325,
+                  "voiceModelRange": [
+                    71.3325,
+                    71.3325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.405719,
+                  "newDelay": -0.086077
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 71.5125,
+                  "voiceModelRange": [
+                    71.4925,
+                    71.5325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.480942,
+                  "newDelay": -0.011077
+                },
+                {
+                  "unitIndex": 12,
+                  "voiceModelStartMedian": 71.8525,
+                  "voiceModelRange": [
+                    71.8525,
+                    71.9125
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.443207,
+                  "newDelay": -0.049077
+                },
+                {
+                  "unitIndex": 13,
+                  "voiceModelStartMedian": 72.1925,
+                  "voiceModelRange": [
+                    72.1925,
+                    72.2125
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.41448,
+                  "newDelay": -0.078077
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 11,
+            "playbackRow": 10,
+            "qqNativeRowIndex": 50,
+            "newOffsetGameMinusQrc": -132.78363,
+            "firstWordAdvanceSeconds": 0.44,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  205396,
+                  205547
+                ],
+                "game": [
+                  72.61237,
+                  72.76337
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  205547,
+                  205658
+                ],
+                "game": [
+                  72.76337,
+                  72.87437
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  205658,
+                  205801
+                ],
+                "game": [
+                  72.87437,
+                  73.01737
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  205801,
+                  205936
+                ],
+                "game": [
+                  73.01737,
+                  73.15237
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  205936,
+                  206087
+                ],
+                "game": [
+                  73.15237,
+                  73.30337
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  206087,
+                  206262
+                ],
+                "game": [
+                  73.30337,
+                  73.47837
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  206262,
+                  206442
+                ],
+                "game": [
+                  73.47837,
+                  73.65837
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  206442,
+                  206682
+                ],
+                "game": [
+                  73.65837,
+                  73.89837
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  206682,
+                  207104
+                ],
+                "game": [
+                  73.89837,
+                  74.32037
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 6,
+              "medianOld": 0.564364,
+              "medianNew": 0.12387,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 72.6525,
+                  "voiceModelRange": [
+                    72.6325,
+                    72.6525
+                  ],
+                  "samples": 3,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.39987,
+                  "newDelay": -0.04013
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 72.7325,
+                  "voiceModelRange": [
+                    72.7125,
+                    72.7325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.582099,
+                  "newDelay": 0.14187
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 72.8725,
+                  "voiceModelRange": [
+                    72.8725,
+                    72.8725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.585224,
+                  "newDelay": 0.14487
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 72.8525,
+                  "voiceModelRange": [
+                    72.8525,
+                    72.8525
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.891475,
+                  "newDelay": 0.45087
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 73.3725,
+                  "voiceModelRange": [
+                    73.3725,
+                    73.3725
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.546628,
+                  "newDelay": 0.10587
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 73.6325,
+                  "voiceModelRange": [
+                    73.6125,
+                    73.6525
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.466786,
+                  "newDelay": 0.02587
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 12,
+            "playbackRow": 11,
+            "qqNativeRowIndex": 51,
+            "newOffsetGameMinusQrc": -132.782126,
+            "firstWordAdvanceSeconds": 0.44,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  207113,
+                  207320
+                ],
+                "game": [
+                  74.330874,
+                  74.537874
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  207320,
+                  207496
+                ],
+                "game": [
+                  74.537874,
+                  74.713874
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  207496,
+                  207883
+                ],
+                "game": [
+                  74.713874,
+                  75.100874
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  207883,
+                  208050
+                ],
+                "game": [
+                  75.100874,
+                  75.267874
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  208050,
+                  208246
+                ],
+                "game": [
+                  75.267874,
+                  75.463874
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  208246,
+                  208429
+                ],
+                "game": [
+                  75.463874,
+                  75.646874
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  208429,
+                  208628
+                ],
+                "game": [
+                  75.646874,
+                  75.845874
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 7,
+              "medianOld": 0.435555,
+              "medianNew": -0.004626,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 74.3125,
+                  "voiceModelRange": [
+                    74.3125,
+                    74.3125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.458374,
+                  "newDelay": 0.018374
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 74.5425,
+                  "voiceModelRange": [
+                    74.5325,
+                    74.5725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.435555,
+                  "newDelay": -0.004626
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 74.7725,
+                  "voiceModelRange": [
+                    74.7525,
+                    74.7925
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.38171,
+                  "newDelay": -0.058626
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 75.1025,
+                  "voiceModelRange": [
+                    75.0925,
+                    75.1325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.439049,
+                  "newDelay": -0.001626
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 75.2925,
+                  "voiceModelRange": [
+                    75.2725,
+                    75.3125
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.416195,
+                  "newDelay": -0.024626
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 75.5025,
+                  "voiceModelRange": [
+                    75.4925,
+                    75.5325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.402367,
+                  "newDelay": -0.038626
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 75.6425,
+                  "voiceModelRange": [
+                    75.6125,
+                    75.6725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.445527,
+                  "newDelay": 0.004374
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 13,
+            "playbackRow": 12,
+            "qqNativeRowIndex": 52,
+            "newOffsetGameMinusQrc": -132.770792,
+            "firstWordAdvanceSeconds": 0.43,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  208635,
+                  208952
+                ],
+                "game": [
+                  75.864208,
+                  76.181208
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  208952,
+                  209127
+                ],
+                "game": [
+                  76.181208,
+                  76.356208
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  209127,
+                  209302
+                ],
+                "game": [
+                  76.356208,
+                  76.531208
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  209302,
+                  209501
+                ],
+                "game": [
+                  76.531208,
+                  76.730208
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  209501,
+                  209780
+                ],
+                "game": [
+                  76.730208,
+                  77.009208
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  209780,
+                  210115
+                ],
+                "game": [
+                  77.009208,
+                  77.344208
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  210115,
+                  210323
+                ],
+                "game": [
+                  77.344208,
+                  77.552208
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  210323,
+                  210537
+                ],
+                "game": [
+                  77.552208,
+                  77.766208
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  210537,
+                  210826
+                ],
+                "game": [
+                  77.766208,
+                  78.055208
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  210826,
+                  211017
+                ],
+                "game": [
+                  78.055208,
+                  78.246208
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  211017,
+                  211328
+                ],
+                "game": [
+                  78.246208,
+                  78.557208
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  211328,
+                  211553
+                ],
+                "game": [
+                  78.557208,
+                  78.782208
+                ]
+              },
+              {
+                "index": 12,
+                "nativeMilliseconds": [
+                  211553,
+                  211862
+                ],
+                "game": [
+                  78.782208,
+                  79.091208
+                ]
+              },
+              {
+                "index": 13,
+                "nativeMilliseconds": [
+                  211862,
+                  212090
+                ],
+                "game": [
+                  79.091208,
+                  79.319208
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 11,
+              "medianOld": 0.427068,
+              "medianNew": -0.005292,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 75.8925,
+                  "voiceModelRange": [
+                    75.8725,
+                    75.9125
+                  ],
+                  "samples": 3,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.401708,
+                  "newDelay": -0.028292
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 76.4325,
+                  "voiceModelRange": [
+                    76.4325,
+                    76.4325
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.529292,
+                  "newDelay": 0.098708
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 76.9625,
+                  "voiceModelRange": [
+                    76.9325,
+                    77.0125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.477711,
+                  "newDelay": 0.046708
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 77.3125,
+                  "voiceModelRange": [
+                    77.2725,
+                    77.3125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.463005,
+                  "newDelay": 0.031708
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 77.5725,
+                  "voiceModelRange": [
+                    77.5725,
+                    77.5925
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.411187,
+                  "newDelay": -0.020292
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 77.7425,
+                  "voiceModelRange": [
+                    77.7125,
+                    77.7525
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.455374,
+                  "newDelay": 0.023708
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 78.1125,
+                  "voiceModelRange": [
+                    78.0925,
+                    78.1325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.374628,
+                  "newDelay": -0.057292
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 78.3125,
+                  "voiceModelRange": [
+                    78.3125,
+                    78.3325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.365795,
+                  "newDelay": -0.066292
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 78.5625,
+                  "voiceModelRange": [
+                    78.5325,
+                    78.5725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.427068,
+                  "newDelay": -0.005292
+                },
+                {
+                  "unitIndex": 12,
+                  "voiceModelStartMedian": 78.8325,
+                  "voiceModelRange": [
+                    78.8125,
+                    78.8725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.382265,
+                  "newDelay": -0.050292
+                },
+                {
+                  "unitIndex": 13,
+                  "voiceModelStartMedian": 79.0525,
+                  "voiceModelRange": [
+                    79.0325,
+                    79.0925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.471535,
+                  "newDelay": 0.038708
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 14,
+            "playbackRow": 13,
+            "qqNativeRowIndex": 53,
+            "newOffsetGameMinusQrc": -132.857436,
+            "firstWordAdvanceSeconds": 0.52,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  212465,
+                  212624
+                ],
+                "game": [
+                  79.607564,
+                  79.766564
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  212624,
+                  212825
+                ],
+                "game": [
+                  79.766564,
+                  79.967564
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  212825,
+                  213038
+                ],
+                "game": [
+                  79.967564,
+                  80.180564
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  213038,
+                  213221
+                ],
+                "game": [
+                  80.180564,
+                  80.363564
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  213221,
+                  213484
+                ],
+                "game": [
+                  80.363564,
+                  80.626564
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  213484,
+                  214027
+                ],
+                "game": [
+                  80.626564,
+                  81.169564
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  214027,
+                  214202
+                ],
+                "game": [
+                  81.169564,
+                  81.344564
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  214202,
+                  214385
+                ],
+                "game": [
+                  81.344564,
+                  81.527564
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  214385,
+                  214584
+                ],
+                "game": [
+                  81.527564,
+                  81.726564
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  214584,
+                  214823
+                ],
+                "game": [
+                  81.726564,
+                  81.965564
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  214823,
+                  215239
+                ],
+                "game": [
+                  81.965564,
+                  82.381564
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  215239,
+                  215685
+                ],
+                "game": [
+                  82.381564,
+                  82.827564
+                ]
+              }
+            ],
+            "basis": "句首声学锚点约 79.49 秒，原生「覚」单元本身偏短，权衡其它对齐字点和同次卡拉入声。",
+            "voiceCrossCheck": {
+              "unitsChecked": 12,
+              "medianOld": 0.451076,
+              "medianNew": -0.069936,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 79.4925,
+                  "voiceModelRange": [
+                    79.4925,
+                    79.5325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.635064,
+                  "newDelay": 0.115064
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 79.9125,
+                  "voiceModelRange": [
+                    79.9125,
+                    79.9325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.374203,
+                  "newDelay": -0.145936
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 80.1325,
+                  "voiceModelRange": [
+                    80.1125,
+                    80.1325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.355379,
+                  "newDelay": -0.164936
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 80.2525,
+                  "voiceModelRange": [
+                    80.2325,
+                    80.2725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.448566,
+                  "newDelay": -0.071936
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 80.4525,
+                  "voiceModelRange": [
+                    80.4525,
+                    80.4725
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.431726,
+                  "newDelay": -0.088936
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 80.6725,
+                  "voiceModelRange": [
+                    80.5725,
+                    80.6925
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.474957,
+                  "newDelay": -0.045936
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 81.1525,
+                  "voiceModelRange": [
+                    81.1525,
+                    81.1525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.538433,
+                  "newDelay": 0.017064
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 81.4125,
+                  "voiceModelRange": [
+                    81.4125,
+                    81.4325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.453586,
+                  "newDelay": -0.067936
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 81.6025,
+                  "voiceModelRange": [
+                    81.5925,
+                    81.6125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.446746,
+                  "newDelay": -0.074936
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 81.7925,
+                  "voiceModelRange": [
+                    81.7925,
+                    81.8325
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.455921,
+                  "newDelay": -0.065936
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 81.9325,
+                  "voiceModelRange": [
+                    81.9125,
+                    81.9525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.55513,
+                  "newDelay": 0.033064
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 82.4925,
+                  "voiceModelRange": [
+                    82.4525,
+                    82.5525
+                  ],
+                  "samples": 7,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.411495,
+                  "newDelay": -0.110936
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 15,
+            "playbackRow": 14,
+            "qqNativeRowIndex": 54,
+            "newOffsetGameMinusQrc": -132.785604,
+            "firstWordAdvanceSeconds": 0.451,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  215697,
+                  215881
+                ],
+                "game": [
+                  82.911396,
+                  83.095396
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  215881,
+                  216071
+                ],
+                "game": [
+                  83.095396,
+                  83.285396
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  216071,
+                  216294
+                ],
+                "game": [
+                  83.285396,
+                  83.508396
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  216294,
+                  216501
+                ],
+                "game": [
+                  83.508396,
+                  83.715396
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  216501,
+                  216676
+                ],
+                "game": [
+                  83.715396,
+                  83.890396
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  216676,
+                  216883
+                ],
+                "game": [
+                  83.890396,
+                  84.097396
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  216883,
+                  217359
+                ],
+                "game": [
+                  84.097396,
+                  84.573396
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  217359,
+                  217566
+                ],
+                "game": [
+                  84.573396,
+                  84.780396
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  217566,
+                  217773
+                ],
+                "game": [
+                  84.780396,
+                  84.987396
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  217773,
+                  218012
+                ],
+                "game": [
+                  84.987396,
+                  85.226396
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  218012,
+                  218203
+                ],
+                "game": [
+                  85.226396,
+                  85.417396
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  218203,
+                  218402
+                ],
+                "game": [
+                  85.417396,
+                  85.616396
+                ]
+              },
+              {
+                "index": 12,
+                "nativeMilliseconds": [
+                  218402,
+                  218649
+                ],
+                "game": [
+                  85.616396,
+                  85.863396
+                ]
+              },
+              {
+                "index": 13,
+                "nativeMilliseconds": [
+                  218649,
+                  219064
+                ],
+                "game": [
+                  85.863396,
+                  86.278396
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 14,
+              "medianOld": 0.443586,
+              "medianNew": -0.008104,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 82.9025,
+                  "voiceModelRange": [
+                    82.8925,
+                    82.9125
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.459896,
+                  "newDelay": 0.008896
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 83.1275,
+                  "voiceModelRange": [
+                    83.1125,
+                    83.1425
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.419057,
+                  "newDelay": -0.032104
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 83.3475,
+                  "voiceModelRange": [
+                    83.3325,
+                    83.3625
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.389224,
+                  "newDelay": -0.062104
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 83.5225,
+                  "voiceModelRange": [
+                    83.5125,
+                    83.5325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.437419,
+                  "newDelay": -0.014104
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 83.6625,
+                  "voiceModelRange": [
+                    83.6525,
+                    83.6725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.5046,
+                  "newDelay": 0.052896
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 83.8925,
+                  "voiceModelRange": [
+                    83.8825,
+                    83.9025
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.449754,
+                  "newDelay": -0.002104
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 84.1975,
+                  "voiceModelRange": [
+                    84.1925,
+                    84.2225
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.351935,
+                  "newDelay": -0.100104
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 84.6225,
+                  "voiceModelRange": [
+                    84.6125,
+                    84.6325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.403352,
+                  "newDelay": -0.049104
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 84.8375,
+                  "voiceModelRange": [
+                    84.8125,
+                    84.8625
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.395534,
+                  "newDelay": -0.057104
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 85.0175,
+                  "voiceModelRange": [
+                    84.9925,
+                    85.0225
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.422715,
+                  "newDelay": -0.030104
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 85.2125,
+                  "voiceModelRange": [
+                    85.1925,
+                    85.2325
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.466925,
+                  "newDelay": 0.013896
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 85.4125,
+                  "voiceModelRange": [
+                    85.4025,
+                    85.4225
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.458092,
+                  "newDelay": 0.004896
+                },
+                {
+                  "unitIndex": 12,
+                  "voiceModelStartMedian": 85.6125,
+                  "voiceModelRange": [
+                    85.5925,
+                    85.6225
+                  ],
+                  "samples": 7,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.457266,
+                  "newDelay": 0.003896
+                },
+                {
+                  "unitIndex": 13,
+                  "voiceModelStartMedian": 85.8625,
+                  "voiceModelRange": [
+                    85.8325,
+                    85.9225
+                  ],
+                  "samples": 7,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.454483,
+                  "newDelay": 0.000896
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 16,
+            "playbackRow": 15,
+            "qqNativeRowIndex": 55,
+            "newOffsetGameMinusQrc": -132.801639,
+            "firstWordAdvanceSeconds": 0.47,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  219081,
+                  219272
+                ],
+                "game": [
+                  86.279361,
+                  86.470361
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  219272,
+                  219479
+                ],
+                "game": [
+                  86.470361,
+                  86.677361
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  219479,
+                  219702
+                ],
+                "game": [
+                  86.677361,
+                  86.900361
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  219702,
+                  220038
+                ],
+                "game": [
+                  86.900361,
+                  87.236361
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  220038,
+                  220326
+                ],
+                "game": [
+                  87.236361,
+                  87.524361
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  220326,
+                  220564
+                ],
+                "game": [
+                  87.524361,
+                  87.762361
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  220564,
+                  220779
+                ],
+                "game": [
+                  87.762361,
+                  87.977361
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  220779,
+                  221034
+                ],
+                "game": [
+                  87.977361,
+                  88.232361
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  221034,
+                  221275
+                ],
+                "game": [
+                  88.232361,
+                  88.473361
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  221275,
+                  221696
+                ],
+                "game": [
+                  88.473361,
+                  88.894361
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  221696,
+                  222045
+                ],
+                "game": [
+                  88.894361,
+                  89.243361
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 11,
+              "medianOld": 0.406161,
+              "medianNew": -0.065139,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 86.2775,
+                  "voiceModelRange": [
+                    86.2525,
+                    86.3025
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.471861,
+                  "newDelay": 0.001861
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 86.5325,
+                  "voiceModelRange": [
+                    86.5325,
+                    86.5625
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.408029,
+                  "newDelay": -0.062139
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 86.7625,
+                  "voiceModelRange": [
+                    86.7325,
+                    86.7725
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.38521,
+                  "newDelay": -0.085139
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 86.9975,
+                  "voiceModelRange": [
+                    86.9725,
+                    87.0025
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.373405,
+                  "newDelay": -0.097139
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 87.3125,
+                  "voiceModelRange": [
+                    87.2825,
+                    87.3225
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.3947,
+                  "newDelay": -0.076139
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 87.6175,
+                  "voiceModelRange": [
+                    87.5925,
+                    87.6225
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.377952,
+                  "newDelay": -0.093139
+                },
+                {
+                  "unitIndex": 6,
+                  "voiceModelStartMedian": 87.8275,
+                  "voiceModelRange": [
+                    87.8125,
+                    87.8625
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.406161,
+                  "newDelay": -0.065139
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 88.0475,
+                  "voiceModelRange": [
+                    88.0325,
+                    88.0625
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.401349,
+                  "newDelay": -0.070139
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 88.2425,
+                  "voiceModelRange": [
+                    88.2125,
+                    88.2625
+                  ],
+                  "samples": 6,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.461573,
+                  "newDelay": -0.010139
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 88.3925,
+                  "voiceModelRange": [
+                    88.3825,
+                    88.4025
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.552784,
+                  "newDelay": 0.080861
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 88.9325,
+                  "voiceModelRange": [
+                    88.9225,
+                    88.9625
+                  ],
+                  "samples": 8,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.434153,
+                  "newDelay": -0.038139
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 17,
+            "playbackRow": 16,
+            "qqNativeRowIndex": 56,
+            "newOffsetGameMinusQrc": -132.809032,
+            "firstWordAdvanceSeconds": 0.48,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  222056,
+                  222457
+                ],
+                "game": [
+                  89.246968,
+                  89.647968
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  222457,
+                  222697
+                ],
+                "game": [
+                  89.647968,
+                  89.887968
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  222697,
+                  222967
+                ],
+                "game": [
+                  89.887968,
+                  90.157968
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  222967,
+                  223462
+                ],
+                "game": [
+                  90.157968,
+                  90.652968
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  223462,
+                  223837
+                ],
+                "game": [
+                  90.652968,
+                  91.027968
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  223837,
+                  224288
+                ],
+                "game": [
+                  91.027968,
+                  91.478968
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  224288,
+                  224631
+                ],
+                "game": [
+                  91.478968,
+                  91.821968
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  224631,
+                  225054
+                ],
+                "game": [
+                  91.821968,
+                  92.244968
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  225054,
+                  225325
+                ],
+                "game": [
+                  92.244968,
+                  92.515968
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  225325,
+                  225740
+                ],
+                "game": [
+                  92.515968,
+                  92.930968
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 9,
+              "medianOld": 0.467029,
+              "medianNew": -0.014532,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 89.1425,
+                  "voiceModelRange": [
+                    89.1125,
+                    89.1525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.584468,
+                  "newDelay": 0.104468
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 89.5425,
+                  "voiceModelRange": [
+                    89.5325,
+                    89.5525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.58582,
+                  "newDelay": 0.105468
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 89.8825,
+                  "voiceModelRange": [
+                    89.8725,
+                    89.8925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.48603,
+                  "newDelay": 0.005468
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 90.1725,
+                  "voiceModelRange": [
+                    90.1725,
+                    90.1725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.466266,
+                  "newDelay": -0.014532
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 90.7525,
+                  "voiceModelRange": [
+                    90.7525,
+                    90.7525
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.3817,
+                  "newDelay": -0.099532
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 91.0425,
+                  "voiceModelRange": [
+                    90.9925,
+                    91.0925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.467029,
+                  "newDelay": -0.014532
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 91.8725,
+                  "voiceModelRange": [
+                    91.8325,
+                    91.9125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.431725,
+                  "newDelay": -0.050532
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 92.3225,
+                  "voiceModelRange": [
+                    92.3125,
+                    92.3325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.405095,
+                  "newDelay": -0.077532
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 92.5225,
+                  "voiceModelRange": [
+                    92.4925,
+                    92.5525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.476333,
+                  "newDelay": -0.006532
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 19,
+            "playbackRow": 18,
+            "qqNativeRowIndex": 57,
+            "newOffsetGameMinusQrc": -132.857251,
+            "firstWordAdvanceSeconds": 0.54,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  235500,
+                  235683
+                ],
+                "game": [
+                  102.642749,
+                  102.825749
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  235683,
+                  235897
+                ],
+                "game": [
+                  102.825749,
+                  103.039749
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  235897,
+                  236089
+                ],
+                "game": [
+                  103.039749,
+                  103.231749
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  236089,
+                  236480
+                ],
+                "game": [
+                  103.231749,
+                  103.622749
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  236480,
+                  236865
+                ],
+                "game": [
+                  103.622749,
+                  104.007749
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  236865,
+                  237152
+                ],
+                "game": [
+                  104.007749,
+                  104.294749
+                ]
+              },
+              {
+                "index": 6,
+                "nativeMilliseconds": [
+                  237152,
+                  237552
+                ],
+                "game": [
+                  104.294749,
+                  104.694749
+                ]
+              },
+              {
+                "index": 7,
+                "nativeMilliseconds": [
+                  237552,
+                  237784
+                ],
+                "game": [
+                  104.694749,
+                  104.926749
+                ]
+              },
+              {
+                "index": 8,
+                "nativeMilliseconds": [
+                  237784,
+                  238055
+                ],
+                "game": [
+                  104.926749,
+                  105.197749
+                ]
+              },
+              {
+                "index": 9,
+                "nativeMilliseconds": [
+                  238055,
+                  238606
+                ],
+                "game": [
+                  105.197749,
+                  105.748749
+                ]
+              },
+              {
+                "index": 10,
+                "nativeMilliseconds": [
+                  238606,
+                  238877
+                ],
+                "game": [
+                  105.748749,
+                  106.019749
+                ]
+              },
+              {
+                "index": 11,
+                "nativeMilliseconds": [
+                  238877,
+                  239100
+                ],
+                "game": [
+                  106.019749,
+                  106.242749
+                ]
+              },
+              {
+                "index": 12,
+                "nativeMilliseconds": [
+                  239100,
+                  239440
+                ],
+                "game": [
+                  106.242749,
+                  106.582749
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 12,
+              "medianOld": 0.533681,
+              "medianNew": -0.007751,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 102.6225,
+                  "voiceModelRange": [
+                    102.6125,
+                    102.6325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.560249,
+                  "newDelay": 0.020249
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 102.8225,
+                  "voiceModelRange": [
+                    102.8125,
+                    102.8325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.543409,
+                  "newDelay": 0.003249
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 103.0525,
+                  "voiceModelRange": [
+                    103.0525,
+                    103.0525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.527597,
+                  "newDelay": -0.012751
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 103.2325,
+                  "voiceModelRange": [
+                    103.2325,
+                    103.2325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.539765,
+                  "newDelay": -0.000751
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 103.5525,
+                  "voiceModelRange": [
+                    103.5525,
+                    103.5525
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.611107,
+                  "newDelay": 0.070249
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 104.0525,
+                  "voiceModelRange": [
+                    103.9925,
+                    104.1125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.496445,
+                  "newDelay": -0.044751
+                },
+                {
+                  "unitIndex": 7,
+                  "voiceModelStartMedian": 104.7525,
+                  "voiceModelRange": [
+                    104.7325,
+                    104.7725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.484047,
+                  "newDelay": -0.057751
+                },
+                {
+                  "unitIndex": 8,
+                  "voiceModelStartMedian": 104.9925,
+                  "voiceModelRange": [
+                    104.9925,
+                    104.9925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.47625,
+                  "newDelay": -0.065751
+                },
+                {
+                  "unitIndex": 9,
+                  "voiceModelStartMedian": 105.2425,
+                  "voiceModelRange": [
+                    105.2325,
+                    105.2525
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.497488,
+                  "newDelay": -0.044751
+                },
+                {
+                  "unitIndex": 10,
+                  "voiceModelStartMedian": 105.7925,
+                  "voiceModelRange": [
+                    105.7925,
+                    105.7925
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.49897,
+                  "newDelay": -0.043751
+                },
+                {
+                  "unitIndex": 11,
+                  "voiceModelStartMedian": 106.0225,
+                  "voiceModelRange": [
+                    106.0125,
+                    106.0325
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.540208,
+                  "newDelay": -0.002751
+                },
+                {
+                  "unitIndex": 12,
+                  "voiceModelStartMedian": 106.2025,
+                  "voiceModelRange": [
+                    106.1925,
+                    106.2125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.583403,
+                  "newDelay": 0.040249
+                }
+              ]
+            }
+          },
+          {
+            "previousPlaybackRow": 20,
+            "playbackRow": 19,
+            "qqNativeRowIndex": 58,
+            "newOffsetGameMinusQrc": -132.823679,
+            "firstWordAdvanceSeconds": 0.51,
+            "nativeAndGameUnits": [
+              {
+                "index": 0,
+                "nativeMilliseconds": [
+                  239577,
+                  239787
+                ],
+                "game": [
+                  106.753321,
+                  106.963321
+                ]
+              },
+              {
+                "index": 1,
+                "nativeMilliseconds": [
+                  239787,
+                  240067
+                ],
+                "game": [
+                  106.963321,
+                  107.243321
+                ]
+              },
+              {
+                "index": 2,
+                "nativeMilliseconds": [
+                  240067,
+                  240347
+                ],
+                "game": [
+                  107.243321,
+                  107.523321
+                ]
+              },
+              {
+                "index": 3,
+                "nativeMilliseconds": [
+                  240347,
+                  240571
+                ],
+                "game": [
+                  107.523321,
+                  107.747321
+                ]
+              },
+              {
+                "index": 4,
+                "nativeMilliseconds": [
+                  240571,
+                  240800
+                ],
+                "game": [
+                  107.747321,
+                  107.976321
+                ]
+              },
+              {
+                "index": 5,
+                "nativeMilliseconds": [
+                  240800,
+                  241190
+                ],
+                "game": [
+                  107.976321,
+                  108.366321
+                ]
+              }
+            ],
+            "voiceCrossCheck": {
+              "unitsChecked": 6,
+              "medianOld": 0.493594,
+              "medianNew": -0.017179,
+              "exampleChecks": [
+                {
+                  "unitIndex": 0,
+                  "voiceModelStartMedian": 106.7125,
+                  "voiceModelRange": [
+                    106.6925,
+                    106.7125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.550821,
+                  "newDelay": 0.040821
+                },
+                {
+                  "unitIndex": 1,
+                  "voiceModelStartMedian": 106.9925,
+                  "voiceModelRange": [
+                    106.9925,
+                    106.9925
+                  ],
+                  "samples": 2,
+                  "channels": [
+                    "game"
+                  ],
+                  "oldDelay": 0.481005,
+                  "newDelay": -0.029179
+                },
+                {
+                  "unitIndex": 2,
+                  "voiceModelStartMedian": 107.3025,
+                  "voiceModelRange": [
+                    107.2925,
+                    107.3125
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.451251,
+                  "newDelay": -0.059179
+                },
+                {
+                  "unitIndex": 3,
+                  "voiceModelStartMedian": 107.5525,
+                  "voiceModelRange": [
+                    107.5325,
+                    107.5725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.481496,
+                  "newDelay": -0.029179
+                },
+                {
+                  "unitIndex": 4,
+                  "voiceModelStartMedian": 107.7525,
+                  "voiceModelRange": [
+                    107.7325,
+                    107.7725
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.505692,
+                  "newDelay": -0.005179
+                },
+                {
+                  "unitIndex": 5,
+                  "voiceModelStartMedian": 107.9525,
+                  "voiceModelRange": [
+                    107.9125,
+                    107.9925
+                  ],
+                  "samples": 4,
+                  "channels": [
+                    "game",
+                    "residualLate"
+                  ],
+                  "oldDelay": 0.534893,
+                  "newDelay": 0.023821
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

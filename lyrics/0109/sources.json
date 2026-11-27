@@ -35,12 +35,37 @@
       "note": "renditions/vocaloid/version"
     },
     {
-      "usage": "时间轴",
+      "usage": "逐句及逐字时间（原生 QRC 按实装人声校准）",
       "provider": "QQ音乐",
       "recordId": "107586677",
       "url": "https://y.qq.com/n/ryqq/songDetail/0046gYJ40tyMNs",
       "license": null,
-      "note": "qrc"
+      "note": "按原生词点间距逐行平移到实装初音ミク的真实起声，两段剪辑按各自唱次。剪口前完整末词只使用该次 QRC。",
+      "format": "QRC",
+      "vocalId": 157,
+      "assetbundle": "vs_0109_01",
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0109-native-remap.json"
     },
     {
       "usage": "时间轴",
@@ -86,10 +111,13 @@
       "vocalId": 157,
       "assetbundle": null,
       "rows": [
-        18
+        17
       ],
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-low-native-thirteenth-0109.json",
-      "note": "同一原始初音ミク录音的卡拉 OK 用两个相互独立的擦亮事件标记 Ah、Oh 两组拟声。各取其首个可靠擦亮帧作为组起点，保留现有每组重复四次的显示；省略号只有连续擦亮效果，没有独立重复词边界。"
+      "note": "同一原始初音ミク录音的卡拉 OK 用两个相互独立的擦亮事件标记 Ah、Oh 两组拟声。各取其首个可靠擦亮帧作为组起点，保留现有每组重复四次的显示；省略号只有连续擦亮效果，没有独立重复词边界。",
+      "priorPlaybackRows": [
+        18
+      ]
     }
   ]
 }

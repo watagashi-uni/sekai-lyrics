@@ -4,7 +4,10 @@
 
 ## 2026-11-28
 
-- 对 725 首播放歌词做第一轮延迟筛查，汇总历史人声起点及同演唱对照。实装复核确认《ヒビカセ》《少女A》《クイーンオブハート》有偏晚的段落，待完成各自的分段重映射。[全库筛查](reports/lyric-delay-screen-2026-11-28.json)
+- 《スター》的「どこまでも行こう！」采用读音「ゆこう」，同步注音和罗马音。[复核记录](reports/word-timing-search-2026-11-28-0570-reading.json)
+- 按实装人声校准《ヒビカセ》《少女A》的分段逐字轴。两首均修复了剪口残句，《少女A》使用同录音网易云 YRC 及核对过的 QQ 单元。[ヒビカセ](reports/word-timing-search-2026-11-28-0109-native-remap.json) · [少女A](reports/word-timing-search-2026-11-28-0666-native-delay-repair.json)
+- 为《KING》《ダイジョブですか？》《PaⅢ.SENSATION》《トレジャーガーデン》《レム》及另外三首补回逐字。清理已证实被剪掉的显示残行，保留同一实装的各次唱段。[尾句](reports/word-timing-search-2026-11-28-native-0138-0487-outros.json) · [剪辑](reports/word-timing-search-2026-11-28-native-0137-0195-0583-cuts.json) · [拟声](reports/word-timing-search-2026-11-28-native-0686-0765-stems-and-karaoke.json) · [早段](reports/word-timing-search-2026-11-28-native-0295-0271-nico-openings.json) · [重叠与尾声](reports/word-timing-search-2026-11-28-native-0387-0444-physical-occurrences.json)
+- 对 725 首播放歌词做第一轮延迟筛查，汇总历史人声起点及同演唱对照。实装复核确认《ヒビカセ》《少女A》《クイーンオブハート》有偏晚的段落。[全库筛查](reports/lyric-delay-screen-2026-11-28.json)
 - 《ネトゲ廃人シュプレヒコール》按初音ミク与团体实装的各次起声重新校准。《熱風》和《イレヴンス》按同录音发行校准逐字时间，另核对跨剪口的唱次。[ネトゲ廃人シュプレヒコール](reports/word-timing-search-2026-11-28-0298-phrase-lag.json) · [熱風、イレヴンス](reports/word-timing-search-2026-11-28-0489-0539-phrase-lag.json)
 - 按初音ミク实装和同唱单曲校准《再会》，三段共用词轴提前 0.24625 秒。第一处剪辑后的首字按实装人声单独校准。[时间轴证据](reports/word-timing-search-2026-11-28-0830-qrc-clock.json)
 
