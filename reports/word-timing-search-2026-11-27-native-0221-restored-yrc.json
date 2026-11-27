@@ -1,0 +1,2023 @@
+{
+  "date": "2026-11-27",
+  "scope": "复取同录音原唱 YRC 并核验独立重复句的原生出处。",
+  "songs": [
+    {
+      "musicId": 221,
+      "title": "マトリョシカ",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "22717167",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ",
+                "初音ミク",
+                "GUMI"
+              ],
+              "source_url": "https://music.163.com/song?id=22717167",
+              "format": "yrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "nativeSourceUnitCount": 638,
+              "rawEvidence": "reports/word-timing-search-2026-11-27-native-0221-restored-yrc.json",
+              "rawSha256": "8b5e6d07b335803cec87fad9432ad3b80b27e3776bfcd77b3a259a4d002a8642",
+              "decision": "adopted_additional_units",
+              "reason": "从已与实装校准的完整原唱 YRC 补入缺行。双重ランデブー分别采用这两次实唱。第 32 行改用该次出现的已校准 QQ 原生字点。",
+              "pulled": true,
+              "status": "ok",
+              "yrcPayloadReturned": true,
+              "requestUrl": "https://music.163.com/api/song/lyric/v1?id=22717167&lv=-1&yv=-1&kv=-1"
+            }
+          ],
+          "reviewedSavedRecords": []
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ハチ マトリョシカ official 初音ミク GUMI",
+              "status": "ok",
+              "candidateIds": [
+                "HOz-9FzIDf0"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "HOz-9FzIDf0",
+              "title": "マトリョシカ",
+              "artists": [
+                "ハチ feat. 初音ミク・GUMI"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=HOz-9FzIDf0",
+              "format": "视频发布音轨",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "recording_clock_confirmation",
+              "sha256": "9d9b2d9755a0a5d29032a8f11a92e1465ac03ea920b94eb84233d8db7f687965",
+              "waveformBands": [
+                {
+                  "target_start": 8.0,
+                  "target_end": 24.0,
+                  "source_start": 0.2190620000000001,
+                  "source_end": 16.219062,
+                  "source_minus_target": -7.780938,
+                  "matched_windows": 12,
+                  "median_score": 0.711212,
+                  "min_peak_margin": 0.07506100000000004
+                },
+                {
+                  "target_start": 32.0,
+                  "target_end": 38.0,
+                  "source_start": 24.219062,
+                  "source_end": 30.219062,
+                  "source_minus_target": -7.780938,
+                  "matched_windows": 4,
+                  "median_score": 0.69623,
+                  "min_peak_margin": 0.050397000000000025
+                },
+                {
+                  "target_start": 55.0,
+                  "target_end": 84.0,
+                  "source_start": 47.219375,
+                  "source_end": 76.219375,
+                  "source_minus_target": -7.780625,
+                  "matched_windows": 20,
+                  "median_score": 0.671433,
+                  "min_peak_margin": 0.09245000000000003
+                }
+              ]
+            }
+          ]
+        },
+        "game_variant": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "546",
+              "title": "マトリョシカ",
+              "artists": [
+                "初音ミク・GUMI"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0221_01/vs_0221_01.mp3",
+              "format": "MP3",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "recording_clock_confirmation",
+              "sha256": "9872e0644bb1a4cfb7d9eb424b9b56f3ceb40e653334b886ba2a747ce286756e"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "105647987",
+              "title": "マトリョシカ (俄罗斯套娃)",
+              "artists": [
+                "米津玄師",
+                "初音未来",
+                "GUMI"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000ukz7732XGI7",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "nativeSourceUnitCount": 620,
+              "reason": "仅采用末句独立出现的非等分原生组；用同原唱前四句的 YRC 校时，原迟轴不再用于其他句。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105647987/source.words.json",
+              "rawSha256": "2118db130b07674ba907e5c6b6ef21f02539b92fa0261d9722303271c15adcb4"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorPlaybackSha256": "bbecb07122bf79068eb78ea9af15ee08b910fdf166864a846a70386b80b178c5",
+        "gameVocalId": 546,
+        "archivedFiles": {
+          "game.words.json": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0221/game.words.json",
+            "sha256": "ae01cd52e68d293fdcd9ff81300295e4cc6974457de84582dabfbed587be3b5f"
+          },
+          "song-result.json": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0221/song-result.json",
+            "sha256": "4c2f7f29f2086bc9dbc8f2dbc5312659d88ac1a9a7f94a57315172daf869599a"
+          },
+          "source-snapshot/cut-map.json": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0221/source-snapshot/cut-map.json",
+            "sha256": "7e6a614d7c057a81f13df7bc263c4b81fad5614bb94efb087d5c59dc8414e88d"
+          },
+          "source-snapshot/provider-evidence.json": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0221/source-snapshot/provider-evidence.json",
+            "sha256": "590e6b7499d484b05ef08fd6fb108df54180af805b57d83e7c7770f4e9ffbc37"
+          },
+          "source-snapshot/source.lrc": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0221/source-snapshot/source.lrc",
+            "sha256": "d4bfb9357dcf38a8689c79a0eb6d93abd070960c0a556d0f8a96157441aefff6"
+          },
+          "source-snapshot/job-result.json": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0221/source-snapshot/job-result.json",
+            "sha256": "2d26dd4626c93cd7b60d1fa8da18e31c364af50218c1a78b539560c1dd05609a"
+          }
+        },
+        "recordId": "22717167",
+        "rows": [
+          {
+            "row": 1,
+            "text": "考えすぎのメッセージ",
+            "before": [
+              22.963,
+              25.003
+            ],
+            "after": [
+              22.963,
+              25.003
+            ],
+            "nativeRowIds": [
+              0
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                0,
+                0,
+                "考",
+                14340,
+                14860
+              ],
+              [
+                0,
+                1,
+                "え",
+                14860,
+                14970
+              ],
+              [
+                0,
+                2,
+                "過",
+                14970,
+                15080
+              ],
+              [
+                0,
+                3,
+                "ぎ",
+                15080,
+                15280
+              ],
+              [
+                0,
+                4,
+                "の",
+                15280,
+                15410
+              ],
+              [
+                0,
+                5,
+                "メ",
+                15410,
+                15590
+              ],
+              [
+                0,
+                6,
+                "ッ",
+                15590,
+                15670
+              ],
+              [
+                0,
+                7,
+                "セ",
+                15670,
+                15730
+              ],
+              [
+                0,
+                8,
+                "ー",
+                15730,
+                16000
+              ],
+              [
+                0,
+                9,
+                "ジ",
+                16000,
+                16380
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 22.963,
+                "end": 23.483
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 23.483,
+                "end": 23.593
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 23.593,
+                "end": 23.703
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 23.703,
+                "end": 23.903
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 23.903,
+                "end": 24.033
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 24.033,
+                "end": 24.213
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 24.213,
+                "end": 24.293
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 24.293,
+                "end": 24.353
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 24.353,
+                "end": 24.623
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 24.623,
+                "end": 25.003
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 5,
+                "oldCue": "00:22.963",
+                "newCue": "00:22.963",
+                "nativePositions": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    0,
+                    5
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    0,
+                    9
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 9,
+            "text": "あぁ、割れそうだ",
+            "before": [
+              46.263,
+              48.393
+            ],
+            "after": [
+              46.263,
+              48.393
+            ],
+            "nativeRowIds": [
+              8
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                8,
+                0,
+                "あ",
+                37640,
+                38060
+              ],
+              [
+                8,
+                1,
+                "あ",
+                38060,
+                38480
+              ],
+              [
+                8,
+                3,
+                "割",
+                38510,
+                38690
+              ],
+              [
+                8,
+                4,
+                "れ",
+                38690,
+                39160
+              ],
+              [
+                8,
+                5,
+                "そ",
+                39160,
+                39190
+              ],
+              [
+                8,
+                6,
+                "う",
+                39190,
+                39390
+              ],
+              [
+                8,
+                7,
+                "だ",
+                39390,
+                39770
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 46.263,
+                "end": 46.683
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 46.683,
+                "end": 47.103
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 47.133,
+                "end": 47.313
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 47.313,
+                "end": 47.783
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 47.783,
+                "end": 47.813
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 47.813,
+                "end": 48.013
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 48.013,
+                "end": 48.393
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 14,
+                "oldCue": "00:46.263",
+                "newCue": "00:46.263",
+                "nativePositions": [
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    8,
+                    1
+                  ],
+                  [
+                    8,
+                    3
+                  ],
+                  [
+                    8,
+                    4
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    8,
+                    6
+                  ],
+                  [
+                    8,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 11,
+            "text": "あぁ、知りたいな",
+            "before": [
+              50.953,
+              53.183
+            ],
+            "after": [
+              50.953,
+              53.183
+            ],
+            "nativeRowIds": [
+              10
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                10,
+                0,
+                "あ",
+                42330,
+                42680
+              ],
+              [
+                10,
+                1,
+                "あ",
+                42680,
+                43030
+              ],
+              [
+                10,
+                3,
+                "知",
+                43060,
+                43340
+              ],
+              [
+                10,
+                4,
+                "り",
+                43340,
+                43510
+              ],
+              [
+                10,
+                5,
+                "た",
+                43510,
+                43930
+              ],
+              [
+                10,
+                6,
+                "い",
+                43930,
+                44090
+              ],
+              [
+                10,
+                7,
+                "な",
+                44090,
+                44560
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 50.953,
+                "end": 51.303
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 51.303,
+                "end": 51.653
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 51.683,
+                "end": 51.963
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 51.963,
+                "end": 52.133
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 52.133,
+                "end": 52.553
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 52.553,
+                "end": 52.713
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 52.713,
+                "end": 53.183
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 16,
+                "oldCue": "00:50.953",
+                "newCue": "00:50.953",
+                "nativePositions": [
+                  [
+                    10,
+                    0
+                  ],
+                  [
+                    10,
+                    1
+                  ],
+                  [
+                    10,
+                    3
+                  ],
+                  [
+                    10,
+                    4
+                  ],
+                  [
+                    10,
+                    5
+                  ],
+                  [
+                    10,
+                    6
+                  ],
+                  [
+                    10,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 20,
+            "text": "さっさと踊れ　馬鹿溜まり",
+            "before": [
+              71.883,
+              74.373
+            ],
+            "after": [
+              71.883,
+              74.373
+            ],
+            "nativeRowIds": [
+              19
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                19,
+                0,
+                "さ",
+                63260,
+                63590
+              ],
+              [
+                19,
+                1,
+                "っ",
+                63590,
+                63650
+              ],
+              [
+                19,
+                2,
+                "さ",
+                63650,
+                63860
+              ],
+              [
+                19,
+                3,
+                "と",
+                63860,
+                64050
+              ],
+              [
+                19,
+                4,
+                "踊",
+                64050,
+                64310
+              ],
+              [
+                19,
+                5,
+                "れ",
+                64310,
+                64430
+              ],
+              [
+                19,
+                7,
+                "馬",
+                64600,
+                64830
+              ],
+              [
+                19,
+                8,
+                "鹿",
+                64830,
+                64900
+              ],
+              [
+                19,
+                9,
+                "溜",
+                64900,
+                65040
+              ],
+              [
+                19,
+                10,
+                "ま",
+                65040,
+                65160
+              ],
+              [
+                19,
+                11,
+                "り",
+                65160,
+                65750
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 71.883,
+                "end": 72.213
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 72.213,
+                "end": 72.273
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 72.273,
+                "end": 72.483
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 72.483,
+                "end": 72.673
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 72.673,
+                "end": 72.933
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 72.933,
+                "end": 73.053
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 73.223,
+                "end": 73.453
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 73.453,
+                "end": 73.523
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 73.523,
+                "end": 73.663
+              },
+              {
+                "from": 10,
+                "to": 11,
+                "start": 73.663,
+                "end": 73.783
+              },
+              {
+                "from": 11,
+                "to": 12,
+                "start": 73.783,
+                "end": 74.373
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 25,
+                "oldCue": "01:11.883",
+                "newCue": "01:11.883",
+                "nativePositions": [
+                  [
+                    19,
+                    0
+                  ],
+                  [
+                    19,
+                    1
+                  ],
+                  [
+                    19,
+                    2
+                  ],
+                  [
+                    19,
+                    3
+                  ],
+                  [
+                    19,
+                    4
+                  ],
+                  [
+                    19,
+                    5
+                  ],
+                  [
+                    19,
+                    7
+                  ],
+                  [
+                    19,
+                    8
+                  ],
+                  [
+                    19,
+                    9
+                  ],
+                  [
+                    19,
+                    10
+                  ],
+                  [
+                    19,
+                    11
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 24,
+            "text": "世界の温度が溶けて行く",
+            "before": [
+              90.533,
+              93.003
+            ],
+            "after": [
+              90.533,
+              93.003
+            ],
+            "nativeRowIds": [
+              23
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                23,
+                0,
+                "世",
+                81910,
+                82230
+              ],
+              [
+                23,
+                1,
+                "界",
+                82230,
+                82600
+              ],
+              [
+                23,
+                2,
+                "の",
+                82600,
+                82790
+              ],
+              [
+                23,
+                3,
+                "温",
+                82790,
+                83030
+              ],
+              [
+                23,
+                4,
+                "度",
+                83030,
+                83160
+              ],
+              [
+                23,
+                5,
+                "が",
+                83160,
+                83300
+              ],
+              [
+                23,
+                6,
+                "溶",
+                83300,
+                83420
+              ],
+              [
+                23,
+                7,
+                "け",
+                83420,
+                83600
+              ],
+              [
+                23,
+                8,
+                "て",
+                83600,
+                83740
+              ],
+              [
+                23,
+                9,
+                "い",
+                83740,
+                83920
+              ],
+              [
+                23,
+                10,
+                "く",
+                83920,
+                84380
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 90.533,
+                "end": 90.853
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 90.853,
+                "end": 91.223
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 91.223,
+                "end": 91.413
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 91.413,
+                "end": 91.653
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 91.653,
+                "end": 91.783
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 91.783,
+                "end": 91.923
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 91.923,
+                "end": 92.043
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 92.043,
+                "end": 92.223
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 92.223,
+                "end": 92.363
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 92.363,
+                "end": 92.543
+              },
+              {
+                "from": 10,
+                "to": 11,
+                "start": 92.543,
+                "end": 93.003
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 30,
+                "oldCue": "01:30.533",
+                "newCue": "01:30.533",
+                "nativePositions": [
+                  [
+                    23,
+                    0
+                  ],
+                  [
+                    23,
+                    1
+                  ],
+                  [
+                    23,
+                    2
+                  ],
+                  [
+                    23,
+                    3
+                  ],
+                  [
+                    23,
+                    4
+                  ],
+                  [
+                    23,
+                    5
+                  ],
+                  [
+                    23,
+                    6
+                  ],
+                  [
+                    23,
+                    7
+                  ],
+                  [
+                    23,
+                    8
+                  ],
+                  [
+                    23,
+                    9
+                  ],
+                  [
+                    23,
+                    10
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 26,
+            "text": "ランデブー？ランデブー？",
+            "before": [
+              95.313,
+              97.753
+            ],
+            "after": [
+              95.313,
+              97.753
+            ],
+            "nativeRowIds": [
+              25
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                25,
+                0,
+                "ラ",
+                86690,
+                87010
+              ],
+              [
+                25,
+                1,
+                "ン",
+                87010,
+                87110
+              ],
+              [
+                25,
+                2,
+                "デ",
+                87110,
+                87260
+              ],
+              [
+                25,
+                3,
+                "ブ",
+                87260,
+                87300
+              ],
+              [
+                25,
+                4,
+                "ー",
+                87300,
+                87660
+              ],
+              [
+                25,
+                5,
+                "？",
+                87660,
+                87700
+              ],
+              [
+                25,
+                8,
+                "ラ",
+                88000,
+                88180
+              ],
+              [
+                25,
+                9,
+                "ン",
+                88180,
+                88290
+              ],
+              [
+                25,
+                10,
+                "デ",
+                88290,
+                88440
+              ],
+              [
+                25,
+                11,
+                "ブ",
+                88440,
+                88490
+              ],
+              [
+                25,
+                12,
+                "ー",
+                88490,
+                88840
+              ],
+              [
+                25,
+                13,
+                "？",
+                88840,
+                89130
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 95.313,
+                "end": 95.633
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 95.633,
+                "end": 95.733
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 95.733,
+                "end": 95.883
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 95.883,
+                "end": 95.923
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 95.923,
+                "end": 96.283
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 96.283,
+                "end": 96.323
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 96.623,
+                "end": 96.803
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 96.803,
+                "end": 96.913
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 96.913,
+                "end": 97.063
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 97.063,
+                "end": 97.113
+              },
+              {
+                "from": 10,
+                "to": 11,
+                "start": 97.113,
+                "end": 97.463
+              },
+              {
+                "from": 11,
+                "to": 12,
+                "start": 97.463,
+                "end": 97.753
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 32,
+                "oldCue": "01:35.313",
+                "newCue": "01:35.313",
+                "nativePositions": [
+                  [
+                    25,
+                    0
+                  ],
+                  [
+                    25,
+                    1
+                  ],
+                  [
+                    25,
+                    2
+                  ],
+                  [
+                    25,
+                    3
+                  ],
+                  [
+                    25,
+                    4
+                  ],
+                  [
+                    25,
+                    5
+                  ],
+                  [
+                    25,
+                    8
+                  ],
+                  [
+                    25,
+                    9
+                  ],
+                  [
+                    25,
+                    10
+                  ],
+                  [
+                    25,
+                    11
+                  ],
+                  [
+                    25,
+                    12
+                  ],
+                  [
+                    25,
+                    13
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 29,
+            "text": "あぁ、吐きそうだ",
+            "before": [
+              102.513,
+              104.633
+            ],
+            "after": [
+              102.513,
+              104.633
+            ],
+            "nativeRowIds": [
+              28
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                28,
+                0,
+                "あ",
+                93890,
+                94300
+              ],
+              [
+                28,
+                1,
+                "あ",
+                94300,
+                94710
+              ],
+              [
+                28,
+                3,
+                "吐",
+                94740,
+                94890
+              ],
+              [
+                28,
+                4,
+                "き",
+                94890,
+                94990
+              ],
+              [
+                28,
+                5,
+                "そ",
+                94990,
+                95070
+              ],
+              [
+                28,
+                6,
+                "う",
+                95070,
+                95550
+              ],
+              [
+                28,
+                7,
+                "だ",
+                95550,
+                96010
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 102.513,
+                "end": 102.923
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 102.923,
+                "end": 103.333
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 103.363,
+                "end": 103.513
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 103.513,
+                "end": 103.613
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 103.613,
+                "end": 103.693
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 103.693,
+                "end": 104.173
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 104.173,
+                "end": 104.633
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 35,
+                "oldCue": "01:42.513",
+                "newCue": "01:42.513",
+                "nativePositions": [
+                  [
+                    28,
+                    0
+                  ],
+                  [
+                    28,
+                    1
+                  ],
+                  [
+                    28,
+                    3
+                  ],
+                  [
+                    28,
+                    4
+                  ],
+                  [
+                    28,
+                    5
+                  ],
+                  [
+                    28,
+                    6
+                  ],
+                  [
+                    28,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 30,
+            "text": "私の全部受けとめて",
+            "before": [
+              104.663,
+              107.113
+            ],
+            "after": [
+              104.663,
+              107.113
+            ],
+            "nativeRowIds": [
+              29
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                29,
+                0,
+                "私",
+                96040,
+                96630
+              ],
+              [
+                29,
+                1,
+                "の",
+                96630,
+                96790
+              ],
+              [
+                29,
+                2,
+                "全",
+                96790,
+                97090
+              ],
+              [
+                29,
+                3,
+                "部",
+                97090,
+                97560
+              ],
+              [
+                29,
+                4,
+                "受",
+                97560,
+                97590
+              ],
+              [
+                29,
+                5,
+                "け",
+                97590,
+                97650
+              ],
+              [
+                29,
+                6,
+                "止",
+                97650,
+                97740
+              ],
+              [
+                29,
+                7,
+                "め",
+                97740,
+                97950
+              ],
+              [
+                29,
+                8,
+                "て",
+                97950,
+                98490
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 104.663,
+                "end": 105.253
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 105.253,
+                "end": 105.413
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 105.413,
+                "end": 105.713
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 105.713,
+                "end": 106.183
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 106.183,
+                "end": 106.213
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 106.213,
+                "end": 106.273
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 106.273,
+                "end": 106.363
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 106.363,
+                "end": 106.573
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 106.573,
+                "end": 107.113
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 36,
+                "oldCue": "01:44.663",
+                "newCue": "01:44.663",
+                "nativePositions": [
+                  [
+                    29,
+                    0
+                  ],
+                  [
+                    29,
+                    1
+                  ],
+                  [
+                    29,
+                    2
+                  ],
+                  [
+                    29,
+                    3
+                  ],
+                  [
+                    29,
+                    4
+                  ],
+                  [
+                    29,
+                    5
+                  ],
+                  [
+                    29,
+                    6
+                  ],
+                  [
+                    29,
+                    7
+                  ],
+                  [
+                    29,
+                    8
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 31,
+            "text": "あぁ、その両手で",
+            "before": [
+              107.153,
+              109.403
+            ],
+            "after": [
+              107.153,
+              109.403
+            ],
+            "nativeRowIds": [
+              30
+            ],
+            "gameMinusQrcSeconds": 8.623,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                30,
+                0,
+                "あ",
+                98530,
+                98860
+              ],
+              [
+                30,
+                1,
+                "あ",
+                98860,
+                99190
+              ],
+              [
+                30,
+                3,
+                "そ",
+                99320,
+                99560
+              ],
+              [
+                30,
+                4,
+                "の",
+                99560,
+                99720
+              ],
+              [
+                30,
+                5,
+                "両",
+                99720,
+                100150
+              ],
+              [
+                30,
+                6,
+                "手",
+                100150,
+                100270
+              ],
+              [
+                30,
+                7,
+                "で",
+                100270,
+                100780
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 107.153,
+                "end": 107.483
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 107.483,
+                "end": 107.813
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 107.943,
+                "end": 108.183
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 108.183,
+                "end": 108.343
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 108.343,
+                "end": 108.773
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 108.773,
+                "end": 108.893
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 108.893,
+                "end": 109.403
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 37,
+                "oldCue": "01:47.153",
+                "newCue": "01:47.153",
+                "nativePositions": [
+                  [
+                    30,
+                    0
+                  ],
+                  [
+                    30,
+                    1
+                  ],
+                  [
+                    30,
+                    3
+                  ],
+                  [
+                    30,
+                    4
+                  ],
+                  [
+                    30,
+                    5
+                  ],
+                  [
+                    30,
+                    6
+                  ],
+                  [
+                    30,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "row": 32,
+            "text": "受けとめて",
+            "before": [
+              109.543,
+              111.233
+            ],
+            "after": [
+              109.477,
+              111.067
+            ],
+            "nativeRowIds": [
+              38
+            ],
+            "gameMinusQrcSeconds": 8.431999999999999,
+            "qrcClockRate": 1,
+            "nativeTuples": [
+              [
+                38,
+                0,
+                "受",
+                101045,
+                101215
+              ],
+              [
+                38,
+                1,
+                "け",
+                101215,
+                101615
+              ],
+              [
+                38,
+                2,
+                "止",
+                101615,
+                101885
+              ],
+              [
+                38,
+                3,
+                "め",
+                101885,
+                102125
+              ],
+              [
+                38,
+                4,
+                "て",
+                102125,
+                102635
+              ]
+            ],
+            "units": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 109.477,
+                "end": 109.647
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 109.647,
+                "end": 110.047
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 110.047,
+                "end": 110.317
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 110.317,
+                "end": 110.557
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 110.557,
+                "end": 111.067
+              }
+            ],
+            "previousUnits": [],
+            "independentLrc": [
+              {
+                "index": 38,
+                "oldCue": "01:49.543",
+                "newCue": "01:49.477",
+                "nativePositions": [
+                  [
+                    38,
+                    0
+                  ],
+                  [
+                    38,
+                    1
+                  ],
+                  [
+                    38,
+                    2
+                  ],
+                  [
+                    38,
+                    3
+                  ],
+                  [
+                    38,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "sourceRecordId": "105647987"
+          }
+        ],
+        "clockEvidence": {
+          "previousEvidence": "reports/word-timing-search-2026-11-15-0221-0635-0645.json",
+          "neteasePlaybackOffsetSeconds": 8.623,
+          "qqMatchesInFinalPhrase": [
+            [
+              34,
+              27,
+              91.696,
+              91.46,
+              -0.236
+            ],
+            [
+              35,
+              28,
+              94.066,
+              93.89,
+              -0.176
+            ],
+            [
+              36,
+              29,
+              96.246,
+              96.04,
+              -0.206
+            ],
+            [
+              37,
+              30,
+              98.695,
+              98.53,
+              -0.165
+            ]
+          ],
+          "supplementQrcAppliedOffset": 8.431999999999999,
+          "releaseWaveform": [
+            {
+              "target_start": 8.0,
+              "target_end": 24.0,
+              "source_start": 0.2190620000000001,
+              "source_end": 16.219062,
+              "source_minus_target": -7.780938,
+              "matched_windows": 12,
+              "median_score": 0.711212,
+              "min_peak_margin": 0.07506100000000004
+            },
+            {
+              "target_start": 32.0,
+              "target_end": 38.0,
+              "source_start": 24.219062,
+              "source_end": 30.219062,
+              "source_minus_target": -7.780938,
+              "matched_windows": 4,
+              "median_score": 0.69623,
+              "min_peak_margin": 0.050397000000000025
+            },
+            {
+              "target_start": 55.0,
+              "target_end": 84.0,
+              "source_start": 47.219375,
+              "source_end": 76.219375,
+              "source_minus_target": -7.780625,
+              "matched_windows": 20,
+              "median_score": 0.671433,
+              "min_peak_margin": 0.09245000000000003
+            }
+          ]
+        },
+        "remainingRows": [
+          {
+            "row": 0,
+            "reason": "原唱 YRC 与复核两个 QRC 开头没有录入「１・２・３・４」点。"
+          }
+        ],
+        "nativeUnitNetAdditions": 86
+      }
+    }
+  ]
+}
