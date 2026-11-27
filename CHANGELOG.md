@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 5 首歌补入 62 个原生时间单元，新增 4 行逐字。《ロンリーユニバース》尾段两句叠唱都已补上。《スイートマジック》补齐 12 次「はい！」，《コールボーイ》和《そこに在る、光。》按各自独立字幕恢复行内插话及叠唱。《アイ・メイカー！》补入作者画面的「NO」和实装剪口保留的长喊声「あ」。 [スイートマジック](reports/word-timing-search-2026-11-27-native-0041-0088-bracketed-hai.json) · [ロンリーユニバース](reports/word-timing-search-2026-11-27-native-0269-shuntia-backing.json) · [コールボーイ](reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json) · [そこに在る、光。](reports/word-timing-search-2026-11-27-native-0564-distinct-refrain-highlights.json) · [アイ・メイカー！的剪口](reports/word-timing-search-2026-11-27-native-0741-interlude-0576-film.json)
+
 - 为 10 首歌补入 58 个原生时间单元，新增 11 行逐字，7 首的每个播放行都有逐字。《星を繋ぐ》补入前段两次「woah」和末段四遍合声。《Peaky Peaky》将「は!」移回实装前奏。《アイディスマイル》《リモコン》《ちがう!!!》补回正文内的独立叠唱。 [ブレス・ユア・ブレス、Peaky Peaky](reports/word-timing-search-2026-11-27-native-0072-0153-0207-vocal-parts.json) · [アイディスマイル](reports/word-timing-search-2026-11-27-native-0116-background-vocal-notes.json) · [リモコン](reports/word-timing-search-2026-11-27-native-0146-0122-inline-calls.json) · [踊れオーケストラ、アトラクトライト](reports/word-timing-search-2026-11-27-native-0240-0271-0321-vocal-scores.json) · [星を繋ぐ](reports/word-timing-search-2026-11-27-native-0375-distinct-chorus-score.json) · [ちがう!!!](reports/word-timing-search-2026-11-27-native-0475-in-line-shouts.json) · [ファイター、LEMON MELON COOKIE](reports/word-timing-search-2026-11-27-native-684-729-811-vocal-scores.json)
 
 - 补齐 3 首歌余下的 10 个播放行，共新增 111 个原生时间单元。《アイデンティティ》按声乐谱与官方人声分轨补齐六行拟声。《悪食娘コンチータ》从尾段独立声部补齐拟声。《カレシのジュード》按调声录像里的三个独立唱段补齐呼声。 [アイデンティティ、悪食娘コンチータ](reports/word-timing-search-2026-11-27-native-0231-0349-chorus-tracks.json) · [カレシのジュード](reports/word-timing-search-2026-11-27-native-0652-vocal-roll.json)

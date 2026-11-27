@@ -1,0 +1,818 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "c4ba51e0",
+  "scope": "复核原作者画面与可能的独立声音采样。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 686,
+      "title": "トレジャーガーデン",
+      "wordTimingSearch": true,
+      "providers": {
+        "soundtrack_reference": {
+          "queries": [
+            {
+              "query": "Ponchi トレジャーガーデン early Oh yeah All right Sonic Adventure 2 It Doesn’t Matter ver.2 isolated sample",
+              "status": "ok",
+              "candidateIds": [
+                "FrOZUeO7NSA",
+                "cZjSrW4p7r8",
+                "I-RmvH-Ifd0"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "FrOZUeO7NSA",
+              "title": "It Doesn’t Matter …Theme of “Sonic The Hedgehog”",
+              "artists": [
+                "Tony Harnell",
+                "Jun Senoue",
+                "SEGA"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=FrOZUeO7NSA",
+              "format": "official Sonic Adventure 2 soundtrack audio",
+              "fetched": true,
+              "sha256": "898845c77fac40a1defc7408aafa9ac815fae47ec0e8c5d341f00a9b2c736f50",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_unverified_shared_sample",
+              "reason": "早期原录音中有同顺序的英语呼声，是有明确作品的采样候选。游戏对应短窗及变速对照没有连续可复现的匹配，也无原生词点。"
+            },
+            {
+              "id": "cZjSrW4p7r8",
+              "title": "It Doesn’t Matter (Sonic Adventure 2) by Tony Harnell (Theme of Sonic)",
+              "artists": [
+                "Tony Harnell",
+                "Jun Senoue"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=cZjSrW4p7r8",
+              "format": "soundtrack upload audio",
+              "fetched": true,
+              "sha256": "dca13e7d64e31883cc452b916f5ef1f4a3c632d0f7a03e3cac957f98ee392200",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_title_and_audio_candidate",
+              "reason": "同候选 OST 的老音频上传。说明给出普通歌词，未附目标词的原生时码。"
+            },
+            {
+              "id": "I-RmvH-Ifd0",
+              "title": "It Doesn’t Matter ver.2 (Instrumental)",
+              "artists": [
+                "Jun Senoue",
+                "SEGA"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=I-RmvH-Ifd0",
+              "format": "official backing audio",
+              "fetched": true,
+              "sha256": "ffc25a3548e60f67bbab3a2079ba166dcd0d5970f24943c0b6c1eb6479891706",
+              "hasLyricWordUnits": false,
+              "decision": "backing_audio_subtraction_not_verified",
+              "reason": "原声官方伴奏合集的版本实取作为对照。片头无法和有唱版找到稳定的相消时钟，未从中推断发声。"
+            }
+          ]
+        },
+        "vocadb": {
+          "queries": [
+            {
+              "query": "トレジャーガーデン Ponchi UST SVP VSQx vocal cover",
+              "status": "indexed_original_no_score",
+              "candidateIds": [
+                "839420"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "839420",
+              "title": "トレジャーガーデン",
+              "artists": [
+                "Ponchi♪",
+                "初音ミク"
+              ],
+              "source_url": "https://vocadb.net/S/839420",
+              "fetched": true,
+              "format": "VocaDB index JSON",
+              "hasLyricWordUnits": false,
+              "metadataSha256": "9b9182713117ac8f7ad4290fd69be725e0f3b3e28dd8acc8d234691505d08478",
+              "decision": "reviewed_index_without_score",
+              "reason": "标题同匹配只列原版初音ミク录音几个发行入口，未找到可下载独立声乐谱。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-sample-sources.json",
+          "reports/word-timing-search-2026-11-27-native-high-karaoke-cue-verification.json"
+        ],
+        "gameVocalId": 1243,
+        "gameAssetbundle": "vs_0686_01",
+        "gameMediaSha256": "8835d54c4a40005fce0004cb0b1808cca3bcacfdd11afd129e7cf8c043c4fdeb",
+        "authorVideo": {
+          "url": "https://www.youtube.com/watch?v=RIpHyjsv_84",
+          "sha256": "56a307e2bd8353914752e33ae9905aa8ecec00c547ff68c5018b9780c275a682",
+          "selectedScreenRangesSeconds": [
+            [
+              24.15,
+              25.65
+            ],
+            [
+              27.9,
+              29.4
+            ]
+          ],
+          "finding": "开头两组画面分别是标题与人物动画、插图署名，没有独立英语字框。"
+        },
+        "possibleOriginalSample": {
+          "method": "搜索 12 kHz 单声道两个频带，多轮 0.22 秒窗与 SA2 有唱配布前 24 秒逐窗互相关。倍率 0.80–1.20，包括原速。输出各窗最强候选，仅作筛查。",
+          "details": [
+            {
+              "bandHz": [
+                300,
+                1450
+              ],
+              "targets": [
+                {
+                  "gameStart": 18.5,
+                  "best": [
+                    0.24952,
+                    3.95042,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 18.66,
+                  "best": [
+                    0.2931,
+                    13.39068,
+                    1.1
+                  ]
+                },
+                {
+                  "gameStart": 18.82,
+                  "best": [
+                    0.33548,
+                    8.88273,
+                    1.1
+                  ]
+                },
+                {
+                  "gameStart": 18.98,
+                  "best": [
+                    0.26919,
+                    13.98383,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 19.14,
+                  "best": [
+                    0.30784,
+                    9.0145,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 19.3,
+                  "best": [
+                    0.26458,
+                    9.43868,
+                    1.2
+                  ]
+                },
+                {
+                  "gameStart": 22.2,
+                  "best": [
+                    0.26267,
+                    16.64808,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 22.4,
+                  "best": [
+                    0.31358,
+                    18.56211,
+                    0.95
+                  ]
+                },
+                {
+                  "gameStart": 22.6,
+                  "best": [
+                    0.46275,
+                    2.43531,
+                    0.8
+                  ]
+                },
+                {
+                  "gameStart": 22.8,
+                  "best": [
+                    0.4433,
+                    18.24865,
+                    0.8
+                  ]
+                },
+                {
+                  "gameStart": 23.0,
+                  "best": [
+                    0.38354,
+                    12.96017,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 23.2,
+                  "best": [
+                    0.28376,
+                    10.09389,
+                    0.9
+                  ]
+                }
+              ]
+            },
+            {
+              "bandHz": [
+                950,
+                4100
+              ],
+              "targets": [
+                {
+                  "gameStart": 18.5,
+                  "best": [
+                    0.14793,
+                    5.61992,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 18.66,
+                  "best": [
+                    0.27918,
+                    1.03549,
+                    1.2
+                  ]
+                },
+                {
+                  "gameStart": 18.82,
+                  "best": [
+                    0.24442,
+                    1.01083,
+                    1.1
+                  ]
+                },
+                {
+                  "gameStart": 18.98,
+                  "best": [
+                    0.24827,
+                    2.455,
+                    0.9
+                  ]
+                },
+                {
+                  "gameStart": 19.14,
+                  "best": [
+                    0.18902,
+                    15.53792,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 19.3,
+                  "best": [
+                    0.20852,
+                    1.04764,
+                    1.2
+                  ]
+                },
+                {
+                  "gameStart": 22.2,
+                  "best": [
+                    0.14132,
+                    14.47201,
+                    1.2
+                  ]
+                },
+                {
+                  "gameStart": 22.4,
+                  "best": [
+                    0.20779,
+                    12.94715,
+                    1.2
+                  ]
+                },
+                {
+                  "gameStart": 22.6,
+                  "best": [
+                    0.2679,
+                    6.51367,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 22.8,
+                  "best": [
+                    0.20453,
+                    13.5115,
+                    1
+                  ]
+                },
+                {
+                  "gameStart": 23.0,
+                  "best": [
+                    0.18793,
+                    6.59048,
+                    1.05
+                  ]
+                },
+                {
+                  "gameStart": 23.2,
+                  "best": [
+                    0.18937,
+                    23.55326,
+                    1.1
+                  ]
+                }
+              ]
+            }
+          ],
+          "columns": [
+            "Ncc",
+            "sourceStartSeconds",
+            "resampledDurationFactor"
+          ],
+          "finding": "最佳候选跨邻窗和频段跳转，未确认是同一录音采样。原曲同句只是检索线索。"
+        },
+        "rowDispositions": [
+          {
+            "playbackRow": 2,
+            "text": "Oh yeah!",
+            "gameRangeSeconds": [
+              18.66,
+              22.4
+            ],
+            "decision": "hold_missing_verified_word_units",
+            "reason": "原作者出现位置无独立词框，早代游戏原声未匹配。保留当前逐句。"
+          },
+          {
+            "playbackRow": 3,
+            "text": "All right",
+            "gameRangeSeconds": [
+              22.4,
+              28.772
+            ],
+            "decision": "hold_missing_verified_word_units",
+            "reason": "原作者出现位置只有插图署名，早代游戏原声未匹配。保留当前逐句。"
+          }
+        ],
+        "remainingLineOnlyRows": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "musicId": 741,
+      "title": "アイ・メイカー！",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "アイ・メイカー！ マキシウキョウ 39ch full original music video NO",
+              "status": "ok",
+              "candidateIds": [
+                "jMEw5D74WQg",
+                "JFaFwxfytVE"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "jMEw5D74WQg",
+              "title": "アイ・メイカー！ / マキシウキョウ feat. MEIKO",
+              "artists": [
+                "マキシウキョウ",
+                "MEIKO"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=jMEw5D74WQg",
+              "fetched": true,
+              "format": "artist official MV original video event",
+              "hasLyricWordUnits": true,
+              "sha256": "069faaf133d4299bd5daa9d88c6f59b50f696e77b01bea3d424b5ee6b39d1aaf",
+              "decision": "adopted_verified_native_point",
+              "reason": "本次实际取得 236 秒的 Crypton 39ch 原作者完整版。目标 NO 源字框在上一句画面退出后独立出现，后续短闪反复出现均属于同一音。相同发声已在实装段内用多个短窗核对。"
+            },
+            {
+              "id": "JFaFwxfytVE",
+              "title": "アイ・メイカー！-Instrumental-",
+              "artists": [
+                "マキシウキョウ"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=JFaFwxfytVE",
+              "fetched": true,
+              "format": "label instrumental audio",
+              "hasLyricWordUnits": false,
+              "sha256": "0a32837d6673114f29921b2beeeb441dfd42264b013b61843274e663a3c47e51",
+              "decision": "control_for_original_mix",
+              "reason": "同发行的作者伴奏作为对照。未提供独立文字，所用原生词点取作者完整版视频。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-nicokara-and-bilibili.json",
+          "reports/word-timing-search-2026-11-27-native-high-provider-rechecks.json"
+        ],
+        "priorPlaybackSha256": "8906d7bede282ea2d5353afb956944986da744323162943e2eace9cf53fc29ee",
+        "gameVocalId": 1298,
+        "gameAssetbundle": "vs_0741_01",
+        "gameMediaSha256": "d83f31e44a0f4f54be2501c49e833d9b527b5250d8a7d33c95971515fd973ecb",
+        "clock": {
+          "method": "16 kHz 单声道。每个窗口在相邻同录音的偏移附近做归一化互相关，最高结果用 500–4300 Hz 再核验。",
+          "sourceMinusGameSeconds": 53.25825,
+          "bandHz": [
+            500,
+            4300
+          ],
+          "windows": [
+            [
+              91.3,
+              91.47,
+              0.996601,
+              0.913382
+            ],
+            [
+              91.48,
+              91.62,
+              0.926598,
+              0.954357
+            ],
+            [
+              91.55,
+              91.7,
+              0.928787,
+              0.95173
+            ],
+            [
+              91.66,
+              91.815,
+              0.945385,
+              0.959132
+            ],
+            [
+              91.8,
+              91.95,
+              0.933514,
+              0.941855
+            ],
+            [
+              91.94,
+              92.09,
+              0.950338,
+              0.96849
+            ]
+          ],
+          "columns": [
+            "gameStart",
+            "gameEnd",
+            "fullNcc",
+            "bandNcc"
+          ]
+        },
+        "rowDispositions": [
+          {
+            "playbackRow": 24,
+            "text": "（NO！）",
+            "previousGameCueSeconds": 91.512,
+            "newGameCueSeconds": 91.409,
+            "sourcePreviousFrameMs": 144633,
+            "sourceFirstVisibleFrameMs": 144667,
+            "sourceFramesPerSecond": 30,
+            "wordUnits": [
+              {
+                "from": 1,
+                "to": 3,
+                "start": 91.409,
+                "end": 91.409
+              }
+            ],
+            "decision": "adopted_native_word_onset",
+            "note": "独立 NO 炸字首个可辨帧经实际 PTS 映射到游戏。随后频闪由同一词保持，只采用第一个原生起点。句首同步回移 0.103 秒，原文、译文、注音和罗马音对应保持。"
+          },
+          {
+            "playbackRow": 20,
+            "decision": "keep_instrumental_label",
+            "reason": "乐段显示提示，没有歌词发声。"
+          }
+        ],
+        "newNativeUnits": 1,
+        "newWordTimedRows": 1,
+        "remainingLineOnlyRows": [
+          20
+        ]
+      }
+    },
+    {
+      "musicId": 804,
+      "title": "正解",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "雨良 Amala Solution / Teto author shorts 正解 はー vocal project",
+              "status": "ok",
+              "candidateIds": [
+                "8yZIR4Hk4go",
+                "BRmM7tfjm7U",
+                "KrVA-MwG4Cs",
+                "T6Q5_ANqn_A",
+                "gpizimyrAx4",
+                "hByPlCVNE70",
+                "vyZ6eEGKQDo"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "8yZIR4Hk4go",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/8yZIR4Hk4go",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "9e4a7fc755c8580632b74615f5375d3e8ef196649098f904b5c7dd89c5abf909",
+              "durationSeconds": 28.723,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  0.0,
+                  65.119687,
+                  0.62178
+                ],
+                [
+                  20.0,
+                  167.313437,
+                  0.588325
+                ],
+                [
+                  21.0,
+                  167.313437,
+                  0.578204
+                ]
+              ],
+              "reason": "视频实取。作者完整版在可用截段未达到音频短窗 .70 门槛，不能当作此处可核验的独立录音。"
+            },
+            {
+              "id": "BRmM7tfjm7U",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/BRmM7tfjm7U",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "34ed8e13bc76f363f5527dffc5262d6a18fca12e073b9af7fff0f20cee2da5d4",
+              "durationSeconds": 12.852,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  0.0,
+                  27.133437,
+                  0.964022
+                ],
+                [
+                  9.0,
+                  27.133437,
+                  0.95686
+                ]
+              ],
+              "reason": "与作者完整版可比对的向前片段。最晚可验证位置早于目标呼气。"
+            },
+            {
+              "id": "KrVA-MwG4Cs",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/KrVA-MwG4Cs",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "213f47b258e82ce74f4a5fc3258990b3a3c4971f996bbdcee5cc1f0bbf258d30",
+              "durationSeconds": 24.788,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  12.0,
+                  55.85625,
+                  0.764961
+                ],
+                [
+                  21.0,
+                  55.85625,
+                  0.811679
+                ]
+              ],
+              "reason": "与作者完整版可比对的向前片段。最晚可验证位置早于目标呼气。"
+            },
+            {
+              "id": "T6Q5_ANqn_A",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/T6Q5_ANqn_A",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "08df5e3de5db9911e9dc0f915a13b38226704e691ed3ab9e90b333a7865590e2",
+              "durationSeconds": 29.083,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  0.0,
+                  65.1,
+                  0.99448
+                ],
+                [
+                  26.0,
+                  65.1,
+                  0.992818
+                ]
+              ],
+              "reason": "与作者完整版可比对的向前片段。最晚可验证位置早于目标呼气。"
+            },
+            {
+              "id": "gpizimyrAx4",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/gpizimyrAx4",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "9e38d03772aa4e51d597423a61fa92c907f6ae7d0b8a62546bd176c9feb4a7c8",
+              "durationSeconds": 28.828,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  0.0,
+                  65.1,
+                  0.994421
+                ],
+                [
+                  25.0,
+                  65.1,
+                  0.977201
+                ]
+              ],
+              "reason": "与作者完整版可比对的向前片段。最晚可验证位置早于目标呼气。"
+            },
+            {
+              "id": "hByPlCVNE70",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/hByPlCVNE70",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "0de926dbbc066603feba29037b845405fa3c86efc580d2674f331c53569e3f74",
+              "durationSeconds": 32.38,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  0.0,
+                  62.033437,
+                  0.950518
+                ],
+                [
+                  29.0,
+                  62.033437,
+                  0.942841
+                ]
+              ],
+              "reason": "与作者完整版可比对的向前片段。最晚可验证位置早于目标呼气。"
+            },
+            {
+              "id": "vyZ6eEGKQDo",
+              "title": "Solution / Teto",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/shorts/vyZ6eEGKQDo",
+              "fetched": true,
+              "format": "author short video",
+              "sha256": "67c91f8c42f1f702f673d84327ad5ce9baca6af6f76fce3ebf96383f8c2458b2",
+              "durationSeconds": 12.667,
+              "hasLyricWordUnits": null,
+              "decision": "reviewed_outside_target_coverage",
+              "referenceMatches": [
+                [
+                  0.0,
+                  3.1,
+                  0.992274
+                ],
+                [
+                  9.0,
+                  3.1,
+                  0.992909
+                ]
+              ],
+              "reason": "与作者完整版可比对的向前片段。最晚可验证位置早于目标呼气。"
+            }
+          ]
+        },
+        "vocadb": {
+          "queries": [
+            {
+              "query": "正解 雨良 Amala 同曲候选 UST VSQx SVP",
+              "status": "indexed_original_no_score",
+              "candidateIds": [
+                "1029503",
+                "1029506"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1029503",
+              "title": "正解",
+              "artists": [
+                "雨良 Amala",
+                "重音テト"
+              ],
+              "source_url": "https://vocadb.net/S/1029503",
+              "fetched": true,
+              "format": "VocaDB index JSON",
+              "metadataSha256": "ca73e4e68412166f6122406cb1cb0f5910f3cf733b32f07e6270ee3b08f70d4a",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_index_without_score",
+              "reason": "已查同标题候选。雨良的两项实际是公开成片和发行原声，不含声乐谱。其它同标题为不同作品。"
+            },
+            {
+              "id": "1029506",
+              "title": "正解",
+              "artists": [
+                "雨良 Amala",
+                "Vivid BAD SQUAD × 鏡音リン"
+              ],
+              "source_url": "https://vocadb.net/S/1029506",
+              "fetched": true,
+              "format": "VocaDB index JSON",
+              "metadataSha256": "ca73e4e68412166f6122406cb1cb0f5910f3cf733b32f07e6270ee3b08f70d4a",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_index_without_score",
+              "reason": "已查同标题候选。雨良的两项实际是公开成片和发行原声，不含声乐谱。其它同标题为不同作品。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-official-word-cues.json",
+          "reports/word-timing-search-2026-11-27-native-high-word-overlays.json"
+        ],
+        "gameVocalIds": [
+          1848,
+          2074
+        ],
+        "authorOriginal": {
+          "url": "https://www.youtube.com/watch?v=wpYrUuQgztk",
+          "sha256": "2c458e6eb7764cb8bebe49c147f8e555b5782edd00a7a4e9029f443b2982b389",
+          "exactDescriptionFinding": "实际读同录音视频描述的 inst 栏，未含可打开的发布链接。"
+        },
+        "shortVideoMatchMethod": "3 秒滑动音频窗，在同一作者完整版内做归一化互相关。referenceMatches 各项是短片本地起点、源音频时钟差及系数。",
+        "rowDispositions": [
+          {
+            "playbackRow": 30,
+            "text": "はー",
+            "gameRangeSeconds": [
+              113.48,
+              113.94
+            ],
+            "decision": "hold_missing_verified_word_units",
+            "reason": "同阵容成片只见背景动画。新七支作者短片未覆盖原唱参照约 104.64–105.10 秒的窗口，该声仍无可核实的原生词点。"
+          }
+        ],
+        "remainingLineOnlyRows": [
+          30
+        ]
+      }
+    }
+  ]
+}
