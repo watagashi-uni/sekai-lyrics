@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-27",
+  "scope": "将《キラピピ★キラピカ》官方 MV 的不同拟声入画事件换算到同一游戏录音。",
+  "songs": [
+    {
+      "musicId": 386,
+      "title": "キラピピ★キラピカ",
+      "providers": {
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "gJk_vTwiduU",
+              "title": "キラピピ★キラピカ",
+              "source_url": "https://www.youtube.com/watch?v=gJk_vTwiduU",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "MEIKO"
+              ],
+              "fetched": true,
+              "format": "video frame PTS",
+              "hasLyricWordUnits": true,
+              "wordUnits": 2,
+              "videoSha256": "894e5a64a5cbbef52e5bc3f3c792ea9ba73174563facc8405354c94144477d57",
+              "decision": "partial_use",
+              "reason": "后段拟声分两次独立进入画面。开头重叠的另一拟声仅有静态整段字样。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-kirapipi-mv-onsets.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "vocalId": 1366,
+        "previousPlaybackSha256": "4ed38c94409139c32f64180b000119d97f8d582987b4cbf0e96a51c334b67b11",
+        "gameCue": [
+          106.637,
+          107.36
+        ],
+        "row": 39,
+        "fetchedVideo": {
+          "musicId": 386,
+          "role": "official2d",
+          "url": "https://www.youtube.com/watch?v=gJk_vTwiduU",
+          "status": "ok",
+          "file": "0386-official2d.mp4",
+          "sha256": "894e5a64a5cbbef52e5bc3f3c792ea9ba73174563facc8405354c94144477d57",
+          "probe": {
+            "programs": [],
+            "stream_groups": [],
+            "streams": [
+              {
+                "codec_type": "video",
+                "r_frame_rate": "24/1"
+              },
+              {
+                "codec_type": "audio",
+                "r_frame_rate": "0/0"
+              }
+            ],
+            "format": {
+              "duration": "226.021000"
+            }
+          }
+        },
+        "sourceMinusGameSeconds": 115.630313,
+        "authorOnsetsOnly": true,
+        "measured": {
+          "gameDuration": 111.375,
+          "sourceDuration": 226.0134375,
+          "windowSeconds": 3,
+          "sampleRate": 3200,
+          "gameSha256": "616ae39911c52b7f69c101dd305a53b085d58fe2589f73b73cb95a4469b78d0e",
+          "sourceSha256": "894e5a64a5cbbef52e5bc3f3c792ea9ba73174563facc8405354c94144477d57",
+          "bands": [
+            {
+              "target_start": 9.0,
+              "target_end": 87.0,
+              "source_start": 0.5131250000000005,
+              "source_end": 78.513125,
+              "source_minus_target": -8.486875,
+              "matched_windows": 76,
+              "median_score": 0.9274865000000001,
+              "min_peak_margin": 0.5644560000000001
+            },
+            {
+              "target_start": 86.0,
+              "target_end": 110.0,
+              "source_start": 201.630313,
+              "source_end": 225.630313,
+              "source_minus_target": 115.630313,
+              "matched_windows": 22,
+              "median_score": 0.9754885,
+              "min_peak_margin": 0.366606
+            }
+          ]
+        },
+        "units": [
+          {
+            "label": "じゃか",
+            "gameTime": 106.744687,
+            "videoObservedPts": 222.375,
+            "comparisonPts": 222.333333,
+            "observation": "左下的「じゃか」独立入画，可以从三个字的位置识别第一组。",
+            "fromUtf16": 0,
+            "toUtf16": 3
+          },
+          {
+            "label": "じゃん",
+            "gameTime": 106.95302,
+            "videoObservedPts": 222.583333,
+            "comparisonPts": 222.541667,
+            "observation": "右下新的「じゃん」独立入画，与仍在画面的上一组分开。",
+            "fromUtf16": 3,
+            "toUtf16": 6
+          }
+        ],
+        "bilingualRow": 39,
+        "standaloneEnhancedLrcEntries": [],
+        "remainingLineOnlyRows": [
+          22
+        ]
+      }
+    }
+  ]
+}
