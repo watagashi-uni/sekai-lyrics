@@ -1,0 +1,445 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核《ファイター》两行括号内真正独立发声的配布声乐谱。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 684,
+      "title": "ファイター",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "730371848",
+              "title": "ファイター",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001ShIoi2EsHGt",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "decision": "rejected_primary_vocal_duplicate",
+              "reason": "原生 QRC 4、8 行均只有相邻主唱。增强 LRC 可见的「意味ない」「が」是主唱同一组词的端点，不能套入括号。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/730371848/source.words.json",
+              "sha256": "fd36eb6e4a7a5469a625e0966203766810d7746d1499e1cb5794cdafb28ab403"
+            }
+          ]
+        },
+        "cover_score": {
+          "queries": [
+            {
+              "query": "复取已存 ファイター Fighter mimsynth SVP 与 EdXD1234 VPR 的 Back 和 Harm 轨",
+              "status": "ok",
+              "candidateIds": [
+                "1820",
+                "wzBxH-DMldQ"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1820",
+              "title": "Fighter - Miku version (noedit)",
+              "artists": [
+                "mimsynth（採譜）",
+                "jon-YAKITORY",
+                "初音ミク"
+              ],
+              "source_url": "https://vocaloader.app/sequences/1820",
+              "fetched": true,
+              "fetchedFromArchive": true,
+              "format": "SVP",
+              "hasLyricWordUnits": true,
+              "sha256": "aec0fc961496c3eeaabf9ec173d6f95b05425eacd20870a9d210ff7813cde8f3",
+              "decision": "adopted_verified_back_vocal_notes",
+              "reason": "用可玩初音与作者原录音、官方原伴奏对照，确认主唱后的独立应答；采用 mimsynth SVP 的 Back 轨实际音符位置和 135 BPM 时钟，EdXD1234 的独立 Hi/Lo Harm 轨亦标记相同应答。保留既有主唱的时间及各版分唱。"
+            },
+            {
+              "id": "wzBxH-DMldQ",
+              "title": "[ ファイター ] Fighter / jon-YAKITORY feat. Kagamine Rin",
+              "artists": [
+                "EdXD1234（採譜）",
+                "jon-YAKITORY"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=wzBxH-DMldQ",
+              "fetched": true,
+              "fetchedFromArchive": true,
+              "format": "VPR",
+              "hasLyricWordUnits": true,
+              "sha256": "55f6b9dce0cc1e0cbd997b15726b54a9ddce2e55c9ae4a1a6c4be1cbf1e5e844",
+              "decision": "verified_corroborating_back_vocal_notes",
+              "reason": "实际声乐工程里 Hi Harm 和 Lo Harm 对两组应答均另有音符。第一组不含独立 i 起音，末尾 na/i 的界线和 SVP 相差一个八分音符的半值。第二组的 ne/ga 两词端点完全一致。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-684-729-811-vocal-scores.json"
+        ],
+        "referenceGameVocalId": 1241,
+        "defaultGameVocalId": 1728,
+        "assetbundle": "vs_0684_01",
+        "newWordUnits": 5,
+        "sourceClock": {
+          "bpm": 135,
+          "blickPerQuarter": 705600000,
+          "vprTicksPerQuarter": 480,
+          "gameMinusScoreSeconds": 8.565,
+          "authorMinusGameSeconds": -8.591125,
+          "officialInstrumentalMinusAuthorSeconds": -0.021375,
+          "crossCheck": [
+            8.565,
+            8.565,
+            8.56
+          ]
+        },
+        "sameGameAudio": {
+          "officialSourceUrl": "https://www.youtube.com/watch?v=PkGyhX2HhQY",
+          "gameSourceUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0684_01/vs_0684_01.mp3",
+          "sha256": {
+            "official": "33007d211041ef314b145dddf855d3d5539d1c2651398224310a4ae6daade039",
+            "game": "d59e5c2803ce24a8dee927527ed3369d97695ee33890aee62fed7c7951308a1b",
+            "instrumental": "ab962193feb7f1f0b52f277281dad70d96a67b17f44fe69b02a0936d7274ac56"
+          },
+          "sampleRate": 16000,
+          "testBandHz": [
+            300,
+            4200
+          ],
+          "authorInstrumentalBaseline": {
+            "band": [
+              300,
+              4200
+            ],
+            "target": [
+              38.4,
+              38.55
+            ],
+            "authorVsGameNcc": 0.99478,
+            "instVsAuthorNcc": 0.989562
+          }
+        },
+        "appliedRows": [
+          {
+            "playbackRow": 1,
+            "priorBounds": [
+              35.068801,
+              37.645567
+            ],
+            "newBounds": [
+              35.068801,
+              38.342778
+            ],
+            "newWordUnits": [
+              {
+                "scoreNote": {
+                  "track": "Back",
+                  "index": 1,
+                  "blick": [
+                    45864000000,
+                    46216800000
+                  ],
+                  "phoneticLabel": "mi",
+                  "midiPitch": 70
+                },
+                "corroboratingVprNote": {
+                  "track": "Hi Harm",
+                  "index": 11,
+                  "ticks": [
+                    31200,
+                    31440
+                  ]
+                },
+                "gameWord": {
+                  "from": 14,
+                  "to": 15,
+                  "start": 37.453889,
+                  "end": 37.676111
+                },
+                "sameGameAudioChecks": [
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      37.4,
+                      37.63
+                    ],
+                    "authorVsGameNcc": 0.986144,
+                    "instVsAuthorNcc": 0.313476
+                  },
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      37.6,
+                      37.82
+                    ],
+                    "authorVsGameNcc": 0.921557,
+                    "instVsAuthorNcc": 0.803575
+                  }
+                ]
+              },
+              {
+                "scoreNote": {
+                  "track": "Back",
+                  "index": 2,
+                  "blick": [
+                    46569600000,
+                    46922400000
+                  ],
+                  "phoneticLabel": "na",
+                  "midiPitch": 67
+                },
+                "corroboratingVprNote": {
+                  "track": "Hi Harm",
+                  "index": 12,
+                  "ticks": [
+                    31680,
+                    32040
+                  ]
+                },
+                "gameWord": {
+                  "from": 15,
+                  "to": 16,
+                  "start": 37.898333,
+                  "end": 38.120556
+                },
+                "sameGameAudioChecks": [
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      37.82,
+                      38.05
+                    ],
+                    "authorVsGameNcc": 0.955856,
+                    "instVsAuthorNcc": 0.639581
+                  },
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      38.04,
+                      38.24
+                    ],
+                    "authorVsGameNcc": 0.98931,
+                    "instVsAuthorNcc": 0.238748
+                  }
+                ]
+              },
+              {
+                "scoreNote": {
+                  "track": "Back",
+                  "index": 3,
+                  "blick": [
+                    46922400000,
+                    47275200000
+                  ],
+                  "phoneticLabel": "i",
+                  "midiPitch": 67
+                },
+                "corroboratingVprNote": {
+                  "track": "Hi Harm",
+                  "index": 13,
+                  "ticks": [
+                    32040,
+                    32160
+                  ]
+                },
+                "gameWord": {
+                  "from": 16,
+                  "to": 17,
+                  "start": 38.120556,
+                  "end": 38.342778
+                },
+                "sameGameAudioChecks": [
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      38.04,
+                      38.24
+                    ],
+                    "authorVsGameNcc": 0.98931,
+                    "instVsAuthorNcc": 0.238748
+                  },
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      38.23,
+                      38.36
+                    ],
+                    "authorVsGameNcc": 0.994234,
+                    "instVsAuthorNcc": 0.28818
+                  }
+                ]
+              }
+            ],
+            "qqRawRowsCompared": [
+              4
+            ]
+          },
+          {
+            "playbackRow": 5,
+            "priorBounds": [
+              56.25025,
+              59.94025
+            ],
+            "newBounds": [
+              56.25025,
+              59.94025
+            ],
+            "newWordUnits": [
+              {
+                "scoreNote": {
+                  "track": "Back",
+                  "index": 4,
+                  "blick": [
+                    79732800000,
+                    80438400000
+                  ],
+                  "phoneticLabel": "ne",
+                  "midiPitch": 70
+                },
+                "corroboratingVprNote": {
+                  "track": "Hi Harm",
+                  "index": 46,
+                  "ticks": [
+                    54240,
+                    54720
+                  ]
+                },
+                "gameWord": {
+                  "from": 10,
+                  "to": 12,
+                  "start": 58.787222,
+                  "end": 59.231667
+                },
+                "sameGameAudioChecks": [
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      58.77,
+                      58.99
+                    ],
+                    "authorVsGameNcc": 0.964923,
+                    "instVsAuthorNcc": 0.247187
+                  },
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      59.0,
+                      59.2
+                    ],
+                    "authorVsGameNcc": 0.963916,
+                    "instVsAuthorNcc": 0.581598
+                  },
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      59.21,
+                      59.42
+                    ],
+                    "authorVsGameNcc": 0.932115,
+                    "instVsAuthorNcc": 0.60614
+                  }
+                ]
+              },
+              {
+                "scoreNote": {
+                  "track": "Back",
+                  "index": 5,
+                  "blick": [
+                    80438400000,
+                    81144000000
+                  ],
+                  "phoneticLabel": "ga",
+                  "midiPitch": 67
+                },
+                "corroboratingVprNote": {
+                  "track": "Hi Harm",
+                  "index": 47,
+                  "ticks": [
+                    54720,
+                    55200
+                  ]
+                },
+                "gameWord": {
+                  "from": 12,
+                  "to": 13,
+                  "start": 59.231667,
+                  "end": 59.676111
+                },
+                "sameGameAudioChecks": [
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      59.21,
+                      59.42
+                    ],
+                    "authorVsGameNcc": 0.932115,
+                    "instVsAuthorNcc": 0.60614
+                  },
+                  {
+                    "band": [
+                      300,
+                      4200
+                    ],
+                    "target": [
+                      59.41,
+                      59.66
+                    ],
+                    "authorVsGameNcc": 0.951089,
+                    "instVsAuthorNcc": 0.501061
+                  }
+                ]
+              }
+            ],
+            "qqRawRowsCompared": [
+              8
+            ]
+          }
+        ],
+        "retainedCandidates": [
+          {
+            "playbackRow": 1,
+            "text": "意",
+            "reason": "SVP 将首音 i 与主唱末音 i 同时标于不同轨，VPR 的独立伴唱直接从 mi 起，无法独立确认重叠处另一次 i 的音界。"
+          }
+        ],
+        "standaloneEvidence": "独立 LRC 未包含两处括号伴唱文字；保留独立文本和歌词时间格式，逐字补入完整的双语播放行和双语成品。"
+      }
+    }
+  ]
+}
