@@ -1,0 +1,411 @@
+{
+  "date": "2026-11-27",
+  "scope": "读取前次只从索引得知的 B 站卡拉 OK，并复核游戏中段八个仍缺逐字的播放行。",
+  "songs": [
+    {
+      "musicId": 543,
+      "title": "生命性シンドロウム",
+      "wordTimingSearch": true,
+      "providers": {
+        "bilibili": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム morisumi",
+              "requestUrl": "https://search.bilibili.com/all",
+              "httpStatus": 200,
+              "candidateIds": [
+                "BV1dXboz5Ec5"
+              ],
+              "responseSha256": "bfb662a9286884c5c68fd2651a166bf32db1340e237f41590c77735fc9665934"
+            },
+            {
+              "query": "morisumi カラセカ 合集 生命性シンドロウム",
+              "requestUrl": "https://www.bilibili.com/video/BV1okHjz5EAg/?from=search",
+              "httpStatus": 200,
+              "candidateIds": [
+                "BV13vCmYqExg"
+              ],
+              "responseSha256": "d954a15b42db9c47e6bf7f2b7395e7aa19b1f8524340142a6446af021d875420"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "BV13vCmYqExg?p=1",
+              "title": "【ニコカラ】生命性シンドロウム - かめりあ feat. 初音ミク (on/off vocal)",
+              "artists": [
+                "かめりあ",
+                "初音ミク"
+              ],
+              "uploader": "morisumi",
+              "timingAuthor": "Amphion Join",
+              "source_url": "https://www.bilibili.com/video/BV13vCmYqExg/?p=1",
+              "format": "MP4/内嵌日文卡拉 OK 字幕",
+              "status": "ok",
+              "pulled": true,
+              "mediaPulled": true,
+              "sourcePageSha256": "0b7d41e5eefe909132fe93fe1b2fb0e04a78ff6c7208197b8da217c2ffdb1d78",
+              "clipSha256": "ab9d89476943f214f1595755a9728755e15926a17e9aceb3933def55f6a4da79",
+              "requestedSourceSeconds": [
+                82,
+                94
+              ],
+              "cid": 26363824313,
+              "part2Cid": 26363824507,
+              "sourceCreditUrls": [
+                "https://www.youtube.com/watch?v=lfIX6VwzZI8",
+                "https://www.youtube.com/watch?v=uQIVdn3gjI4"
+              ],
+              "hasLyricWordUnits": true,
+              "targetHasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "发布者确认为 Amphion Join 的搬运，所取中段片段以音频波形确认与游戏同录音，画面抽查只有动画，无目标日文字幕。尾段原生词点已从同作者的 NicoNico 发布采用。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-morisumi-recheck.json"
+            },
+            {
+              "id": "BV1dXboz5Ec5",
+              "title": "【重音テトSV】生命性シンドロウム",
+              "artists": [
+                "重音テト",
+                "Sam1nA"
+              ],
+              "source_url": "https://www.bilibili.com/video/BV1dXboz5Ec5/?from=search",
+              "format": "HTML/候选发布说明",
+              "status": "ok",
+              "pulled": true,
+              "mediaPulled": false,
+              "sourcePageSha256": "a39d2f8baceba2f6a1885a43e13deac96db8b823f95c434b1657cb1dd19847a8",
+              "hasLyricWordUnits": null,
+              "decision": "recording_mismatch",
+              "reason": "发布说明和标题标明为重音テト翻调版，未附可取的 SVP、UST 或对齐词件。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-morisumi-recheck.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム ニコカラ Amphion Join on vocal",
+              "requestUrl": "https://www.youtube.com/watch?v=lfIX6VwzZI8",
+              "candidateIds": [
+                "lfIX6VwzZI8"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "lfIX6VwzZI8",
+              "title": "【ニコカラ】生命性シンドロウム ／ かめりあ on vocal",
+              "artists": [
+                "かめりあ",
+                "初音ミク"
+              ],
+              "timingAuthor": "Amphion Join",
+              "source_url": "https://www.youtube.com/watch?v=lfIX6VwzZI8",
+              "format": "WebM/内嵌日文卡拉 OK 字幕",
+              "status": "ok",
+              "pulled": true,
+              "mediaPulled": true,
+              "clipSha256": "2a32f07eb57a69531ac9dd688c504fe972e81ecf76a4c40752e803cb9e4aaa18",
+              "requestedSourceSeconds": [
+                82,
+                94
+              ],
+              "hasLyricWordUnits": true,
+              "targetHasLyricWordUnits": false,
+              "decision": "reviewed_not_adopted",
+              "reason": "实取片段可见中段之前的既有逐字高亮。目标区间在该版也只有动画。与已审 NicoNico、游戏原唱的相位可通过波形互证。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-morisumi-recheck.json"
+            }
+          ]
+        },
+        "publisher": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム かめりあ 原曲 音乐谱 UST 配布",
+              "candidateIds": [
+                "4366",
+                "abKz"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "4366",
+              "title": "生命性シンドロウム",
+              "artists": [
+                "かめりあ",
+                "初音ミク"
+              ],
+              "source_url": "https://karent.jp/album/4366",
+              "format": "HTML/发行曲目和文字歌词页面",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sourcePageSha256": "538a34319a21c282ecf3ec734f04221c7c3f637c122d1d3c715d6f97014908e5",
+              "decision": "reviewed_not_adopted",
+              "reason": "KARENT 发行页给出曲目和静态歌词入口，本页无逐字词件。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-morisumi-recheck.json"
+            },
+            {
+              "id": "abKz",
+              "title": "生命性シンドロウム (Instrumental)",
+              "artists": [
+                "かめりあ"
+              ],
+              "source_url": "https://piapro.jp/t/abKz",
+              "format": "HTML/伴奏说明",
+              "status": "ok",
+              "pulled": true,
+              "mediaPulled": false,
+              "hasLyricWordUnits": false,
+              "sourcePageSha256": "82f4dad0b32f01780d846fa17d3a32bffa6acc6176ff32ac4741584eab077f89",
+              "decision": "reviewed_not_adopted",
+              "reason": "作者公开的是伴奏音源，页面未给出带字点的歌唱轨或可取谱件。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-morisumi-recheck.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousSearchEvidence": "reports/word-timing-search-2026-11-27-native-0543-karaoke-tail.json",
+        "resolvedPreviousSearch": "游戏中段的 B 站候选此前只见于搜索索引，本次通过同合集网页取到 BV、P1 分段、转载信用和中段音视频片段。",
+        "sourceGameVocalId": 1100,
+        "sourceGameSha256": "dac5dc099f4c2e4c1e0b33420f64ec3509aabc480f9be6c91ca7cdeecb560e87",
+        "fixedTargetGameSeconds": [
+          80.225,
+          88.824
+        ],
+        "waveformComparison": {
+          "sampleRate": 3200,
+          "windowSeconds": 3,
+          "referenceNiconicoId": "sm44204189",
+          "clips": [
+            {
+              "provider": "bilibili",
+              "recordId": "BV13vCmYqExg?p=1",
+              "videoSecondsFromClip": [
+                0,
+                12.084
+              ],
+              "audioStartWithinClipSeconds": 0,
+              "audioComparison": {
+                "niconico": {
+                  "referenceMinusDecodedAudioSeconds": 81.892813,
+                  "peakNormalizedCorrelation": 0.980918,
+                  "matchedWindowsAtOrAbove095": 10,
+                  "windows": [
+                    [
+                      0.0,
+                      0.977654
+                    ],
+                    [
+                      1.0,
+                      0.980461
+                    ],
+                    [
+                      2.0,
+                      0.980918
+                    ],
+                    [
+                      3.0,
+                      0.980269
+                    ],
+                    [
+                      4.0,
+                      0.980072
+                    ],
+                    [
+                      5.0,
+                      0.977024
+                    ],
+                    [
+                      6.0,
+                      0.97368
+                    ],
+                    [
+                      7.0,
+                      0.971284
+                    ],
+                    [
+                      8.0,
+                      0.971259
+                    ],
+                    [
+                      9.0,
+                      0.97617
+                    ]
+                  ]
+                },
+                "game": {
+                  "referenceMinusDecodedAudioSeconds": 78.005313,
+                  "peakNormalizedCorrelation": 0.996165,
+                  "matchedWindowsAtOrAbove095": 8,
+                  "windows": [
+                    [
+                      0.0,
+                      0.995169
+                    ],
+                    [
+                      1.0,
+                      0.995871
+                    ],
+                    [
+                      2.0,
+                      0.996132
+                    ],
+                    [
+                      3.0,
+                      0.996165
+                    ],
+                    [
+                      4.0,
+                      0.99611
+                    ],
+                    [
+                      5.0,
+                      0.995673
+                    ],
+                    [
+                      6.0,
+                      0.994961
+                    ],
+                    [
+                      7.0,
+                      0.994279
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "provider": "youtube",
+              "recordId": "lfIX6VwzZI8",
+              "videoSecondsFromClip": [
+                0,
+                15.966
+              ],
+              "audioStartWithinClipSeconds": 1.979,
+              "audioComparison": {
+                "niconico": {
+                  "referenceMinusDecodedAudioSeconds": 80.05625,
+                  "peakNormalizedCorrelation": 0.993268,
+                  "matchedWindowsAtOrAbove095": 11,
+                  "windows": [
+                    [
+                      0.0,
+                      0.983388
+                    ],
+                    [
+                      1.0,
+                      0.98829
+                    ],
+                    [
+                      2.0,
+                      0.992526
+                    ],
+                    [
+                      3.0,
+                      0.992931
+                    ],
+                    [
+                      4.0,
+                      0.993268
+                    ],
+                    [
+                      5.0,
+                      0.99325
+                    ],
+                    [
+                      6.0,
+                      0.993224
+                    ],
+                    [
+                      7.0,
+                      0.992617
+                    ],
+                    [
+                      8.0,
+                      0.991682
+                    ],
+                    [
+                      9.0,
+                      0.990837
+                    ],
+                    [
+                      10.0,
+                      0.991101
+                    ]
+                  ]
+                },
+                "game": {
+                  "referenceMinusDecodedAudioSeconds": 76.16875,
+                  "peakNormalizedCorrelation": 0.993904,
+                  "matchedWindowsAtOrAbove095": 10,
+                  "windows": [
+                    [
+                      0.0,
+                      0.985855
+                    ],
+                    [
+                      1.0,
+                      0.989066
+                    ],
+                    [
+                      2.0,
+                      0.991786
+                    ],
+                    [
+                      3.0,
+                      0.992246
+                    ],
+                    [
+                      4.0,
+                      0.99327
+                    ],
+                    [
+                      5.0,
+                      0.993904
+                    ],
+                    [
+                      6.0,
+                      0.993668
+                    ],
+                    [
+                      7.0,
+                      0.992922
+                    ],
+                    [
+                      8.0,
+                      0.991701
+                    ],
+                    [
+                      9.0,
+                      0.991286
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "reviewedVisualFrameStepSeconds": 0.5,
+        "remainingRows": [
+          {
+            "rows": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31
+            ],
+            "reason": "同原唱的两个平台片段均无该段可验证的原生歌词高亮。"
+          }
+        ],
+        "nativeUnitNetAdditions": 0
+      }
+    }
+  ]
+}
