@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 6 首恢复 15 个时间单元，新增 6 行逐字，4 首补齐所有播放行。《キラピピ★キラピカ》按同录音字幕补上八个重叠拟声音节。《プロトディスコ》用同录音 YRC 补上两行辅唱，《夏に透明》用 QRC 补上剪口保留的尾音。《徳川カップヌードル禁止令》补回已有逐字行中漏掉的一个字。 [拟声逐帧记录](reports/word-timing-search-2026-11-27-native-kirapipi-karaoke-ticks.json) · [辅唱 YRC](reports/word-timing-search-2026-11-27-mid-yrc-vocal-groups.json) · [剪口尾音](reports/word-timing-search-2026-11-27-mid-native-cut-retention.json) · [行内 QRC](reports/word-timing-search-2026-11-27-native-row-internal-qrc.json) · [右肩の蝶](reports/word-timing-search-2026-11-27-low-native-twelfth-0177.json) · [旅に帰る](reports/word-timing-search-2026-11-27-native-high-nicokara-and-bilibili.json)
+
 - 为 3 首补入 4 行、21 个原生时间单元。《Glory Steady Go!》从完整同录音的卡拉 OK 字幕补齐剪口后的七个拟声音节，42 个播放行现在均有逐字。《心泥夢(syndrome)》按同录音的卡拉 OK 高亮补齐两行念白，并同步校正逐句起止。《スマイル*シンフォニー》按原 MV 的四处独立文字出现补齐一行和声。 [剪口证据](reports/word-timing-search-2026-11-27-low-native-eleventh-0166.json) · [念白及和声](reports/word-timing-search-2026-11-27-mid-native-speech-and-chorus-frames.json) · [聚合歌词与视频复查](reports/word-timing-search-2026-11-27-native-recording-and-caption-lookups.json)
 
 - 为 9 首补入 35 行逐字，净增 158 个原生时间单元，其中 7 首现在每个播放行都有逐字。《スター》采用同阵容 TTML 补齐 12 行，《HERO》采用同录音 ASS 补齐 7 行，《ÅMARA(大未来電脳)》用同录音 PetitLyrics 补入五处以 X 显示的语音。《花弁、それにまつわる音声》按独立卡拉 OK 高亮补齐第三次重复句，并修正第二次误用第一遍的轴。 [TTML 记录](reports/word-timing-search-2026-11-27-mid-native-ttml.json) · [ASS 记录](reports/word-timing-search-2026-11-27-mid-native-ass-retained.json) · [ÅMARA](reports/word-timing-search-2026-11-27-native-amara-petitlyrics.json) · [重复句复核](reports/word-timing-search-2026-11-27-native-high-karaoke-cue-verification.json) · [候选复核和标题更正](reports/word-timing-search-2026-11-27-native-special-vocal-candidate-review.json)
