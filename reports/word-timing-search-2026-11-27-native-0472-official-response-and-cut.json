@@ -1,0 +1,847 @@
+{
+  "date": "2026-11-27",
+  "scope": "使用 0472 官方同阵容动态分唱和本地原生收录词块补行内应答及最后一遍连续长音。",
+  "songs": [
+    {
+      "musicId": 472,
+      "title": "成敗いたAAAAAす！",
+      "wordTimingSearch": true,
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "成敗いたAAAAAす プロジェクトセカイ わっふう うぅ ふふっ 2DMV",
+              "candidateIds": [
+                "so44063882"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "so44063882",
+              "source_url": "https://www.nicovideo.jp/watch/so44063882",
+              "title": "成敗いたAAAAAす！ / ワンダーランズ×ショウタイム × 鏡音レン",
+              "artists": [
+                "WONDERFUL★OPPORTUNITY!",
+                "ワンダーランズ×ショウタイム",
+                "鏡音レン"
+              ],
+              "pulled": true,
+              "format": "MP4／官方逐字动态字幕",
+              "status": "ok",
+              "hasLyricWordUnits": true,
+              "sha256": "ec4dd36057eac3d34d8668a11a8ef1a7c1588439bc8a2de722124dd6d4f5bb84",
+              "decision": "adopted_independent_official_voice_cards",
+              "reason": "画面为特定阵容分别显示有对应声部颜色及实际词文的拟声字卡。实拉玩家音源后直接波形对齐此处及剪口。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0472-official-response-and-cut.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "成敗いたAAAAAす ニコカラ On vocal 公式 鏡音レン 鏡音リン 合いの手",
+              "candidateIds": [
+                "cWKStlHGC1w",
+                "_J5W4Vdlbto",
+                "ijbD3VmzKN8"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "cWKStlHGC1w",
+              "source_url": "https://www.youtube.com/watch?v=cWKStlHGC1w",
+              "title": "【ニコカラ】 成敗いたAAAAAす！ 【 On vocal 】",
+              "artists": [
+                "WONDERFUL★OPPORTUNITY!",
+                "鏡音レン",
+                "鏡音リン"
+              ],
+              "pulled": true,
+              "format": "MP4／烧录卡拉逐字",
+              "status": "ok",
+              "hasLyricWordUnits": true,
+              "sha256": "db42f2d6825d1727b030fd66607646ddffb1511b8d0ea5fa907b2d96dbe03b71",
+              "decision": "verified_terminal_occurrence_and_cut_not_source_for_sekai_callout",
+              "reason": "原唱卡拉文本将 r21 叠音简写为「あぁ～」，与游戏默认版语词不同。可玩原唱的 r68 独立长元音有扫色，和同一次的 QRC 块及官方 MV 呼应；r46 对应原唱扫色的首 A 在剪接后。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0472-official-response-and-cut.json"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "567508601",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002ICJK30V5225",
+              "title": "成敗いたAAAAAす！",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "鏡音レン"
+              ],
+              "format": "qrc",
+              "fetchedInPreviousBatch": true,
+              "pulled": true,
+              "status": "ok",
+              "hasLyricWordUnits": true,
+              "sha256": "5774a49dc50c5489b2da599125c7f36a49ccf3c8a65c058b3fd58cdd7d9eddd1",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/567508601/source.words.json",
+              "decision": "partial_use",
+              "reason": "同一次 r68 的连续元音整块扩至现有拼法；r46 的原生发生在剪口之后。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0472-official-response-and-cut.json"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "baseCommit": "103f204f",
+        "gameAssets": [
+          {
+            "vocalId": 1458,
+            "assetbundle": "se_0472_01",
+            "sha256": "95298040f858cc5cec16858882c41403eb19d13b9758ad05f5a261581f3ce6a4",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0472_01/se_0472_01.mp3"
+          },
+          {
+            "vocalId": 1010,
+            "assetbundle": "vs_0472_01",
+            "sha256": "3a3ae683e8384df6a893cd7472037667b3e9980c7477839952da1a56d0471564",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0472_01/vs_0472_01.mp3"
+          }
+        ],
+        "recordingClockProof": {
+          "sampleRate": 3200,
+          "windowSeconds": 3,
+          "sameRecordingMatches": {
+            "0472-karaoke.mp4/vs_0472_01.mp3": [
+              {
+                "targetStart": 40.0,
+                "sourceMinusTarget": -7.942812,
+                "correlation": 0.968726,
+                "alternativeCorrelation": 0.553149
+              },
+              {
+                "targetStart": 41.0,
+                "sourceMinusTarget": -7.942812,
+                "correlation": 0.963798,
+                "alternativeCorrelation": 0.516936
+              },
+              {
+                "targetStart": 42.0,
+                "sourceMinusTarget": -7.942812,
+                "correlation": 0.959896,
+                "alternativeCorrelation": 0.515344
+              },
+              {
+                "targetStart": 89.0,
+                "sourceMinusTarget": -7.942812,
+                "correlation": 0.955352,
+                "alternativeCorrelation": 0.575184
+              },
+              {
+                "targetStart": 90.0,
+                "sourceMinusTarget": -7.942812,
+                "correlation": 0.94822,
+                "alternativeCorrelation": 0.515877
+              },
+              {
+                "targetStart": 91.0,
+                "sourceMinusTarget": -7.942812,
+                "correlation": 0.827078,
+                "alternativeCorrelation": 0.516685
+              },
+              {
+                "targetStart": 92.0,
+                "sourceMinusTarget": 60.057187,
+                "correlation": 0.67847,
+                "alternativeCorrelation": 0.576413
+              },
+              {
+                "targetStart": 93.0,
+                "sourceMinusTarget": 60.057187,
+                "correlation": 0.858308,
+                "alternativeCorrelation": 0.55242
+              },
+              {
+                "targetStart": 134.0,
+                "sourceMinusTarget": 60.057187,
+                "correlation": 0.946982,
+                "alternativeCorrelation": 0.5835
+              },
+              {
+                "targetStart": 135.0,
+                "sourceMinusTarget": 60.057187,
+                "correlation": 0.926327,
+                "alternativeCorrelation": 0.406223
+              },
+              {
+                "targetStart": 136.0,
+                "sourceMinusTarget": 60.057187,
+                "correlation": 0.934512,
+                "alternativeCorrelation": 0.24123
+              },
+              {
+                "targetStart": 137.0,
+                "sourceMinusTarget": 60.057187,
+                "correlation": 0.934616,
+                "alternativeCorrelation": 0.252089
+              }
+            ],
+            "0472-sekai.mp4/se_0472_01.mp3": [
+              {
+                "targetStart": 40.0,
+                "sourceMinusTarget": -7.966875,
+                "correlation": 0.990419,
+                "alternativeCorrelation": 0.551263
+              },
+              {
+                "targetStart": 41.0,
+                "sourceMinusTarget": -7.966875,
+                "correlation": 0.988928,
+                "alternativeCorrelation": 0.468676
+              },
+              {
+                "targetStart": 42.0,
+                "sourceMinusTarget": -7.966875,
+                "correlation": 0.988838,
+                "alternativeCorrelation": 0.465812
+              },
+              {
+                "targetStart": 89.0,
+                "sourceMinusTarget": -7.966875,
+                "correlation": 0.983568,
+                "alternativeCorrelation": 0.566217
+              },
+              {
+                "targetStart": 90.0,
+                "sourceMinusTarget": -7.966875,
+                "correlation": 0.987833,
+                "alternativeCorrelation": 0.506393
+              },
+              {
+                "targetStart": 91.0,
+                "sourceMinusTarget": -7.966875,
+                "correlation": 0.874296,
+                "alternativeCorrelation": 0.53312
+              },
+              {
+                "targetStart": 92.0,
+                "sourceMinusTarget": 60.033125,
+                "correlation": 0.717116,
+                "alternativeCorrelation": 0.60168
+              },
+              {
+                "targetStart": 93.0,
+                "sourceMinusTarget": 60.033125,
+                "correlation": 0.8767,
+                "alternativeCorrelation": 0.618733
+              },
+              {
+                "targetStart": 134.0,
+                "sourceMinusTarget": 60.033125,
+                "correlation": 0.984577,
+                "alternativeCorrelation": 0.591849
+              },
+              {
+                "targetStart": 135.0,
+                "sourceMinusTarget": 60.033125,
+                "correlation": 0.982272,
+                "alternativeCorrelation": 0.383774
+              },
+              {
+                "targetStart": 136.0,
+                "sourceMinusTarget": 60.033125,
+                "correlation": 0.985143,
+                "alternativeCorrelation": 0.231687
+              },
+              {
+                "targetStart": 137.0,
+                "sourceMinusTarget": 60.033125,
+                "correlation": 0.984895,
+                "alternativeCorrelation": 0.265344
+              }
+            ]
+          },
+          "localCutProof": [
+            [
+              "sekai",
+              92.5,
+              [
+                0.9909,
+                0.5984
+              ]
+            ],
+            [
+              "sekai",
+              92.55,
+              [
+                0.982,
+                0.5274
+              ]
+            ],
+            [
+              "sekai",
+              92.6,
+              [
+                0.9867,
+                0.4271
+              ]
+            ],
+            [
+              "sekai",
+              92.65,
+              [
+                0.9726,
+                -0.0835
+              ]
+            ],
+            [
+              "sekai",
+              92.7,
+              [
+                0.9694,
+                0.075
+              ]
+            ],
+            [
+              "sekai",
+              92.75,
+              [
+                0.9844,
+                -0.0199
+              ]
+            ],
+            [
+              "sekai",
+              92.8,
+              [
+                0.9917,
+                0.1521
+              ]
+            ],
+            [
+              "sekai",
+              92.85,
+              [
+                0.9847,
+                0.1369
+              ]
+            ],
+            [
+              "sekai",
+              92.9,
+              [
+                0.9876,
+                0.1461
+              ]
+            ],
+            [
+              "sekai",
+              92.95,
+              [
+                0.9836,
+                0.1418
+              ]
+            ],
+            [
+              "sekai",
+              93.0,
+              [
+                0.9905,
+                -0.1328
+              ]
+            ],
+            [
+              "sekai",
+              93.05,
+              [
+                0.9927,
+                0.1285
+              ]
+            ],
+            [
+              "sekai",
+              93.1,
+              [
+                0.9488,
+                0.1108
+              ]
+            ],
+            [
+              "sekai",
+              93.15,
+              [
+                0.9765,
+                0.0795
+              ]
+            ],
+            [
+              "sekai",
+              93.2,
+              [
+                0.9602,
+                0.0417
+              ]
+            ],
+            [
+              "sekai",
+              93.25,
+              [
+                0.9657,
+                -0.035
+              ]
+            ],
+            [
+              "sekai",
+              93.3,
+              [
+                0.8766,
+                0.3128
+              ]
+            ],
+            [
+              "sekai",
+              93.35,
+              [
+                0.3894,
+                0.8851
+              ]
+            ],
+            [
+              "sekai",
+              93.4,
+              [
+                0.6476,
+                0.7034
+              ]
+            ],
+            [
+              "sekai",
+              93.45,
+              [
+                0.6337,
+                0.7436
+              ]
+            ],
+            [
+              "sekai",
+              93.5,
+              [
+                0.7359,
+                0.6288
+              ]
+            ],
+            [
+              "sekai",
+              93.55,
+              [
+                0.4518,
+                0.84
+              ]
+            ],
+            [
+              "sekai",
+              93.6,
+              [
+                0.5662,
+                0.7543
+              ]
+            ],
+            [
+              "sekai",
+              93.65,
+              [
+                0.506,
+                0.6632
+              ]
+            ],
+            [
+              "sekai",
+              93.7,
+              [
+                0.4314,
+                0.8602
+              ]
+            ],
+            [
+              "sekai",
+              93.75,
+              [
+                0.571,
+                0.7797
+              ]
+            ],
+            [
+              "sekai",
+              93.8,
+              [
+                0.5293,
+                0.8181
+              ]
+            ],
+            [
+              "sekai",
+              93.85,
+              [
+                0.5719,
+                0.7963
+              ]
+            ],
+            [
+              "sekai",
+              93.9,
+              [
+                0.4675,
+                0.818
+              ]
+            ],
+            [
+              "sekai",
+              93.95,
+              [
+                0.4904,
+                0.8288
+              ]
+            ],
+            [
+              "sekai",
+              94.0,
+              [
+                0.3902,
+                0.8574
+              ]
+            ],
+            [
+              "karaoke",
+              92.5,
+              [
+                0.952,
+                0.688
+              ]
+            ],
+            [
+              "karaoke",
+              92.55,
+              [
+                0.8995,
+                0.4688
+              ]
+            ],
+            [
+              "karaoke",
+              92.6,
+              [
+                0.9444,
+                0.3649
+              ]
+            ],
+            [
+              "karaoke",
+              92.65,
+              [
+                0.863,
+                0.0405
+              ]
+            ],
+            [
+              "karaoke",
+              92.7,
+              [
+                0.8978,
+                0.0514
+              ]
+            ],
+            [
+              "karaoke",
+              92.75,
+              [
+                0.937,
+                -0.1606
+              ]
+            ],
+            [
+              "karaoke",
+              92.8,
+              [
+                0.9166,
+                0.0228
+              ]
+            ],
+            [
+              "karaoke",
+              92.85,
+              [
+                0.9571,
+                0.2292
+              ]
+            ],
+            [
+              "karaoke",
+              92.9,
+              [
+                0.9435,
+                0.1871
+              ]
+            ],
+            [
+              "karaoke",
+              92.95,
+              [
+                0.952,
+                0.1122
+              ]
+            ],
+            [
+              "karaoke",
+              93.0,
+              [
+                0.94,
+                0.1876
+              ]
+            ],
+            [
+              "karaoke",
+              93.05,
+              [
+                0.93,
+                0.1496
+              ]
+            ],
+            [
+              "karaoke",
+              93.1,
+              [
+                0.8907,
+                0.3478
+              ]
+            ],
+            [
+              "karaoke",
+              93.15,
+              [
+                0.8781,
+                0.3817
+              ]
+            ],
+            [
+              "karaoke",
+              93.2,
+              [
+                0.9054,
+                0.0473
+              ]
+            ],
+            [
+              "karaoke",
+              93.25,
+              [
+                0.8145,
+                0.0645
+              ]
+            ],
+            [
+              "karaoke",
+              93.3,
+              [
+                0.5871,
+                0.1321
+              ]
+            ],
+            [
+              "karaoke",
+              93.35,
+              [
+                0.1857,
+                0.9255
+              ]
+            ],
+            [
+              "karaoke",
+              93.4,
+              [
+                0.4814,
+                0.7473
+              ]
+            ],
+            [
+              "karaoke",
+              93.45,
+              [
+                0.4654,
+                0.8069
+              ]
+            ],
+            [
+              "karaoke",
+              93.5,
+              [
+                0.4436,
+                0.6834
+              ]
+            ],
+            [
+              "karaoke",
+              93.55,
+              [
+                0.4849,
+                0.6936
+              ]
+            ],
+            [
+              "karaoke",
+              93.6,
+              [
+                0.434,
+                0.7882
+              ]
+            ],
+            [
+              "karaoke",
+              93.65,
+              [
+                0.3974,
+                0.7396
+              ]
+            ],
+            [
+              "karaoke",
+              93.7,
+              [
+                0.4339,
+                0.7514
+              ]
+            ],
+            [
+              "karaoke",
+              93.75,
+              [
+                0.4092,
+                0.8057
+              ]
+            ],
+            [
+              "karaoke",
+              93.8,
+              [
+                0.4106,
+                0.8217
+              ]
+            ],
+            [
+              "karaoke",
+              93.85,
+              [
+                0.4868,
+                0.7402
+              ]
+            ],
+            [
+              "karaoke",
+              93.9,
+              [
+                0.4356,
+                0.7982
+              ]
+            ],
+            [
+              "karaoke",
+              93.95,
+              [
+                0.3838,
+                0.848
+              ]
+            ],
+            [
+              "karaoke",
+              94.0,
+              [
+                0.073,
+                0.9577
+              ]
+            ]
+          ]
+        },
+        "rows": [
+          {
+            "row": 21,
+            "nativeFormat": "24 fps official MV",
+            "visualFirstTextFrameSec": 33.958333333,
+            "visualLastPreExitFrameSec": 34.375,
+            "visualFirstShrinkingFrameSec": 34.416666667,
+            "videoMinusGameSec": -7.966875,
+            "frameGridSha256": "1e272b5f835746400e4f55498865e1f64c38d4e4a6e3a16fd7e414337c89668b",
+            "labels": [
+              {
+                "display": "わっふう～！",
+                "from": 7,
+                "to": 13,
+                "start": 41.925208,
+                "end": 42.383542
+              },
+              {
+                "display": "うぅ～",
+                "from": 15,
+                "to": 18,
+                "start": 41.925208,
+                "end": 42.383542
+              },
+              {
+                "display": "ふふっ",
+                "from": 20,
+                "to": 23,
+                "start": 41.925208,
+                "end": 42.383542
+              }
+            ],
+            "reason": "绿色、粉色、紫色各自以独立竖字卡逐字进入，首字同帧，各卡中文字不同。取实际同时显示区间，句长和主唱字点不移动。"
+          },
+          {
+            "row": 46,
+            "status": "not_adopted_cut",
+            "nativeRow": 53,
+            "nativeFirstAMs": 85000,
+            "nativeExpectedGameStartSec": 93.483,
+            "karaokeVisualStartApproxSec": 85.425,
+            "gameCutSecApprox": 93.34,
+            "reason": "两实装按 40ms 局部波形复核，约 93.34 秒切到「くるしゅうない」。源最后连续元音和「す」从剪接处开始，未作尾唱整块。"
+          },
+          {
+            "row": 68,
+            "nativeRow": 120,
+            "nativeUnit": 8,
+            "nativeUnitEvidence": {
+              "text": "AAAAA",
+              "start_ms": 196822,
+              "duration_ms": 479,
+              "end_ms": 197301,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            },
+            "clockMappingBasis": "上一原生单元「た」结束与下一原生单元「す」开始，两端在原生 QRC、现行 JSON 和独立增强 LRC 中均连续对应。原版卡拉分段视频也验证这一遍。",
+            "enhancedLrcPreviousNativeCell": "<02:17.261>AAAAA<02:17.740>",
+            "frameGridSha256": "310ef6ef9dbe5c953a22abaa9c0007223217aadf2a0db488a59eadcd709d5405",
+            "units": [
+              {
+                "from": 8,
+                "to": 14,
+                "start": 137.260811,
+                "end": 137.739625
+              }
+            ],
+            "reason": "长音在原生来源中只是一枚词块。六个拉丁 A 为同一延长音的显示形式，采用整块。"
+          }
+        ]
+      },
+      "adopted": true,
+      "adoptedRows": [
+        21,
+        68
+      ],
+      "adoptionEvidence": "reports/word-timing-search-2026-11-27-native-0472-official-response-and-cut.json"
+    }
+  ]
+}
