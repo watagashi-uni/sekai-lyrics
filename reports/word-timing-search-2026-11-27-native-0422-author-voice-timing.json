@@ -1,0 +1,1096 @@
+{
+  "date": "2026-11-27",
+  "scope": "复查 0422 两处与主唱交叠的括号，并采用同次发行的作者原生声乐 MIDI。",
+  "songs": [
+    {
+      "musicId": 422,
+      "title": "JUMPIN’ OVER !",
+      "wordTimingSearch": true,
+      "providers": {
+        "official_score": {
+          "queries": [
+            {
+              "query": "r-906 JUMPIN’ OVER ! いっせえので MIDI ボーカル A B C original 2DMV",
+              "candidateIds": [
+                "P2KRg60WPvE",
+                "1g-beR1VHPpWIwra52h4NXcQlUS1WWMim"
+              ],
+              "status": "ok"
+            },
+            {
+              "query": "r-906 JUMPIN’ OVER ! あがった雨には息をのむ祈りを woah official split vocals B C",
+              "candidateIds": [
+                "1sRcxMXb1nuL2_RhVvcoDw59TKP6w7rED",
+                "1CHOpvGKlhmBtTa5UyQyYQ_XQk6qQrGDz"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "17uT4sQ-0scjwjR-OwZHJhnOC3AKxZCmz",
+              "source_url": "https://drive.google.com/file/d/17uT4sQ-0scjwjR-OwZHJhnOC3AKxZCmz/view",
+              "publicationUrl": "https://www.youtube.com/watch?v=P2KRg60WPvE",
+              "folder": "https://drive.google.com/drive/folders/1g-beR1VHPpWIwra52h4NXcQlUS1WWMim",
+              "title": "JUMPIN’ OVER ! / 初音ミク — Voice MIDI and stem A",
+              "artists": [
+                "r-906",
+                "初音ミク"
+              ],
+              "format": "SMF / WAV",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "distinct_official_note_occurrences",
+              "reason": "实际取得并解码七条声乐 MIDI 和各自的初音ミク干声。MIDI 不嵌歌词字符串，文字通过相应干声识别及独立唱次核实。第二次起点直接用该组音符。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0422-author-voice-timing.json"
+            },
+            {
+              "id": "1sRcxMXb1nuL2_RhVvcoDw59TKP6w7rED",
+              "source_url": "https://drive.google.com/file/d/1sRcxMXb1nuL2_RhVvcoDw59TKP6w7rED/view",
+              "title": "JUMPIN’ OVER ! / 初音ミク — Voice MIDI and stem B",
+              "artists": [
+                "r-906",
+                "初音ミク"
+              ],
+              "format": "SMF / WAV",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_independent_backing_vocable",
+              "reason": "同批 B/C 独立干声确认尾部应答，采用 B 两个连续音符覆盖现文整词。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0422-author-voice-timing.json"
+            },
+            {
+              "id": "1CHOpvGKlhmBtTa5UyQyYQ_XQk6qQrGDz",
+              "source_url": "https://drive.google.com/file/d/1CHOpvGKlhmBtTa5UyQyYQ_XQk6qQrGDz/view",
+              "title": "JUMPIN’ OVER ! — 作者歌词表",
+              "artists": [
+                "r-906",
+                "初音ミク"
+              ],
+              "format": "PDF",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "ac0a2c3722fbc78ea92d7ee5ce29d871dd3a9da4302099fbbf1c3cd89f91de0d",
+              "decision": "text_comparison_only",
+              "reason": "下载并读取主唱歌词及两处独立书写的「いっせえので」。作者表省略背景应答，无时间信息。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0422-author-voice-timing.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "JUMPIN’ OVER ! MORE MORE JUMP! 3DMV 公式 花里みのり",
+              "candidateIds": [
+                "Z4IXd7EYgb4"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Z4IXd7EYgb4",
+              "source_url": "https://www.youtube.com/watch?v=Z4IXd7EYgb4",
+              "title": "JUMPIN’ OVER ! / MORE MORE JUMP！ × 初音ミク【3DMV】",
+              "artists": [
+                "r-906",
+                "MORE MORE JUMP!",
+                "初音ミク"
+              ],
+              "format": "MP4 / 官方游戏版舞蹈视频",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "812e7c6b95637bfa53c8b87f8aacf236aeb445c093edd49a794ff4e92f7f7294",
+              "decision": "audio_variant_confirmation_only",
+              "reason": "下载官方可玩阵容演出，没有独立显示两处目标的歌词词点。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0422-author-voice-timing.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "audioSourceVocalId": 960,
+        "audioSourceAssetbundle": "vs_0422_01",
+        "audioSourceSha256": "35f297399023d3edc4eb14bb224a285d5babd1200dd9956bdfbc25c40fd697aa",
+        "sharedPlaybackVocalId": 1452,
+        "publisherFolderSha256": "28d7e8355c6a91d97501b88dea8067c93ade09d480f0980ea1d50d07711ce51b",
+        "publisherAudioSha256": "f3f03f3e271dcde72b2988ca676bd8c7b4699c08580b48e3d837068757c6be81",
+        "midiFiles": {
+          "A.mid": {
+            "fileId": "17uT4sQ-0scjwjR-OwZHJhnOC3AKxZCmz",
+            "sha256": "650ae08e273a8daa335738a0aa59d0f96a5df415c3f291e0f75f8a08a5691f8a"
+          },
+          "B.mid": {
+            "fileId": "1sRcxMXb1nuL2_RhVvcoDw59TKP6w7rED",
+            "sha256": "fa98bbe4135a6be592153ce5c93035fe5e3dc7fe6b1d950e1dc7df67e246d0b9"
+          },
+          "C.mid": {
+            "fileId": "1Wp2roqKftjz2U0d9NW2L4ELkRSGYhSh2",
+            "sha256": "3e11c960940c54ceac04ddd7a4402a2d0b6bd148f4b22b9bb927e34a86b38344"
+          },
+          "cho1.mid": {
+            "fileId": "12ZsK-tUUEMSDb0LQFWOijz7QFFt_orXp",
+            "sha256": "988d33ae53b66d5d5e1957760770ff016fbfaea957dbcb9d542b1baf22335742"
+          },
+          "cho2.mid": {
+            "fileId": "1vZy4iXPPUEoBDcuuCd-sOeIt-g5ahYVR",
+            "sha256": "81159ec033b01219b11980b900b14d75a565b220333456ca8d65e60781166dd1"
+          },
+          "D.mid": {
+            "fileId": "1IK8RtxpPWkYn6DJqo8J3nMf53I1TwngH",
+            "sha256": "58450f332ffa900ac945e56254cacf70192c4fdc867a962ddce30ac8e0ed0719"
+          },
+          "main.mid": {
+            "fileId": "1e2Eq3AHE7EZ8NxnqzeKDIzT4H6OMc6vF",
+            "sha256": "cb43486f47f55bfa0b676300dd4d8227b0a708af3a66aef731d797f39036dc7a"
+          }
+        },
+        "stemFiles": {
+          "A.wav": {
+            "fileId": "1BvoRDV1-DiWmI-Y5hUPw8-zWejdUKIwM",
+            "sha256": "c1b80b95e2925bee2a9aefb12f1c8d8f9b9f4c2692c2445d0c813ec9550eae4f"
+          },
+          "B.wav": {
+            "fileId": "1MAGUQmEt_eQb92MXOEx2aQSV9q95O1WG",
+            "sha256": "f0bbdbd1767be01d623a6b8f4a27606c06ec7202a8affe82d5f0a77be21af6b9"
+          },
+          "C.wav": {
+            "fileId": "1CJKfnEe3kFRA6udDgvI7iz5Lyd5GdYB6",
+            "sha256": "989c82b9f75e9085ded824a654dd7902570f70fe906cbeee93b36adb41957a6d"
+          },
+          "cho1.wav": {
+            "fileId": "1isqhFF_Q_aag5klGISvQj3eNOdR-q-_s",
+            "sha256": "fe7a9216a3848da7a14f5ef677e1aead7c2f2b3d686d5a3035265aa428918e37"
+          },
+          "cho2.wav": {
+            "fileId": "1ApgYc6MEwqaWK6y38HuuShMm77etmP42",
+            "sha256": "21b8910b3f022da5b6dd7933045558c31decb6c9fb9c520e4e167f48ed8fe832"
+          },
+          "D.wav": {
+            "fileId": "1-kYx5Xk9JwEw7nfK5GraUQ-xxmk5mkMp",
+            "sha256": "9c9e2bd0be968a4ff4a106aca0a94c8e8519d93bb40f52c9e9537ddad7fcf9f5"
+          },
+          "main.wav": {
+            "fileId": "1_aRhq7bjSihmDlx6C_t5eatrGwYwXqle",
+            "sha256": "02a782f155a8591b06fc0dd66820287907da1c4c06284b2538c47161904a0a4f"
+          }
+        },
+        "sampleRate": 3200,
+        "mediaWindowSeconds": 3,
+        "publisherMinusGameSeconds": 83.470625,
+        "waveformProof": {
+          "Author/Miku": [
+            {
+              "targetStart": 53.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.928243,
+              "alternativeCorrelation": 0.552304
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.936895,
+              "alternativeCorrelation": 0.624138
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.976176,
+              "alternativeCorrelation": 0.708507
+            },
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.972643,
+              "alternativeCorrelation": 0.732387
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.97037,
+              "alternativeCorrelation": 0.694329
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.970785,
+              "alternativeCorrelation": 0.726335
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.9727,
+              "alternativeCorrelation": 0.745779
+            },
+            {
+              "targetStart": 73.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.931562,
+              "alternativeCorrelation": 0.69263
+            },
+            {
+              "targetStart": 74.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.941723,
+              "alternativeCorrelation": 0.727307
+            },
+            {
+              "targetStart": 75.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.94874,
+              "alternativeCorrelation": 0.73144
+            },
+            {
+              "targetStart": 76.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.951592,
+              "alternativeCorrelation": 0.704161
+            },
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.942716,
+              "alternativeCorrelation": 0.579232
+            }
+          ],
+          "Author/Sekai": [
+            {
+              "targetStart": 53.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.787812,
+              "alternativeCorrelation": 0.46143
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.701164,
+              "alternativeCorrelation": 0.492685
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.750674,
+              "alternativeCorrelation": 0.726552
+            },
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.716147,
+              "alternativeCorrelation": 0.654907
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.630909,
+              "alternativeCorrelation": 0.581699
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.646573,
+              "alternativeCorrelation": 0.598022
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.667154,
+              "alternativeCorrelation": 0.627853
+            },
+            {
+              "targetStart": 73.0,
+              "sourceMinusTarget": -7.588438,
+              "correlation": 0.619129,
+              "alternativeCorrelation": 0.615647
+            },
+            {
+              "targetStart": 74.0,
+              "sourceMinusTarget": -7.588438,
+              "correlation": 0.64521,
+              "alternativeCorrelation": 0.637176
+            },
+            {
+              "targetStart": 75.0,
+              "sourceMinusTarget": -7.588438,
+              "correlation": 0.656962,
+              "alternativeCorrelation": 0.647602
+            },
+            {
+              "targetStart": 76.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.667977,
+              "alternativeCorrelation": 0.635351
+            },
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.571615,
+              "alternativeCorrelation": 0.510439
+            }
+          ],
+          "sum/Author": [
+            {
+              "targetStart": 53.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.365081,
+              "alternativeCorrelation": 0.137052
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.321186,
+              "alternativeCorrelation": 0.14235
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.361871,
+              "alternativeCorrelation": 0.123549
+            },
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.357235,
+              "alternativeCorrelation": 0.140382
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.322815,
+              "alternativeCorrelation": 0.141448
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.313256,
+              "alternativeCorrelation": 0.125896
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.301513,
+              "alternativeCorrelation": 0.126195
+            },
+            {
+              "targetStart": 73.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.375218,
+              "alternativeCorrelation": 0.209781
+            },
+            {
+              "targetStart": 74.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.317374,
+              "alternativeCorrelation": 0.201344
+            },
+            {
+              "targetStart": 75.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.264234,
+              "alternativeCorrelation": 0.200109
+            },
+            {
+              "targetStart": 76.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.268248,
+              "alternativeCorrelation": 0.232754
+            },
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.32026,
+              "alternativeCorrelation": 0.243173
+            },
+            {
+              "targetStart": 138.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.351976,
+              "alternativeCorrelation": 0.199855
+            },
+            {
+              "targetStart": 148.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.329204,
+              "alternativeCorrelation": 0.137738
+            },
+            {
+              "targetStart": 149.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.352838,
+              "alternativeCorrelation": 0.159588
+            },
+            {
+              "targetStart": 150.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.363586,
+              "alternativeCorrelation": 0.153995
+            },
+            {
+              "targetStart": 151.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.345742,
+              "alternativeCorrelation": 0.128734
+            },
+            {
+              "targetStart": 157.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.462563,
+              "alternativeCorrelation": 0.135189
+            },
+            {
+              "targetStart": 159.0,
+              "sourceMinusTarget": 0.0,
+              "correlation": 0.345381,
+              "alternativeCorrelation": 0.112149
+            }
+          ],
+          "sum/Miku": [
+            {
+              "targetStart": 53.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.209218,
+              "alternativeCorrelation": 0.163568
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.29153,
+              "alternativeCorrelation": 0.161553
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.316915,
+              "alternativeCorrelation": 0.109454
+            },
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.277443,
+              "alternativeCorrelation": 0.127971
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.328412,
+              "alternativeCorrelation": 0.124503
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.318877,
+              "alternativeCorrelation": 0.121617
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.31752,
+              "alternativeCorrelation": 0.108858
+            },
+            {
+              "targetStart": 73.0,
+              "sourceMinusTarget": 83.46875,
+              "correlation": 0.407283,
+              "alternativeCorrelation": 0.136846
+            },
+            {
+              "targetStart": 74.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.348634,
+              "alternativeCorrelation": 0.136136
+            },
+            {
+              "targetStart": 75.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.292135,
+              "alternativeCorrelation": 0.110604
+            },
+            {
+              "targetStart": 76.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.288185,
+              "alternativeCorrelation": 0.137689
+            },
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": 83.470625,
+              "correlation": 0.401287,
+              "alternativeCorrelation": 0.177085
+            }
+          ]
+        },
+        "row7": {
+          "newWords": [
+            {
+              "from": 11,
+              "to": 13,
+              "start": 65.470477,
+              "end": 65.646947
+            },
+            {
+              "from": 13,
+              "to": 14,
+              "start": 65.823418,
+              "end": 66.176359
+            },
+            {
+              "from": 14,
+              "to": 15,
+              "start": 66.176359,
+              "end": 66.5293
+            },
+            {
+              "from": 15,
+              "to": 16,
+              "start": 66.5293,
+              "end": 66.70577
+            },
+            {
+              "from": 16,
+              "to": 17,
+              "start": 66.70577,
+              "end": 69.705769
+            }
+          ],
+          "previousDisplayBounds": [
+            61.571254,
+            66.69
+          ],
+          "newDisplayBounds": [
+            61.571254,
+            69.705769
+          ],
+          "ticksPerQuarter": 480,
+          "sourceBpmMicrosecondsPerQuarter": 352941,
+          "selectedTrack": "A",
+          "nativeNow": [
+            [
+              202560,
+              202800,
+              148.941102,
+              149.117572,
+              73,
+              98
+            ],
+            [
+              203040,
+              203520,
+              149.294043,
+              149.646984,
+              68,
+              98
+            ],
+            [
+              203520,
+              204000,
+              149.646984,
+              149.999925,
+              75,
+              98
+            ],
+            [
+              204000,
+              204240,
+              149.999925,
+              150.176395,
+              75,
+              98
+            ],
+            [
+              204240,
+              208320,
+              150.176395,
+              153.176394,
+              77,
+              98
+            ]
+          ],
+          "earlierDistinctChorus": [
+            [
+              187200,
+              187440,
+              137.64699,
+              137.82346,
+              73,
+              98
+            ],
+            [
+              187680,
+              188160,
+              137.999931,
+              138.352872,
+              68,
+              98
+            ],
+            [
+              188160,
+              188640,
+              138.352872,
+              138.705813,
+              75,
+              98
+            ],
+            [
+              188640,
+              188880,
+              138.705813,
+              138.882283,
+              75,
+              98
+            ],
+            [
+              188880,
+              192960,
+              138.882283,
+              141.882282,
+              77,
+              98
+            ]
+          ],
+          "correspondingNativeOverlays": {
+            "B": [
+              [
+                202560,
+                202800,
+                148.941102,
+                149.117572,
+                68,
+                98
+              ],
+              [
+                203040,
+                203520,
+                149.294043,
+                149.646984,
+                65,
+                98
+              ],
+              [
+                203520,
+                204000,
+                149.646984,
+                149.999925,
+                72,
+                98
+              ],
+              [
+                204000,
+                204240,
+                149.999925,
+                150.176395,
+                72,
+                98
+              ],
+              [
+                204240,
+                207840,
+                150.176395,
+                152.823453,
+                73,
+                98
+              ]
+            ],
+            "C": [
+              [
+                202560,
+                202800,
+                148.977867,
+                149.154337,
+                77,
+                98
+              ],
+              [
+                203040,
+                203520,
+                149.330808,
+                149.683749,
+                73,
+                98
+              ],
+              [
+                203520,
+                204000,
+                149.683749,
+                150.03669,
+                78,
+                98
+              ],
+              [
+                204000,
+                204240,
+                150.03669,
+                150.21316,
+                78,
+                98
+              ],
+              [
+                204240,
+                208320,
+                150.21316,
+                153.213159,
+                80,
+                98
+              ]
+            ]
+          },
+          "reason": "语音辨认两处独立唱次。词尾「で」确实在下一行主唱下延长，因此只更新这里的句末。附着无独立音高的促音 っ 到第一音，保留每音绝对位置及原词点。",
+          "independentStemSpeechCheck": "分别读取 A 和 B WAV，第二组读出「いっせーので」；首组 A WAV 也读出短句。以 MIDI 定时。"
+        },
+        "row9": {
+          "status": "adopted",
+          "rawCandidateNotes": {
+            "A": [
+              [
+                217680,
+                219360,
+                160.058743,
+                161.294037,
+                73,
+                98
+              ]
+            ],
+            "B": [
+              [
+                213840,
+                215520,
+                157.235215,
+                158.470509,
+                65,
+                98
+              ],
+              [
+                216000,
+                217680,
+                158.82345,
+                160.058743,
+                65,
+                98
+              ],
+              [
+                217680,
+                219360,
+                160.058743,
+                161.294037,
+                70,
+                98
+              ]
+            ],
+            "C": [
+              [
+                216000,
+                217680,
+                158.860215,
+                160.095508,
+                70,
+                98
+              ],
+              [
+                217680,
+                219360,
+                160.095508,
+                161.330802,
+                75,
+                98
+              ]
+            ],
+            "D": [],
+            "cho1": [
+              [
+                213833,
+                216000,
+                157.230068,
+                158.82345,
+                69,
+                100
+              ],
+              [
+                216000,
+                217200,
+                158.82345,
+                159.705802,
+                68,
+                100
+              ],
+              [
+                217200,
+                217440,
+                159.705802,
+                159.882273,
+                70,
+                100
+              ],
+              [
+                217440,
+                217680,
+                159.882273,
+                160.058743,
+                68,
+                100
+              ],
+              [
+                217680,
+                219360,
+                160.058743,
+                161.294037,
+                67,
+                100
+              ]
+            ],
+            "cho2": [],
+            "main": [
+              [
+                217440,
+                217680,
+                159.882273,
+                160.058743,
+                75,
+                100
+              ],
+              [
+                217680,
+                217800,
+                160.058743,
+                160.146979,
+                73,
+                100
+              ],
+              [
+                217800,
+                217920,
+                160.146979,
+                160.235214,
+                75,
+                100
+              ],
+              [
+                217920,
+                219360,
+                160.235214,
+                161.294037,
+                73,
+                100
+              ]
+            ]
+          },
+          "selectedTrack": "B",
+          "selectedNativeNotes": [
+            [
+              216000,
+              217680,
+              158.82345,
+              160.058743,
+              65,
+              98
+            ],
+            [
+              217680,
+              219360,
+              160.058743,
+              161.294037,
+              70,
+              98
+            ]
+          ],
+          "precedingIsolatedBNote": [
+            213840,
+            215520,
+            157.235215,
+            158.470509,
+            65,
+            98
+          ],
+          "newWords": [
+            {
+              "from": 16,
+              "to": 20,
+              "start": 75.352825,
+              "end": 77.823412
+            }
+          ],
+          "previousDisplayBounds": [
+            69.215748,
+            77.716
+          ],
+          "newDisplayBounds": [
+            69.215748,
+            77.823412
+          ],
+          "stemEnergyContext": {
+            "A": [
+              [
+                157.35,
+                0.0
+              ],
+              [
+                158.4,
+                0.0
+              ],
+              [
+                158.55,
+                0.0
+              ],
+              [
+                158.65,
+                0.0
+              ],
+              [
+                158.75,
+                0.0
+              ],
+              [
+                158.85,
+                0.0
+              ],
+              [
+                158.95,
+                0.0
+              ],
+              [
+                159.0,
+                0.0
+              ],
+              [
+                160.1,
+                0.0338627
+              ],
+              [
+                160.3,
+                0.0368277
+              ],
+              [
+                161.05,
+                0.0341647
+              ],
+              [
+                161.3,
+                2.8e-06
+              ],
+              [
+                161.45,
+                0.0
+              ]
+            ],
+            "B": [
+              [
+                157.35,
+                0.0195459
+              ],
+              [
+                158.4,
+                0.0097456
+              ],
+              [
+                158.55,
+                0.0016294
+              ],
+              [
+                158.65,
+                0.001734
+              ],
+              [
+                158.75,
+                0.0002785
+              ],
+              [
+                158.85,
+                0.0190695
+              ],
+              [
+                158.95,
+                0.0189906
+              ],
+              [
+                159.0,
+                0.0196559
+              ],
+              [
+                160.1,
+                0.0255009
+              ],
+              [
+                160.3,
+                0.0255346
+              ],
+              [
+                161.05,
+                0.0230928
+              ],
+              [
+                161.3,
+                3.09e-05
+              ],
+              [
+                161.45,
+                0.0
+              ]
+            ],
+            "C": [
+              [
+                157.35,
+                0.0
+              ],
+              [
+                158.4,
+                0.0
+              ],
+              [
+                158.55,
+                0.0017735
+              ],
+              [
+                158.65,
+                0.0018534
+              ],
+              [
+                158.75,
+                0.0003061
+              ],
+              [
+                158.85,
+                0.0209058
+              ],
+              [
+                158.95,
+                0.0257267
+              ],
+              [
+                159.0,
+                0.0256058
+              ],
+              [
+                160.1,
+                0.0168554
+              ],
+              [
+                160.3,
+                0.0226663
+              ],
+              [
+                161.05,
+                0.0206342
+              ],
+              [
+                161.3,
+                3.1e-05
+              ],
+              [
+                161.45,
+                0.0
+              ]
+            ]
+          },
+          "reason": "WAV 分别确认主唱以外的开放元音应答。B 尾部两颗连在一起，C 同时加入而 A 加入末音。B 较早的孤立元音与末段有 0.353 秒谱面断点。最后共同应答按 B 两音首末绝对时钟标整词；拼写来自现有字幕。主唱旧长音全量保留。"
+        }
+      },
+      "adopted": true,
+      "adoptedRows": [
+        7,
+        9
+      ],
+      "adoptionEvidence": "reports/word-timing-search-2026-11-27-native-0422-author-voice-timing.json"
+    }
+  ]
+}
