@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-27",
+  "scope": "用同音频的独立无提示识别排查《彗惺》两句的词界。",
+  "songs": [
+    {
+      "musicId": 755,
+      "title": "初音狂奏曲第01番「彗惺」",
+      "wordTimingSearch": true,
+      "providers": {
+        "web_index": {
+          "queries": [
+            {
+              "query": "\"彗惺\" よみぃ \"ust\" OR \"vsqx\" OR \"svp\" OR \"vpr\" vocals cover 初音狂奏曲第01番",
+              "status": "ok"
+            },
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" off vocal 歌ってみた vocal midi UTAU 配布 カラオケ vocal cover",
+              "status": "ok"
+            }
+          ],
+          "fetched": [],
+          "searchHits": [
+            {
+              "id": "jro_ogZGNus",
+              "source_url": "https://www.youtube.com/watch?v=jro_ogZGNus",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "fetched": false,
+              "format": "已取得 MV 的检索索引",
+              "hasLyricWordUnits": false,
+              "decision": "already_reviewed_creator_video",
+              "reason": "命中的作者 MV 已在前批萃取文字动画。本轮未从检索取得新声乐谱。"
+            },
+            {
+              "id": "239",
+              "source_url": "https://wikiwiki.jp/shomin/%E5%88%9D%E9%9F%B3%E7%8B%82%E5%A5%8F%E6%9B%B2%E7%AC%AC01%E7%95%AA%20%E2%80%9C%E5%BD%97%E6%83%BA%E2%80%9D",
+              "title": "初音狂奏曲第01番 “彗惺”",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "fetched": false,
+              "format": "太鼓创作游戏谱面索引",
+              "hasLyricWordUnits": null,
+              "decision": "indexed_score_not_a_vocal_score",
+              "reason": "索引列为太鼓大会游玩谱。未得到带歌词音符的文件。"
+            },
+            {
+              "id": "755",
+              "source_url": "https://viewer.unipjsk.com/musics/755",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "fetched": false,
+              "format": "游戏演唱版本与难度索引",
+              "hasLyricWordUnits": false,
+              "decision": "indexed_playable_recording_metadata",
+              "reason": "页面索引只列一份初音ミク游戏音频及各难度。"
+            }
+          ]
+        },
+        "local_recognition": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "Systran/faster-whisper-medium",
+              "title": "Whisper Medium 日本語无提示词时间",
+              "source_url": "https://huggingface.co/Systran/faster-whisper-medium",
+              "format": "独立识别与词时间 JSON",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "recognition_not_usable_as_song_cues",
+              "reason": "识别两处基本得到其它词或连续拟声。首段仅一遍出现低置信的「もう」，各录音、速度与短窗均不能重现。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "vocalId": 1312,
+        "playbackRows": [
+          43,
+          49
+        ],
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0755-video-display-recheck.json",
+          "reports/word-timing-search-2026-11-27-native-0242-0755-vocal-clock-review.json"
+        ],
+        "stageFiles": [
+          {
+            "recording": "game",
+            "originGameSeconds": 142,
+            "vocalsSha256": "ccc0ba0c0b886669822a98efccc0d8c889cdc8e00861c58c06d4adae30bacb55"
+          },
+          {
+            "recording": "release",
+            "originGameSeconds": 142,
+            "vocalsSha256": "4d0cb15a276ba75d595939d73f1ac9bfe875d8be87e5558f2bdbf6f497f2fb77"
+          }
+        ],
+        "testParameters": {
+          "beamSize": 5,
+          "language": "ja",
+          "conditionOnPreviousText": false,
+          "temperature": 0,
+          "completedTrialCount": 15
+        },
+        "trials": [
+          {
+            "section": "first",
+            "source": "game",
+            "speed": 1.0,
+            "gameClip": [
+              145.5,
+              150.45
+            ],
+            "hypothesisPreview": "ただ欲しい / もうあんま僕の彼女は / 全てで言い分かれてしまう",
+            "exactTargetWordHits": [
+              [
+                "もう",
+                146.46,
+                147.08,
+                0.1382
+              ]
+            ]
+          },
+          {
+            "section": "first",
+            "source": "game",
+            "speed": 0.72,
+            "gameClip": [
+              145.5,
+              150.45
+            ],
+            "hypothesisPreview": "ただ欲しい / ああああああああああああああああああああああ",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "first",
+            "source": "release",
+            "speed": 1.0,
+            "gameClip": [
+              145.5,
+              150.45
+            ],
+            "hypothesisPreview": "あなたを知ったよりあなたを知った / ねえ、あなたを知った",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "first",
+            "source": "release",
+            "speed": 0.72,
+            "gameClip": [
+              145.5,
+              150.45
+            ],
+            "hypothesisPreview": "あなたを知ったように / あなたを知ったように / あなたを知ったように",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "first-short",
+            "source": "game",
+            "speed": 1.0,
+            "gameClip": [
+              146.65,
+              149.05
+            ],
+            "hypothesisPreview": "ああああああああああ",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "first-short",
+            "source": "game",
+            "speed": 0.72,
+            "gameClip": [
+              146.65,
+              149.05
+            ],
+            "hypothesisPreview": "ああああああああああああああああああああああ",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "first-short",
+            "source": "release",
+            "speed": 1.0,
+            "gameClip": [
+              146.65,
+              149.05
+            ],
+            "hypothesisPreview": "あららららら",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "first-short",
+            "source": "release",
+            "speed": 0.72,
+            "gameClip": [
+              146.65,
+              149.05
+            ],
+            "hypothesisPreview": "あわわわわわわわわわわわわわわわわわわわわわ",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last",
+            "source": "game",
+            "speed": 1.0,
+            "gameClip": [
+              152.6,
+              159.0
+            ],
+            "hypothesisPreview": "あなたにとって / あなたにとって",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last",
+            "source": "game",
+            "speed": 0.72,
+            "gameClip": [
+              152.6,
+              159.0
+            ],
+            "hypothesisPreview": "あなたにとって",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last",
+            "source": "release",
+            "speed": 1.0,
+            "gameClip": [
+              152.6,
+              159.0
+            ],
+            "hypothesisPreview": "あなたはあなたがあなたがあなたがあなたがあな",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last",
+            "source": "release",
+            "speed": 0.72,
+            "gameClip": [
+              152.6,
+              159.0
+            ],
+            "hypothesisPreview": "あなたはあなたがあなたがあなたがあなたがあな",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last-short",
+            "source": "game",
+            "speed": 1.0,
+            "gameClip": [
+              154.1,
+              158.25
+            ],
+            "hypothesisPreview": "ああああああ",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last-short",
+            "source": "game",
+            "speed": 0.72,
+            "gameClip": [
+              154.1,
+              158.25
+            ],
+            "hypothesisPreview": "あなたはあなたを愛している",
+            "exactTargetWordHits": []
+          },
+          {
+            "section": "last-short",
+            "source": "release",
+            "speed": 1.0,
+            "gameClip": [
+              154.1,
+              158.25
+            ],
+            "hypothesisPreview": "あなたはあなたがあなたがあなたがあなたがあな / 最後まで視聴してくださって 本当にありがとう",
+            "exactTargetWordHits": []
+          }
+        ],
+        "conclusion": "两个已验证同录音的分轨在持续声线和谐波位置一致，但样本与作者画面动画都不足以辨认对应词的边界；本次所检索的声乐谱没有新增可用文件。",
+        "adoptedRows": []
+      }
+    }
+  ]
+}

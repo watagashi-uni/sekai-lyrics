@@ -142,7 +142,7 @@
       "note": "从当前行已采用的同一 QRC 词单位锁定该次唱段的时间。相同显示、同词异写及已有注音对应未覆盖词位，保留原词级粒度。"
     },
     {
-      "usage": "逐字时间轴（同源词点与剪口）",
+      "usage": "历史逐字时间轴（第 29 行）",
       "provider": "QQ音乐",
       "recordId": "467443996",
       "url": "https://y.qq.com/n/ryqq/songDetail/003k4j2w3M6y2O",
@@ -154,7 +154,7 @@
       ],
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-retained-inline-words.json",
-      "note": "原生括号行在同一段游戏剪辑保留了 know 的尾部。保留归档回读与独立增强 LRC 一致的短段。"
+      "note": "原生括号行在同一段游戏剪辑保留了 know 的尾部。保留归档回读与独立增强 LRC 一致的短段。 此行已改用同剪辑 ASS，见 reports/word-timing-search-2026-11-27-native-0262-0323-phonetic-followup.json"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -169,6 +169,23 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-symbol-cues.json",
       "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
+    },
+    {
+      "usage": "逐字与逐句时间轴（剪辑同录音）",
+      "provider": "Karaoke Mugen / Niyaa",
+      "recordId": "b9e6e01a-f977-4dd9-ab97-da3831d450c2",
+      "url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/b9e6e01a-f977-4dd9-ab97-da3831d450c2.ass",
+      "license": null,
+      "format": "ASS karaoke",
+      "vocalId": 800,
+      "assetbundle": "se_0323_01",
+      "rows": [
+        29,
+        30
+      ],
+      "wordUnits": 11,
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-0262-0323-phonetic-followup.json",
+      "note": "采用与默认实装同剪辑的原生 ASS。短音频声纹给出 game = ASS + 6.03625 秒；复核英语首词、下一个鼻音边界以及后接日文首元音，英文全句和相邻日文行连续使用同一来源。"
     }
   ]
 }

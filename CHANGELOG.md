@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 4 首歌补齐 7 处字音。《帝国少女》《快晴》按同录音卡拉和实装人声找回剪口后的句首，《ラッキー☆オーブ》用同录音卡拉和独立声乐谱校正三处缺字及相邻词界，《limbo》补齐第三遍的「こ」。《ハッピーチートデー》撤下落在实装尾部静音里的 6 个旧词点，保留原文和译文。行内还有 2 首的 6 个候选待核查，《彗惺》还有 2 句需要确认词界。 [剩余候选和证据](reports/word-timing-search-2026-11-27-native-remaining-candidate-audit.json) · [尾部剪辑复核](reports/word-timing-search-2026-11-27-native-0463-0709-vocal-edge-controls.json)
+
 - 核对 51 首歌的 168 个行内候选，补齐 10 个字音位置，逐字单元净增 9。《シネマ》《月光》依据同阵容人声保留剪口附近的发音。《アイリッド》改用经核验的声乐谱校正相邻词界，把「良い」按原生音符作一个词点并补上鼻音。当前还有 7 首的 24 个行内候选待核，《彗惺》有 2 句待确认逐字边界。 [行内候选证据](reports/word-timing-search-2026-11-27-native-inline-candidate-review.json) · [アイリッド](reports/word-timing-search-2026-11-27-native-0560-nasal-clock.json) · [彗惺](reports/word-timing-search-2026-11-27-native-0755-video-display-recheck.json)
 
 - 为 3 首歌补入 17 个原生逐字单元，新增 1 行逐字。《トリノコシティ》用同阵容发行和实装分离人声复核剪口，补齐「取り残された」的句尾，并恢复实装唱到的下一句及其归档译文、注音和分唱。《KING》补回重叠唱词，《アイリッド》补回剪后保留的「痛」。[トリノコシティ、彗惺](reports/word-timing-search-2026-11-27-native-0242-0755-vocal-clock-review.json) · [KING、威風堂々](reports/word-timing-search-2026-11-27-native-early-vocal-layer-review.json) · [アイリッド、ハローセカイ](reports/word-timing-search-2026-11-27-native-0560-0578-score-and-cut.json) · [两首剪口和重复唱次](reports/word-timing-search-2026-11-27-native-0413-0475-vocal-phase-review.json)
