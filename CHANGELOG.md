@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 10 首歌净增 177 行逐字、1,394 个原生字词单元。《パメラ》《ぼかろころしあむ》《星空のメロディー》和《スターダストメドレー》的全部现有播放行都有逐字。《ジャンキーナイトタウンオーケストラ》按两个实际唱次补入 29 行，另有一行拟声待核。《ネクストネスト》按同录音 QRC 补入 13 行。《I know 愛脳.》补回开头五行，并从实装轴移除分轨确认已剪掉的末尾三句。[归档 QRC 与剪口](reports/word-timing-search-2026-11-27-native-0043-0212-0504-full-qrc.json) · [パメラ](reports/word-timing-search-2026-11-27-native-0653-retained-qq.json) · [ぼかろころしあむ](reports/word-timing-search-2026-11-27-native-0692-retained-qq.json) · [另外三首归档](reports/word-timing-search-2026-11-27-native-0137-0190-0348-archive-edges.json) · [ジャンキーナイト](reports/word-timing-search-2026-11-27-native-0084-spliced-karaoke.json) · [スターダストメドレー](reports/word-timing-search-2026-11-27-native-0380-independent-karaoke.json)
+
 - 为 9 首歌补入 100 行逐字、1,166 个原生字词单元。《ドーナツホール 2024》《Cool Me Down》《カゲロウデイズ》和《ウィーアーピコピコハンマーズ!!!!》的所有现有播放行都有逐字。《それでもいいんだよ》按实际演唱恢复前置叠唱，《あちこちデートさん》保留有证据的剪口字音。《スターダストメドレー》《好き！雪！本気マジック》和《ジャンキーナイトタウンオーケストラ》补入已核实唱段。[两首归档 QRC](reports/word-timing-search-2026-11-27-native-0220-0425-archived-qrc.json) · [首段归档](reports/word-timing-search-2026-11-27-native-0171-0688-0632-openings.json) · [叠唱和剪口](reports/word-timing-search-2026-11-27-native-0274-0516-karaoke-gap-recovery.json) · [メドレー](reports/word-timing-search-2026-11-27-native-0380-verified-provider-windows.json) · [雪ミク](reports/word-timing-search-2026-11-27-native-0611-retained-album-words.json) · [ジャンキーナイト](reports/word-timing-search-2026-11-27-native-0084-opening-karaoke.json)
 
 - 为 46 首已有逐字但仍有缺行的旧歌复核历史阶段文件，其中 42 首读到了带词点的归档。记录来源编号、路径和哈希，录音及唱次待逐曲核验。[阶段资料清单](reports/word-timing-search-2026-11-27-native-unbounded-stage-candidates.json)

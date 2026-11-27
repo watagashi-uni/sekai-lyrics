@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核两个已有逐字歌曲的旁白及拟声来源，保存下一步对照音源和原始候选。",
+  "songs": [
+    {
+      "musicId": 439,
+      "title": "一千光年",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "一千光年 いよわ 初音ミク 公式 YouTube original karaoke on vocal",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "uB_jQ8H2Yeg",
+                  "title": "一千光年",
+                  "artists": [
+                    "いよわ"
+                  ],
+                  "source_url": "https://www.youtube.com/watch?v=uB_jQ8H2Yeg",
+                  "pulled": false,
+                  "hasLyricWordUnits": null,
+                  "decision": "recording_reference_candidate"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        },
+        "kugou": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "205685115",
+              "title": "一千光年",
+              "artists": [
+                "いよわ"
+              ],
+              "source_url": null,
+              "format": "KRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "aad337237bbaad94a9981619b962d2f43bd623de05bc771e52fbd42974b5215e",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0439/evidence/round3-candidate-late-callouts/evidence/source.krc.txt",
+              "decision": "english_native_units_pending_same_occurrence",
+              "reason": "两个英文候选都有实际原生字词，另两处拟声没有在此 KRC 中找到对应正文。仍需以实装确定英文复唱及独立尾音。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "bodyCandidateRows": [
+          30,
+          31
+        ],
+        "krcWordWindows": [
+          {
+            "sourceStartMs": 169747,
+            "sourceDurationMs": 2070,
+            "wordUnits": 8
+          },
+          {
+            "sourceStartMs": 172017,
+            "sourceDurationMs": 2470,
+            "wordUnits": 6
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 515,
+      "title": "イガク",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "イガク 原口沙輔 official ニコカラ on vocal イガク karaoke lyric version F38EuG2dAyM",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "F38EuG2dAyM",
+                  "title": "イガク - 重音テト",
+                  "artists": [
+                    "原口沙輔",
+                    "重音テト"
+                  ],
+                  "source_url": "https://www.youtube.com/watch?v=F38EuG2dAyM",
+                  "pulled": false,
+                  "hasLyricWordUnits": null
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "GIgGBUqTeh4",
+              "title": "【 ニコカラ 】 イガク 【 Onvocal 】",
+              "artists": [
+                "原口沙輔",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=GIgGBUqTeh4",
+              "format": "on-vocal karaoke video",
+              "pulled": true,
+              "hasLyricWordUnits": null,
+              "sha256": "e6764c394016d243d01f6fd99735877edc1d898b5e973e5af966b603493da0ba",
+              "decision": "video_pulled_before_adlib_review",
+              "reason": "公开视频已取得，四处短拟声是否有独立显色需对照同一游戏录音。"
+            }
+          ]
+        },
+        "nicovideo": {
+          "queries": [
+            {
+              "query": "イガク ニコカラ On Vocal 原口沙輔",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "sm43437766",
+                  "title": "ニコカラ イガク on vocal",
+                  "artists": [
+                    "原口沙輔",
+                    "重音テト"
+                  ],
+                  "source_url": "https://www.nicovideo.jp/watch/sm43437766",
+                  "pulled": false,
+                  "hasLyricWordUnits": null
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "targetPlaybackRows": [
+          0,
+          8,
+          12,
+          24
+        ]
+      }
+    }
+  ]
+}
