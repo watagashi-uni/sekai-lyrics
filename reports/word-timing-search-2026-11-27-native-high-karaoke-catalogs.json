@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-27",
+  "scope": "收录上一轮实际打开的两处独立翻唱工程目录和一处卡拉 OK 曲号，供后续避免重复检索。",
+  "songs": [
+    {
+      "musicId": 729,
+      "title": "LEMON MELON COOKIE",
+      "wordTimingSearch": true,
+      "providers": {
+        "vocaloader": {
+          "queries": [
+            {
+              "query": "LEMON MELON COOKIE DORIDORI カラオケ lyric UST",
+              "requestUrl": "https://vocaloader.app/sequences/1191",
+              "format": "Vocaloader page listing downloadable Harmony UST",
+              "status": "ok"
+            },
+            {
+              "query": "LEMON MELON COOKIE DORIDORI カラオケ lyric UST",
+              "requestUrl": "https://vocaloader.app/sequences/1017",
+              "format": "Vocaloader page listing downloadable tuned Main UST",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1191",
+              "title": "LEMON MELON COOKIE",
+              "artists": [
+                "TAK",
+                "TOONED CREW"
+              ],
+              "source_url": "https://vocaloader.app/sequences/1191",
+              "fetched": true,
+              "format": "Vocaloader page listing downloadable Harmony UST",
+              "hasLyricWordUnits": false,
+              "reason": "实际读到改唱工程公开目录，页面不显示开头标签的定时单元。工程文件未拉取。",
+              "decision": "cover_harmony_listing_only"
+            },
+            {
+              "id": "1017",
+              "title": "LEMON MELON COOKIE UST",
+              "artists": [
+                "TAK",
+                "frageles"
+              ],
+              "source_url": "https://vocaloader.app/sequences/1017",
+              "fetched": true,
+              "format": "Vocaloader page listing downloadable tuned Main UST",
+              "hasLyricWordUnits": false,
+              "reason": "实际读到另一个作者的翻唱工程目录，页面没有关联到任何已知实装录音的同步事件。工程文件未拉取。",
+              "decision": "cover_sequence_listing_only"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "catalog_only",
+        "targetPlaybackRows": [
+          0
+        ]
+      }
+    },
+    {
+      "musicId": 741,
+      "title": "アイ・メイカー！",
+      "wordTimingSearch": true,
+      "providers": {
+        "joysound": {
+          "queries": [
+            {
+              "query": "アイ・メイカー マキシウキョウ MEIKO NO カラオケ",
+              "requestUrl": "https://www.joysound.com/web/search/song/1146227",
+              "format": "JOYSOUND song catalog and plain lyrics HTML",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1146227:647070",
+              "title": "アイ・メイカー!",
+              "artists": [
+                "マキシウキョウ",
+                "MEIKO"
+              ],
+              "source_url": "https://www.joysound.com/web/search/song/1146227",
+              "fetched": true,
+              "format": "JOYSOUND song catalog and plain lyrics HTML",
+              "hasLyricWordUnits": false,
+              "reason": "公开页面明确列出括号喊词。曲号对应实际配信，公开目录没有带歌词高亮的媒体或逐字文件，相关视频列表也无对应条目。",
+              "decision": "catalog_has_callout_text_without_word_units"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "catalog_only",
+        "targetPlaybackRows": [
+          24
+        ]
+      }
+    }
+  ]
+}

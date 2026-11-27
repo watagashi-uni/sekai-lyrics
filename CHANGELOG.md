@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 6 首补入 70 行和 790 个原生时间单元。《Blackjack》补齐全部 30 行，《阿吽のビーツ》补入 24 行并逐次区分重复唱词，《君に贈る未来》按同原唱的两个剪辑段补入 14 行。《幾望の月》补齐缺行并校正下一行的原生词点。《PaⅢ.SENSATION》按初音未来等原唱实装版恢复两次演唱接在一起的一句。《アイリッド》按同录音卡拉 OK 校正开场为「Picture!」并补上时间。 [Blackjack](reports/word-timing-search-2026-11-27-low-native-twentyfirst-0542.json) · [阿吽のビーツ](reports/word-timing-search-2026-11-27-native-0245-game-duet.json) · [君に贈る未来](reports/word-timing-search-2026-11-27-native-0802-shared-clock.json) · [幾望の月](reports/word-timing-search-2026-11-27-native-0456-album-clock.json) · [PaⅢ.SENSATION](reports/word-timing-search-2026-11-27-native-0195-double-chorus-splice.json) · [アイリッド](reports/word-timing-search-2026-11-27-mid-cut-variants-and-picture.json)
+
 - 为 64 首补回 152 个原生时间单元。独立增强 LRC 中已有明确起止的音符、星号、长音符号和问号同步到播放 JSON。《トラッシュ・アンド・トラッシュ！》独立的剪口问号也恢复了时间。《抜錨》按游戏录音的交叉淡化范围，补回前段保留的五个字。 [行内符号](reports/word-timing-search-2026-11-27-native-symbol-cues.json) · [剪口问号](reports/word-timing-search-2026-11-27-native-trash-cut-symbol.json) · [抜錨](reports/word-timing-search-2026-11-27-native-batsubyou-crossfade.json) · [アイリッド实装录音复查](reports/word-timing-search-2026-11-27-native-0560-short-vocal-review.json)
 
 - 为 20 首净增 37 个原生时间单元，新增 2 行逐字。《ツギハギスタッカート》按作者画面恢复间奏音符，并作为一个整体标记显示。《limbo》用实际剪接保留的后一次演唱校正开头及「また考えている。」并同步译文。另从已有原生来源补回 18 首曲目的括注、异体字、剪接保留词尾和错过旧句界的字。 [间奏符号](reports/word-timing-search-2026-11-27-low-native-eighteenth-visual-cues.json) · [limbo](reports/word-timing-search-2026-11-27-mid-opening-verses.json) · [归档行内词点](reports/word-timing-search-2026-11-27-native-inline-archived-unit-mirrors.json) · [边界及剪口](reports/word-timing-search-2026-11-27-native-retained-inline-words.json) · [JUMPIN’ OVER !](reports/word-timing-search-2026-11-27-native-stage-final-and-radical.json)
