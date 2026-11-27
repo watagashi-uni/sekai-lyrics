@@ -1,0 +1,973 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "53d7f821",
+  "scope": "0699 立体声与分离人声对比，确认原生词组及当前播放边界。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 699,
+      "title": "Catch the Wave",
+      "wordTimingSearch": true,
+      "providers": {
+        "cover_score": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "sm35771390",
+              "title": "Hatsune Miku v4x - Catch the Wave + vsqx",
+              "artists": [
+                "rrom 77（採譜／翻唱）",
+                "kz (livetune)",
+                "初音ミク V4X"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm35771390",
+              "projectUrl": "https://yadi.sk/d/AmDWojQ7v0zp8Q",
+              "publicationMirror": "https://www.youtube.com/watch?v=WTJrqFo8kJ4",
+              "format": "VSQx v4",
+              "fetchedInPreviousBatch": true,
+              "resultUsedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "sourceFileSha256": "825f7f1c44662699b8e8e0e9896d7458b707e49acb0d9b242f6c34f854e46d93",
+              "decision": "adopted_additional_units",
+              "reason": "原谱具有按次记录的主轨音符和 日语音素。新分离的游戏人声与较早一次原唱有更强且固定相位的匹配，采用该次完整词组的原生起止，末端受现有下一词显示时刻约束。"
+            }
+          ]
+        },
+        "game_audio": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "1256",
+              "title": "Catch the Wave バーチャル・シンガーver.",
+              "artists": [
+                "livetune",
+                "初音ミク"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0699_01/vs_0699_01.mp3",
+              "format": "MP3",
+              "fetchedInPreviousBatch": true,
+              "resultUsedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "game_reference",
+              "sha256": "b913dc4486aa2bc1bab285de7f7acd9633acbb3f7b24f5fe2fd603276ece0b60"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "pqiJ7krbEDM",
+              "title": "【初音ミク】livetune feat. Hatsune Miku「Catch the Wave」Music Video",
+              "artists": [
+                "livetune",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=pqiJ7krbEDM",
+              "format": "WebM",
+              "fetchedInPreviousBatch": true,
+              "resultUsedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "same_recording_corroboration",
+              "sha256": "109bd923ba39c08e453d4d8859780794365f9c60a430ec7522418d16e0c714c6"
+            }
+          ]
+        },
+        "web": {
+          "queries": [
+            {
+              "query": "kz livetune Catch the Wave 初音ミク オフボーカル instrumental カラオケ 公式 歌詞 BPM 音源",
+              "status": "no_matching_stems",
+              "reason": "命中正式 MV、歌手目录、歌词和其他制作人的混音。未找到官方可取的独立人声轨。",
+              "hits": [
+                {
+                  "id": "pqiJ7krbEDM",
+                  "title": "【初音ミク】livetune feat. Hatsune Miku「Catch the Wave」Music Video",
+                  "source_url": "https://www.youtube.com/watch?v=pqiJ7krbEDM",
+                  "decision": "reused_existing_full_mix"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "decision": "adopted_additional_units",
+        "gameVocalId": 1256,
+        "gameAssetbundle": "vs_0699_01",
+        "priorPlaybackSha256": "53ea67a57e0efe43ea701eb265a4707c3d5ff6e6dae27da544c7ca299d151428",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0699-0726-vocal-score-cuts.json",
+          "reports/word-timing-search-2026-11-27-native-high-cut-terminal-review.json",
+          "reports/end-calibration-2026-11.json"
+        ],
+        "separatedVocalExperiment": {
+          "inputs": {
+            "game": {
+              "source": {
+                "id": "1256",
+                "title": "Catch the Wave バーチャル・シンガーver.",
+                "artists": [
+                  "livetune",
+                  "初音ミク"
+                ],
+                "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0699_01/vs_0699_01.mp3",
+                "format": "MP3",
+                "fetchedInPreviousBatch": true,
+                "resultUsedFromArchive": true,
+                "hasLyricWordUnits": false,
+                "decision": "game_reference",
+                "sha256": "b913dc4486aa2bc1bab285de7f7acd9633acbb3f7b24f5fe2fd603276ece0b60"
+              },
+              "cropStartSeconds": 76.0
+            },
+            "originalEarlier": {
+              "source": {
+                "id": "pqiJ7krbEDM",
+                "title": "【初音ミク】livetune feat. Hatsune Miku「Catch the Wave」Music Video",
+                "artists": [
+                  "livetune",
+                  "初音ミク"
+                ],
+                "source_url": "https://www.youtube.com/watch?v=pqiJ7krbEDM",
+                "format": "WebM",
+                "fetchedInPreviousBatch": true,
+                "resultUsedFromArchive": true,
+                "hasLyricWordUnits": false,
+                "decision": "same_recording_corroboration",
+                "sha256": "109bd923ba39c08e453d4d8859780794365f9c60a430ec7522418d16e0c714c6"
+              },
+              "cropStartSeconds": 67.8178125
+            },
+            "originalLater": {
+              "source": {
+                "id": "pqiJ7krbEDM",
+                "title": "【初音ミク】livetune feat. Hatsune Miku「Catch the Wave」Music Video",
+                "artists": [
+                  "livetune",
+                  "初音ミク"
+                ],
+                "source_url": "https://www.youtube.com/watch?v=pqiJ7krbEDM",
+                "format": "WebM",
+                "fetchedInPreviousBatch": true,
+                "resultUsedFromArchive": true,
+                "hasLyricWordUnits": false,
+                "decision": "same_recording_corroboration",
+                "sha256": "109bd923ba39c08e453d4d8859780794365f9c60a430ec7522418d16e0c714c6"
+              },
+              "cropStartSeconds": 180.7590625
+            }
+          },
+          "cropDurationSeconds": 9.0,
+          "method": "FFmpeg 44.1 kHz stereo → HTDemucs 4.1.0 CPU two-stem separation, segment 6 s, shifts 0 → 16 kHz mono → 512-frame STFT with hop 64, amplifying bins attributed to vocals using squared vocal / (vocal + non-vocal) amplitude ratio → bandpass and normalized waveform correlation. Center and side signals from the unseparated mix are controls.",
+          "checkpointSha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+          "wholeWindowSearchLagSeconds": [
+            -0.035,
+            0.035
+          ],
+          "reportedLagOrigin": "Each original crop is assigned the same nominal local clock as the game crop. Relative lags are additional to the crop-start offset.",
+          "stationaryComparison": [
+            {
+              "bandHz": [
+                160,
+                3000
+              ],
+              "range": [
+                79.86,
+                80.25
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.88585,
+                "fixed": [
+                  [
+                    0.0018125,
+                    -0.02597
+                  ],
+                  [
+                    0.0078125,
+                    0.88074
+                  ],
+                  [
+                    0.007875,
+                    0.88585
+                  ],
+                  [
+                    0.0091875,
+                    0.23539
+                  ],
+                  [
+                    0.0274375,
+                    -0.24456
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0091875,
+                "ncc": 0.72232,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.078
+                  ],
+                  [
+                    0.0078125,
+                    0.14919
+                  ],
+                  [
+                    0.007875,
+                    0.21188
+                  ],
+                  [
+                    0.0091875,
+                    0.72232
+                  ],
+                  [
+                    0.0274375,
+                    0.0355
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                160,
+                3000
+              ],
+              "range": [
+                80.34,
+                80.635
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.8968,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.89201
+                  ],
+                  [
+                    0.0078125,
+                    0.8809
+                  ],
+                  [
+                    0.007875,
+                    0.8968
+                  ],
+                  [
+                    0.0091875,
+                    0.06044
+                  ],
+                  [
+                    0.0274375,
+                    -0.06529
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0091875,
+                "ncc": 0.89302,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.01547
+                  ],
+                  [
+                    0.0078125,
+                    -0.09321
+                  ],
+                  [
+                    0.007875,
+                    -0.00213
+                  ],
+                  [
+                    0.0091875,
+                    0.89302
+                  ],
+                  [
+                    0.0274375,
+                    0.85277
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                160,
+                3000
+              ],
+              "range": [
+                79.86,
+                80.635
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.88765,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.18431
+                  ],
+                  [
+                    0.0078125,
+                    0.88001
+                  ],
+                  [
+                    0.007875,
+                    0.88765
+                  ],
+                  [
+                    0.0091875,
+                    0.19504
+                  ],
+                  [
+                    0.0274375,
+                    -0.20305
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0091875,
+                "ncc": 0.76098,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.06337
+                  ],
+                  [
+                    0.0078125,
+                    0.09314
+                  ],
+                  [
+                    0.007875,
+                    0.16231
+                  ],
+                  [
+                    0.0091875,
+                    0.76098
+                  ],
+                  [
+                    0.0274375,
+                    0.22497
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                250,
+                1800
+              ],
+              "range": [
+                79.86,
+                80.25
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.89588,
+                "fixed": [
+                  [
+                    0.0018125,
+                    -0.03218
+                  ],
+                  [
+                    0.0078125,
+                    0.89075
+                  ],
+                  [
+                    0.007875,
+                    0.89588
+                  ],
+                  [
+                    0.0091875,
+                    0.23979
+                  ],
+                  [
+                    0.0274375,
+                    -0.24916
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0091875,
+                "ncc": 0.73329,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.08104
+                  ],
+                  [
+                    0.0078125,
+                    0.15771
+                  ],
+                  [
+                    0.007875,
+                    0.2222
+                  ],
+                  [
+                    0.0091875,
+                    0.73329
+                  ],
+                  [
+                    0.0274375,
+                    0.03222
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                250,
+                1800
+              ],
+              "range": [
+                80.34,
+                80.635
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.90089,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.89696
+                  ],
+                  [
+                    0.0078125,
+                    0.89047
+                  ],
+                  [
+                    0.007875,
+                    0.90089
+                  ],
+                  [
+                    0.0091875,
+                    0.06095
+                  ],
+                  [
+                    0.0274375,
+                    -0.05357
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0091875,
+                "ncc": 0.90689,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.02577
+                  ],
+                  [
+                    0.0078125,
+                    -0.07719
+                  ],
+                  [
+                    0.007875,
+                    0.00942
+                  ],
+                  [
+                    0.0091875,
+                    0.90689
+                  ],
+                  [
+                    0.0274375,
+                    0.86012
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                250,
+                1800
+              ],
+              "range": [
+                79.86,
+                80.635
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.89617,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.17703
+                  ],
+                  [
+                    0.0078125,
+                    0.88979
+                  ],
+                  [
+                    0.007875,
+                    0.89617
+                  ],
+                  [
+                    0.0091875,
+                    0.19922
+                  ],
+                  [
+                    0.0274375,
+                    -0.20462
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0091875,
+                "ncc": 0.77233,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.06819
+                  ],
+                  [
+                    0.0078125,
+                    0.10383
+                  ],
+                  [
+                    0.007875,
+                    0.17331
+                  ],
+                  [
+                    0.0091875,
+                    0.77233
+                  ],
+                  [
+                    0.0274375,
+                    0.22266
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                1200,
+                6100
+              ],
+              "range": [
+                79.86,
+                80.25
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.62553,
+                "fixed": [
+                  [
+                    0.0018125,
+                    -0.10329
+                  ],
+                  [
+                    0.0078125,
+                    0.60185
+                  ],
+                  [
+                    0.007875,
+                    0.62553
+                  ],
+                  [
+                    0.0091875,
+                    -0.08033
+                  ],
+                  [
+                    0.0274375,
+                    -0.14811
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0066875,
+                "ncc": 0.58272,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.19792
+                  ],
+                  [
+                    0.0078125,
+                    -0.32899
+                  ],
+                  [
+                    0.007875,
+                    -0.36686
+                  ],
+                  [
+                    0.0091875,
+                    0.34075
+                  ],
+                  [
+                    0.0274375,
+                    0.10281
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                1200,
+                6100
+              ],
+              "range": [
+                80.34,
+                80.635
+              ],
+              "early": {
+                "bestLag": 0.0139375,
+                "ncc": 0.76484,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.72513
+                  ],
+                  [
+                    0.0078125,
+                    0.59321
+                  ],
+                  [
+                    0.007875,
+                    0.75088
+                  ],
+                  [
+                    0.0091875,
+                    0.26393
+                  ],
+                  [
+                    0.0274375,
+                    -0.15043
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.0274375,
+                "ncc": 0.63358,
+                "fixed": [
+                  [
+                    0.0018125,
+                    -0.01295
+                  ],
+                  [
+                    0.0078125,
+                    -0.25443
+                  ],
+                  [
+                    0.007875,
+                    -0.08131
+                  ],
+                  [
+                    0.0091875,
+                    0.44474
+                  ],
+                  [
+                    0.0274375,
+                    0.63358
+                  ]
+                ]
+              }
+            },
+            {
+              "bandHz": [
+                1200,
+                6100
+              ],
+              "range": [
+                79.86,
+                80.635
+              ],
+              "early": {
+                "bestLag": 0.007875,
+                "ncc": 0.64619,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.04304
+                  ],
+                  [
+                    0.0078125,
+                    0.59886
+                  ],
+                  [
+                    0.007875,
+                    0.64619
+                  ],
+                  [
+                    0.0091875,
+                    -0.01952
+                  ],
+                  [
+                    0.0274375,
+                    -0.14815
+                  ]
+                ]
+              },
+              "late": {
+                "bestLag": 0.00675,
+                "ncc": 0.49122,
+                "fixed": [
+                  [
+                    0.0018125,
+                    0.16597
+                  ],
+                  [
+                    0.0078125,
+                    -0.31812
+                  ],
+                  [
+                    0.007875,
+                    -0.32488
+                  ],
+                  [
+                    0.0091875,
+                    0.35553
+                  ],
+                  [
+                    0.0274375,
+                    0.18093
+                  ]
+                ]
+              }
+            }
+          ],
+          "earlierLocalPhaseEvidence": [
+            {
+              "gameStart": 79.84,
+              "relativeLag": 0.007875,
+              "ncc": 0.892763,
+              "gameRms": 0.116739
+            },
+            {
+              "gameStart": 79.9,
+              "relativeLag": 0.007875,
+              "ncc": 0.9193,
+              "gameRms": 0.14144
+            },
+            {
+              "gameStart": 79.96,
+              "relativeLag": 0.007812,
+              "ncc": 0.902434,
+              "gameRms": 0.123234
+            },
+            {
+              "gameStart": 80.02,
+              "relativeLag": 0.007875,
+              "ncc": 0.843459,
+              "gameRms": 0.10731
+            },
+            {
+              "gameStart": 80.08,
+              "relativeLag": 0.007812,
+              "ncc": 0.867993,
+              "gameRms": 0.103489
+            },
+            {
+              "gameStart": 80.14,
+              "relativeLag": 0.007812,
+              "ncc": 0.924029,
+              "gameRms": 0.091895
+            },
+            {
+              "gameStart": 80.2,
+              "relativeLag": 0.007812,
+              "ncc": 0.944078,
+              "gameRms": 0.051856
+            },
+            {
+              "gameStart": 80.26,
+              "relativeLag": 0.007812,
+              "ncc": 0.588074,
+              "gameRms": 0.010853
+            },
+            {
+              "gameStart": 80.32,
+              "relativeLag": 0.007875,
+              "ncc": 0.893424,
+              "gameRms": 0.058795
+            },
+            {
+              "gameStart": 80.38,
+              "relativeLag": 0.007875,
+              "ncc": 0.893188,
+              "gameRms": 0.086899
+            }
+          ],
+          "nccControlsAt135msWindows": {
+            "bandsHz": [
+              160,
+              3000
+            ],
+            "medianStartWindowRangeSeconds": [
+              79.9,
+              80.55
+            ],
+            "columns": [
+              "game versus earlier",
+              "game versus later",
+              "two original occurrences versus each other"
+            ],
+            "unseparatedCenter": [
+              0.6429,
+              0.5252,
+              0.5278
+            ],
+            "unseparatedSide": [
+              0.3213,
+              0.3528,
+              0.3407
+            ],
+            "separatedVocal": [
+              0.8757,
+              0.8056,
+              0.8278
+            ],
+            "weightedSeparatedVocal": [
+              0.899,
+              0.8748,
+              0.8318
+            ]
+          },
+          "acousticObservation": "以 1024 帧窗、80 帧 hop 检查分离声谱，游戏约 79.88 秒出现「も」起音；约 80.26 秒进入间隔；「と」清楚出现在约 80.39–80.63 秒。旧逐句 80.100–80.515 秒落在两端里面。尾元音相似，辨别唱次主要看首元音与整个词组的同相匹配。",
+          "finding": "早遍人声在首元音完整窗和整词窗均以同一 7.875 ms 相位偏移超过晚遍。单看末元音或全混可得竞争结果。原歌两遍唱法近似，给出竞争项而不将这一声学测量当作逐字源。"
+        },
+        "adoptedWord": {
+          "playbackRow": 24,
+          "text": "もっと",
+          "sourceRecordId": "sm35771390",
+          "sourceNoteIds": [
+            344,
+            345,
+            346,
+            347
+          ],
+          "sourceTicksPerBeat": 480,
+          "sourceBPM": 153,
+          "sourceTrack": "Vocal L",
+          "sourceTickOrigin": "part-relative after 7680-tick pre-measure",
+          "sourceNotes": [
+            {
+              "id": 344,
+              "lyric": "mo",
+              "phonemes": "m o",
+              "start": 72.45098039215686,
+              "end": 72.54901960784314,
+              "pitch": 66,
+              "tick": 88680,
+              "tickEnd": 88800,
+              "wholeProjectTick": 96360
+            },
+            {
+              "id": 345,
+              "lyric": "o",
+              "phonemes": "o",
+              "start": 72.54901960784314,
+              "end": 72.72058823529412,
+              "pitch": 68,
+              "tick": 88800,
+              "tickEnd": 89010,
+              "wholeProjectTick": 96480
+            },
+            {
+              "id": 346,
+              "lyric": "o",
+              "phonemes": "o",
+              "start": 72.72058823529412,
+              "end": 72.8921568627451,
+              "pitch": 66,
+              "tick": 89010,
+              "tickEnd": 89220,
+              "wholeProjectTick": 96690
+            },
+            {
+              "id": 347,
+              "lyric": "to",
+              "phonemes": "t o",
+              "start": 72.94117647058823,
+              "end": 73.18627450980392,
+              "pitch": 64,
+              "tick": 89280,
+              "tickEnd": 89580,
+              "wholeProjectTick": 96960
+            }
+          ],
+          "nativeWholeWordTickInterval": [
+            88680,
+            89580
+          ],
+          "verifiedClock": {
+            "rate": 1,
+            "gameMinusScoreSeconds": 7.45,
+            "previousIndependentPitchAnchor": {
+              "scoreRange": [
+                72,
+                75
+              ],
+              "notes": 16,
+              "offset": 7.45,
+              "contrast": 0.99917
+            },
+            "originalEarlierMinusGameSeconds": -8.1743125
+          },
+          "projectedNativeWordSeconds": [
+            79.90098,
+            80.636275
+          ],
+          "adoptedGameUnit": {
+            "from": 0,
+            "to": 3,
+            "start": 79.901,
+            "end": 80.604
+          },
+          "displayCapSeconds": 80.604,
+          "displayCapReason": "保留站内下一行的首个既有词时 80.604 秒；原谱词尾 80.636275 秒，有约 32 ms 被播放行界约束。实装在这一小段仍有词尾，按显示约束处理。",
+          "noIndependentSokuon": "原谱只提供 mo/o/o/to，保留完整日语单词，不为「っ」造起点。"
+        },
+        "previousStandaloneBilingualTarget": {
+          "bounds": [
+            79.559,
+            80.604
+          ],
+          "wordUnits": [
+            {
+              "from": 0,
+              "to": 1,
+              "start": 79.559,
+              "end": 79.802
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "start": 79.802,
+              "end": 80.171
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "start": 80.171,
+              "end": 80.604
+            }
+          ],
+          "reason": "遗留晚段 QRC 三字从 79.559 秒起，其标签和独立实装人声不符，替换为已验证的单词。"
+        },
+        "followingRow": {
+          "playbackRow": 25,
+          "plainCueSeconds": 80.515,
+          "enhancedDisplayBoundsChange": [
+            80.515,
+            80.604
+          ],
+          "firstExistingWordSeconds": 80.604,
+          "existingWordUnitsPreserved": true
+        },
+        "oldGameLineTiming": {
+          "cueStart": 79.565,
+          "text": "もっと",
+          "start": 80.1,
+          "end": 80.515,
+          "source": "game_audio_review"
+        },
+        "wordUnitsAdded": 1
+      }
+    }
+  ]
+}
