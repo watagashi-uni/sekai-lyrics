@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 5 首歌补入 24 个逐字单元。《Just Be Friends》按实装剪口复原片尾的正文与应答。《青色絵具》和《メランコリック》按各次独立标记补回拟声，《成敗いたAAAAAす！》补入三处拟声与尾音，《ハイドレンジア》补齐重叠回唱。 [Just Be Friends](reports/word-timing-search-2026-11-27-native-0027-outro-edit-instances.json) · [青色絵具](reports/word-timing-search-2026-11-27-native-0232-0265-0295-residual-audio.json) · [メランコリック](reports/word-timing-search-2026-11-27-native-0369-yeah-refrain.json) · [成敗いたAAAAAす！](reports/word-timing-search-2026-11-27-native-0472-official-response-and-cut.json) · [ハイドレンジア](reports/word-timing-search-2026-11-27-native-0763-0811-backing-visuals.json)
+
 - 为 7 首歌补齐括号回唱、拟声及呼声，净增 54 个逐字单元。《プロトディスコ》补齐最后一行逐字。《ライアーダンサー》按实装剪辑重对副歌正文和应答，将独立 LRC 中被剪掉的唱段移入核验记录。 [from Y to Y、ショウタイム・ルーラー](reports/word-timing-search-2026-11-27-native-0160-0158-0096-overlapping-vocals.json) · [ガランド](reports/word-timing-search-2026-11-27-native-0200-native-oh.json) · [Voices、Beyond the way](reports/word-timing-search-2026-11-27-native-0398-0236-backing-voices.json) · [ライアーダンサー](reports/word-timing-search-2026-11-27-native-0509-vocal-answers.json) · [プロトディスコ](reports/word-timing-search-2026-11-27-native-0561-0539-public-vocal-scores.json)
 
 - 为 5 首歌补入 62 个原生时间单元，新增 4 行逐字。《ロンリーユニバース》尾段两句叠唱都已补上。《スイートマジック》补齐 12 次「はい！」，《コールボーイ》和《そこに在る、光。》按各自独立字幕恢复行内插话及叠唱。《アイ・メイカー！》补入作者画面的「NO」和实装剪口保留的长喊声「あ」。 [スイートマジック](reports/word-timing-search-2026-11-27-native-0041-0088-bracketed-hai.json) · [ロンリーユニバース](reports/word-timing-search-2026-11-27-native-0269-shuntia-backing.json) · [コールボーイ](reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json) · [そこに在る、光。](reports/word-timing-search-2026-11-27-native-0564-distinct-refrain-highlights.json) · [アイ・メイカー！的剪口](reports/word-timing-search-2026-11-27-native-0741-interlude-0576-film.json)
