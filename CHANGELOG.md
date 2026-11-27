@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 按当前可玩录音复核《Tell Your World》《ODDS＆ENDS》《Miku》《Change me》《ストロボラスト》《インタビュア》和《ラッキー☆オーブ》，从游戏歌词移除 9 条确认被剪掉的旧显示。保留同词的实际唱次与原生逐字。记录《ジェヘナ》英语采样和《ÅMARA(大未来電脳)》口白的新来源核验结果。[实装剪口](reports/word-timing-search-2026-11-27-native-cut-placeholder-removal.json) · [英语采样](reports/word-timing-search-2026-11-27-native-0272-f777-sample-leads.json) · [作者口白工程](reports/word-timing-search-2026-11-27-native-0285-author-speech-project.json)
+
 - 为 6 首歌复核实装歌词，新增 16 行逐字、79 个原生字词单元。《脱法ロック》补开场发声及两遍合唱，《メルト》补齐首尾拟声，《セカイはまだ始まってすらいない》恢复两次各六声叠唱。《イレヴンス》补回开场两遍，并为八个实际唱次同步首声。《好き！雪！本気マジック》采用原作者独立拼读字幕的完整区间。《それでもいいんだよ》移除重复显示和被剪去的旧句，并将保留唱次的逐字同步到双语稿。[脱法ロック](reports/word-timing-search-2026-11-27-native-0021-original-chant-score.json) · [メルト](reports/word-timing-search-2026-11-27-native-0047-melt-scat-ass.json) · [叠唱 Hey](reports/word-timing-search-2026-11-27-native-0051-overlapping-hey-scores.json) · [イレヴンス](reports/word-timing-search-2026-11-27-native-0539-ad-lib-score.json) · [拼读字幕](reports/word-timing-search-2026-11-27-native-0611-sapporo-cue.json) · [剪辑和重复显示](reports/word-timing-search-2026-11-27-native-0274-duplicated-occurrence.json)
 
 - 补齐《Surges》五处重叠唱句，恢复《私は、私達は》此前只显示后半的长音，共补 6 行、63 个原生词点。[Surges](reports/word-timing-search-2026-11-27-native-0632-overlap-sweeps.json) · [私は、私達は](reports/word-timing-search-2026-11-27-native-0287-melisma-score.json)
