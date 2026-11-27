@@ -2,6 +2,10 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)；逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 是 2026-11-12 的历史快照，下列修正未写入 Excel。
 
+## 2026-11-28
+
+- 按初音ミク实装和同唱单曲校准《再会》，三段共用词轴提前 0.24625 秒。第一处剪辑后的首字按实装人声单独校准。[时间轴证据](reports/word-timing-search-2026-11-28-0830-qrc-clock.json)
+
 ## 2026-11-27
 
 - 为 6 首歌补齐 8 个逐字行、30 个字词时间点。《ネクストネスト》同步两组独立拟声，《悪ノ娘》恢复笑声和两次口白，《悪徳のジャッジメント》同步开场的两段口白。《脳漿炸裂ガール》两处括注用同录音扫色分组，《キャットフード》和《人マニア》按实装人声核对开场音节。补存未采用的喊声、伴奏、消音和幕字候选证据。[拟声、口白与原唱](reports/word-timing-search-2026-11-27-native-0043-0190-0348-0530-raster.json) · [括注](reports/word-timing-search-2026-11-27-native-0174-0229-old-karaoke.json) · [喊声和消音](reports/word-timing-search-2026-11-27-native-0664-0700-stem-and-censor-clock.json)

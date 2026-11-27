@@ -1,0 +1,826 @@
+{
+  "date": "2026-11-28",
+  "scope": "《再会》已发布歌词对比实装初音ミク，复核三个剪辑相位的共用词轴。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 830,
+      "title": "再会",
+      "wordTimingSearch": true,
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "再会 はるまきごはん ニコカラ",
+              "status": "ok",
+              "resultCount": 7,
+              "hits": [
+                {
+                  "id": "sm35331225",
+                  "title": "【ニコカラ】再会〈はるまきごはん×初音ミク〉【on_v】"
+                }
+              ]
+            },
+            {
+              "query": "再会 はるまきごはん on vocal",
+              "status": "ok",
+              "resultCount": 2,
+              "hits": [
+                {
+                  "id": "sm36892401",
+                  "title": "【ニコカラ】再会 -3【Off Vocal】",
+                  "source_url": "https://www.nicovideo.jp/watch/sm36892401",
+                  "pulled": false,
+                  "decision": "different_key_announced_in_title",
+                  "reason": "标题标为移调 -3，未拉取。"
+                },
+                {
+                  "id": "sm36892370",
+                  "title": "【ニコカラ】再会 -3【On Vocal】",
+                  "source_url": "https://www.nicovideo.jp/watch/sm36892370",
+                  "pulled": false,
+                  "decision": "different_key_announced_in_title",
+                  "reason": "标题标为移调 -3，未拉取。"
+                }
+              ]
+            },
+            {
+              "query": "再会 初音ミク ニコカラ",
+              "status": "ok",
+              "resultCount": 11,
+              "hits": [
+                {
+                  "id": "sm35331225",
+                  "title": "【ニコカラ】再会〈はるまきごはん×初音ミク〉【on_v】"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm35331225",
+              "title": "【ニコカラ】再会〈はるまきごはん×初音ミク〉【on_v】",
+              "artists": [
+                "はるまきごはん",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm35331225",
+              "format": "MP4 60fps, 带扫色歌词",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "185e4c327f6ed2dc50a2af0bed998fd80636deb61b584ec807f990ee71d236bc",
+              "decision": "crosscheck_only",
+              "reason": "独立原唱扫色早于实际发声，佐证 QQ 偏晚但不采用扫色替换。",
+              "firstPaint": [
+                {
+                  "row": 0,
+                  "videoSeconds": 19.05,
+                  "projectedGameSeconds": 14.5016
+                },
+                {
+                  "row": 16,
+                  "videoSeconds": 179.333,
+                  "projectedGameSeconds": 83.6902
+                },
+                {
+                  "row": 22,
+                  "videoSeconds": 201.3,
+                  "projectedGameSeconds": 98.6494
+                }
+              ],
+              "localCorrelationByPhase": [
+                {
+                  "sourceMinusGame": 4.548438,
+                  "windowCount": 68,
+                  "medianCorrelation": 0.773018
+                },
+                {
+                  "sourceMinusGame": 95.643125,
+                  "windowCount": 11,
+                  "medianCorrelation": 0.667194
+                },
+                {
+                  "sourceMinusGame": 102.650625,
+                  "windowCount": 35,
+                  "medianCorrelation": 0.722938
+                }
+              ]
+            }
+          ]
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "再会 はるまきごはん ニコカラ 初音ミク inst t6ms",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "t6ms",
+              "title": "【cho無し】再会 ボカロ ver キー(inst)",
+              "artists": [
+                "はるまきごはん"
+              ],
+              "source_url": "https://piapro.jp/t/t6ms",
+              "format": "试听 MP3 伴奏",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "a68a58a430faec3f6c95b8e906156a8d73813632c4a200e26b601f00b5b4f55e",
+              "decision": "crosscheck_only",
+              "reason": "同剪辑的三个相位，与单曲出版时钟相差约 15 毫秒；无歌词时间单元。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "275403442",
+              "title": "再会 (VOCALOID ver)",
+              "artists": [
+                "はるまきごはん",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000E2aZI0OW24C",
+              "format": "qrc",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": true,
+              "nativeSourceUnitCount": 498,
+              "rawEvidence": "reports/word-timing-search-2026-11-27-native-0830-saikai-source-candidates.json",
+              "qrcXmlSha256": "b1fb489c7d964aeb53762f40d2b3918d33bd59278b0d16ce9af09d6efe10a0c1",
+              "decision": "adopted_clock_corrected",
+              "reason": "原 QRC 词点继续采用，按实装初音ミク人声确认的同唱单曲时钟提前 0.24625 秒。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "relatedEvidence": [
+          "reports/word-timing-search-2026-11-27-0830-miku-game-cut.json",
+          "reports/word-timing-search-2026-11-27-native-0830-saikai-source-candidates.json"
+        ],
+        "sourceFileRef": "lyrics/0830/sources.json",
+        "releaseCompared": {
+          "assetbundle": "vs_0830_01",
+          "vocalId": 1874,
+          "gameSha256": "190e375c5bf2cb5d047bbf30644fe01f7cfee064f22a0b7ac968a79deef992ef",
+          "publishedHash": "6d557ef370433aaf",
+          "beforeSha256": "6d557ef370433aafc27577e8c0eac2242421e1d2484bad08d73182c307378b05",
+          "afterSha256": "08267cc754670eaa7abefc2c91bd410c83ec6d2ecb5da31bfcb6fba082400ef7",
+          "publishedIndex": "https://jp-master.unipjsk.com/lyrics/version.json",
+          "playerClock": "MusicDetailView.vue passes player.sampleTime; the loaded player reads audio.currentTime per animation frame."
+        },
+        "qrcClock": {
+          "adoptedQrc": "275403442",
+          "identicalLyricUnitsQrc": "234987152",
+          "audioClockDeltaSeconds": 0.24625,
+          "album": "giyeR4c1W1A",
+          "single": "RjU0k0tVApI",
+          "authorVideo": "sm35330510",
+          "albumSha256": "fc7fd4f5592a1dc2640a014fcc7a7ff64e1bccee0a3d341a46cc12324ad7a423",
+          "singleSha256": "32f7a1603b08cf4797472303bb65186c837be807d0ce4e0677efff5ae3062871",
+          "oldAlbumMinusGameSeconds": [
+            3.4621875,
+            94.5571875,
+            101.564375
+          ],
+          "adoptedSingleMinusGameSeconds": [
+            3.7084375,
+            94.8034375,
+            101.810625
+          ],
+          "decision": "已取回的两个 QRC 正文逐字时间完全一致。实装人声起点支持以同唱单曲而非合辑时钟映射，依据两发行与作者原录音的固定时差提前。"
+        },
+        "acoustic": {
+          "method": "UVR-MDX-NET-Voc_FT 分离实装初音未来主唱，逐句核对声纹和谐波起声；读数用于交叉验证，不按字数估算。",
+          "measurements": [
+            {
+              "playbackRow": 0,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 14.682,
+              "oldStart": 14.952812,
+              "newStart": 14.706562,
+              "oldDelaySeconds": 0.270812
+            },
+            {
+              "playbackRow": 1,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 18.184,
+              "oldStart": 18.411812,
+              "newStart": 18.165563,
+              "oldDelaySeconds": 0.227812
+            },
+            {
+              "playbackRow": 6,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 40.683,
+              "oldStart": 40.928812,
+              "newStart": 40.682562,
+              "oldDelaySeconds": 0.245812
+            },
+            {
+              "playbackRow": 7,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 44.44,
+              "oldStart": 44.722813,
+              "newStart": 44.476562,
+              "oldDelaySeconds": 0.282813
+            },
+            {
+              "playbackRow": 8,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 47.96,
+              "oldStart": 48.253813,
+              "newStart": 48.007562,
+              "oldDelaySeconds": 0.293813
+            },
+            {
+              "playbackRow": 10,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 56.7,
+              "oldStart": 56.961813,
+              "newStart": 56.715562,
+              "oldDelaySeconds": 0.261813
+            },
+            {
+              "playbackRow": 11,
+              "phase": "opening_and_first_chorus",
+              "observedFirstVocalSeconds": 60.23,
+              "oldStart": 60.459812,
+              "newStart": 60.213562,
+              "oldDelaySeconds": 0.229812
+            },
+            {
+              "playbackRow": 16,
+              "phase": "bridge",
+              "observedFirstVocalSeconds": 83.89,
+              "oldStart": 84.241813,
+              "newStart": 83.89,
+              "oldDelaySeconds": 0.351813
+            },
+            {
+              "playbackRow": 17,
+              "phase": "bridge",
+              "observedFirstVocalSeconds": 85.745,
+              "oldStart": 85.919813,
+              "newStart": 85.673563,
+              "oldDelaySeconds": 0.174813
+            },
+            {
+              "playbackRow": 18,
+              "phase": "bridge",
+              "observedFirstVocalSeconds": 87.38,
+              "oldStart": 87.665813,
+              "newStart": 87.419563,
+              "oldDelaySeconds": 0.285813
+            },
+            {
+              "playbackRow": 20,
+              "phase": "bridge",
+              "observedFirstVocalSeconds": 90.9,
+              "oldStart": 91.131812,
+              "newStart": 90.885562,
+              "oldDelaySeconds": 0.231812
+            },
+            {
+              "playbackRow": 22,
+              "phase": "last_chorus",
+              "observedFirstVocalSeconds": 98.78,
+              "oldStart": 99.023625,
+              "newStart": 98.777375,
+              "oldDelaySeconds": 0.243625
+            },
+            {
+              "playbackRow": 23,
+              "phase": "last_chorus",
+              "observedFirstVocalSeconds": 102.28,
+              "oldStart": 102.489625,
+              "newStart": 102.243375,
+              "oldDelaySeconds": 0.209625
+            },
+            {
+              "playbackRow": 24,
+              "phase": "last_chorus",
+              "observedFirstVocalSeconds": 105.56,
+              "oldStart": 105.808625,
+              "newStart": 105.562375,
+              "oldDelaySeconds": 0.248625
+            }
+          ],
+          "medianOldDelayAwayFromCutSeconds": 0.245812,
+          "firstCut": {
+            "endOfPreviousCue": 83.845,
+            "qrcRow": 17,
+            "lastUnmappedQrcUnit": 6,
+            "nativeUnitStart": 87.559,
+            "mappedUnitStart": 83.850562,
+            "newOnset": 83.89,
+            "qrcOnlyOnset": 83.995563,
+            "vocalOnsetInterval": [
+              83.88,
+              83.9
+            ],
+            "crossRecordingNcc300To4800Hz25ms": [
+              [
+                83.84,
+                0.0016
+              ],
+              [
+                83.86,
+                0.0141
+              ],
+              [
+                83.88,
+                0.675
+              ],
+              [
+                83.9,
+                0.65
+              ],
+              [
+                83.92,
+                0.599
+              ]
+            ],
+            "decision": "旧句音频截止时间不平移；下一句首字起点用实装及同唱作者录音独立分离的起声，首字结束及后续词点沿用已校准 QRC。"
+          }
+        },
+        "backingWaveComparison": [
+          {
+            "phase": "opening_and_first_chorus",
+            "windowCount": 49,
+            "sourceMinusGameSeconds": 3.72375,
+            "medianCorrelation": 0.723971
+          },
+          {
+            "phase": "bridge",
+            "windowCount": 11,
+            "sourceMinusGameSeconds": 94.818438,
+            "medianCorrelation": 0.76617
+          },
+          {
+            "phase": "last_chorus",
+            "windowCount": 14,
+            "sourceMinusGameSeconds": 101.825937,
+            "medianCorrelation": 0.685873
+          }
+        ],
+        "playbackRows": [
+          {
+            "playbackRow": 0,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              1
+            ],
+            "before": [
+              14.952812,
+              17.665813
+            ],
+            "after": [
+              14.706562,
+              17.419563
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 1,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              2
+            ],
+            "before": [
+              18.411812,
+              21.096812
+            ],
+            "after": [
+              18.165563,
+              20.850563
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 2,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              3
+            ],
+            "before": [
+              21.947813,
+              26.445813
+            ],
+            "after": [
+              21.701563,
+              26.199563
+            ],
+            "wordUnits": 12
+          },
+          {
+            "playbackRow": 3,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              4
+            ],
+            "before": [
+              28.992812,
+              31.603812
+            ],
+            "after": [
+              28.746562,
+              31.357563
+            ],
+            "wordUnits": 9
+          },
+          {
+            "playbackRow": 4,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              5
+            ],
+            "before": [
+              32.358812,
+              35.156813
+            ],
+            "after": [
+              32.112562,
+              34.910562
+            ],
+            "wordUnits": 10
+          },
+          {
+            "playbackRow": 5,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              6,
+              7
+            ],
+            "before": [
+              35.892812,
+              40.713813
+            ],
+            "after": [
+              35.646562,
+              40.467562
+            ],
+            "wordUnits": 16
+          },
+          {
+            "playbackRow": 6,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              8
+            ],
+            "before": [
+              40.928812,
+              44.291813
+            ],
+            "after": [
+              40.682562,
+              44.045562
+            ],
+            "wordUnits": 9
+          },
+          {
+            "playbackRow": 7,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              9
+            ],
+            "before": [
+              44.722813,
+              47.843812
+            ],
+            "after": [
+              44.476562,
+              47.597562
+            ],
+            "wordUnits": 13
+          },
+          {
+            "playbackRow": 8,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              10
+            ],
+            "before": [
+              48.253813,
+              51.283812
+            ],
+            "after": [
+              48.007562,
+              51.037562
+            ],
+            "wordUnits": 9
+          },
+          {
+            "playbackRow": 9,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              11
+            ],
+            "before": [
+              51.667813,
+              55.450813
+            ],
+            "after": [
+              51.421563,
+              55.204562
+            ],
+            "wordUnits": 10
+          },
+          {
+            "playbackRow": 10,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              12
+            ],
+            "before": [
+              56.961813,
+              59.777813
+            ],
+            "after": [
+              56.715562,
+              59.531562
+            ],
+            "wordUnits": 14
+          },
+          {
+            "playbackRow": 11,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              13
+            ],
+            "before": [
+              60.459812,
+              63.202812
+            ],
+            "after": [
+              60.213562,
+              62.956563
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 12,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              14
+            ],
+            "before": [
+              63.841813,
+              69.407813
+            ],
+            "after": [
+              63.595562,
+              69.161563
+            ],
+            "wordUnits": 14
+          },
+          {
+            "playbackRow": 13,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              15
+            ],
+            "before": [
+              70.928813,
+              73.791812
+            ],
+            "after": [
+              70.682563,
+              73.545563
+            ],
+            "wordUnits": 15
+          },
+          {
+            "playbackRow": 14,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              16
+            ],
+            "before": [
+              74.362813,
+              77.989812
+            ],
+            "after": [
+              74.116563,
+              77.743562
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 15,
+            "phase": "opening_and_first_chorus",
+            "qrcRows": [
+              17
+            ],
+            "before": [
+              78.470813,
+              83.845
+            ],
+            "after": [
+              78.224563,
+              83.845
+            ],
+            "wordUnits": 6
+          },
+          {
+            "playbackRow": 16,
+            "phase": "bridge",
+            "qrcRows": [
+              35
+            ],
+            "before": [
+              84.241813,
+              85.759813
+            ],
+            "after": [
+              83.89,
+              85.513563
+            ],
+            "wordUnits": 12
+          },
+          {
+            "playbackRow": 17,
+            "phase": "bridge",
+            "qrcRows": [
+              36
+            ],
+            "before": [
+              85.919813,
+              87.423812
+            ],
+            "after": [
+              85.673563,
+              87.177562
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 18,
+            "phase": "bridge",
+            "qrcRows": [
+              37
+            ],
+            "before": [
+              87.665813,
+              89.394813
+            ],
+            "after": [
+              87.419563,
+              89.148562
+            ],
+            "wordUnits": 7
+          },
+          {
+            "playbackRow": 19,
+            "phase": "bridge",
+            "qrcRows": [
+              38
+            ],
+            "before": [
+              89.394813,
+              90.922813
+            ],
+            "after": [
+              89.148562,
+              90.676562
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 20,
+            "phase": "bridge",
+            "qrcRows": [
+              39
+            ],
+            "before": [
+              91.131812,
+              93.086813
+            ],
+            "after": [
+              90.885562,
+              92.840563
+            ],
+            "wordUnits": 12
+          },
+          {
+            "playbackRow": 21,
+            "phase": "bridge",
+            "qrcRows": [
+              40
+            ],
+            "before": [
+              94.581813,
+              97.188812
+            ],
+            "after": [
+              94.335563,
+              96.942563
+            ],
+            "wordUnits": 12
+          },
+          {
+            "playbackRow": 22,
+            "phase": "last_chorus",
+            "qrcRows": [
+              41
+            ],
+            "before": [
+              99.023625,
+              101.834625
+            ],
+            "after": [
+              98.777375,
+              101.588375
+            ],
+            "wordUnits": 14
+          },
+          {
+            "playbackRow": 23,
+            "phase": "last_chorus",
+            "qrcRows": [
+              42
+            ],
+            "before": [
+              102.489625,
+              105.304625
+            ],
+            "after": [
+              102.243375,
+              105.058375
+            ],
+            "wordUnits": 11
+          },
+          {
+            "playbackRow": 24,
+            "phase": "last_chorus",
+            "qrcRows": [
+              43
+            ],
+            "before": [
+              105.808625,
+              111.208625
+            ],
+            "after": [
+              105.562375,
+              110.962375
+            ],
+            "wordUnits": 14
+          },
+          {
+            "playbackRow": 25,
+            "phase": "last_chorus",
+            "qrcRows": [
+              44
+            ],
+            "before": [
+              113.025625,
+              116.128625
+            ],
+            "after": [
+              112.779375,
+              115.882375
+            ],
+            "wordUnits": 15
+          },
+          {
+            "playbackRow": 26,
+            "phase": "last_chorus",
+            "qrcRows": [
+              45
+            ],
+            "before": [
+              116.520625,
+              118.492625
+            ],
+            "after": [
+              116.274375,
+              118.246375
+            ],
+            "wordUnits": 9
+          },
+          {
+            "playbackRow": 27,
+            "phase": "last_chorus",
+            "qrcRows": [
+              46
+            ],
+            "before": [
+              118.492625,
+              126.543625
+            ],
+            "after": [
+              118.246375,
+              126.297375
+            ],
+            "wordUnits": 8
+          }
+        ],
+        "currentWordTimedLines": 28,
+        "currentWordUnits": 317
+      }
+    }
+  ]
+}
