@@ -554,7 +554,7 @@ def main():
             - {
                 mid
                 for mid, review in verified.items()
-                if review["status"] == "clock_corrected"
+                if review["status"] in {"clock_corrected", "no_delay_confirmed"}
             }
         ),
         "songs": found,
