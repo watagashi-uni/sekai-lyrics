@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 15 首补回 74 个时间单元。《ゴーストルール》的四次主唱分别对应原生 QRC 的四个词位，新增 4 行逐字。另核对了相邻来源分行，补上《豚になってyeah yeah》等曲的行内漏词。《月光》《虚ろを扇ぐ》《正解》按作者歌词核正相关文字和读音后补回原生时间。 [主唱与剪口](reports/word-timing-search-2026-11-27-native-cropped-stage-recovery.json) · [相邻来源分行](reports/word-timing-search-2026-11-27-native-inline-across-source-rows.json) · [歌词写法](reports/word-timing-search-2026-11-27-native-publisher-spelling-corrections.json) · [正解与人工修订](reports/word-timing-search-2026-11-27-native-high-licensed-lyrics-and-songle.json)
+
 - 为 41 首恢复 89 个时间单元。37 首已带逐字的歌曲从同一 QRC 补回 52 行的漏字或漏词，保留原有文字和注音。另为《ヒビカセ》《アイリッド》《スマイル*シンフォニー》和《ラビットホール》补入 4 行逐字，含剪接前实际保留的单词起点。 [行内词位与时间](reports/word-timing-search-2026-11-27-native-inline-spellings.json) · [ヒビカセ](reports/word-timing-search-2026-11-27-low-native-thirteenth-0109.json) · [重叠辅唱](reports/word-timing-search-2026-11-27-mid-bilibili-vocal-continuations.json) · [ラビットホール](reports/word-timing-search-2026-11-27-native-high-puyo-cut-and-revisions.json)
 
 - 为 6 首恢复 15 个时间单元，新增 6 行逐字，4 首补齐所有播放行。《キラピピ★キラピカ》按同录音字幕补上八个重叠拟声音节。《プロトディスコ》用同录音 YRC 补上两行辅唱，《夏に透明》用 QRC 补上剪口保留的尾音。《徳川カップヌードル禁止令》补回已有逐字行中漏掉的一个字。 [拟声逐帧记录](reports/word-timing-search-2026-11-27-native-kirapipi-karaoke-ticks.json) · [辅唱 YRC](reports/word-timing-search-2026-11-27-mid-yrc-vocal-groups.json) · [剪口尾音](reports/word-timing-search-2026-11-27-mid-native-cut-retention.json) · [行内 QRC](reports/word-timing-search-2026-11-27-native-row-internal-qrc.json) · [右肩の蝶](reports/word-timing-search-2026-11-27-low-native-twelfth-0177.json) · [旅に帰る](reports/word-timing-search-2026-11-27-native-high-nicokara-and-bilibili.json)
