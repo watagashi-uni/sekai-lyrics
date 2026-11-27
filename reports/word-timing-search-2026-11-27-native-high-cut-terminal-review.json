@@ -1,0 +1,1776 @@
+{
+  "date": "2026-11-27",
+  "scope": "复查 0699、0726、0755 游戏录音剪口及末端残余行。记录相邻短窗、历史原生单位和实际拉取的新发行候选。",
+  "songs": [
+    {
+      "musicId": 699,
+      "title": "Catch the Wave",
+      "wordTimingSearch": true,
+      "providers": {
+        "netease": {
+          "queries": [
+            {
+              "query": "Catch the Wave livetune 1824721966",
+              "requestUrl": "https://music.163.com/song?id=1824721966",
+              "status": "public_page_unavailable",
+              "format": "HTML public landing inaccessible; archived LRC"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1824721966",
+              "title": "Catch the Wave",
+              "artists": [
+                "livetune",
+                "初音ミク"
+              ],
+              "source_url": "https://music.163.com/song?id=1824721966",
+              "fetched": false,
+              "format": "HTML public landing inaccessible; archived LRC",
+              "hasLyricWordUnits": false,
+              "reason": "重新打开曲目未取得页面，复核此前实际取得的 JSON 含 LRC、空 klyric、无 YRC 字段，未把本次网页请求当作 YRC 检索。",
+              "queryStatus": "public_page_unavailable",
+              "fetchedInPreviousBatch": true,
+              "archiveSha256": "09f366ecddb1e834ace427ef455cb53509723f0fad1b00f3ec30fe7d59cc8dee",
+              "decision": "no_new_native_lyric_payload"
+            }
+          ]
+        },
+        "awa": {
+          "queries": [
+            {
+              "query": "Catch the Wave livetune もっと licensed lyric",
+              "requestUrl": "https://s.awa.fm/track/3986a1c1ccce3813a863",
+              "status": "ok",
+              "format": "public plain lyric HTML"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "3986a1c1ccce3813a863",
+              "title": "Catch the Wave (feat. 初音ミク)",
+              "artists": [
+                "livetune",
+                "初音ミク"
+              ],
+              "source_url": "https://s.awa.fm/track/3986a1c1ccce3813a863",
+              "fetched": true,
+              "format": "public plain lyric HTML",
+              "hasLyricWordUnits": false,
+              "reason": "公开页面保留重复副歌各次出现，字词没有时间。",
+              "decision": "plain_text_without_word_units"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "334575551",
+              "title": "Catch the Wave",
+              "artists": [
+                "livetune",
+                "初音ミク"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001iTOXe33xnsG",
+              "fetched": true,
+              "format": "archived QRC",
+              "hasLyricWordUnits": true,
+              "reason": "复核原有归档局部，不再请求平台。两次原生相同词皆单独保留，游戏不能唯一选择；末字与后继已采用轴相接也不能解决音频候选冲突。",
+              "fetchedInPreviousBatch": true,
+              "decision": "reviewed_not_adopted",
+              "rawRows": [
+                {
+                  "sourceRow": 24,
+                  "unitsMs": [
+                    [
+                      "も",
+                      71541,
+                      71752
+                    ],
+                    [
+                      "っ",
+                      71752,
+                      71902
+                    ],
+                    [
+                      "と",
+                      71902,
+                      72503
+                    ]
+                  ]
+                },
+                {
+                  "sourceRow": 58,
+                  "unitsMs": [
+                    [
+                      "も",
+                      184279,
+                      184522
+                    ],
+                    [
+                      "っ",
+                      184522,
+                      184891
+                    ],
+                    [
+                      "と",
+                      184891,
+                      185324
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameVocalId": 1256,
+        "gameAssetbundle": "vs_0699_01",
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-high-licensed-lyrics-and-songle.json",
+        "waveform": {
+          "sampleRateHz": 16000,
+          "probeSeconds": 0.08,
+          "sources": {
+            "yt": "https://www.youtube.com/watch?v=pqiJ7krbEDM",
+            "nico": "https://www.nicovideo.jp/watch/so35597753",
+            "topic": "https://www.youtube.com/watch?v=uB_kB8YIDyk"
+          },
+          "sha256": {
+            "game": "b913dc4486aa2bc1bab285de7f7acd9633acbb3f7b24f5fe2fd603276ece0b60",
+            "yt": "109bd923ba39c08e453d4d8859780794365f9c60a430ec7522418d16e0c714c6",
+            "nico": "fb79ffbd51cc5f22b1ab18fd129d755031246655a42e9b686802691700ccedb8",
+            "topic": "0f5c95dcb060db5a576d8cac552543eb66c9b800742642034dccf216ad300e37"
+          },
+          "earlyAndLateSourceMinusGameSeconds": {
+            "yt": [
+              -8.1821875,
+              104.7590625
+            ],
+            "nico": [
+              -8.1395,
+              104.80175
+            ],
+            "topic": [
+              -8.215499999999999,
+              104.72575
+            ]
+          },
+          "method": "分别在前后两遍副歌的固定时间平移附近 ±3 ms 取峰，对同一目标 80 ms 的四个频带同时用两遍波形拟合，比较单遍匹配和联合拟合。两遍的共用伴奏可同时解释部分信号，拟合增益未当作真实混音增益。",
+          "summaries": [
+            {
+              "source": "yt",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.62064,
+                0.47576
+              ],
+              "earlyLateMedianFittedGains": [
+                0.70665,
+                0.42065
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.56703,
+                0.47115
+              ],
+              "earlyLateMedianFittedGains": [
+                0.5821,
+                0.413
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.60474,
+                0.57466
+              ],
+              "earlyLateMedianFittedGains": [
+                0.5224,
+                0.4966
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.76182,
+                0.63014
+              ],
+              "earlyLateMedianFittedGains": [
+                0.67905,
+                0.44815
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.60612,
+                0.53855
+              ],
+              "earlyLateMedianFittedGains": [
+                0.61965,
+                0.48255
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.5806,
+                0.58367
+              ],
+              "earlyLateMedianFittedGains": [
+                0.46855,
+                0.55695
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.44044,
+                0.54848
+              ],
+              "earlyLateMedianFittedGains": [
+                0.428,
+                0.5789
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.52179,
+                0.39518
+              ],
+              "earlyLateMedianFittedGains": [
+                0.458,
+                0.4073
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.50862,
+                0.54546
+              ],
+              "earlyLateMedianFittedGains": [
+                0.4064,
+                0.55265
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.48635,
+                0.62643
+              ],
+              "earlyLateMedianFittedGains": [
+                0.30125,
+                0.6283
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.29319,
+                0.4834
+              ],
+              "earlyLateMedianFittedGains": [
+                0.22395,
+                0.62815
+              ]
+            },
+            {
+              "source": "yt",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.37403,
+                0.61045
+              ],
+              "earlyLateMedianFittedGains": [
+                0.19085,
+                0.67315
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.62697,
+                0.47772
+              ],
+              "earlyLateMedianFittedGains": [
+                0.73895,
+                0.4173
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.5704,
+                0.4783
+              ],
+              "earlyLateMedianFittedGains": [
+                0.5751,
+                0.42715
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.59678,
+                0.56991
+              ],
+              "earlyLateMedianFittedGains": [
+                0.52805,
+                0.4782
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.77263,
+                0.62848
+              ],
+              "earlyLateMedianFittedGains": [
+                0.71815,
+                0.43005
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.62152,
+                0.54815
+              ],
+              "earlyLateMedianFittedGains": [
+                0.63755,
+                0.48395
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.57422,
+                0.58942
+              ],
+              "earlyLateMedianFittedGains": [
+                0.478,
+                0.5748
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.43682,
+                0.53577
+              ],
+              "earlyLateMedianFittedGains": [
+                0.4109,
+                0.60675
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.51286,
+                0.39758
+              ],
+              "earlyLateMedianFittedGains": [
+                0.4872,
+                0.4037
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.53562,
+                0.51154
+              ],
+              "earlyLateMedianFittedGains": [
+                0.4327,
+                0.5277
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.50703,
+                0.49801
+              ],
+              "earlyLateMedianFittedGains": [
+                0.42855,
+                0.4131
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.31795,
+                0.38784
+              ],
+              "earlyLateMedianFittedGains": [
+                0.3305,
+                0.44075
+              ]
+            },
+            {
+              "source": "nico",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.39784,
+                0.46247
+              ],
+              "earlyLateMedianFittedGains": [
+                0.3513,
+                0.4032
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.62082,
+                0.47909
+              ],
+              "earlyLateMedianFittedGains": [
+                0.7264,
+                0.4107
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.56618,
+                0.47067
+              ],
+              "earlyLateMedianFittedGains": [
+                0.567,
+                0.42075
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                160,
+                5900
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.59396,
+                0.56306
+              ],
+              "earlyLateMedianFittedGains": [
+                0.52585,
+                0.4768
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.76551,
+                0.62878
+              ],
+              "earlyLateMedianFittedGains": [
+                0.7053,
+                0.44165
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.61115,
+                0.53885
+              ],
+              "earlyLateMedianFittedGains": [
+                0.62995,
+                0.4666
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                350,
+                1450
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.57586,
+                0.59103
+              ],
+              "earlyLateMedianFittedGains": [
+                0.48015,
+                0.55595
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.4321,
+                0.54548
+              ],
+              "earlyLateMedianFittedGains": [
+                0.3924,
+                0.6104
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.49976,
+                0.39028
+              ],
+              "earlyLateMedianFittedGains": [
+                0.4608,
+                0.4163
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                1400,
+                3100
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.52641,
+                0.52191
+              ],
+              "earlyLateMedianFittedGains": [
+                0.4299,
+                0.51285
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                79.8,
+                80.1
+              ],
+              "probeCount": 6,
+              "earlyLateMedianPearson": [
+                0.48841,
+                0.48065
+              ],
+              "earlyLateMedianFittedGains": [
+                0.39845,
+                0.35625
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                80.1,
+                80.515
+              ],
+              "probeCount": 8,
+              "earlyLateMedianPearson": [
+                0.30636,
+                0.37455
+              ],
+              "earlyLateMedianFittedGains": [
+                0.3307,
+                0.4232
+              ]
+            },
+            {
+              "source": "topic",
+              "bandHz": [
+                3000,
+                6200
+              ],
+              "gameWindow": [
+                80.6,
+                81.05
+              ],
+              "probeCount": 10,
+              "earlyLateMedianPearson": [
+                0.37857,
+                0.45333
+              ],
+              "earlyLateMedianFittedGains": [
+                0.3218,
+                0.38635
+              ]
+            }
+          ]
+        }
+      },
+      "rowDispositions": [
+        {
+          "lineIndex": 24,
+          "text": "もっと",
+          "gameCueSeconds": [
+            79.565,
+            80.515
+          ],
+          "decision": "hold_missing_verified_word_units",
+          "reason": "当前逐句显示从 79.565 秒开始；既有独立发声大致落在 80.100–80.515 秒。目标声区两遍副歌的相对相关性跨频带互换。后遍 QRC 的「と」端点映射 80.604 秒，虽接上下句首字，缺少同一次「と」的可靠独立证据。"
+        }
+      ]
+    },
+    {
+      "musicId": 726,
+      "title": "アルカリレットウセイ",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "アルカリレットウセイ #コンパス オリジナルサウンドトラック かいりきベア 今も眩しくて",
+              "requestUrl": "https://www.youtube.com/watch?v=hfBVqXO-tT0",
+              "status": "ok",
+              "format": "WebM artist topic art track and subtitle index"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "hfBVqXO-tT0",
+              "title": "アルカリレットウセイ",
+              "artists": [
+                "かいりきベア",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=hfBVqXO-tT0",
+              "fetched": true,
+              "format": "WebM artist topic art track and subtitle index",
+              "hasLyricWordUnits": false,
+              "reason": "实际取得 #コンパス原声专辑音频，目标剪口前后均能对齐，但发行影像只有封面，没有字幕及歌词字点。",
+              "mediaSha256": "43ec206db78c2316fcbc6ffd9a3aa3133d3b74c4cec1eba5e4fbddaf7d26fed8",
+              "decision": "matching_audio_only"
+            }
+          ]
+        },
+        "vocaloid_collection": {
+          "queries": [
+            {
+              "query": "ボカコレ 2021 秋 アルカリレットウセイ かいりきベア Stemデータ",
+              "requestUrl": "https://vocaloid-collection.jp/2021-autumn/stems/",
+              "status": "ok",
+              "format": "public archived event listing"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "2021-autumn/アルカリレットウセイ",
+              "title": "アルカリレットウセイ",
+              "artists": [
+                "かいりきベア",
+                "初音ミク"
+              ],
+              "source_url": "https://vocaloid-collection.jp/2021-autumn/stems/",
+              "fetched": true,
+              "format": "public archived event listing",
+              "hasLyricWordUnits": false,
+              "reason": "逐曲清单确有这首的原始分轨条目，官方明确已结束发放。实际打开活动页面，未取得分轨文件。",
+              "decision": "official_stem_distribution_ended"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameVocalId": 1283,
+        "gameAssetbundle": "vs_0726_01",
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-high-game-clock-rechecks.json",
+        "artistReference": "https://www.nicovideo.jp/watch/sm30105817",
+        "referenceMediaSha256": {
+          "game": "b30c090eb8f2579ecea4ada451565ceac4aa0d50a29bf28071b71237e6e40a2d",
+          "artist": "10150eeb71f07831fde9fe0e68759b453a85b7a939a2bca0b8c74dd661b3f5a1",
+          "soundtrack": "43ec206db78c2316fcbc6ffd9a3aa3133d3b74c4cec1eba5e4fbddaf7d26fed8"
+        },
+        "waveformWindows": {
+          "artist": [
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                81.8,
+                81.89
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.2933125,
+                  0.996212
+                ],
+                [
+                  59.359125,
+                  0.23012
+                ],
+                [
+                  65.6498125,
+                  0.14023
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                81.87,
+                81.897
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.2933125,
+                  0.994461
+                ],
+                [
+                  59.3004375,
+                  0.355218
+                ],
+                [
+                  65.66475,
+                  0.295283
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                81.895,
+                81.92
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.29325,
+                  0.336371
+                ],
+                [
+                  59.4661875,
+                  0.842334
+                ],
+                [
+                  65.6720625,
+                  0.275744
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                81.92,
+                81.95
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.3356875,
+                  0.285334
+                ],
+                [
+                  59.4661875,
+                  0.991672
+                ],
+                [
+                  65.5221875,
+                  0.245792
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                82,
+                82.18
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.1705625,
+                  0.113956
+                ],
+                [
+                  59.4661875,
+                  0.990412
+                ],
+                [
+                  65.542125,
+                  0.18756
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                90.88,
+                90.99
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.385125,
+                  0.275168
+                ],
+                [
+                  59.4661875,
+                  0.992948
+                ],
+                [
+                  65.6949375,
+                  0.184812
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "artist",
+              "game": [
+                91.06,
+                91.3
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.45725,
+                  0.068521
+                ],
+                [
+                  59.48425,
+                  0.170678
+                ],
+                [
+                  65.542125,
+                  0.982478
+                ]
+              ]
+            }
+          ],
+          "soundtrack": [
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                81.8,
+                81.89
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.4025625,
+                  0.970593
+                ],
+                [
+                  59.249875,
+                  0.233495
+                ],
+                [
+                  65.5405625,
+                  0.146478
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                81.87,
+                81.897
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.4025625,
+                  0.971384
+                ],
+                [
+                  59.3625,
+                  0.248519
+                ],
+                [
+                  65.6745,
+                  0.313621
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                81.895,
+                81.92
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.4025,
+                  0.350315
+                ],
+                [
+                  59.3569375,
+                  0.800026
+                ],
+                [
+                  65.56275,
+                  0.267102
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                81.92,
+                81.95
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.445,
+                  0.287821
+                ],
+                [
+                  59.3569375,
+                  0.939603
+                ],
+                [
+                  65.412875,
+                  0.243782
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                82,
+                82.18
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.279875,
+                  0.111159
+                ],
+                [
+                  59.3569375,
+                  0.935753
+                ],
+                [
+                  65.432875,
+                  0.190988
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                90.88,
+                90.99
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.494375,
+                  0.275771
+                ],
+                [
+                  59.3569375,
+                  0.943839
+                ],
+                [
+                  65.5856875,
+                  0.193085
+                ]
+              ]
+            },
+            {
+              "band": [
+                150,
+                5900
+              ],
+              "source": "soundtrack",
+              "game": [
+                91.06,
+                91.3
+              ],
+              "candidate_lag_and_score": [
+                [
+                  -1.158,
+                  0.072909
+                ],
+                [
+                  59.375,
+                  0.165267
+                ],
+                [
+                  65.432875,
+                  0.932491
+                ]
+              ]
+            }
+          ]
+        },
+        "archivedRawEndMs": {
+          "QQ:250684074": 141256,
+          "QQ:213978598": 140799
+        }
+      },
+      "rowDispositions": [
+        {
+          "lineIndex": 17,
+          "text": "今も眩しくて",
+          "gameCueSeconds": [
+            81.904,
+            97.21
+          ],
+          "decision": "hold_missing_verified_word_units",
+          "reason": "两版一致确认游戏 81.895–81.920 秒间跳入原片 141.361–141.386 秒、发行 141.252–141.277 秒。QQ 数据另一版结束更早；最晚末字亦未证实有可用保留跨度。"
+        }
+      ]
+    },
+    {
+      "musicId": 755,
+      "title": "初音狂奏曲第01番「彗惺」",
+      "wordTimingSearch": true,
+      "providers": {
+        "utaten": {
+          "queries": [
+            {
+              "query": "初音狂奏曲第01番 彗惺 もう何度 繰り返し 好きな人生 よみぃ",
+              "requestUrl": "https://utaten.com/lyric/mi26060908/",
+              "status": "ok",
+              "format": "public lyric HTML with ruby"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "mi26060908",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "source_url": "https://utaten.com/lyric/mi26060908/",
+              "fetched": true,
+              "format": "public lyric HTML with ruby",
+              "hasLyricWordUnits": false,
+              "reason": "公开歌詞及假名确认两句文字。网页没有同步单元。",
+              "decision": "plain_lyric_without_word_units"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameVocalId": 1312,
+        "gameAssetbundle": "vs_0755_01",
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-high-official-word-cues.json",
+        "releaseAudioUrl": "https://www.youtube.com/watch?v=L8CBnmANw6o",
+        "creatorVideoUrl": "https://www.youtube.com/watch?v=jro_ogZGNus",
+        "referenceMediaSha256": {
+          "game": "92747b9b0c7b9f0eed3dcb67dd6bcfcb9c8add4d9b66da942eb0609e198069a2",
+          "artist": "9527568570a1858a7a4b5d51aee1f09b3a240e076e2988a16415e3ad09bb6ec0",
+          "soundtrack": "20285d80a4d04c146a500e38a057778a6ddbd488b1537c8603bce7d22410981d"
+        },
+        "waveformWindows": {
+          "artist": [
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                146.85,
+                147.2
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.894522
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                147.2,
+                147.6
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.90041
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                147.6,
+                148
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.898374
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                148,
+                148.261
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.881888
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                148.261,
+                148.459
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.872678
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                153.81,
+                154.19
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.864347
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                154.2,
+                154.348
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.859714
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                154.348,
+                154.6
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.869462
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                154.6,
+                155.15
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.866619
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "artist",
+              "game": [
+                157.12,
+                157.27
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.943875,
+                  0.901413
+                ]
+              ]
+            }
+          ],
+          "soundtrack": [
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                146.85,
+                147.2
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.963795
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                147.2,
+                147.6
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.96745
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                147.6,
+                148
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.971519
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                148,
+                148.261
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.96207
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                148.261,
+                148.459
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.95497
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                153.81,
+                154.19
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.949168
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                154.2,
+                154.348
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.935677
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                154.348,
+                154.6
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.949168
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                154.6,
+                155.15
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.943963
+                ]
+              ]
+            },
+            {
+              "band": [
+                1800,
+                4300
+              ],
+              "source": "soundtrack",
+              "game": [
+                157.12,
+                157.27
+              ],
+              "candidate_lag_and_score": [
+                [
+                  34.926375,
+                  0.964961
+                ]
+              ]
+            }
+          ]
+        },
+        "primarySourceOffsetSeconds": 34.926375,
+        "rawProviderIds": [
+          "QQ:656320268",
+          "Kugou:686605223"
+        ]
+      },
+      "rowDispositions": [
+        {
+          "lineIndex": 43,
+          "text": "もう何度 繰り返し",
+          "gameCueSeconds": [
+            146.895,
+            148.261
+          ],
+          "decision": "hold_missing_verified_word_units",
+          "reason": "游戏和发行音频在整句前后保持单一位移。原生候选整行 183.368–184.318 秒，映射到已采后继词的唱段。作者画面重复查得逐字等距显示，未能得到确证发声词界。",
+          "sourceProviderRangeSeconds": [
+            183.368,
+            184.318
+          ],
+          "providerProjectionSeconds": [
+            148.441625,
+            149.391625
+          ]
+        },
+        {
+          "lineIndex": 49,
+          "text": "『好き』な人生を",
+          "gameCueSeconds": [
+            154.348,
+            157.27
+          ],
+          "decision": "hold_missing_verified_word_units",
+          "reason": "发行同段位移不变。原生词聚合 130 ms，映射远晚于原作者两组文字同时出现的该段。",
+          "sourceProviderRangeSeconds": [
+            192.078,
+            192.208
+          ],
+          "providerProjectionSeconds": [
+            157.151625,
+            157.281625
+          ]
+        }
+      ]
+    }
+  ]
+}
