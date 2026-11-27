@@ -1,0 +1,1473 @@
+{
+  "date": "2026-11-27",
+  "scope": "以 Fortnite 正式曲目实况和原唱完整原生字幕重复验证《Miku》两处剪口。",
+  "songs": [
+    {
+      "musicId": 153,
+      "title": "Miku",
+      "wordTimingSearch": true,
+      "providers": {
+        "fortnite_festival": {
+          "queries": [
+            {
+              "query": "Miku Anamanaguchi Fortnite Festival Pro Vocals lyrics Mic Vocals expert gameplay",
+              "requestUrl": "https://www.fortnite.com/news/virtual-artist-hatsune-miku-beams-into-fortnite-festival-season-7?lang=en-US",
+              "status": "ok",
+              "candidateIds": [
+                "aJxBL-OlcrA",
+                "nfML5tiGpZM"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "aJxBL-OlcrA",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=aJxBL-OlcrA",
+              "format": "Pro Vocals 实况索引",
+              "status": "video_unavailable",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "recording_unavailable",
+              "reason": "网页索引辨认为 Expert Pro Vocals。两次实际取片，多个常规播放客户端均回报 video unavailable，没有取得媒体。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json"
+            },
+            {
+              "id": "nfML5tiGpZM",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=nfML5tiGpZM",
+              "format": "Fortnite Festival 实况 MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "official_full_track_cut_control",
+              "reason": "实取 02:25:45–02:28:10。画面显示按键轨，因此媒体用作独立正式录音及局部剪口对照。目标前后多频段与游戏相位吻合，未出现独立目标歌词。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json",
+              "fullVideoResponseRangeSeconds": [
+                8745,
+                8890
+              ],
+              "observedPadChartsAtClipSeconds": [
+                24,
+                48,
+                72,
+                96,
+                120
+              ],
+              "sha256": "75c127d0c613fb79f77b3f94e258570fe36ffdc59056caae2f49b7e02bc59773"
+            }
+          ]
+        },
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "Miku Anamanaguchi 首次 Hear 与两次 I’ll keep singing along 完整原唱 ASS",
+              "requestUrl": "https://kara.moe/kara/miku/32b62909-0c02-4ecc-8f7a-ea9366aad1af",
+              "status": "ok",
+              "candidateIds": [
+                "32b62909-0c02-4ecc-8f7a-ea9366aad1af"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "32b62909-0c02-4ecc-8f7a-ea9366aad1af",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/32b62909-0c02-4ecc-8f7a-ea9366aad1af.ass",
+              "format": "ASS 原生卡拉",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "full_source_units_outside_target_windows",
+              "reason": "重新实取同录音完整版字幕和音频。文件中唯一 Hear 在首段，后一遍 I’ll keep singing along 位于原版较长段。新独立录音对照支持实际窗口已在其他词。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json",
+              "author": "Lasagna",
+              "recordingUrl": "https://kara.moe/downloads/medias/32b62909-0c02-4ecc-8f7a-ea9366aad1af.mp4",
+              "recordingSha256": "bc58d3f937e94e6e79b9b70ff127e39db2b4b48b4fb9e6dbe171dd1710618b93",
+              "priorEvidence": "reports/word-timing-search-2026-11-27-low-native-tenth-lookups.json",
+              "sha256": "fa71c5b2f851a75c726c37cf3fb004da03b65c4b627d06740bec8c2fc091967d"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "Anamanaguchi Miku 原唱完整卡拉 Funbox karaoke",
+              "requestUrl": "https://www.youtube.com/watch?v=lIqHeUXlb0A",
+              "status": "ok",
+              "candidateIds": [
+                "lIqHeUXlb0A"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "lIqHeUXlb0A",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=lIqHeUXlb0A",
+              "format": "独立卡拉逐词高亮 MP4",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "full_source_units_outside_target_windows",
+              "reason": "重新检查两次剪口相邻的原声画面，独立高亮按完整发行音频排列。首处目标 Hear 只存在于前面的一遍，后一处目标其后已接另句。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json",
+              "priorEvidence": "reports/word-timing-search-2026-11-27-low-native-eighth-lookups.json",
+              "sha256": "d40ef8bc0a45ac20c98b1daccad47f0a8811e734b81b18201231ed91b5e2a1f4"
+            }
+          ]
+        },
+        "karaoke_kaizokudan": {
+          "queries": [
+            {
+              "query": "Anamanaguchi Miku English Karaoke KFN Anime Karaoke Kaizokudan",
+              "requestUrl": "https://www.anime-karaoke.com/songListsArtist.php?l=A",
+              "status": "ok",
+              "candidateIds": [
+                "9448",
+                "9449",
+                "9450"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "9448",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.anime-karaoke.com/songListsArtist.php?l=A",
+              "format": "HTML 曲目清单",
+              "status": "index_only",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "index_only",
+              "reason": "实取公开目录，英文条目标记有歌词，但无公开可访问字幕或示例链接。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json"
+            },
+            {
+              "id": "9449",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.anime-karaoke.com/songListsArtist.php?l=A",
+              "format": "HTML 曲目清单",
+              "status": "index_only",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "different_language_and_index_only",
+              "reason": "公开条目列为日语，未提供原生逐词载荷。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json"
+            },
+            {
+              "id": "9450",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.anime-karaoke.com/songListsArtist.php?l=A",
+              "format": "HTML 曲目清单",
+              "status": "index_only",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "index_only",
+              "reason": "公开条目列为 Karaoke，未提供下载链接。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0153-festival-cut-check.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-line-only-residual-audit.json",
+          "reports/word-timing-search-2026-11-27-native-0153-0367-independent-encodings.json",
+          "reports/word-timing-search-2026-11-27-native-0072-0153-0207-vocal-parts.json",
+          "reports/word-timing-search-2026-11-27-low-native-seventeenth-lookups.json"
+        ],
+        "playableVocalId": 324,
+        "gameAssetUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0153_01/vs_0153_01.mp3",
+        "gameAssetSha256": "712dc12542f361a0201342be691d545891561142049a985906f8f4058979db9a",
+        "gameRows": [
+          {
+            "row": 16,
+            "gameCueSeconds": [
+              69.264,
+              69.32
+            ],
+            "decision": "cut_from_playable_recording",
+            "independentOriginalKaraokeTargetNativeSeconds": [
+              27.84,
+              30.9
+            ],
+            "independentOriginalKaraokeFollowingPhraseOnsetSeconds": 30.86,
+            "sourceMinusGameNearTarget": -38.315625,
+            "mappedCaptionInFullAssMediaSeconds": [
+              30.948375,
+              31.004375
+            ],
+            "earliestEventBoundaryAssessment": "目标末词的原生时钟结束约为实装 69.215625。此前的声相属于第 2 遍副歌位置，转换后已进入第 1 遍的 I’m thinking。短切的混合过渡不能证明完整或独立的 mind。"
+          },
+          {
+            "row": 21,
+            "gameCueSeconds": [
+              84.984,
+              85.07
+            ],
+            "decision": "cut_from_playable_recording",
+            "independentOriginalKaraokeTargetNativeSeconds": [
+              [
+                57.86,
+                60.25
+              ],
+              [
+                117.86,
+                120.25
+              ]
+            ],
+            "independentOriginalKaraokeFollowingPhraseOnsetSeconds": [
+              46.62,
+              121.59
+            ],
+            "candidateSourceMinusGameNearTarget": [
+              -38.315625,
+              36.684375
+            ],
+            "mappedCaptionInFullAssMediaSeconds": [
+              [
+                46.668375,
+                46.754375
+              ],
+              [
+                121.668375,
+                121.754375
+              ]
+            ],
+            "earliestEventBoundaryAssessment": "剪口各声域对应不同的原歌相位，两种强候选已在同文 I’m on top of the world 的首次和再次出现。第二个目标唱次结束早 1.418 秒以上，前段和剪后没有目标的独立词点。"
+          }
+        ],
+        "nccMethod": {
+          "sampleRate": 12000,
+          "channel": "mono after bandpass",
+          "relativeLagSearchSeconds": 0.006,
+          "windowSeconds": 0.08,
+          "detail": "固定候选偏移附近各窗找峰，按两份独立媒体都指向的实际相位判定。短窗跨叠接时，各频带可呈现不同源相位。"
+        },
+        "independentLocalChecks": {
+          "festival-16": {
+            "candidateOffsetsSeconds": [
+              -32.8028125,
+              -2.8028125,
+              72.1971875
+            ],
+            "localSearch": {
+              "280-1100": [
+                [
+                  69.104,
+                  69.184,
+                  [
+                    [
+                      -32.8045,
+                      0.151171
+                    ],
+                    [
+                      -2.80275,
+                      0.79752
+                    ],
+                    [
+                      72.1935833,
+                      0.138683
+                    ]
+                  ]
+                ],
+                [
+                  69.184,
+                  69.264,
+                  [
+                    [
+                      -32.80275,
+                      0.518287
+                    ],
+                    [
+                      -2.8015,
+                      0.265353
+                    ],
+                    [
+                      72.203,
+                      0.154006
+                    ]
+                  ]
+                ],
+                [
+                  69.224,
+                  69.304,
+                  [
+                    [
+                      -32.80275,
+                      0.82231
+                    ],
+                    [
+                      -2.8015833,
+                      0.22714
+                    ],
+                    [
+                      72.2030833,
+                      0.162688
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.32,
+                  [
+                    [
+                      -32.80275,
+                      0.866094
+                    ],
+                    [
+                      -2.8001667,
+                      0.276997
+                    ],
+                    [
+                      72.2018333,
+                      0.316474
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.344,
+                  [
+                    [
+                      -32.80275,
+                      0.845299
+                    ],
+                    [
+                      -2.8074167,
+                      0.306894
+                    ],
+                    [
+                      72.1946667,
+                      0.29732
+                    ]
+                  ]
+                ]
+              ],
+              "1000-3000": [
+                [
+                  69.104,
+                  69.184,
+                  [
+                    [
+                      -32.8023333,
+                      0.18206
+                    ],
+                    [
+                      -2.80275,
+                      0.865936
+                    ],
+                    [
+                      72.1945,
+                      0.165962
+                    ]
+                  ]
+                ],
+                [
+                  69.184,
+                  69.264,
+                  [
+                    [
+                      -32.80275,
+                      0.369322
+                    ],
+                    [
+                      -2.80275,
+                      0.571251
+                    ],
+                    [
+                      72.2030833,
+                      0.101048
+                    ]
+                  ]
+                ],
+                [
+                  69.224,
+                  69.304,
+                  [
+                    [
+                      -32.80275,
+                      0.705527
+                    ],
+                    [
+                      -2.80275,
+                      0.373403
+                    ],
+                    [
+                      72.19425,
+                      0.114301
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.32,
+                  [
+                    [
+                      -32.80275,
+                      0.80575
+                    ],
+                    [
+                      -2.80375,
+                      0.468038
+                    ],
+                    [
+                      72.20075,
+                      0.144764
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.344,
+                  [
+                    [
+                      -32.80275,
+                      0.745365
+                    ],
+                    [
+                      -2.80375,
+                      0.462462
+                    ],
+                    [
+                      72.1953333,
+                      0.145375
+                    ]
+                  ]
+                ]
+              ],
+              "2600-5200": [
+                [
+                  69.104,
+                  69.184,
+                  [
+                    [
+                      -32.8045,
+                      0.13318
+                    ],
+                    [
+                      -2.80275,
+                      0.886986
+                    ],
+                    [
+                      72.193,
+                      0.135935
+                    ]
+                  ]
+                ],
+                [
+                  69.184,
+                  69.264,
+                  [
+                    [
+                      -32.80275,
+                      0.183934
+                    ],
+                    [
+                      -2.80275,
+                      0.646198
+                    ],
+                    [
+                      72.2014167,
+                      0.106033
+                    ]
+                  ]
+                ],
+                [
+                  69.224,
+                  69.304,
+                  [
+                    [
+                      -32.80275,
+                      0.56764
+                    ],
+                    [
+                      -2.80425,
+                      0.160296
+                    ],
+                    [
+                      72.1950833,
+                      0.103732
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.32,
+                  [
+                    [
+                      -32.80275,
+                      0.669572
+                    ],
+                    [
+                      -2.80375,
+                      0.254437
+                    ],
+                    [
+                      72.1978333,
+                      0.125447
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.344,
+                  [
+                    [
+                      -32.80275,
+                      0.601784
+                    ],
+                    [
+                      -2.80375,
+                      0.210904
+                    ],
+                    [
+                      72.2023333,
+                      0.09408
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "festival-21": {
+            "candidateOffsetsSeconds": [
+              -32.8028125,
+              27.1971875,
+              42.1971875
+            ],
+            "localSearch": {
+              "280-1100": [
+                [
+                  84.824,
+                  84.904,
+                  [
+                    [
+                      -32.80275,
+                      0.875679
+                    ],
+                    [
+                      27.2009167,
+                      0.561236
+                    ],
+                    [
+                      42.1969167,
+                      0.199933
+                    ]
+                  ]
+                ],
+                [
+                  84.904,
+                  84.984,
+                  [
+                    [
+                      -32.80275,
+                      0.366474
+                    ],
+                    [
+                      27.1973333,
+                      0.329455
+                    ],
+                    [
+                      42.1946667,
+                      0.211199
+                    ]
+                  ]
+                ],
+                [
+                  84.944,
+                  85.024,
+                  [
+                    [
+                      -32.8034167,
+                      0.261879
+                    ],
+                    [
+                      27.192,
+                      0.207091
+                    ],
+                    [
+                      42.1973333,
+                      0.082541
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.064,
+                  [
+                    [
+                      -32.7979167,
+                      0.356998
+                    ],
+                    [
+                      27.1995833,
+                      0.126628
+                    ],
+                    [
+                      42.193,
+                      0.104456
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.07,
+                  [
+                    [
+                      -32.7979167,
+                      0.341658
+                    ],
+                    [
+                      27.1995833,
+                      0.147456
+                    ],
+                    [
+                      42.193,
+                      0.094454
+                    ]
+                  ]
+                ]
+              ],
+              "1000-3000": [
+                [
+                  84.824,
+                  84.904,
+                  [
+                    [
+                      -32.80275,
+                      0.937404
+                    ],
+                    [
+                      27.1990833,
+                      0.555986
+                    ],
+                    [
+                      42.1968333,
+                      0.121606
+                    ]
+                  ]
+                ],
+                [
+                  84.904,
+                  84.984,
+                  [
+                    [
+                      -32.8063333,
+                      0.526659
+                    ],
+                    [
+                      27.19275,
+                      0.21267
+                    ],
+                    [
+                      42.19625,
+                      0.285625
+                    ]
+                  ]
+                ],
+                [
+                  84.944,
+                  85.024,
+                  [
+                    [
+                      -32.7974167,
+                      0.664906
+                    ],
+                    [
+                      27.1946667,
+                      0.070191
+                    ],
+                    [
+                      42.199,
+                      0.508176
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.064,
+                  [
+                    [
+                      -32.8084167,
+                      0.760249
+                    ],
+                    [
+                      27.1918333,
+                      0.170192
+                    ],
+                    [
+                      42.19625,
+                      0.553699
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.07,
+                  [
+                    [
+                      -32.8084167,
+                      0.76107
+                    ],
+                    [
+                      27.1918333,
+                      0.168971
+                    ],
+                    [
+                      42.19625,
+                      0.545833
+                    ]
+                  ]
+                ]
+              ],
+              "2600-5200": [
+                [
+                  84.824,
+                  84.904,
+                  [
+                    [
+                      -32.80275,
+                      0.72694
+                    ],
+                    [
+                      27.202,
+                      0.236846
+                    ],
+                    [
+                      42.2006667,
+                      0.104572
+                    ]
+                  ]
+                ],
+                [
+                  84.904,
+                  84.984,
+                  [
+                    [
+                      -32.80275,
+                      0.350614
+                    ],
+                    [
+                      27.19725,
+                      0.116541
+                    ],
+                    [
+                      42.19725,
+                      0.196942
+                    ]
+                  ]
+                ],
+                [
+                  84.944,
+                  85.024,
+                  [
+                    [
+                      -32.8029167,
+                      0.164094
+                    ],
+                    [
+                      27.19675,
+                      0.099408
+                    ],
+                    [
+                      42.19725,
+                      0.676644
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.064,
+                  [
+                    [
+                      -32.8015833,
+                      0.095117
+                    ],
+                    [
+                      27.1998333,
+                      0.102378
+                    ],
+                    [
+                      42.19725,
+                      0.681705
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.07,
+                  [
+                    [
+                      -32.8015833,
+                      0.11175
+                    ],
+                    [
+                      27.197,
+                      0.110378
+                    ],
+                    [
+                      42.19725,
+                      0.68549
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "full-Ass-media-16": {
+            "candidateOffsetsSeconds": [
+              -38.315625,
+              -8.315625,
+              66.684375
+            ],
+            "localSearch": {
+              "280-1100": [
+                [
+                  69.104,
+                  69.184,
+                  [
+                    [
+                      -38.32,
+                      0.222171
+                    ],
+                    [
+                      -8.31975,
+                      0.30005
+                    ],
+                    [
+                      66.6879167,
+                      0.206383
+                    ]
+                  ]
+                ],
+                [
+                  69.184,
+                  69.264,
+                  [
+                    [
+                      -38.3144167,
+                      0.41238
+                    ],
+                    [
+                      -8.31675,
+                      0.269455
+                    ],
+                    [
+                      66.6806667,
+                      0.243974
+                    ]
+                  ]
+                ],
+                [
+                  69.224,
+                  69.304,
+                  [
+                    [
+                      -38.3144167,
+                      0.739498
+                    ],
+                    [
+                      -8.31675,
+                      0.29859
+                    ],
+                    [
+                      66.6891667,
+                      0.104224
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.32,
+                  [
+                    [
+                      -38.312,
+                      0.850715
+                    ],
+                    [
+                      -8.3166667,
+                      0.335297
+                    ],
+                    [
+                      66.682,
+                      0.175185
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.344,
+                  [
+                    [
+                      -38.312,
+                      0.82198
+                    ],
+                    [
+                      -8.3166667,
+                      0.329336
+                    ],
+                    [
+                      66.6820833,
+                      0.265617
+                    ]
+                  ]
+                ]
+              ],
+              "1000-3000": [
+                [
+                  69.104,
+                  69.184,
+                  [
+                    [
+                      -38.3159167,
+                      0.134677
+                    ],
+                    [
+                      -8.3155833,
+                      0.691878
+                    ],
+                    [
+                      66.68725,
+                      0.164075
+                    ]
+                  ]
+                ],
+                [
+                  69.184,
+                  69.264,
+                  [
+                    [
+                      -38.3155833,
+                      0.285826
+                    ],
+                    [
+                      -8.3155833,
+                      0.51307
+                    ],
+                    [
+                      66.6798333,
+                      0.128655
+                    ]
+                  ]
+                ],
+                [
+                  69.224,
+                  69.304,
+                  [
+                    [
+                      -38.3156667,
+                      0.598344
+                    ],
+                    [
+                      -8.3156667,
+                      0.378331
+                    ],
+                    [
+                      66.6873333,
+                      0.076462
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.32,
+                  [
+                    [
+                      -38.3156667,
+                      0.691328
+                    ],
+                    [
+                      -8.3166667,
+                      0.614561
+                    ],
+                    [
+                      66.68175,
+                      0.112607
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.344,
+                  [
+                    [
+                      -38.31925,
+                      0.635659
+                    ],
+                    [
+                      -8.3166667,
+                      0.570218
+                    ],
+                    [
+                      66.68175,
+                      0.112194
+                    ]
+                  ]
+                ]
+              ],
+              "2600-5200": [
+                [
+                  69.104,
+                  69.184,
+                  [
+                    [
+                      -38.31825,
+                      0.142859
+                    ],
+                    [
+                      -8.3155833,
+                      0.632246
+                    ],
+                    [
+                      66.6795833,
+                      0.08241
+                    ]
+                  ]
+                ],
+                [
+                  69.184,
+                  69.264,
+                  [
+                    [
+                      -38.3155833,
+                      0.185908
+                    ],
+                    [
+                      -8.3155833,
+                      0.534201
+                    ],
+                    [
+                      66.684,
+                      0.088812
+                    ]
+                  ]
+                ],
+                [
+                  69.224,
+                  69.304,
+                  [
+                    [
+                      -38.3155833,
+                      0.498626
+                    ],
+                    [
+                      -8.3174167,
+                      0.216131
+                    ],
+                    [
+                      66.6805,
+                      0.100013
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.32,
+                  [
+                    [
+                      -38.3155833,
+                      0.528407
+                    ],
+                    [
+                      -8.3171667,
+                      0.311778
+                    ],
+                    [
+                      66.6834167,
+                      0.150032
+                    ]
+                  ]
+                ],
+                [
+                  69.264,
+                  69.344,
+                  [
+                    [
+                      -38.3155833,
+                      0.482651
+                    ],
+                    [
+                      -8.3171667,
+                      0.288362
+                    ],
+                    [
+                      66.6834167,
+                      0.140165
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "full-Ass-media-21": {
+            "candidateOffsetsSeconds": [
+              -38.315625,
+              21.684375,
+              36.684375
+            ],
+            "localSearch": {
+              "280-1100": [
+                [
+                  84.824,
+                  84.904,
+                  [
+                    [
+                      -38.3175833,
+                      0.728995
+                    ],
+                    [
+                      21.688,
+                      0.62093
+                    ],
+                    [
+                      36.6821667,
+                      0.197052
+                    ]
+                  ]
+                ],
+                [
+                  84.904,
+                  84.984,
+                  [
+                    [
+                      -38.3175833,
+                      0.478231
+                    ],
+                    [
+                      21.6844167,
+                      0.341598
+                    ],
+                    [
+                      36.6833333,
+                      0.178318
+                    ]
+                  ]
+                ],
+                [
+                  84.944,
+                  85.024,
+                  [
+                    [
+                      -38.3176667,
+                      0.224399
+                    ],
+                    [
+                      21.6819167,
+                      0.251619
+                    ],
+                    [
+                      36.68225,
+                      0.183352
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.064,
+                  [
+                    [
+                      -38.3108333,
+                      0.254276
+                    ],
+                    [
+                      21.6879167,
+                      0.07886
+                    ],
+                    [
+                      36.68475,
+                      0.265098
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.07,
+                  [
+                    [
+                      -38.3108333,
+                      0.250751
+                    ],
+                    [
+                      21.6879167,
+                      0.126611
+                    ],
+                    [
+                      36.6846667,
+                      0.249908
+                    ]
+                  ]
+                ]
+              ],
+              "1000-3000": [
+                [
+                  84.824,
+                  84.904,
+                  [
+                    [
+                      -38.3156667,
+                      0.886609
+                    ],
+                    [
+                      21.6844167,
+                      0.765146
+                    ],
+                    [
+                      36.6821667,
+                      0.137094
+                    ]
+                  ]
+                ],
+                [
+                  84.904,
+                  84.984,
+                  [
+                    [
+                      -38.31925,
+                      0.558095
+                    ],
+                    [
+                      21.6825833,
+                      0.232153
+                    ],
+                    [
+                      36.6833333,
+                      0.335179
+                    ]
+                  ]
+                ],
+                [
+                  84.944,
+                  85.024,
+                  [
+                    [
+                      -38.3103333,
+                      0.719091
+                    ],
+                    [
+                      21.6818333,
+                      0.088331
+                    ],
+                    [
+                      36.6833333,
+                      0.6724
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.064,
+                  [
+                    [
+                      -38.3130833,
+                      0.829434
+                    ],
+                    [
+                      21.679,
+                      0.184248
+                    ],
+                    [
+                      36.6833333,
+                      0.724023
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.07,
+                  [
+                    [
+                      -38.3130833,
+                      0.828642
+                    ],
+                    [
+                      21.6816667,
+                      0.175119
+                    ],
+                    [
+                      36.6833333,
+                      0.720567
+                    ]
+                  ]
+                ]
+              ],
+              "2600-5200": [
+                [
+                  84.824,
+                  84.904,
+                  [
+                    [
+                      -38.3155833,
+                      0.475415
+                    ],
+                    [
+                      21.68375,
+                      0.291833
+                    ],
+                    [
+                      36.6853333,
+                      0.106433
+                    ]
+                  ]
+                ],
+                [
+                  84.904,
+                  84.984,
+                  [
+                    [
+                      -38.3155833,
+                      0.391676
+                    ],
+                    [
+                      21.6800833,
+                      0.144608
+                    ],
+                    [
+                      36.6816667,
+                      0.131496
+                    ]
+                  ]
+                ],
+                [
+                  84.944,
+                  85.024,
+                  [
+                    [
+                      -38.3124167,
+                      0.127231
+                    ],
+                    [
+                      21.6880833,
+                      0.116092
+                    ],
+                    [
+                      36.6844167,
+                      0.412793
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.064,
+                  [
+                    [
+                      -38.3099167,
+                      0.136533
+                    ],
+                    [
+                      21.6878333,
+                      0.117421
+                    ],
+                    [
+                      36.6844167,
+                      0.395038
+                    ]
+                  ]
+                ],
+                [
+                  84.984,
+                  85.07,
+                  [
+                    [
+                      -38.3096667,
+                      0.134492
+                    ],
+                    [
+                      21.68725,
+                      0.111272
+                    ],
+                    [
+                      36.6844167,
+                      0.386256
+                    ]
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        "festivalRepresentativeThreeSecondChecks": [
+          {
+            "targetStart": 33.0,
+            "sourceMinusTarget": -2.802812,
+            "correlation": 0.917824,
+            "alternativeCorrelation": 0.284318
+          },
+          {
+            "targetStart": 37.0,
+            "sourceMinusTarget": -2.802812,
+            "correlation": 0.912,
+            "alternativeCorrelation": 0.543324
+          },
+          {
+            "targetStart": 66.0,
+            "sourceMinusTarget": -2.802812,
+            "correlation": 0.854895,
+            "alternativeCorrelation": 0.526593
+          },
+          {
+            "targetStart": 69.0,
+            "sourceMinusTarget": -32.802813,
+            "correlation": 0.645442,
+            "alternativeCorrelation": 0.315386
+          },
+          {
+            "targetStart": 77.0,
+            "sourceMinusTarget": -32.802813,
+            "correlation": 0.519217,
+            "alternativeCorrelation": 0.327247
+          },
+          {
+            "targetStart": 84.0,
+            "sourceMinusTarget": -32.802813,
+            "correlation": 0.35615,
+            "alternativeCorrelation": 0.189005
+          },
+          {
+            "targetStart": 88.0,
+            "sourceMinusTarget": 42.1975,
+            "correlation": 0.710583,
+            "alternativeCorrelation": 0.576725
+          },
+          {
+            "targetStart": 89.0,
+            "sourceMinusTarget": 42.1975,
+            "correlation": 0.776139,
+            "alternativeCorrelation": 0.583017
+          }
+        ],
+        "rowsAdded": 0,
+        "wordUnitsAdded": 0
+      }
+    }
+  ]
+}
