@@ -195,7 +195,7 @@
       ]
     },
     {
-      "usage": "逐字时间轴（同录音独立卡拉 OK）",
+      "usage": "历史逐字时间（尾段早期导入）",
       "provider": "Karaoke Mugen / puyo",
       "recordId": "de4d0507-2ac6-4672-adbe-7947a45199d7",
       "url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/de4d0507-2ac6-4672-adbe-7947a45199d7.ass",
@@ -213,7 +213,19 @@
       "format": "ASS karaoke",
       "sourceRevision": "eb32412cd1eeece03ed6a178f6ac79404413cd8b",
       "note": "原生 ASS 卡拉 OK 词组来源已按对应媒体和当前游戏录音逐段比对。罗马字唱法映射到现有显示；组内保留原定义的时间。",
-      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-karaoke-mugen-adopted.json"
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-karaoke-mugen-adopted.json",
+      "supersededBy": "reports/word-timing-search-2026-11-28-0201-choir-and-vocal-lag.json"
+    },
+    {
+      "usage": "逐句及逐字时间（尾声完整合唱、实装校时）",
+      "provider": "Karaoke Mugen / puyo",
+      "recordId": "de4d0507-2ac6-4672-adbe-7947a45199d7",
+      "url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/de4d0507-2ac6-4672-adbe-7947a45199d7.ass",
+      "format": "ASS karaoke",
+      "vocalId": 501,
+      "assetbundle": "vs_0201_01",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0201-choir-and-vocal-lag.json",
+      "note": "独立卡拉 ASS 以同一个游戏剪辑及 501 原唱逐段确认。尾声采用七组各自的唱次，补入两组原先未显示的合唱，按实唱纠正各组音节数。末段单独显示为「さ」的是上一句一个持续词尾，合回原句。用同录音 ASS 校准明显偏晚的旧时间段，采用可精确匹配的原生语音组。"
     }
   ]
 }

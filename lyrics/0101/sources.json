@@ -351,12 +351,15 @@
       "vocalId": 212,
       "assetbundle": "an_0101_01",
       "rows": [
-        21,
         24,
         28
       ],
-      "note": "确认同一演唱录音及游戏实际保留的剪辑位置，以上游原生单元和已采用原生时钟逐段核实；显示歌词、译文、注音、分唱保留。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth.json"
+      "note": "确认同一演唱录音及游戏实际保留的剪辑位置，以上游原生单元和已采用原生时钟逐段核实；显示歌词、译文、注音、分唱保留。 逐行使用原生时刻、当前剪辑段和实唱顺序。 本次剪辑复核撤回该旧来源在第 21 行的逐字映射。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-low-native-fifth.json",
+      "historicalRows": [
+        21
+      ],
+      "replacementEvidence": "reports/word-timing-search-2026-11-28-0101-native-delay.json"
     },
     {
       "usage": "逐字时间轴（同源行内补齐）",
@@ -373,6 +376,55 @@
       "wordUnits": 4,
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-inline-spellings.json",
       "note": "从当前行已采用的同一 QRC 词单位锁定该次唱段的时间。相同显示、同词异写及已有注音对应未覆盖词位，保留原词级粒度。"
+    },
+    {
+      "usage": "逐句与逐字时间（彰人／冬弥实装同录音）",
+      "provider": "QQ音乐 / 实装录音 / Another Vocal Album",
+      "recordId": "524236475",
+      "url": "https://y.qq.com/n/ryqq/songDetail/003I11Qf16E2mT",
+      "format": "QRC",
+      "vocalId": 212,
+      "assetbundle": "an_0101_01",
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0101-native-delay.json",
+      "note": "保留原生逐字形态，按实装男声版校准各段。在四份实装中逐个比对同演唱的完整版及剪口两侧。各版本均保留「進んで」并剪入「アー」，完整版的 Hey Yo 位于两段之间被剪掉的区间。移除这条独立字幕和对应译文，后续分唱按原唱句重新关联。"
+    },
+    {
+      "usage": "历史歌词片段（实装剪辑未保留）",
+      "provider": "旧歌词及 QQ 校对",
+      "recordId": null,
+      "note": "在四份实装中逐个比对同演唱的完整版及剪口两侧。各版本均保留「進んで」并剪入「アー」，完整版的 Hey Yo 位于两段之间被剪掉的区间。移除这条独立字幕和对应译文，后续分唱按原唱句重新关联。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0101-native-delay.json"
     }
   ]
 }
