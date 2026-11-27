@@ -1,0 +1,231 @@
+{
+  "date": "2026-11-27",
+  "scope": "核对第三次同文的独立扫色与原生首字。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 416,
+      "title": "limbo",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "427632134",
+              "title": "limbo",
+              "artists": [
+                "椎乃味醂",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003bb8BU1AKAqq",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/427632134/source.words.json",
+              "sha256": "06cd987eba8914e0068350953e7e49e11eacb5f981412e328fb7c139a9ea82b5",
+              "decision": "adopted_additional_units",
+              "reason": "第 2、3 次同文的独立卡拉扫色起、止两帧间距均 9.583 秒。对应 QRC 的两次词位间距在帧误差内，音频持续使用同一唱段相位。补第三次的原生「こ」，其端点紧接已有「の」。保留当前显示首点，仅裁切 1.424 ms。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "limbo 雄之助 春野 初音ミク on vocal カラオケ この場所で",
+              "requestUrl": "https://www.youtube.com/watch?v=4GSz6MiXQ14",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "4GSz6MiXQ14",
+              "source_url": "https://www.youtube.com/watch?v=4GSz6MiXQ14",
+              "title": "limbo on-vocal karaoke",
+              "artists": [
+                "椎乃味醂",
+                "初音未来"
+              ],
+              "format": "MP4 swept karaoke captions 24 fps",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "sha256": "81875480def90130f5d6ac9fb6b4dcfac1c1406dfd7135a3e80dbac5be71d40d",
+              "decision": "verified_same_occurrence",
+              "reason": "在前次实拉的完整卡拉视频中继续取得本次两个「こ」的独立着色帧，并用实装同录音固定偏移核对。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "vocalId": 954,
+        "assetbundle": "vs_0416_01",
+        "gameSHA256": "90e465a597063aac6e4b42a8e3ef38f8978e92fd37b0e0348475fcb2f3ec35d1",
+        "sampleRate": 3200,
+        "windowSeconds": 3,
+        "waveformWindows": [
+          {
+            "targetStart": 62.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.659114,
+            "alternativeCorrelation": 0.444935
+          },
+          {
+            "targetStart": 63.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.554255,
+            "alternativeCorrelation": 0.528264
+          },
+          {
+            "targetStart": 64.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.645325,
+            "alternativeCorrelation": 0.488042
+          },
+          {
+            "targetStart": 65.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.741482,
+            "alternativeCorrelation": 0.647191
+          },
+          {
+            "targetStart": 66.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.936794,
+            "alternativeCorrelation": 0.887947
+          },
+          {
+            "targetStart": 67.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.987202,
+            "alternativeCorrelation": 0.961616
+          },
+          {
+            "targetStart": 68.0,
+            "sourceMinusTarget": 68.782188,
+            "correlation": 0.987788,
+            "alternativeCorrelation": 0.968446
+          }
+        ],
+        "selectedJobId": "0416-954-vocaloid",
+        "stageSha256": "228dc99729365a73cf95c1fb7256eb59b96333637086965d47cd0e9f0469ae03",
+        "previousEvidence": "reports/word-timing-search-2026-11-27-native-mid-raw-boundary-followup.json",
+        "earlierPlaybackSha256": "6f6887394db3cbae30d4d9d7ae24b3ecd01e59f23a8dd512d41df15d44d87b3e",
+        "row": 15,
+        "bilingualRow": 17,
+        "adoptedNative": {
+          "sourceRow": 38,
+          "sourceUnit": 0,
+          "rawMilliseconds": [
+            133390,
+            133622
+          ],
+          "clock": [
+            0.999087305,
+            -68.529679872
+          ],
+          "projected": [
+            64.738576,
+            64.970364
+          ],
+          "usedWord": {
+            "from": 0,
+            "to": 1,
+            "start": 64.74,
+            "end": 64.970364
+          }
+        },
+        "nativeSecondOccurrenceWord": {
+          "from": 0,
+          "to": 1,
+          "start": 55.121362,
+          "end": 55.385121
+        },
+        "nativeInterOccurrenceDistances": [
+          9.617213999999997,
+          9.585243000000006
+        ],
+        "videoScan": {
+          "frameRate": 24,
+          "scaledVideoWidth": 600,
+          "cropLeftTopWidthHeight": [
+            102,
+            273,
+            80,
+            36
+          ],
+          "columns": [
+            "videoPts",
+            "こ blue pixels",
+            "の blue pixels",
+            "場 blue pixels"
+          ],
+          "interOccurrenceFrameDifferences": [
+            9.583,
+            9.583
+          ],
+          "events": [
+            {
+              "occurrence": "second",
+              "afterPrevFrame": [
+                123.75,
+                0,
+                0,
+                0
+              ],
+              "firstEvent": [
+                123.792,
+                27,
+                0,
+                0
+              ],
+              "beforeFollowingLetter": [
+                123.875,
+                110,
+                0,
+                0
+              ],
+              "followingEvent": [
+                123.917,
+                110,
+                72,
+                0
+              ]
+            },
+            {
+              "occurrence": "third",
+              "afterPrevFrame": [
+                133.333,
+                0,
+                0,
+                0
+              ],
+              "firstEvent": [
+                133.375,
+                20,
+                0,
+                0
+              ],
+              "beforeFollowingLetter": [
+                133.458,
+                99,
+                0,
+                0
+              ],
+              "followingEvent": [
+                133.5,
+                106,
+                33,
+                0
+              ]
+            }
+          ]
+        },
+        "adoptedWordUnits": 1,
+        "decision": "第 2、3 次同文的独立卡拉扫色起、止两帧间距均 9.583 秒。对应 QRC 的两次词位间距在帧误差内，音频持续使用同一唱段相位。补第三次的原生「こ」，其端点紧接已有「の」。保留当前显示首点，仅裁切 1.424 ms。"
+      }
+    }
+  ]
+}
