@@ -1,0 +1,586 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "0e1583f9",
+  "scope": "复核三个游戏歌曲的独立声乐转写、录音剪辑和遗漏的简短人声。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 684,
+      "title": "ファイター",
+      "wordTimingSearch": true,
+      "providers": {
+        "cover_score": {
+          "queries": [
+            {
+              "query": "ファイター Fighter jon-YAKITORY UST SVP VPR 配布",
+              "status": "ok",
+              "candidateIds": [
+                "1820",
+                "wzBxH-DMldQ"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1820",
+              "title": "Fighter - Miku version (noedit)",
+              "artists": [
+                "mimsynth（採譜）",
+                "jon-YAKITORY",
+                "初音ミク"
+              ],
+              "source_url": "https://vocaloader.app/sequences/1820",
+              "fetched": true,
+              "format": "SVP",
+              "sha256": "aec0fc961496c3eeaabf9ec173d6f95b05425eacd20870a9d210ff7813cde8f3",
+              "hasLyricWordUnits": true,
+              "decision": "verified_corroborating_score",
+              "reason": "实取四轨声乐工程。副歌中两个写为 fu 的词均连在全部フル無視中。目标位置另有 u 和续音，两处分别转写，其中第一处对应游戏实际保留的初音ミク应答。"
+            },
+            {
+              "id": "wzBxH-DMldQ",
+              "title": "[ ファイター ] Fighter / jon-YAKITORY feat. Kagamine Rin",
+              "artists": [
+                "EdXD1234（採譜）",
+                "jon-YAKITORY"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=wzBxH-DMldQ",
+              "scoreDistributionId": "9bdV0DgL/Fighter/Fighter.vpr",
+              "fetched": true,
+              "format": "VPR",
+              "sha256": "55f6b9dce0cc1e0cbd997b15726b54a9ddce2e55c9ae4a1a6c4be1cbf1e5e844",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_verified_native_note_timings",
+              "reason": "作者视频给公开项目目录。实际取得 Fighter.vpr，在实装初音ミク本次应答位置之外另记有末尾重复，两个都是独立的 fu。配合波形和原伴奏核对，只采用本次短版实际保留的第一个孤立 fu。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-variant-cut-followup.json",
+          "reports/word-timing-search-2026-11-27-native-high-official-word-cues.json"
+        ],
+        "priorPlaybackSha256": "2f0611f0a9ce0b1aa3a5091fcc1c6e46c140752d90aed9bfed98387724b49218",
+        "defaultGameVocalId": 1728,
+        "referenceGameVocalId": 1241,
+        "gameAssetbundle": "vs_0684_01",
+        "gameMediaSha256": "d59e5c2803ce24a8dee927527ed3369d97695ee33890aee62fed7c7951308a1b",
+        "originalMedia": {
+          "url": "https://www.youtube.com/watch?v=PkGyhX2HhQY",
+          "sha256": "33007d211041ef314b145dddf855d3d5539d1c2651398224310a4ae6daade039"
+        },
+        "officialInstrumentalSha256": "ab962193feb7f1f0b52f277281dad70d96a67b17f44fe69b02a0936d7274ac56",
+        "scoreClock": {
+          "bpm": 135,
+          "ticksPerBeat": 480,
+          "gameMinusScoreSeconds": 8.565,
+          "blindSearchScoreWindows": [
+            [
+              28,
+              46
+            ],
+            [
+              49,
+              62
+            ],
+            [
+              70,
+              86
+            ]
+          ],
+          "originalMinusSvpSeconds": [
+            -0.025,
+            -0.01,
+            -0.03
+          ],
+          "gameMinusSvpSeconds": [
+            8.565,
+            8.565,
+            8.56
+          ],
+          "gamePitchContrasts": [
+            0.6264,
+            0.65861,
+            0.49982
+          ],
+          "vprTargetNote": {
+            "track": "Main",
+            "index": 191,
+            "ticks": [
+              96960,
+              97320
+            ],
+            "label": "fu",
+            "midiPitch": 91
+          },
+          "excludedLaterVprRepeat": {
+            "track": "Main",
+            "index": 496,
+            "ticks": [
+              228480,
+              228840
+            ]
+          },
+          "scoreComparison": "135 BPM 主轨时钟由改变音高的邻段定出。两套声乐谱同时把本次应答排在约 89.778 秒，两者的后一次应答另有自己的位置。"
+        },
+        "localAudio": {
+          "sampleRateHz": 16000,
+          "bandHz": [
+            1200,
+            5000
+          ],
+          "gameIntervals": [
+            [
+              98.34,
+              98.49
+            ],
+            [
+              98.45,
+              98.64
+            ],
+            [
+              98.55,
+              98.71
+            ]
+          ],
+          "originalMinusGameSeconds": -8.591125,
+          "originalVsGameNcc": [
+            0.980213,
+            0.983365,
+            0.974411
+          ],
+          "officialInstrumentalMinusOriginalSeconds": -0.021375,
+          "originalInstrumentalIntervals": [
+            [
+              89.5,
+              89.75
+            ],
+            [
+              89.75,
+              89.95
+            ],
+            [
+              89.85,
+              90.1
+            ],
+            [
+              90.1,
+              90.37
+            ]
+          ],
+          "originalInstrumentalNcc": [
+            0.958045,
+            0.260868,
+            0.298242,
+            0.910813
+          ],
+          "interpretation": "原作者 MV 画面出现汽车音效字。该帧下实装与原始录音波形一致，官方原伴奏只是应答窗口出现明显残差，证明其中有另外录制的应答信号。"
+        },
+        "rows": [
+          {
+            "playbackRow": 18,
+            "text": "(Fuー！)",
+            "previousGameBoundsSeconds": [
+              98.34,
+              99.13
+            ],
+            "newGameBoundsSeconds": [
+              98.34,
+              99.13
+            ],
+            "wordUnits": [
+              {
+                "from": 1,
+                "to": 4,
+                "start": 98.343,
+                "end": 98.676
+              }
+            ],
+            "decision": "adopted_verified_native_note_timings"
+          }
+        ],
+        "newWordTimedRows": 1,
+        "newNativeUnits": 1,
+        "remainingLineOnlyRows": []
+      }
+    },
+    {
+      "musicId": 729,
+      "title": "LEMON MELON COOKIE",
+      "wordTimingSearch": true,
+      "providers": {
+        "cover_score": {
+          "queries": [
+            {
+              "query": "LEMON MELON COOKIE DORIDORI USTX DIBU TOONED CREW Frageles",
+              "status": "ok",
+              "candidateIds": [
+                "330219",
+                "1017",
+                "1191"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "330219",
+              "title": "LEMON MELON COOKIE USTX by DIBU",
+              "artists": [
+                "DIBU（採譜）",
+                "TAK / DORIDORI",
+                "春歌ナナ"
+              ],
+              "source_url": "https://bowlroll.net/file/330219",
+              "publicationVideo": "https://www.youtube.com/watch?v=iu4Ioft9ECU",
+              "fetched": true,
+              "format": "ZIP / USTX",
+              "sha256": "7479a915d1b4f01c48362461aefa71c7e968486eaa5bd4adcf5779b97ad77a9c",
+              "scoreSha256": "52dbc5b6b309dec896494caab7e9020eaeb7ff7cd87de2cd5a2e18b1c9ad79db",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_verified_native_note_timings",
+              "reason": "实取带七个声部的 USTX。sub2 轨开场为四个独立的どりどり音节。与原作者干声的两次活动区间及实装初音ミク录音核对映射。"
+            },
+            {
+              "id": "1017",
+              "title": "LEMON MELON COOKIE UST",
+              "artists": [
+                "Frageles（採譜）",
+                "TAK",
+                "Jesper"
+              ],
+              "source_url": "https://vocaloader.app/sequences/1017",
+              "fetched": true,
+              "format": "UST",
+              "sha256": "542c2f21a8920b5470e6113a3908cf23cbb266c60127fa4f807a1854a1c049d2",
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_target_absent",
+              "reason": "实取主轨。起头 2 秒均休止，之后才开始日文主声部，未记 DORIDORI。"
+            },
+            {
+              "id": "1191",
+              "title": "LEMON MELON COOKIE",
+              "artists": [
+                "TOONED CREW（採譜）",
+                "TAK"
+              ],
+              "source_url": "https://vocaloader.app/sequences/1191",
+              "fetched": true,
+              "format": "UST",
+              "sha256": "6f43707063580789b6ff6671bcee002e90756f83ef4be65754ebfe4af0e6598b",
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_target_absent",
+              "reason": "实取和声轨。首 12.167 秒休止；中部单独三个ど属于别处。"
+            },
+            {
+              "id": "330366",
+              "title": "LEMON MELON COOKIE UST",
+              "artists": [
+                "TOONED CREW（採譜）",
+                "TAK"
+              ],
+              "source_url": "https://bowlroll.net/file/330366",
+              "fetched": false,
+              "metadataFetched": true,
+              "format": "UST distribution page",
+              "hasLyricWordUnits": null,
+              "decision": "review_pending_access",
+              "reason": "原视频指向的工程下载页要求登录，页面可见，未取得该下载件。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-word-overlays.json",
+          "reports/word-timing-search-2026-11-27-native-high-karaoke-catalogs.json"
+        ],
+        "priorPlaybackSha256": "4127cf520d0f177c935efcc014d61dcf8cb9b01851fa8f01d285155d97524776",
+        "defaultGameVocalId": 2089,
+        "referenceGameVocalId": 1286,
+        "gameAssetbundle": "vs_0729_01",
+        "gameMediaSha256": "284452725ef90f9a363939b8f64e34afa260b9285461634c10d093a52dce93af",
+        "originalMedia": {
+          "url": "https://www.youtube.com/watch?v=5l8VZEyNRH8",
+          "sha256": "0b6a0d9e67009c2e6de7a1e8d371aab77254da48531ac4e9302af86c1b96115f"
+        },
+        "authorDryVocal": {
+          "id": "1cEvgBiLVOsK_niUoe_kuDp0qTR3mI3y9",
+          "sha256": "f4d5aa4de3f4ec39e1c654598c599fd141ea8ae1e89fe17496126b20bc3b337e"
+        },
+        "scoreClock": {
+          "bpm": 180,
+          "ticksPerBeat": 480,
+          "gameMinusScoreSeconds": 9.0,
+          "earlyMainScoreBandsSeconds": [
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              12
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "bestGameMinusScoreMainSeconds": [
+            9.035,
+            9.025,
+            9.015
+          ],
+          "bestArtistMinusScoreMainSeconds": [
+            0.39,
+            0.385,
+            0.37
+          ],
+          "bestDryVocalMinusScoreMainSeconds": [
+            0.015,
+            0.015,
+            0.01
+          ],
+          "targetTrack": "sub2",
+          "targetNativeNotes": [
+            {
+              "mora": "ど",
+              "ticks": [
+                1920,
+                2040
+              ],
+              "pitch": 71
+            },
+            {
+              "mora": "り",
+              "ticks": [
+                2040,
+                2340
+              ],
+              "pitch": 71
+            },
+            {
+              "mora": "ど",
+              "ticks": [
+                2400,
+                2520
+              ],
+              "pitch": 76
+            },
+            {
+              "mora": "り",
+              "ticks": [
+                2520,
+                2820
+              ],
+              "pitch": 76
+            }
+          ],
+          "dryVocalActivity": "相对干声的两对音节中，第一组约在 1.32–1.54 秒可见明显声学活动，第二组 1.66 秒开始。两组分别对应独立轨开始 1.333 与 1.667 秒。"
+        },
+        "localAudio": {
+          "sampleRateHz": 16000,
+          "bandHz": [
+            200,
+            4000
+          ],
+          "gameIntervals": [
+            [
+              10.37,
+              10.63
+            ],
+            [
+              10.49,
+              10.74
+            ],
+            [
+              10.68,
+              10.89
+            ],
+            [
+              10.8,
+              10.97
+            ]
+          ],
+          "dryVocalMinusGameSeconds": [
+            -9.0,
+            -9.0,
+            -9.0,
+            -9.0
+          ],
+          "dryVocalVsGameNcc": [
+            0.489411,
+            0.392582,
+            0.526965,
+            0.349597
+          ],
+          "sameBeginningAcrossVersionsEvidence": "reports/word-timing-search-2026-11-27-native-high-original-spelling.json",
+          "interpretation": "目标相同原唱使用四个独立声乐事件。原视频标签整体上屏只作为定位交叉检查，未作各音节时间。"
+        },
+        "rows": [
+          {
+            "playbackRow": 0,
+            "text": "DORIDORI",
+            "previousGameBoundsSeconds": [
+              10.318,
+              10.892
+            ],
+            "newGameBoundsSeconds": [
+              10.318,
+              10.958
+            ],
+            "wordUnits": [
+              {
+                "from": 0,
+                "to": 2,
+                "start": 10.333,
+                "end": 10.417
+              },
+              {
+                "from": 2,
+                "to": 4,
+                "start": 10.417,
+                "end": 10.625
+              },
+              {
+                "from": 4,
+                "to": 6,
+                "start": 10.667,
+                "end": 10.75
+              },
+              {
+                "from": 6,
+                "to": 8,
+                "start": 10.75,
+                "end": 10.958
+              }
+            ],
+            "decision": "adopted_verified_native_note_timings"
+          }
+        ],
+        "newWordTimedRows": 1,
+        "newNativeUnits": 4,
+        "remainingLineOnlyRows": []
+      }
+    },
+    {
+      "musicId": 811,
+      "title": "ヘレディティ",
+      "wordTimingSearch": true,
+      "providers": {
+        "cover_score": {
+          "queries": [
+            {
+              "query": "ヘレディティ Heredity Satsuki VSQx cover EdXD1234 エンドコンテンツ ラララ",
+              "status": "ok",
+              "candidateIds": [
+                "9-lMIq0KwK0",
+                "1060337"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "9-lMIq0KwK0",
+              "indexRecordId": "1060337",
+              "title": "[ ヘレディティ ] Heredity / Satsuki feat. Megurine Luka, Hatsune Miku, Kagamine Len/Rin, MEIKO, KAITO",
+              "artists": [
+                "EdXD1234（翻唱／採譜）",
+                "サツキ"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=9-lMIq0KwK0",
+              "metadataFetched": true,
+              "metadataSha256": "6225d2730d660725f63ac06945e2a05febf597865e3cb2a322ac27200f5b8f33",
+              "fetched": true,
+              "format": "cover music video",
+              "scoreFetched": false,
+              "scoreShareId": "9bdV0DgL",
+              "mediaSha256": "20c1fade6bc0f47e3d3d06ba17446dcc8703cc5d9d67e3e84b81ddaa6bd79f5b",
+              "hasLyricWordUnits": false,
+              "decision": "cover_score_listed_without_target_file",
+              "reason": "翻唱确有自制 VSQx 的署名。下载链接打开的是可读的通用项目目录，本次目录中未找到 Heredity／ヘレディティ 文件。实际取得的翻唱视频使用原作 MV 画面，片尾抽查 242–257 秒未见哼唱的独立文字、钢琴卷帘或着色标记。"
+            },
+            {
+              "id": "493362",
+              "title": "ヘレディティ",
+              "artists": [
+                "朝香たま",
+                "初音ミク",
+                "足立レイ"
+              ],
+              "source_url": "https://vocadb.net/S/493362",
+              "fetched": false,
+              "format": "index metadata",
+              "hasLyricWordUnits": null,
+              "decision": "rejected_different_song",
+              "reason": "同日文标题。作者与歌手均与本曲不同。"
+            }
+          ]
+        },
+        "creator_release_files": {
+          "queries": [
+            {
+              "query": "ヘレディティ サツキ sm46725710 inst Dropbox UST VSQx",
+              "status": "download_timeout",
+              "candidateIds": [
+                "7q1iy342raushm4596px4"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "7q1iy342raushm4596px4",
+              "title": "ヘレディティ 作者公开伴奏目录",
+              "artists": [
+                "サツキ"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm46725710",
+              "fetched": false,
+              "format": "Dropbox folder ZIP",
+              "hasLyricWordUnits": null,
+              "decision": "review_pending_download_timeout",
+              "reason": "原作者视频将共享目录说明为伴奏。请求返回整包，限时内未取得完整目录档案，不能从未完成传输判断是否有歌词轴。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-karaoke-cue-verification.json",
+          "reports/word-timing-search-2026-11-27-native-variant-cut-followup.json"
+        ],
+        "reviewedGameVocalIds": [
+          1855,
+          2077
+        ],
+        "searchedIndexSha256": "60523cb7ad37f9243de2c055f892fa03f5e00a88cd6e602a9bdd46a8ab35e4a2",
+        "remainingLineOnlyRows": [
+          14,
+          36
+        ],
+        "rowDispositions": [
+          {
+            "playbackRow": 14,
+            "text": "エンドコンテンツ！？",
+            "gameRangeSeconds": [
+              58.784,
+              59.127
+            ],
+            "decision": "hold_vocal_occurrence_removed_in_game_edit",
+            "reason": "此前分别复核两个实装，原生短句在游戏回接以前已结束。新翻唱工程未实取，视频未提供能够改判的同一次发声时刻。"
+          },
+          {
+            "playbackRow": 36,
+            "text": "ラララ…",
+            "gameRangeSeconds": [
+              123.42,
+              128.37
+            ],
+            "decision": "hold_missing_verified_word_units",
+            "reason": "此前同录音卡拉未标哼唱。此次实取的翻唱画面同样没有独立词点。"
+          }
+        ]
+      }
+    }
+  ]
+}
