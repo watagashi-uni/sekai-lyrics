@@ -1,0 +1,251 @@
+{
+  "date": "2026-11-27",
+  "scope": "核对孤立首音的原生歌词顺序与当前游戏坐标，保守延长对应显示行以容纳真实逐字。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 168,
+      "title": "ダーリンダンス",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ダーリンダンス 0168 MORE MORE JUMP! 駄 467443944",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "467443944",
+                  "title": "ダーリンダンス",
+                  "artists": [
+                    "MORE MORE JUMP！"
+                  ],
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002nRuGl4WUWA6",
+                  "fetched": true,
+                  "format": "QRC",
+                  "hasLyricWordUnits": true,
+                  "wordUnits": 1,
+                  "decision": "adopted_unconsumed_first_vowel",
+                  "reason": "当前分唱行把原歌词第一音节单独显示。游戏原生 QRC 的首个駄和同录音 ASS 的首个 da 分别独立落在后续四个ダ之前。只延长这条孤立行的显示终点，补回未使用的原生单元。",
+                  "nativeQrcSha256": "08a4c0d0ec88e88fbe5a4cfcb597b60f858e9a2595c43710a40fbada63a069b7",
+                  "qrcXmlSha256": "9c4c404b60c67ebec10c43f5e2229f66cf69cd4bc2693855d832134b26617969",
+                  "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443944/source.words.json"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "467443944",
+              "title": "ダーリンダンス",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002nRuGl4WUWA6",
+              "fetched": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "wordUnits": 1,
+              "decision": "adopted_unconsumed_first_vowel",
+              "reason": "当前分唱行把原歌词第一音节单独显示。游戏原生 QRC 的首个駄和同录音 ASS 的首个 da 分别独立落在后续四个ダ之前。只延长这条孤立行的显示终点，补回未使用的原生单元。",
+              "nativeQrcSha256": "08a4c0d0ec88e88fbe5a4cfcb597b60f858e9a2595c43710a40fbada63a069b7",
+              "qrcXmlSha256": "9c4c404b60c67ebec10c43f5e2229f66cf69cd4bc2693855d832134b26617969",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443944/source.words.json"
+            }
+          ],
+          "reviewedSavedRecords": [
+            {
+              "id": "467443944",
+              "title": "ダーリンダンス",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002nRuGl4WUWA6",
+              "fetched": true,
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "wordUnits": 1,
+              "decision": "adopted_additional_units",
+              "reason": "当前分唱行把原歌词第一音节单独显示。游戏原生 QRC 的首个駄和同录音 ASS 的首个 da 分别独立落在后续四个ダ之前。只延长这条孤立行的显示终点，补回未使用的原生单元。",
+              "nativeQrcSha256": "08a4c0d0ec88e88fbe5a4cfcb597b60f858e9a2595c43710a40fbada63a069b7",
+              "qrcXmlSha256": "9c4c404b60c67ebec10c43f5e2229f66cf69cd4bc2693855d832134b26617969",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443944/source.words.json",
+              "fetchedFromArchive": true,
+              "nativeSourceUnitCount": 838
+            }
+          ]
+        },
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "ダーリンダンス 0168 MORE MORE JUMP! 駄 7df60c0d-73dc-4b0f-893d-039472d885ad",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "7df60c0d-73dc-4b0f-893d-039472d885ad",
+                  "title": "ダーリンダンス",
+                  "artists": [
+                    "MORE MORE JUMP!",
+                    "初音ミク"
+                  ],
+                  "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/7df60c0d-73dc-4b0f-893d-039472d885ad.ass",
+                  "fetched": true,
+                  "format": "ASS",
+                  "hasLyricWordUnits": true,
+                  "subtitleAuthor": "puyo",
+                  "decision": "same_recording_preceding_word_and_distinct_unit_verified",
+                  "reason": "同版 ASS 物理第 55 行先出现 pap/pa，下一行第一个 da 晚于旧显示终点。之后的四个 da 与下一分唱行中已有的四个ダ顺序一致。",
+                  "subtitleSha256": "1fd01f4a40a0498d4c99557e26c54accd4159aa41f1e7fe9c0bb50853b7ad644",
+                  "rawEvidence": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/7df60c0d-73dc-4b0f-893d-039472d885ad.ass"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "7df60c0d-73dc-4b0f-893d-039472d885ad",
+              "title": "ダーリンダンス",
+              "artists": [
+                "MORE MORE JUMP!",
+                "初音ミク"
+              ],
+              "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/7df60c0d-73dc-4b0f-893d-039472d885ad.ass",
+              "fetched": true,
+              "format": "ASS",
+              "hasLyricWordUnits": true,
+              "subtitleAuthor": "puyo",
+              "decision": "same_recording_preceding_word_and_distinct_unit_verified",
+              "reason": "同版 ASS 物理第 55 行先出现 pap/pa，下一行第一个 da 晚于旧显示终点。之后的四个 da 与下一分唱行中已有的四个ダ顺序一致。",
+              "subtitleSha256": "1fd01f4a40a0498d4c99557e26c54accd4159aa41f1e7fe9c0bb50853b7ad644",
+              "rawEvidence": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/7df60c0d-73dc-4b0f-893d-039472d885ad.ass"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "stageSelectedVocalId": 589,
+        "stageArtifact": {
+          "sha256": "86cfb16bed5c22933e23f45a0add95b71f961dc202b86416a0f33c867bb28a39",
+          "selected_job_id": "0168-589-sekai",
+          "duration": 111.91325,
+          "time_origin": "selected_game_recording_start_including_pre_roll",
+          "job_id": "0168-589-sekai",
+          "rendition_key": "sekai",
+          "lyrics_version": "game",
+          "revision": 5
+        },
+        "stagePath": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0168",
+        "additionalAudioReview": {
+          "sampleRateHz": 12000,
+          "karaokeAudioSha256": "0ef1f5838bde77a1aff6fff43abe08ea418aafbc3eb371df3076a34829901bd8",
+          "gameAudioSha256": "9a768980dab50ee33565206fd4def19f9a0845d87f0e89e90b650f43e5de71c5",
+          "sameRecordingSourceMinusGameSeconds": -9.363083,
+          "voiceBandHz": [
+            800,
+            2000
+          ],
+          "comparison": [
+            {
+              "channel": "mono",
+              "bandHz": [
+                800,
+                2000
+              ],
+              "gameSeconds": [
+                68.05,
+                68.56
+              ],
+              "expectedSourceMinusGameSeconds": -9.3631,
+              "maxSourceMinusGameSeconds": -9.363083,
+              "correlation": 0.981052
+            },
+            {
+              "channel": "mono",
+              "bandHz": [
+                800,
+                2000
+              ],
+              "gameSeconds": [
+                68.1,
+                68.56
+              ],
+              "expectedSourceMinusGameSeconds": -9.3631,
+              "maxSourceMinusGameSeconds": -9.363083,
+              "correlation": 0.981528
+            },
+            {
+              "channel": "mono",
+              "bandHz": [
+                800,
+                2000
+              ],
+              "gameSeconds": [
+                68.73,
+                69.12
+              ],
+              "expectedSourceMinusGameSeconds": -9.3631,
+              "maxSourceMinusGameSeconds": -9.363083,
+              "correlation": 0.97523
+            },
+            {
+              "channel": "mono",
+              "bandHz": [
+                800,
+                2000
+              ],
+              "gameSeconds": [
+                68.1,
+                69.48
+              ],
+              "expectedSourceMinusGameSeconds": -9.3631,
+              "maxSourceMinusGameSeconds": -9.363083,
+              "correlation": 0.976066
+            }
+          ]
+        },
+        "rows": [
+          {
+            "playbackRow": 23,
+            "bilingualRow": 23,
+            "previousGameDisplaySeconds": [
+              68.099,
+              68.564
+            ],
+            "gameDisplaySeconds": [
+              68.099,
+              68.907213
+            ],
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 68.739323,
+                "end": 68.907213
+              }
+            ],
+            "qrcSourceRow": 26,
+            "qrcWordIndex": 0,
+            "qrcMillis": [
+              60337,
+              60505
+            ],
+            "followingGameRow": 24,
+            "followingGameRowAlreadyTimedAtStart": 68.907213,
+            "sharedDisplaySeconds": [
+              68.564,
+              68.907213
+            ],
+            "wordTimeOverlap": false,
+            "karaokeSourceAudioFirstDaSeconds": 59.44,
+            "karaokeGameTimeFirstDaSeconds": 68.803083,
+            "karaokeAssPhysicalLineOneBased": 56,
+            "enhancedLrcPreservedExistingInterval": "[01:08.739] 駄逐字区间 68.739–68.907"
+          }
+        ],
+        "wordTimedRowsBefore": 37,
+        "wordTimedRowsAfter": 38,
+        "remainingLineOnlyRows": []
+      }
+    }
+  ]
+}

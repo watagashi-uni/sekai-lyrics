@@ -1,0 +1,714 @@
+{
+  "date": "2026-11-27",
+  "scope": "以游戏实装初音ミク版核对相同录音及游戏剪接，再把每次原生拟声导入共用时间轴。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 199,
+      "title": "ゴーストルール",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ゴーストルール 初音ミク ゲーム音源 467 逐字 108344848",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "108344848",
+                  "title": "ゴーストルール (幽灵法则)",
+                  "artists": [
+                    "DECO*27",
+                    "初音未来"
+                  ],
+                  "source_url": "https://y.qq.com/n/ryqq/songDetail/002qDDrz0tDRrA",
+                  "fetched": true,
+                  "format": "qrc",
+                  "hasLyricWordUnits": true,
+                  "nativeSourceUnitCount": 672,
+                  "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/108344848/source.words.json",
+                  "fetchedFromArchive": true,
+                  "decision": "adopted_verified_playable_miku_source",
+                  "reason": "原唱 QRC 的三个词单位由原唱游戏音轨和同一发行录音的 ASS 第 28 行复核，现有增强 LRC 已保留相同区间。仅延长独立显示的原行末端以容纳三单位。",
+                  "artifactSha256": "09e0b3a13962fc12d991e761b9a8714aa22eedf9167da29900fea946776e71f8"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "108344848",
+              "title": "ゴーストルール (幽灵法则)",
+              "artists": [
+                "DECO*27",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002qDDrz0tDRrA",
+              "fetched": true,
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "nativeSourceUnitCount": 672,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/108344848/source.words.json",
+              "fetchedFromArchive": true,
+              "decision": "adopted_verified_playable_miku_source",
+              "reason": "原唱 QRC 的三个词单位由原唱游戏音轨和同一发行录音的 ASS 第 28 行复核，现有增强 LRC 已保留相同区间。仅延长独立显示的原行末端以容纳三单位。",
+              "artifactSha256": "09e0b3a13962fc12d991e761b9a8714aa22eedf9167da29900fea946776e71f8"
+            }
+          ]
+        },
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "ゴーストルール 初音ミク ゲーム音源 467 逐字 a4e30dc0-161a-41ee-981e-b5eb0aa27f90",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "a4e30dc0-161a-41ee-981e-b5eb0aa27f90",
+                  "title": "ゴーストルール",
+                  "artists": [
+                    "初音ミク"
+                  ],
+                  "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.ass",
+                  "fetched": true,
+                  "format": "ASS",
+                  "hasLyricWordUnits": true,
+                  "wordUnits": 7,
+                  "rawEvidence": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.ass",
+                  "decision": "adopted_compatible_shared_game_timing",
+                  "reason": "原唱唱源与游戏 vocalId 467 的实际录音分段对应；使用六次独立 ASS 原生短词。按当前共享显示时间选入有界词位，延音超出旧时间范围时用原生起点。",
+                  "subtitleAuthor": "BeVox",
+                  "subtitleSha256": "46f793a9fc9687a29036943db0ef03ed3523d6ffe3fc0a8a17d36b7999a27053",
+                  "sourceMedia": "https://kara.moe/downloads/medias/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.mp4",
+                  "sourceMediaSha256": "b74bc67d0602cf33ec26b7621c7ff3c681d4c610e0515192417830314ed437a5"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "a4e30dc0-161a-41ee-981e-b5eb0aa27f90",
+              "title": "ゴーストルール",
+              "artists": [
+                "初音ミク"
+              ],
+              "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.ass",
+              "fetched": true,
+              "format": "ASS",
+              "hasLyricWordUnits": true,
+              "wordUnits": 7,
+              "rawEvidence": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.ass",
+              "decision": "adopted_compatible_shared_game_timing",
+              "reason": "原唱唱源与游戏 vocalId 467 的实际录音分段对应；使用六次独立 ASS 原生短词。按当前共享显示时间选入有界词位，延音超出旧时间范围时用原生起点。",
+              "subtitleAuthor": "BeVox",
+              "subtitleSha256": "46f793a9fc9687a29036943db0ef03ed3523d6ffe3fc0a8a17d36b7999a27053",
+              "sourceMedia": "https://kara.moe/downloads/medias/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.mp4",
+              "sourceMediaSha256": "b74bc67d0602cf33ec26b7621c7ff3c681d4c610e0515192417830314ed437a5"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "actualSourceGameVocalId": 467,
+        "sourceGameAsset": "vs_0199_01",
+        "defaultSharedTimelineVocalId": 588,
+        "sourceGameAudioURL": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0199_01/vs_0199_01.mp3",
+        "gameMikuAudioSha256": "930e32b1346abc7fbc1110a31f6ec00df8dfc0e7dc9ae233fd551f1537233a49",
+        "gameDefaultAudioSha256": "c0fff130a47f8d9f05af83459ce091854527345dc4f9811e43ce5bbbaa980153",
+        "masterAndRecordingEvidence": "reports/word-timing-search-2026-11-27-native-recording-version-recheck.json",
+        "rows": [
+          {
+            "row": 9,
+            "bilingualRow": 9,
+            "previousGameDisplaySeconds": [
+              43.105,
+              44.867
+            ],
+            "gameDisplaySeconds": [
+              43.105,
+              49.356988
+            ],
+            "verifiedIndependentPerformanceSource": {
+              "assPhysicalLine": 28,
+              "tokens": [
+                [
+                  "su",
+                  41.08,
+                  41.25
+                ],
+                [
+                  "tei",
+                  41.25,
+                  45.5
+                ]
+              ],
+              "sourceMinusGameAtTarget": -4.266875
+            },
+            "qrcSourceRow": 11,
+            "qrcSourceIndices": [
+              7,
+              8,
+              9
+            ],
+            "nativeQrcMillis": [
+              [
+                41234,
+                41395
+              ],
+              [
+                41395,
+                43967
+              ],
+              [
+                43967,
+                45232
+              ]
+            ],
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 45.357565,
+                "end": 45.518622
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 45.518622,
+                "end": 48.091538
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 48.091538,
+                "end": 49.356988
+              }
+            ],
+            "retainedEnhancedLrcLine": 12,
+            "precedingWordEnd": 45.357565,
+            "followingLineStart": 49.779139
+          },
+          {
+            "row": 15,
+            "bilingualRow": 15,
+            "gameDisplaySeconds": [
+              61.327,
+              64.135
+            ],
+            "assPhysicalLine": 36,
+            "audioMapping": {
+              "wholeSourceMatches": [
+                {
+                  "targetStart": 60.0,
+                  "sourceMinusTarget": -4.267188,
+                  "correlation": 0.414138,
+                  "alternativeCorrelation": 0.35765
+                },
+                {
+                  "targetStart": 61.0,
+                  "sourceMinusTarget": -4.267188,
+                  "correlation": 0.488654,
+                  "alternativeCorrelation": 0.414916
+                },
+                {
+                  "targetStart": 62.0,
+                  "sourceMinusTarget": -4.267188,
+                  "correlation": 0.40747,
+                  "alternativeCorrelation": 0.378641
+                },
+                {
+                  "targetStart": 63.0,
+                  "sourceMinusTarget": 52.875312,
+                  "correlation": 0.373153,
+                  "alternativeCorrelation": 0.338926
+                },
+                {
+                  "targetStart": 64.0,
+                  "sourceMinusTarget": 52.87625,
+                  "correlation": 0.426349,
+                  "alternativeCorrelation": 0.38725
+                }
+              ],
+              "matchingOffsetPointSeconds": -4.267188,
+              "exactOffsetWindowCount": 3
+            },
+            "adoptedUnits": [
+              {
+                "unitLabel": "WOOOH",
+                "sourceInterval": [
+                  57.23,
+                  61.23
+                ],
+                "projectedGameInterval": [
+                  61.497188,
+                  65.497188
+                ],
+                "displaySpan": [
+                  3,
+                  6
+                ],
+                "endRetained": false,
+                "word": {
+                  "from": 3,
+                  "to": 6,
+                  "start": 61.497188,
+                  "end": 61.497188
+                }
+              }
+            ],
+            "unboundUnits": [
+              {
+                "unitLabel": "SAY",
+                "sourceInterval": [
+                  56.89,
+                  57.23
+                ],
+                "projectedGameInterval": [
+                  61.157188,
+                  61.497188
+                ],
+                "displaySpan": [
+                  0,
+                  2
+                ],
+                "reason": "native onset precedes retained display window"
+              }
+            ],
+            "retainedEnhancedLrcWholeGroupLine": 18,
+            "retainedGroupText": "Wow"
+          },
+          {
+            "row": 17,
+            "bilingualRow": 17,
+            "gameDisplaySeconds": [
+              65.905,
+              68.573
+            ],
+            "assPhysicalLine": 38,
+            "audioMapping": {
+              "wholeSourceMatches": [
+                {
+                  "targetStart": 65.0,
+                  "sourceMinusTarget": -4.268125,
+                  "correlation": 0.50408,
+                  "alternativeCorrelation": 0.48568
+                },
+                {
+                  "targetStart": 66.0,
+                  "sourceMinusTarget": -4.267188,
+                  "correlation": 0.483954,
+                  "alternativeCorrelation": 0.432565
+                },
+                {
+                  "targetStart": 67.0,
+                  "sourceMinusTarget": -4.267188,
+                  "correlation": 0.405023,
+                  "alternativeCorrelation": 0.38829
+                },
+                {
+                  "targetStart": 68.0,
+                  "sourceMinusTarget": 52.875312,
+                  "correlation": 0.346476,
+                  "alternativeCorrelation": 0.342808
+                }
+              ],
+              "matchingOffsetPointSeconds": -4.267188,
+              "exactOffsetWindowCount": 3
+            },
+            "adoptedUnits": [
+              {
+                "unitLabel": "WOOOH",
+                "sourceInterval": [
+                  61.86,
+                  65.76
+                ],
+                "projectedGameInterval": [
+                  66.127188,
+                  70.027188
+                ],
+                "displaySpan": [
+                  3,
+                  6
+                ],
+                "endRetained": false,
+                "word": {
+                  "from": 3,
+                  "to": 6,
+                  "start": 66.127188,
+                  "end": 66.127188
+                }
+              }
+            ],
+            "unboundUnits": [
+              {
+                "unitLabel": "SAY",
+                "sourceInterval": [
+                  61.48,
+                  61.86
+                ],
+                "projectedGameInterval": [
+                  65.747188,
+                  66.127188
+                ],
+                "displaySpan": [
+                  0,
+                  2
+                ],
+                "reason": "native onset precedes retained display window"
+              }
+            ],
+            "updatedEnhancedLrcLine": 20
+          },
+          {
+            "row": 41,
+            "bilingualRow": 41,
+            "gameDisplaySeconds": [
+              120.727,
+              122.171
+            ],
+            "assPhysicalLine": 89,
+            "audioMapping": {
+              "wholeSourceMatches": [
+                {
+                  "targetStart": 119.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.414438,
+                  "alternativeCorrelation": 0.240578
+                },
+                {
+                  "targetStart": 120.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.451933,
+                  "alternativeCorrelation": 0.259565
+                },
+                {
+                  "targetStart": 121.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.421141,
+                  "alternativeCorrelation": 0.318929
+                },
+                {
+                  "targetStart": 122.0,
+                  "sourceMinusTarget": 57.434375,
+                  "correlation": 0.354207,
+                  "alternativeCorrelation": 0.299476
+                },
+                {
+                  "targetStart": 123.0,
+                  "sourceMinusTarget": 57.450625,
+                  "correlation": 0.366566,
+                  "alternativeCorrelation": 0.279228
+                }
+              ],
+              "matchingOffsetPointSeconds": 57.446562,
+              "exactOffsetWindowCount": 5
+            },
+            "adoptedUnits": [
+              {
+                "unitLabel": "WOOOH",
+                "sourceInterval": [
+                  178.43,
+                  182.33
+                ],
+                "projectedGameInterval": [
+                  120.983438,
+                  124.883438
+                ],
+                "displaySpan": [
+                  3,
+                  6
+                ],
+                "endRetained": false,
+                "word": {
+                  "from": 3,
+                  "to": 6,
+                  "start": 120.983438,
+                  "end": 120.983438
+                }
+              }
+            ],
+            "unboundUnits": [
+              {
+                "unitLabel": "SAY",
+                "sourceInterval": [
+                  178.07,
+                  178.43
+                ],
+                "projectedGameInterval": [
+                  120.623438,
+                  120.983438
+                ],
+                "displaySpan": [
+                  0,
+                  2
+                ],
+                "reason": "native onset precedes retained display window"
+              }
+            ],
+            "updatedEnhancedLrcLine": 45
+          },
+          {
+            "row": 43,
+            "bilingualRow": 43,
+            "gameDisplaySeconds": [
+              124.48,
+              127.467
+            ],
+            "assPhysicalLine": 91,
+            "audioMapping": {
+              "wholeSourceMatches": [
+                {
+                  "targetStart": 123.0,
+                  "sourceMinusTarget": 57.450625,
+                  "correlation": 0.366566,
+                  "alternativeCorrelation": 0.279228
+                },
+                {
+                  "targetStart": 124.0,
+                  "sourceMinusTarget": 57.4475,
+                  "correlation": 0.400568,
+                  "alternativeCorrelation": 0.35549
+                },
+                {
+                  "targetStart": 125.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.411083,
+                  "alternativeCorrelation": 0.318382
+                },
+                {
+                  "targetStart": 126.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.356606,
+                  "alternativeCorrelation": 0.255339
+                },
+                {
+                  "targetStart": 127.0,
+                  "sourceMinusTarget": 57.448125,
+                  "correlation": 0.355528,
+                  "alternativeCorrelation": 0.256885
+                }
+              ],
+              "matchingOffsetPointSeconds": 57.4475,
+              "exactOffsetWindowCount": 5
+            },
+            "adoptedUnits": [
+              {
+                "unitLabel": "SAY",
+                "sourceInterval": [
+                  182.59,
+                  183.0
+                ],
+                "projectedGameInterval": [
+                  125.1425,
+                  125.5525
+                ],
+                "displaySpan": [
+                  0,
+                  2
+                ],
+                "endRetained": true,
+                "word": {
+                  "from": 0,
+                  "to": 2,
+                  "start": 125.1425,
+                  "end": 125.5525
+                }
+              },
+              {
+                "unitLabel": "WOOOH",
+                "sourceInterval": [
+                  183.0,
+                  186.92
+                ],
+                "projectedGameInterval": [
+                  125.5525,
+                  129.4725
+                ],
+                "displaySpan": [
+                  3,
+                  6
+                ],
+                "endRetained": false,
+                "word": {
+                  "from": 3,
+                  "to": 6,
+                  "start": 125.5525,
+                  "end": 125.5525
+                }
+              }
+            ],
+            "unboundUnits": [],
+            "updatedEnhancedLrcLine": 47
+          },
+          {
+            "row": 45,
+            "bilingualRow": 45,
+            "gameDisplaySeconds": [
+              129.887,
+              132.734
+            ],
+            "assPhysicalLine": 93,
+            "audioMapping": {
+              "wholeSourceMatches": [
+                {
+                  "targetStart": 129.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.427717,
+                  "alternativeCorrelation": 0.261465
+                },
+                {
+                  "targetStart": 130.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.460006,
+                  "alternativeCorrelation": 0.318205
+                },
+                {
+                  "targetStart": 131.0,
+                  "sourceMinusTarget": 57.447812,
+                  "correlation": 0.372452,
+                  "alternativeCorrelation": 0.285804
+                },
+                {
+                  "targetStart": 132.0,
+                  "sourceMinusTarget": 48.305,
+                  "correlation": 0.389618,
+                  "alternativeCorrelation": 0.333277
+                }
+              ],
+              "matchingOffsetPointSeconds": 57.446562,
+              "exactOffsetWindowCount": 3
+            },
+            "adoptedUnits": [
+              {
+                "unitLabel": "WOOOH",
+                "sourceInterval": [
+                  187.56,
+                  191.46
+                ],
+                "projectedGameInterval": [
+                  130.113438,
+                  134.013438
+                ],
+                "displaySpan": [
+                  3,
+                  6
+                ],
+                "endRetained": false,
+                "word": {
+                  "from": 3,
+                  "to": 6,
+                  "start": 130.113438,
+                  "end": 130.113438
+                }
+              }
+            ],
+            "unboundUnits": [
+              {
+                "unitLabel": "SAY",
+                "sourceInterval": [
+                  187.2,
+                  187.56
+                ],
+                "projectedGameInterval": [
+                  129.753438,
+                  130.113438
+                ],
+                "displaySpan": [
+                  0,
+                  2
+                ],
+                "reason": "native onset precedes retained display window"
+              }
+            ],
+            "retainedEnhancedLrcWholeGroupLine": 49,
+            "retainedGroupText": "Wow"
+          },
+          {
+            "row": 47,
+            "bilingualRow": 47,
+            "gameDisplaySeconds": [
+              134.506,
+              137.293
+            ],
+            "assPhysicalLine": 95,
+            "audioMapping": {
+              "wholeSourceMatches": [
+                {
+                  "targetStart": 134.0,
+                  "sourceMinusTarget": 57.4475,
+                  "correlation": 0.43047,
+                  "alternativeCorrelation": 0.400636
+                },
+                {
+                  "targetStart": 135.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.357645,
+                  "alternativeCorrelation": 0.306457
+                },
+                {
+                  "targetStart": 136.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.352876,
+                  "alternativeCorrelation": 0.268874
+                },
+                {
+                  "targetStart": 137.0,
+                  "sourceMinusTarget": 57.446562,
+                  "correlation": 0.309943,
+                  "alternativeCorrelation": 0.212114
+                }
+              ],
+              "matchingOffsetPointSeconds": 57.446562,
+              "exactOffsetWindowCount": 4
+            },
+            "adoptedUnits": [
+              {
+                "unitLabel": "WOOOH",
+                "sourceInterval": [
+                  192.13,
+                  195.86
+                ],
+                "projectedGameInterval": [
+                  134.683438,
+                  138.413438
+                ],
+                "displaySpan": [
+                  3,
+                  6
+                ],
+                "endRetained": false,
+                "word": {
+                  "from": 3,
+                  "to": 6,
+                  "start": 134.683438,
+                  "end": 134.683438
+                }
+              }
+            ],
+            "unboundUnits": [
+              {
+                "unitLabel": "SAY",
+                "sourceInterval": [
+                  191.74,
+                  192.13
+                ],
+                "projectedGameInterval": [
+                  134.293438,
+                  134.683438
+                ],
+                "displaySpan": [
+                  0,
+                  2
+                ],
+                "reason": "native onset precedes retained display window"
+              }
+            ],
+            "updatedEnhancedLrcLine": 51
+          }
+        ],
+        "wordTimedRowsBefore": 46,
+        "wordTimedRowsAfter": 53,
+        "remainingLineOnlyRows": []
+      }
+    }
+  ]
+}

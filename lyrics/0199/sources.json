@@ -447,7 +447,7 @@
       "note": "从当前行已采用的同一 QRC 词单位锁定该次唱段的时间。相同显示、同词异写及已有注音对应未覆盖词位，保留原词级粒度。"
     },
     {
-      "usage": "逐字时间轴（同录音主唱片段）",
+      "usage": "逐字时间轴（游戏版本共用）",
       "provider": "QQ音乐",
       "recordId": "108344848",
       "url": "https://y.qq.com/n/ryqq/songDetail/002qDDrz0tDRrA",
@@ -462,7 +462,49 @@
       ],
       "wordUnits": 40,
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-cropped-stage-recovery.json",
-      "note": "按照选定同录音游戏归档的四个不同段落逐段绑定原生 QRC 字词。Hey 等括注不影响同一行中其余日语的逐字显示。"
+      "reviewEvidence": "reports/word-timing-search-2026-11-27-native-recording-version-recheck.json",
+      "note": "该 QRC 为初音未来版。使用选定的游戏剪辑映射换算四段原生主唱词点，各游戏演唱版本共用逐字轴。所列 vocalId 588 是归档所选用的对齐目标，演唱为巡音流歌与 MEIKO。",
+      "sourceGameVocalId": 467,
+      "sourceGameAssetbundle": "vs_0199_01",
+      "sharedTimelineReferenceVocalId": 588
+    },
+    {
+      "recordId": "108344848",
+      "vocalId": 467,
+      "sharedTimelineReferenceVocalId": 588,
+      "assetbundle": "vs_0199_01",
+      "rows": [
+        9
+      ],
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-low-native-fifteenth-0199-shared.json",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002qDDrz0tDRrA",
+      "license": null,
+      "provider": "QQ音乐",
+      "usage": "逐字时间轴（游戏版本共用）",
+      "format": "qrc",
+      "note": "原唱 QRC 的三个词单位由原唱游戏音轨和同一发行录音的 ASS 第 28 行复核，现有增强 LRC 已保留相同区间。仅延长独立显示的原行末端以容纳三单位。"
+    },
+    {
+      "recordId": "a4e30dc0-161a-41ee-981e-b5eb0aa27f90",
+      "vocalId": 467,
+      "sharedTimelineReferenceVocalId": 588,
+      "assetbundle": "vs_0199_01",
+      "rows": [
+        15,
+        17,
+        41,
+        43,
+        45,
+        47
+      ],
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-low-native-fifteenth-0199-shared.json",
+      "url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/a4e30dc0-161a-41ee-981e-b5eb0aa27f90.ass",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Karaoke Mugen / BeVox",
+      "usage": "逐字时间轴（游戏版本共用）",
+      "format": "ASS",
+      "note": "原唱唱源与游戏 vocalId 467 的实际录音分段对应；使用六次独立 ASS 原生短词。按当前共享显示时间选入有界词位，延音超出旧时间范围时用原生起点。"
     }
   ]
 }
