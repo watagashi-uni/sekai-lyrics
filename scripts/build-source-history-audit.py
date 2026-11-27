@@ -117,7 +117,7 @@ def apply_qq_archive_reviews(qrc, batches):
             if record['provider'] == 'qqmusic'
         )
         for record in reviewed:
-            if record.get('format') != 'qrc' or not record.get('rawEvidence') or not (
+            if str(record.get('format') or '').lower() != 'qrc' or not record.get('rawEvidence') or not (
                 record.get('fetchedFromArchive') or record.get('fetchedInPreviousBatch')
             ) or not record.get('hasLyricWordUnits', record.get('decision') == 'adopted_additional_units'):
                 continue
