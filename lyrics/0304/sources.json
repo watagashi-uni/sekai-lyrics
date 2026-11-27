@@ -67,20 +67,24 @@
       "note": "renditions/sekai/version"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "LRCLIB",
       "recordId": "5178446",
       "url": "https://lrclib.net/api/get/5178446",
       "license": null,
-      "note": "lrclib_lyricsfile"
+      "note": "lrclib_lyricsfile",
+      "supersededBy": "reports/word-timing-search-2026-11-27-native-0304-album-qrc.json",
+      "replacementReason": "原先覆盖少量词组。当前使用已核对同实装录音的完整 QQ 原生逐字。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "LRCLIB",
       "recordId": "5178446",
       "url": null,
       "license": null,
-      "note": null
+      "note": null,
+      "supersededBy": "reports/word-timing-search-2026-11-27-native-0304-album-qrc.json",
+      "replacementReason": "原先覆盖少量词组。当前使用已核对同实装录音的完整 QQ 原生逐字。"
     },
     {
       "usage": "时间轴",
@@ -109,7 +113,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "LRCLIB",
       "recordId": "5178446",
       "url": "https://lrclib.net/api/get/5178446",
@@ -124,7 +128,50 @@
         6,
         8
       ],
-      "alignmentEvidence": "reports/word-timing-search-2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search-2026-11-26-native-archive.json",
+      "supersededBy": "reports/word-timing-search-2026-11-27-native-0304-album-qrc.json",
+      "replacementReason": "原先覆盖少量词组。当前使用已核对同实装录音的完整 QQ 原生逐字。"
+    },
+    {
+      "usage": "逐字时间轴（实装同录音原生 QRC）",
+      "provider": "QQ音乐",
+      "recordId": "437733808",
+      "url": "https://y.qq.com/n/ryqq/songDetail/004IG8Mr07KGee",
+      "sourceFormat": "QRC",
+      "gameVocalId": 763,
+      "sharedPlaybackVocalId": 763,
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "wordUnits": 276,
+      "note": "官方原游戏阵容完整版与实装音频两段各自连续匹配。使用完整发行 QQ 逐字，早段和后段各按独立剪辑时钟映射。原 LRCLIB 只保留少数较大单元，原生逐字替换的旧区间保存在附证。重复句各取所在段。",
+      "evidence": "reports/word-timing-search-2026-11-27-native-0304-album-qrc.json"
     }
   ]
 }
