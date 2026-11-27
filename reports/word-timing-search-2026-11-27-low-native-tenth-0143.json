@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-27",
+  "scope": "核对原始有时间的作者歌词事件和同一实际演唱或采样，补入播放和歌词镜像。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 143,
+      "title": "トラフィック・ジャム",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "トラフィック・ジャム oUevY6uH4Qg",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "oUevY6uH4Qg",
+                  "title": "トラフィック・ジャム",
+                  "artists": [
+                    "煮ル果実",
+                    "flower"
+                  ],
+                  "subtitleAuthor": "Tosiaki",
+                  "provider": "YouTube / 煮ル果実",
+                  "source_url": "https://www.youtube.com/watch?v=oUevY6uH4Qg",
+                  "format": "authored English JSON3 caption events",
+                  "fetched": true,
+                  "hasLyricWordUnits": true,
+                  "nativeTimedLyricUnits": 2,
+                  "decision": "adopted_original_sample_onsets",
+                  "reason": "同一原生开场采样有两个独立英语字幕起点。Shut up 作为一个发布的字幕词组，句末显示长度没有当作实际字尾。",
+                  "rawEvidence": "https://www.youtube.com/watch?v=oUevY6uH4Qg"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "oUevY6uH4Qg",
+              "title": "トラフィック・ジャム",
+              "artists": [
+                "煮ル果実",
+                "flower"
+              ],
+              "subtitleAuthor": "Tosiaki",
+              "provider": "YouTube / 煮ル果実",
+              "source_url": "https://www.youtube.com/watch?v=oUevY6uH4Qg",
+              "format": "authored English JSON3 caption events",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "nativeTimedLyricUnits": 2,
+              "decision": "adopted_original_sample_onsets",
+              "reason": "同一原生开场采样有两个独立英语字幕起点。Shut up 作为一个发布的字幕词组，句末显示长度没有当作实际字尾。",
+              "rawEvidence": "https://www.youtube.com/watch?v=oUevY6uH4Qg"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "sameRecording": {
+          "providerAudioSha256": "19b11b27e0a7612df28e6b456a9ee06a39b03dc10494e5803e1ae172cddf4584",
+          "gameAudioSha256": "bc6a6548435fa61d05dbcdff186e08721d7a6524ab99c6676e0f1b5de6ee778a",
+          "authorCaptionSha256": "338f7c33d528b3364bf6eea3d8c2e78f1596b616aba32be031e19d83356e65db",
+          "gameUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0143_01/se_0143_01.mp3",
+          "sourceMinusGameSeconds": -8.49025,
+          "sampleRate": 12000,
+          "comparison": "mean of stereo channels; fourth-order zero-initial-state Butterworth bandpass; normalized cross-correlation over ±300 ms of candidate offset",
+          "verifiedOriginalVoiceSampleWindows": [
+            {
+              "sourceSeconds": [
+                10.44,
+                10.94
+              ],
+              "bandHz": [
+                800,
+                2000
+              ],
+              "crossCorrelation": 0.876,
+              "gameMinusSourceSeconds": 8.49025
+            },
+            {
+              "sourceSeconds": [
+                10.44,
+                10.94
+              ],
+              "bandHz": [
+                2000,
+                5000
+              ],
+              "crossCorrelation": 0.531,
+              "gameMinusSourceSeconds": 8.49017
+            },
+            {
+              "sourceSeconds": [
+                11.14,
+                11.64
+              ],
+              "bandHz": [
+                300,
+                800
+              ],
+              "crossCorrelation": 0.581,
+              "gameMinusSourceSeconds": 8.49067
+            },
+            {
+              "sourceSeconds": [
+                11.14,
+                11.64
+              ],
+              "bandHz": [
+                100,
+                300
+              ],
+              "crossCorrelation": 0.484,
+              "gameMinusSourceSeconds": 8.49117
+            },
+            {
+              "sourceSeconds": [
+                10.4,
+                11.7
+              ],
+              "bandHz": [
+                800,
+                2000
+              ],
+              "crossCorrelation": 0.813,
+              "gameMinusSourceSeconds": 8.49025
+            }
+          ]
+        },
+        "rows": [
+          {
+            "playbackRow": 0,
+            "enhancedLrcLine": 4,
+            "bilingualRow": 0,
+            "words": [
+              {
+                "from": 0,
+                "to": 4,
+                "start": 18.93025,
+                "end": 18.93025,
+                "source": {
+                  "eventIndex": 2,
+                  "eventStartMs": 10440,
+                  "subtitleDisplayDurationMs": 500,
+                  "nativeWordEndDefined": false
+                }
+              },
+              {
+                "from": 6,
+                "to": 13,
+                "start": 19.63025,
+                "end": 19.63025,
+                "source": {
+                  "eventIndex": 3,
+                  "eventStartMs": 11140,
+                  "subtitleDisplayDurationMs": 500,
+                  "nativeWordEndDefined": false
+                }
+              }
+            ]
+          }
+        ],
+        "wordTimedRowsBefore": 35,
+        "wordTimedRowsAfter": 36,
+        "remainingLineOnlyRows": []
+      }
+    }
+  ]
+}
