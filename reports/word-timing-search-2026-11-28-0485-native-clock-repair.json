@@ -1,0 +1,4114 @@
+{
+  "date": "2026-11-28",
+  "rowIndex": "zero_based",
+  "scope": "《だんだん早くなる》同录音卡拉原生帧恢复、旧 QRC 时间校准与题签复核。",
+  "songs": [
+    {
+      "musicId": 485,
+      "title": "だんだん早くなる",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "clock_corrected",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "105533390",
+              "title": "だんだん早くなる",
+              "artists": [
+                "40mP",
+                "初音ミク"
+              ],
+              "format": "QRC",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "retained_native_qrc_recalibrated",
+              "reason": "正文已使用 QRC，记录的时间按同录音实测分段点校准。英文起拍采用有时序的同录音卡拉，曲名卡片单独保留，原生 QRC 同处只标 Wow。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0485/evidence/round2-485/evidence/source.native.raw.json",
+              "sha256": "475c4f58564399fa14f3b09273c2a1187d36b8e616a768d512c5349847811024",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0485-matched-karaoke.json",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002Crqm52HMxXg"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "EOMN3YAl3xY",
+              "title": "[Karaoke | on vocal] Dandan Hayaku Naru [40mP]",
+              "artists": [
+                "40mP",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=EOMN3YAl3xY",
+              "format": "Matroska / H.264 rendered karaoke",
+              "pulled": true,
+              "sha256": "f314bb4733e19cc0bf919dc99c4cfa19ccca0fe73145662a40c7bb35ebcd7a02",
+              "recordingMatch": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_original_frames_restored",
+              "reason": "复用已拉取的同录音卡拉逐字。恢复先前裁去的原生边界，逐帧补核起拍的英文计数。"
+            },
+            {
+              "id": "ggkRMKbb89A",
+              "title": "だんだん早くなる Getting Faster and Faster",
+              "artists": [
+                "40mP",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=ggkRMKbb89A",
+              "format": "WebM / published author audio",
+              "pulled": true,
+              "sha256": "ee53e79cd3180ea76a2fafcdccc40ae08770e54dfb458e831ac50e0b406500db",
+              "hasLyricWordUnits": false,
+              "recordingMatch": true,
+              "decision": "verified_independent_native_audio_clock",
+              "reason": "公开原唱与实装波形稳定对应，独立验证旧 QRC 在慢唱、加速和片尾的偏差。原 MV 同时证实只显示标题文字的独立行。"
+            }
+          ]
+        },
+        "game_recording": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "1023",
+              "title": "だんだん早くなる バーチャルシンガー版",
+              "artists": [
+                "40mP",
+                "初音ミク"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0485_01/vs_0485_01.mp3",
+              "format": "mp3",
+              "pulled": true,
+              "sha256": "fbc91ad575ec0f9c19c95790ebb1369602c7f6514d6e37cb319e31bb52489c05",
+              "hasLyricWordUnits": false,
+              "decision": "adopted_verified_game_vocal_clock"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousReview": "reports/word-timing-search-2026-11-27-native-0485-matched-karaoke.json",
+        "vocalId": 1023,
+        "assetbundle": "vs_0485_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0485_01/vs_0485_01.mp3",
+        "gameAudioSha256": "fbc91ad575ec0f9c19c95790ebb1369602c7f6514d6e37cb319e31bb52489c05",
+        "playbackBeforeSha256": "912382eec18666279ba821fe3ff4afe798417fbee36afe567a5053b7472d4b0c",
+        "playbackAfterSha256": "9d79c5eca4f468d01a6bfb9102afa2625446e2091e061dd8c11f7ba9bfe8037b",
+        "decision": "出唱的 55 行全部保留逐字。逐帧找回原画被过紧旧显示行裁去的字效，三处旧 QRC 唱段分别校正，英文数拍使用同录音的逐字原生画面。MV 题签独立显示。",
+        "sameRecordingClock": {
+          "officialMinusGame": -8.592187,
+          "karaokeMinusGame": -8.589375,
+          "phaseEvidence": {
+            "official.webm": {
+              "recordingSha256": "ee53e79cd3180ea76a2fafcdccc40ae08770e54dfb458e831ac50e0b406500db",
+              "gameSha256": "fbc91ad575ec0f9c19c95790ebb1369602c7f6514d6e37cb319e31bb52489c05",
+              "columns": [
+                "gameStart",
+                "sourceMinusGame",
+                "correlation",
+                "alternateCorrelation"
+              ],
+              "representativeVerifiedWindows": [
+                [
+                  10.0,
+                  -8.592187,
+                  0.92194,
+                  0.191629
+                ],
+                [
+                  20.0,
+                  -8.592187,
+                  0.95071,
+                  0.181984
+                ],
+                [
+                  35.0,
+                  -8.592187,
+                  0.95338,
+                  0.283324
+                ],
+                [
+                  45.0,
+                  -8.592187,
+                  0.962791,
+                  0.250244
+                ],
+                [
+                  52.0,
+                  -8.592187,
+                  0.940686,
+                  0.224714
+                ],
+                [
+                  63.0,
+                  -8.592187,
+                  0.955779,
+                  0.29346
+                ],
+                [
+                  73.0,
+                  -8.592187,
+                  0.947945,
+                  0.202568
+                ],
+                [
+                  82.0,
+                  -8.592187,
+                  0.954958,
+                  0.279802
+                ],
+                [
+                  86.0,
+                  -8.592187,
+                  0.942906,
+                  0.164783
+                ],
+                [
+                  127.0,
+                  -8.592187,
+                  0.950943,
+                  0.240811
+                ],
+                [
+                  129.0,
+                  -8.592187,
+                  0.946952,
+                  0.26172
+                ],
+                [
+                  130.0,
+                  -8.592187,
+                  0.918943,
+                  0.172943
+                ],
+                [
+                  132.0,
+                  -8.592187,
+                  0.913274,
+                  0.162229
+                ]
+              ],
+              "verifiedWindowCount": 135,
+              "evidenceRange": [
+                9.0,
+                144.0
+              ]
+            },
+            "karaoke.mkv": {
+              "recordingSha256": "f314bb4733e19cc0bf919dc99c4cfa19ccca0fe73145662a40c7bb35ebcd7a02",
+              "gameSha256": "fbc91ad575ec0f9c19c95790ebb1369602c7f6514d6e37cb319e31bb52489c05",
+              "columns": [
+                "gameStart",
+                "sourceMinusGame",
+                "correlation",
+                "alternateCorrelation"
+              ],
+              "representativeVerifiedWindows": [
+                [
+                  10.0,
+                  -8.589375,
+                  0.955822,
+                  0.20014
+                ],
+                [
+                  20.0,
+                  -8.589375,
+                  0.972245,
+                  0.181435
+                ],
+                [
+                  35.0,
+                  -8.589375,
+                  0.973622,
+                  0.279607
+                ],
+                [
+                  45.0,
+                  -8.589375,
+                  0.979345,
+                  0.24892
+                ],
+                [
+                  52.0,
+                  -8.589375,
+                  0.965743,
+                  0.225989
+                ],
+                [
+                  63.0,
+                  -8.589375,
+                  0.975199,
+                  0.298096
+                ],
+                [
+                  73.0,
+                  -8.589375,
+                  0.97146,
+                  0.203115
+                ],
+                [
+                  82.0,
+                  -8.589375,
+                  0.974995,
+                  0.278127
+                ],
+                [
+                  86.0,
+                  -8.589375,
+                  0.966691,
+                  0.169273
+                ],
+                [
+                  127.0,
+                  -8.589375,
+                  0.971265,
+                  0.240798
+                ],
+                [
+                  129.0,
+                  -8.589375,
+                  0.96905,
+                  0.256619
+                ],
+                [
+                  130.0,
+                  -8.589375,
+                  0.953469,
+                  0.176184
+                ],
+                [
+                  132.0,
+                  -8.589375,
+                  0.95057,
+                  0.188438
+                ]
+              ],
+              "verifiedWindowCount": 134,
+              "evidenceRange": [
+                9.0,
+                144.0
+              ]
+            }
+          },
+          "method": "同一录音做波形相位验证。正文对照实装与公开版多种音素词界的复核，按各行可复现的首音调整已保存 QRC 整行。音素匹配词位含混时保留同一份原生 K 歌帧。"
+        },
+        "gamePhoneticAnchors": [
+          {
+            "row": 0,
+            "modelGameOnsetRange": [
+              9.648875,
+              9.648875
+            ],
+            "medianGameOnset": 9.648875,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0075,
+            "newDelay": 0.0075
+          },
+          {
+            "row": 1,
+            "modelGameOnsetRange": [
+              12.488875,
+              12.508875
+            ],
+            "medianGameOnset": 12.498875,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.165125,
+            "newDelay": 0.0235
+          },
+          {
+            "row": 2,
+            "modelGameOnsetRange": [
+              14.628875,
+              14.661875
+            ],
+            "medianGameOnset": 14.638875,
+            "readings": 6,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0505,
+            "newDelay": 0.0505
+          },
+          {
+            "row": 3,
+            "modelGameOnsetRange": [
+              17.281875,
+              17.281875
+            ],
+            "medianGameOnset": 17.281875,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.142125,
+            "newDelay": 0.0075
+          },
+          {
+            "row": 4,
+            "modelGameOnsetRange": [
+              19.261875,
+              19.281875
+            ],
+            "medianGameOnset": 19.281875,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0405,
+            "newDelay": 0.0405
+          },
+          {
+            "row": 5,
+            "modelGameOnsetRange": [
+              21.714875,
+              21.714875
+            ],
+            "medianGameOnset": 21.714875,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.089125,
+            "newDelay": -0.0255
+          },
+          {
+            "row": 7,
+            "modelGameOnsetRange": [
+              25.8065,
+              25.8065
+            ],
+            "medianGameOnset": 25.8065,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1175,
+            "newDelay": 0.015875
+          },
+          {
+            "row": 9,
+            "modelGameOnsetRange": [
+              35.4065,
+              35.4065
+            ],
+            "medianGameOnset": 35.4065,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1075,
+            "newDelay": -0.050125
+          },
+          {
+            "row": 11,
+            "modelGameOnsetRange": [
+              39.1865,
+              39.2065
+            ],
+            "medianGameOnset": 39.2065,
+            "readings": 8,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1275,
+            "newDelay": 0.015875
+          },
+          {
+            "row": 12,
+            "modelGameOnsetRange": [
+              41.0865,
+              41.0865
+            ],
+            "medianGameOnset": 41.0865,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1475,
+            "newDelay": 0.035875
+          },
+          {
+            "row": 13,
+            "modelGameOnsetRange": [
+              42.9865,
+              42.9865
+            ],
+            "medianGameOnset": 42.9865,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1175,
+            "newDelay": 0.069875
+          },
+          {
+            "row": 14,
+            "modelGameOnsetRange": [
+              44.8365,
+              44.8565
+            ],
+            "medianGameOnset": 44.8465,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1275,
+            "newDelay": 0.042875
+          },
+          {
+            "row": 15,
+            "modelGameOnsetRange": [
+              48.2765,
+              48.2765
+            ],
+            "medianGameOnset": 48.2765,
+            "readings": 2,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.3675,
+            "newDelay": -0.054125
+          },
+          {
+            "row": 16,
+            "modelGameOnsetRange": [
+              50.3965,
+              50.4165
+            ],
+            "medianGameOnset": 50.3965,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1775,
+            "newDelay": 0.059875
+          },
+          {
+            "row": 17,
+            "modelGameOnsetRange": [
+              52.5365,
+              52.5465
+            ],
+            "medianGameOnset": 52.5415,
+            "readings": 8,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1525,
+            "newDelay": 0.014875
+          },
+          {
+            "row": 18,
+            "modelGameOnsetRange": [
+              54.1465,
+              54.2065
+            ],
+            "medianGameOnset": 54.1965,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": -0.007125,
+            "newDelay": -0.007125
+          },
+          {
+            "row": 19,
+            "modelGameOnsetRange": [
+              56.2465,
+              56.2665
+            ],
+            "medianGameOnset": 56.2565,
+            "readings": 6,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0875,
+            "newDelay": -0.000125
+          },
+          {
+            "row": 20,
+            "modelGameOnsetRange": [
+              57.8565,
+              57.8565
+            ],
+            "medianGameOnset": 57.8565,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.032875,
+            "newDelay": 0.032875
+          },
+          {
+            "row": 21,
+            "modelGameOnsetRange": [
+              59.8465,
+              59.8765
+            ],
+            "medianGameOnset": 59.8765,
+            "readings": 6,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0575,
+            "newDelay": -0.020125
+          },
+          {
+            "row": 22,
+            "modelGameOnsetRange": [
+              61.4465,
+              61.4465
+            ],
+            "medianGameOnset": 61.4465,
+            "readings": 2,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1175,
+            "newDelay": -0.024125
+          },
+          {
+            "row": 23,
+            "modelGameOnsetRange": [
+              63.3265,
+              63.3465
+            ],
+            "medianGameOnset": 63.3365,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1075,
+            "newDelay": 0.085875
+          },
+          {
+            "row": 24,
+            "modelGameOnsetRange": [
+              71.8465,
+              71.8465
+            ],
+            "medianGameOnset": 71.8465,
+            "readings": 2,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0875,
+            "newDelay": 0.009875
+          },
+          {
+            "row": 26,
+            "modelGameOnsetRange": [
+              75.1865,
+              75.2065
+            ],
+            "medianGameOnset": 75.1965,
+            "readings": 8,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1375,
+            "newDelay": -0.007125
+          },
+          {
+            "row": 27,
+            "modelGameOnsetRange": [
+              76.8865,
+              76.8865
+            ],
+            "medianGameOnset": 76.8865,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1575,
+            "newDelay": 0.035875
+          },
+          {
+            "row": 28,
+            "modelGameOnsetRange": [
+              78.5865,
+              78.5865
+            ],
+            "medianGameOnset": 78.5865,
+            "readings": 2,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.0275,
+            "newDelay": 0.002875
+          },
+          {
+            "row": 29,
+            "modelGameOnsetRange": [
+              80.2265,
+              80.2265
+            ],
+            "medianGameOnset": 80.2265,
+            "readings": 4,
+            "recordings": [
+              "game"
+            ],
+            "oldDelay": 0.1075,
+            "newDelay": -0.004125
+          },
+          {
+            "row": 30,
+            "modelGameOnsetRange": [
+              83.2265,
+              83.2465
+            ],
+            "medianGameOnset": 83.2465,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.0875,
+            "newDelay": -0.057125
+          },
+          {
+            "row": 31,
+            "modelGameOnsetRange": [
+              85.1465,
+              85.1465
+            ],
+            "medianGameOnset": 85.1465,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1575,
+            "newDelay": 0.009875
+          },
+          {
+            "row": 32,
+            "modelGameOnsetRange": [
+              87.14625,
+              87.14625
+            ],
+            "medianGameOnset": 87.14625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1475,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 33,
+            "modelGameOnsetRange": [
+              88.72625,
+              88.76625
+            ],
+            "medianGameOnset": 88.75625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.2875,
+            "newDelay": 0.0095
+          },
+          {
+            "row": 34,
+            "modelGameOnsetRange": [
+              90.93625,
+              90.95625
+            ],
+            "medianGameOnset": 90.94625,
+            "readings": 12,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1575,
+            "newDelay": 0.0045
+          },
+          {
+            "row": 35,
+            "modelGameOnsetRange": [
+              92.73625,
+              92.73625
+            ],
+            "medianGameOnset": 92.73625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.2475,
+            "newDelay": 0.0005
+          },
+          {
+            "row": 36,
+            "modelGameOnsetRange": [
+              95.13625,
+              95.15625
+            ],
+            "medianGameOnset": 95.14625,
+            "readings": 12,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1875,
+            "newDelay": 0.0005
+          },
+          {
+            "row": 37,
+            "modelGameOnsetRange": [
+              97.12625,
+              97.16625
+            ],
+            "medianGameOnset": 97.12625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.2075,
+            "newDelay": 0.0205
+          },
+          {
+            "row": 38,
+            "modelGameOnsetRange": [
+              99.82625,
+              99.84625
+            ],
+            "medianGameOnset": 99.84625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.0775,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 40,
+            "modelGameOnsetRange": [
+              106.68625,
+              106.70625
+            ],
+            "medianGameOnset": 106.68625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1475,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 41,
+            "modelGameOnsetRange": [
+              108.78625,
+              108.78625
+            ],
+            "medianGameOnset": 108.78625,
+            "readings": 10,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.0875,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 42,
+            "modelGameOnsetRange": [
+              110.38625,
+              110.38625
+            ],
+            "medianGameOnset": 110.38625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1575,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 43,
+            "modelGameOnsetRange": [
+              112.34625,
+              112.34625
+            ],
+            "medianGameOnset": 112.34625,
+            "readings": 8,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1075,
+            "newDelay": 0.0005
+          },
+          {
+            "row": 44,
+            "modelGameOnsetRange": [
+              113.86625,
+              113.86625
+            ],
+            "medianGameOnset": 113.86625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.1075,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 45,
+            "modelGameOnsetRange": [
+              115.70625,
+              115.72625
+            ],
+            "medianGameOnset": 115.72625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.0375,
+            "newDelay": -0.0105
+          },
+          {
+            "row": 52,
+            "modelGameOnsetRange": [
+              132.55625,
+              132.55625
+            ],
+            "medianGameOnset": 132.55625,
+            "readings": 4,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.3275,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 53,
+            "modelGameOnsetRange": [
+              134.79625,
+              134.79625
+            ],
+            "medianGameOnset": 134.79625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.0775,
+            "newDelay": -0.0005
+          },
+          {
+            "row": 55,
+            "modelGameOnsetRange": [
+              139.15625,
+              139.15625
+            ],
+            "medianGameOnset": 139.15625,
+            "readings": 6,
+            "recordings": [
+              "game",
+              "official"
+            ],
+            "oldDelay": 0.0775,
+            "newDelay": -0.0005
+          }
+        ],
+        "rows": [
+          {
+            "row": 0,
+            "oldCue": 9.894,
+            "newCue": 9.656,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 9.656375,
+            "newFirstWordStart": 9.656375,
+            "oldWordWindows": [
+              [
+                9.656375,
+                10.822375
+              ],
+              [
+                10.922375,
+                11.489375
+              ],
+              [
+                11.589375,
+                12.256375
+              ]
+            ],
+            "wordWindows": [
+              [
+                9.656375,
+                10.822375
+              ],
+              [
+                10.922375,
+                11.489375
+              ],
+              [
+                11.589375,
+                12.256375
+              ]
+            ]
+          },
+          {
+            "row": 1,
+            "oldCue": 12.664,
+            "newCue": 12.522,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 12.664,
+            "newFirstWordStart": 12.522375,
+            "oldWordWindows": [
+              [
+                12.664,
+                13.089375
+              ],
+              [
+                13.189375,
+                13.989375
+              ],
+              [
+                14.056375,
+                14.522375
+              ]
+            ],
+            "wordWindows": [
+              [
+                12.522375,
+                13.089375
+              ],
+              [
+                13.189375,
+                13.989375
+              ],
+              [
+                14.056375,
+                14.522375
+              ]
+            ]
+          },
+          {
+            "row": 2,
+            "oldCue": 14.824,
+            "newCue": 14.689,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 14.689375,
+            "newFirstWordStart": 14.689375,
+            "oldWordWindows": [
+              [
+                14.689375,
+                15.722375
+              ],
+              [
+                15.822375,
+                16.322375
+              ],
+              [
+                16.422375,
+                17.022375
+              ]
+            ],
+            "wordWindows": [
+              [
+                14.689375,
+                15.722375
+              ],
+              [
+                15.822375,
+                16.322375
+              ],
+              [
+                16.422375,
+                17.022375
+              ]
+            ]
+          },
+          {
+            "row": 3,
+            "oldCue": 17.424,
+            "newCue": 17.289,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 17.424,
+            "newFirstWordStart": 17.289375,
+            "oldWordWindows": [
+              [
+                17.424,
+                17.756375
+              ],
+              [
+                17.822375,
+                18.622375
+              ],
+              [
+                18.689375,
+                19.122375
+              ]
+            ],
+            "wordWindows": [
+              [
+                17.289375,
+                17.756375
+              ],
+              [
+                17.822375,
+                18.622375
+              ],
+              [
+                18.689375,
+                19.122375
+              ]
+            ]
+          },
+          {
+            "row": 4,
+            "oldCue": 19.444,
+            "newCue": 19.322,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 19.322375,
+            "newFirstWordStart": 19.322375,
+            "oldWordWindows": [
+              [
+                19.322375,
+                20.322375
+              ],
+              [
+                20.389375,
+                20.856375
+              ],
+              [
+                20.956375,
+                21.489375
+              ]
+            ],
+            "wordWindows": [
+              [
+                19.322375,
+                20.322375
+              ],
+              [
+                20.389375,
+                20.856375
+              ],
+              [
+                20.956375,
+                21.489375
+              ]
+            ]
+          },
+          {
+            "row": 5,
+            "oldCue": 21.804,
+            "newCue": 21.689,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 21.804,
+            "newFirstWordStart": 21.689375,
+            "oldWordWindows": [
+              [
+                21.804,
+                22.222375
+              ],
+              [
+                22.256375,
+                22.956375
+              ],
+              [
+                23.022375,
+                23.522375
+              ]
+            ],
+            "wordWindows": [
+              [
+                21.689375,
+                22.222375
+              ],
+              [
+                22.256375,
+                22.956375
+              ],
+              [
+                23.022375,
+                23.522375
+              ]
+            ]
+          },
+          {
+            "row": 6,
+            "oldCue": 23.714,
+            "newCue": 23.589,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 23.714,
+            "newFirstWordStart": 23.589375,
+            "oldWordWindows": [
+              [
+                23.714,
+                24.456375
+              ],
+              [
+                24.556375,
+                25.022375
+              ],
+              [
+                25.122375,
+                25.622375
+              ]
+            ],
+            "wordWindows": [
+              [
+                23.589375,
+                24.456375
+              ],
+              [
+                24.556375,
+                25.022375
+              ],
+              [
+                25.122375,
+                25.622375
+              ]
+            ]
+          },
+          {
+            "row": 7,
+            "oldCue": 25.924,
+            "newCue": 25.822,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 25.924,
+            "newFirstWordStart": 25.822375,
+            "oldWordWindows": [
+              [
+                25.924,
+                26.289375
+              ],
+              [
+                26.322375,
+                26.756375
+              ],
+              [
+                26.856375,
+                26.956375
+              ],
+              [
+                27.122375,
+                28.956375
+              ]
+            ],
+            "wordWindows": [
+              [
+                25.822375,
+                26.289375
+              ],
+              [
+                26.322375,
+                26.756375
+              ],
+              [
+                26.856375,
+                26.956375
+              ],
+              [
+                27.122375,
+                28.956375
+              ]
+            ]
+          },
+          {
+            "row": 8,
+            "oldCue": 30.124,
+            "newCue": 30.124,
+            "basis": "mv_title_card"
+          },
+          {
+            "row": 9,
+            "oldCue": 35.514,
+            "newCue": 35.356,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 35.514,
+            "newFirstWordStart": 35.356375,
+            "oldWordWindows": [
+              [
+                35.514,
+                35.856375
+              ],
+              [
+                35.889375,
+                36.089375
+              ],
+              [
+                36.122375,
+                36.289375
+              ],
+              [
+                36.389375,
+                37.056375
+              ]
+            ],
+            "wordWindows": [
+              [
+                35.356375,
+                35.856375
+              ],
+              [
+                35.889375,
+                36.089375
+              ],
+              [
+                36.122375,
+                36.289375
+              ],
+              [
+                36.389375,
+                37.056375
+              ]
+            ]
+          },
+          {
+            "row": 10,
+            "oldCue": 37.524,
+            "newCue": 37.322,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 37.322375,
+            "newFirstWordStart": 37.322375,
+            "oldWordWindows": [
+              [
+                37.322375,
+                37.722375
+              ],
+              [
+                37.789375,
+                37.889375
+              ],
+              [
+                37.922375,
+                38.456375
+              ],
+              [
+                38.522375,
+                38.689375
+              ],
+              [
+                38.756375,
+                38.922375
+              ]
+            ],
+            "wordWindows": [
+              [
+                37.322375,
+                37.722375
+              ],
+              [
+                37.789375,
+                37.889375
+              ],
+              [
+                37.922375,
+                38.456375
+              ],
+              [
+                38.522375,
+                38.689375
+              ],
+              [
+                38.756375,
+                38.922375
+              ]
+            ]
+          },
+          {
+            "row": 11,
+            "oldCue": 39.334,
+            "newCue": 39.222,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 39.334,
+            "newFirstWordStart": 39.222375,
+            "oldWordWindows": [
+              [
+                39.334,
+                39.622375
+              ],
+              [
+                39.689375,
+                39.922375
+              ],
+              [
+                39.956375,
+                40.156375
+              ],
+              [
+                40.222375,
+                40.856375
+              ]
+            ],
+            "wordWindows": [
+              [
+                39.222375,
+                39.622375
+              ],
+              [
+                39.689375,
+                39.922375
+              ],
+              [
+                39.956375,
+                40.156375
+              ],
+              [
+                40.222375,
+                40.856375
+              ]
+            ]
+          },
+          {
+            "row": 12,
+            "oldCue": 41.234,
+            "newCue": 41.122,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 41.234,
+            "newFirstWordStart": 41.122375,
+            "oldWordWindows": [
+              [
+                41.234,
+                41.322375
+              ],
+              [
+                41.389375,
+                41.556375
+              ],
+              [
+                41.622375,
+                42.256375
+              ],
+              [
+                42.356375,
+                42.489375
+              ],
+              [
+                42.556375,
+                42.756375
+              ]
+            ],
+            "wordWindows": [
+              [
+                41.122375,
+                41.322375
+              ],
+              [
+                41.389375,
+                41.556375
+              ],
+              [
+                41.622375,
+                42.256375
+              ],
+              [
+                42.356375,
+                42.489375
+              ],
+              [
+                42.556375,
+                42.756375
+              ]
+            ]
+          },
+          {
+            "row": 13,
+            "oldCue": 43.104,
+            "newCue": 43.056,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 43.104,
+            "newFirstWordStart": 43.056375,
+            "oldWordWindows": [
+              [
+                43.104,
+                43.589375
+              ],
+              [
+                43.622375,
+                43.689375
+              ],
+              [
+                43.789375,
+                43.989375
+              ],
+              [
+                44.056375,
+                44.622375
+              ]
+            ],
+            "wordWindows": [
+              [
+                43.056375,
+                43.589375
+              ],
+              [
+                43.622375,
+                43.689375
+              ],
+              [
+                43.789375,
+                43.989375
+              ],
+              [
+                44.056375,
+                44.622375
+              ]
+            ]
+          },
+          {
+            "row": 14,
+            "oldCue": 44.974,
+            "newCue": 44.889,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 44.974,
+            "newFirstWordStart": 44.889375,
+            "oldWordWindows": [
+              [
+                44.974,
+                45.356375
+              ],
+              [
+                45.456375,
+                45.622375
+              ],
+              [
+                45.722375,
+                45.822375
+              ],
+              [
+                45.989375,
+                47.689375
+              ]
+            ],
+            "wordWindows": [
+              [
+                44.889375,
+                45.356375
+              ],
+              [
+                45.456375,
+                45.622375
+              ],
+              [
+                45.722375,
+                45.822375
+              ],
+              [
+                45.989375,
+                47.689375
+              ]
+            ]
+          },
+          {
+            "row": 15,
+            "oldCue": 48.644,
+            "newCue": 48.222,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 48.644,
+            "newFirstWordStart": 48.222375,
+            "oldWordWindows": [
+              [
+                48.644,
+                48.856375
+              ],
+              [
+                49.056375,
+                49.389375
+              ],
+              [
+                49.489375,
+                50.089375
+              ]
+            ],
+            "wordWindows": [
+              [
+                48.222375,
+                48.856375
+              ],
+              [
+                49.056375,
+                49.389375
+              ],
+              [
+                49.489375,
+                50.089375
+              ]
+            ]
+          },
+          {
+            "row": 16,
+            "oldCue": 50.574,
+            "newCue": 50.456,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 50.574,
+            "newFirstWordStart": 50.456375,
+            "oldWordWindows": [
+              [
+                50.574,
+                51.322375
+              ],
+              [
+                51.389375,
+                51.789375
+              ],
+              [
+                51.856375,
+                52.356375
+              ]
+            ],
+            "wordWindows": [
+              [
+                50.456375,
+                51.322375
+              ],
+              [
+                51.389375,
+                51.789375
+              ],
+              [
+                51.856375,
+                52.356375
+              ]
+            ]
+          },
+          {
+            "row": 17,
+            "oldCue": 52.694,
+            "newCue": 52.556,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 52.694,
+            "newFirstWordStart": 52.556375,
+            "oldWordWindows": [
+              [
+                52.694,
+                52.989375
+              ],
+              [
+                53.089375,
+                53.689375
+              ],
+              [
+                53.756375,
+                54.022375
+              ]
+            ],
+            "wordWindows": [
+              [
+                52.556375,
+                52.989375
+              ],
+              [
+                53.089375,
+                53.689375
+              ],
+              [
+                53.756375,
+                54.022375
+              ]
+            ]
+          },
+          {
+            "row": 18,
+            "oldCue": 54.364,
+            "newCue": 54.189,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 54.189375,
+            "newFirstWordStart": 54.189375,
+            "oldWordWindows": [
+              [
+                54.189375,
+                55.022375
+              ],
+              [
+                55.089375,
+                55.556375
+              ],
+              [
+                55.622375,
+                56.089375
+              ]
+            ],
+            "wordWindows": [
+              [
+                54.189375,
+                55.022375
+              ],
+              [
+                55.089375,
+                55.556375
+              ],
+              [
+                55.622375,
+                56.089375
+              ]
+            ]
+          },
+          {
+            "row": 19,
+            "oldCue": 56.344,
+            "newCue": 56.256,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 56.344,
+            "newFirstWordStart": 56.256375,
+            "oldWordWindows": [
+              [
+                56.344,
+                56.689375
+              ],
+              [
+                56.722375,
+                57.356375
+              ],
+              [
+                57.422375,
+                57.689375
+              ]
+            ],
+            "wordWindows": [
+              [
+                56.256375,
+                56.689375
+              ],
+              [
+                56.722375,
+                57.356375
+              ],
+              [
+                57.422375,
+                57.689375
+              ]
+            ]
+          },
+          {
+            "row": 20,
+            "oldCue": 58.044,
+            "newCue": 57.889,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 57.889375,
+            "newFirstWordStart": 57.889375,
+            "oldWordWindows": [
+              [
+                57.889375,
+                58.656375
+              ],
+              [
+                58.722375,
+                59.189375
+              ],
+              [
+                59.256375,
+                59.689375
+              ]
+            ],
+            "wordWindows": [
+              [
+                57.889375,
+                58.656375
+              ],
+              [
+                58.722375,
+                59.189375
+              ],
+              [
+                59.256375,
+                59.689375
+              ]
+            ]
+          },
+          {
+            "row": 21,
+            "oldCue": 59.934,
+            "newCue": 59.856,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 59.934,
+            "newFirstWordStart": 59.856375,
+            "oldWordWindows": [
+              [
+                59.934,
+                60.256375
+              ],
+              [
+                60.322375,
+                60.922375
+              ],
+              [
+                60.989375,
+                61.356375
+              ]
+            ],
+            "wordWindows": [
+              [
+                59.856375,
+                60.256375
+              ],
+              [
+                60.322375,
+                60.922375
+              ],
+              [
+                60.989375,
+                61.356375
+              ]
+            ]
+          },
+          {
+            "row": 22,
+            "oldCue": 61.564,
+            "newCue": 61.422,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 61.564,
+            "newFirstWordStart": 61.422375,
+            "oldWordWindows": [
+              [
+                61.564,
+                62.189375
+              ],
+              [
+                62.256375,
+                62.689375
+              ],
+              [
+                62.756375,
+                63.222375
+              ]
+            ],
+            "wordWindows": [
+              [
+                61.422375,
+                62.189375
+              ],
+              [
+                62.256375,
+                62.689375
+              ],
+              [
+                62.756375,
+                63.222375
+              ]
+            ]
+          },
+          {
+            "row": 23,
+            "oldCue": 63.444,
+            "newCue": 63.422,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 63.444,
+            "newFirstWordStart": 63.422375,
+            "oldWordWindows": [
+              [
+                63.444,
+                63.789375
+              ],
+              [
+                63.822375,
+                64.156375
+              ],
+              [
+                64.222375,
+                64.322375
+              ],
+              [
+                64.422375,
+                65.989375
+              ]
+            ],
+            "wordWindows": [
+              [
+                63.422375,
+                63.789375
+              ],
+              [
+                63.822375,
+                64.156375
+              ],
+              [
+                64.222375,
+                64.322375
+              ],
+              [
+                64.422375,
+                65.989375
+              ]
+            ]
+          },
+          {
+            "row": 24,
+            "oldCue": 71.934,
+            "newCue": 71.856,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 71.934,
+            "newFirstWordStart": 71.856375,
+            "oldWordWindows": [
+              [
+                71.934,
+                72.189375
+              ],
+              [
+                72.222375,
+                72.422375
+              ],
+              [
+                72.489375,
+                72.656375
+              ],
+              [
+                72.722375,
+                73.289375
+              ]
+            ],
+            "wordWindows": [
+              [
+                71.856375,
+                72.189375
+              ],
+              [
+                72.222375,
+                72.422375
+              ],
+              [
+                72.489375,
+                72.656375
+              ],
+              [
+                72.722375,
+                73.289375
+              ]
+            ]
+          },
+          {
+            "row": 25,
+            "oldCue": 73.714,
+            "newCue": 73.522,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 73.714,
+            "newFirstWordStart": 73.522375,
+            "oldWordWindows": [
+              [
+                73.714,
+                73.922375
+              ],
+              [
+                73.989375,
+                74.022375
+              ],
+              [
+                74.089375,
+                74.522375
+              ],
+              [
+                74.622375,
+                74.756375
+              ],
+              [
+                74.822375,
+                74.922375
+              ]
+            ],
+            "wordWindows": [
+              [
+                73.522375,
+                73.922375
+              ],
+              [
+                73.989375,
+                74.022375
+              ],
+              [
+                74.089375,
+                74.522375
+              ],
+              [
+                74.622375,
+                74.756375
+              ],
+              [
+                74.822375,
+                74.922375
+              ]
+            ]
+          },
+          {
+            "row": 26,
+            "oldCue": 75.334,
+            "newCue": 75.189,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 75.334,
+            "newFirstWordStart": 75.189375,
+            "oldWordWindows": [
+              [
+                75.334,
+                75.556375
+              ],
+              [
+                75.589375,
+                75.789375
+              ],
+              [
+                75.822375,
+                75.989375
+              ],
+              [
+                76.056375,
+                76.689375
+              ]
+            ],
+            "wordWindows": [
+              [
+                75.189375,
+                75.556375
+              ],
+              [
+                75.589375,
+                75.789375
+              ],
+              [
+                75.822375,
+                75.989375
+              ],
+              [
+                76.056375,
+                76.689375
+              ]
+            ]
+          },
+          {
+            "row": 27,
+            "oldCue": 77.044,
+            "newCue": 76.922,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 77.044,
+            "newFirstWordStart": 76.922375,
+            "oldWordWindows": [
+              [
+                77.044,
+                77.089375
+              ],
+              [
+                77.122375,
+                77.289375
+              ],
+              [
+                77.322375,
+                77.856375
+              ],
+              [
+                77.956375,
+                78.122375
+              ],
+              [
+                78.156375,
+                78.289375
+              ]
+            ],
+            "wordWindows": [
+              [
+                76.922375,
+                77.089375
+              ],
+              [
+                77.122375,
+                77.289375
+              ],
+              [
+                77.322375,
+                77.856375
+              ],
+              [
+                77.956375,
+                78.122375
+              ],
+              [
+                78.156375,
+                78.289375
+              ]
+            ]
+          },
+          {
+            "row": 28,
+            "oldCue": 78.614,
+            "newCue": 78.589,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 78.614,
+            "newFirstWordStart": 78.589375,
+            "oldWordWindows": [
+              [
+                78.614,
+                79.089375
+              ],
+              [
+                79.122375,
+                79.222375
+              ],
+              [
+                79.256375,
+                79.389375
+              ],
+              [
+                79.456375,
+                80.022375
+              ]
+            ],
+            "wordWindows": [
+              [
+                78.589375,
+                79.089375
+              ],
+              [
+                79.122375,
+                79.222375
+              ],
+              [
+                79.256375,
+                79.389375
+              ],
+              [
+                79.456375,
+                80.022375
+              ]
+            ]
+          },
+          {
+            "row": 29,
+            "oldCue": 80.334,
+            "newCue": 80.222,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 80.334,
+            "newFirstWordStart": 80.222375,
+            "oldWordWindows": [
+              [
+                80.334,
+                80.689375
+              ],
+              [
+                80.756375,
+                80.889375
+              ],
+              [
+                80.956375,
+                81.056375
+              ],
+              [
+                81.189375,
+                82.756375
+              ]
+            ],
+            "wordWindows": [
+              [
+                80.222375,
+                80.689375
+              ],
+              [
+                80.756375,
+                80.889375
+              ],
+              [
+                80.956375,
+                81.056375
+              ],
+              [
+                81.189375,
+                82.756375
+              ]
+            ]
+          },
+          {
+            "row": 30,
+            "oldCue": 83.334,
+            "newCue": 83.189,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 83.334,
+            "newFirstWordStart": 83.189375,
+            "oldWordWindows": [
+              [
+                83.334,
+                83.789375
+              ],
+              [
+                83.989375,
+                84.222375
+              ],
+              [
+                84.322375,
+                84.989375
+              ]
+            ],
+            "wordWindows": [
+              [
+                83.189375,
+                83.789375
+              ],
+              [
+                83.989375,
+                84.222375
+              ],
+              [
+                84.322375,
+                84.989375
+              ]
+            ]
+          },
+          {
+            "row": 31,
+            "oldCue": 85.304,
+            "newCue": 85.156,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 85.304,
+            "newFirstWordStart": 85.156375,
+            "oldWordWindows": [
+              [
+                85.304,
+                85.956375
+              ],
+              [
+                86.022375,
+                86.422375
+              ],
+              [
+                86.489375,
+                86.956375
+              ]
+            ],
+            "wordWindows": [
+              [
+                85.156375,
+                85.956375
+              ],
+              [
+                86.022375,
+                86.422375
+              ],
+              [
+                86.489375,
+                86.956375
+              ]
+            ]
+          },
+          {
+            "row": 32,
+            "oldCue": 87.294,
+            "newCue": 87.146,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 87.29375,
+            "newFirstWordStart": 87.14575,
+            "oldWordWindows": [
+              [
+                87.29375,
+                87.45375
+              ],
+              [
+                87.45375,
+                87.61375
+              ],
+              [
+                87.61375,
+                87.77375
+              ],
+              [
+                87.77375,
+                87.91375
+              ],
+              [
+                87.91375,
+                88.04375
+              ],
+              [
+                88.04375,
+                88.18375
+              ],
+              [
+                88.18375,
+                88.33375
+              ],
+              [
+                88.33375,
+                88.47375
+              ],
+              [
+                88.47375,
+                88.61375
+              ],
+              [
+                88.61375,
+                88.73375
+              ],
+              [
+                88.73375,
+                88.89375
+              ]
+            ],
+            "wordWindows": [
+              [
+                87.14575,
+                87.30575
+              ],
+              [
+                87.30575,
+                87.46575
+              ],
+              [
+                87.46575,
+                87.62575
+              ],
+              [
+                87.62575,
+                87.76575
+              ],
+              [
+                87.76575,
+                87.89575
+              ],
+              [
+                87.89575,
+                88.03575
+              ],
+              [
+                88.03575,
+                88.18575
+              ],
+              [
+                88.18575,
+                88.32575
+              ],
+              [
+                88.32575,
+                88.46575
+              ],
+              [
+                88.46575,
+                88.58575
+              ],
+              [
+                88.58575,
+                88.74575
+              ]
+            ],
+            "localQrcShift": -0.148
+          },
+          {
+            "row": 33,
+            "oldCue": 89.044,
+            "newCue": 88.766,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 89.04375,
+            "newFirstWordStart": 88.76575,
+            "oldWordWindows": [
+              [
+                89.04375,
+                89.20375
+              ],
+              [
+                89.20375,
+                89.35375
+              ],
+              [
+                89.35375,
+                89.51375
+              ],
+              [
+                89.51375,
+                89.72375
+              ],
+              [
+                89.72375,
+                89.96375
+              ],
+              [
+                89.96375,
+                90.32375
+              ],
+              [
+                90.32375,
+                90.53375
+              ],
+              [
+                90.53375,
+                90.82375
+              ]
+            ],
+            "wordWindows": [
+              [
+                88.76575,
+                88.92575
+              ],
+              [
+                88.92575,
+                89.07575
+              ],
+              [
+                89.07575,
+                89.23575
+              ],
+              [
+                89.23575,
+                89.44575
+              ],
+              [
+                89.44575,
+                89.68575
+              ],
+              [
+                89.68575,
+                90.04575
+              ],
+              [
+                90.04575,
+                90.25575
+              ],
+              [
+                90.25575,
+                90.54575
+              ]
+            ],
+            "localQrcShift": -0.278
+          },
+          {
+            "row": 34,
+            "oldCue": 91.104,
+            "newCue": 90.951,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 91.10375,
+            "newFirstWordStart": 90.95075,
+            "oldWordWindows": [
+              [
+                91.10375,
+                91.27375
+              ],
+              [
+                91.27375,
+                91.44375
+              ],
+              [
+                91.44375,
+                91.60375
+              ],
+              [
+                91.60375,
+                91.77375
+              ],
+              [
+                91.77375,
+                91.94375
+              ],
+              [
+                91.94375,
+                92.12375
+              ],
+              [
+                92.12375,
+                92.29375
+              ],
+              [
+                92.29375,
+                92.44375
+              ],
+              [
+                92.44375,
+                92.59375
+              ],
+              [
+                92.59375,
+                92.72375
+              ],
+              [
+                92.72375,
+                92.81375
+              ]
+            ],
+            "wordWindows": [
+              [
+                90.95075,
+                91.12075
+              ],
+              [
+                91.12075,
+                91.29075
+              ],
+              [
+                91.29075,
+                91.45075
+              ],
+              [
+                91.45075,
+                91.62075
+              ],
+              [
+                91.62075,
+                91.79075
+              ],
+              [
+                91.79075,
+                91.97075
+              ],
+              [
+                91.97075,
+                92.14075
+              ],
+              [
+                92.14075,
+                92.29075
+              ],
+              [
+                92.29075,
+                92.44075
+              ],
+              [
+                92.44075,
+                92.57075
+              ],
+              [
+                92.57075,
+                92.66075
+              ]
+            ],
+            "localQrcShift": -0.153
+          },
+          {
+            "row": 35,
+            "oldCue": 92.984,
+            "newCue": 92.737,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 92.98375,
+            "newFirstWordStart": 92.73675,
+            "oldWordWindows": [
+              [
+                92.98375,
+                93.16375
+              ],
+              [
+                93.16375,
+                93.34375
+              ],
+              [
+                93.34375,
+                93.50375
+              ],
+              [
+                93.50375,
+                93.90375
+              ],
+              [
+                93.90375,
+                94.18375
+              ],
+              [
+                94.18375,
+                94.43375
+              ],
+              [
+                94.43375,
+                94.67375
+              ],
+              [
+                94.67375,
+                94.98375
+              ]
+            ],
+            "wordWindows": [
+              [
+                92.73675,
+                92.91675
+              ],
+              [
+                92.91675,
+                93.09675
+              ],
+              [
+                93.09675,
+                93.25675
+              ],
+              [
+                93.25675,
+                93.65675
+              ],
+              [
+                93.65675,
+                93.93675
+              ],
+              [
+                93.93675,
+                94.18675
+              ],
+              [
+                94.18675,
+                94.42675
+              ],
+              [
+                94.42675,
+                94.73675
+              ]
+            ],
+            "localQrcShift": -0.247
+          },
+          {
+            "row": 36,
+            "oldCue": 95.334,
+            "newCue": 95.147,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 95.33375,
+            "newFirstWordStart": 95.14675,
+            "oldWordWindows": [
+              [
+                95.33375,
+                95.51375
+              ],
+              [
+                95.51375,
+                95.68375
+              ],
+              [
+                95.68375,
+                95.88375
+              ],
+              [
+                95.88375,
+                96.06375
+              ],
+              [
+                96.06375,
+                96.25375
+              ],
+              [
+                96.25375,
+                96.43375
+              ],
+              [
+                96.43375,
+                96.68375
+              ],
+              [
+                96.68375,
+                96.93375
+              ],
+              [
+                96.93375,
+                97.14375
+              ]
+            ],
+            "wordWindows": [
+              [
+                95.14675,
+                95.32675
+              ],
+              [
+                95.32675,
+                95.49675
+              ],
+              [
+                95.49675,
+                95.69675
+              ],
+              [
+                95.69675,
+                95.87675
+              ],
+              [
+                95.87675,
+                96.06675
+              ],
+              [
+                96.06675,
+                96.24675
+              ],
+              [
+                96.24675,
+                96.49675
+              ],
+              [
+                96.49675,
+                96.74675
+              ],
+              [
+                96.74675,
+                96.95675
+              ]
+            ],
+            "localQrcShift": -0.187
+          },
+          {
+            "row": 37,
+            "oldCue": 97.334,
+            "newCue": 97.147,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 97.33375,
+            "newFirstWordStart": 97.14675,
+            "oldWordWindows": [
+              [
+                97.33375,
+                97.50375
+              ],
+              [
+                97.50375,
+                97.67375
+              ],
+              [
+                97.67375,
+                97.85375
+              ],
+              [
+                97.85375,
+                98.40375
+              ],
+              [
+                98.40375,
+                98.62375
+              ],
+              [
+                98.62375,
+                98.97375
+              ],
+              [
+                98.97375,
+                99.28375
+              ],
+              [
+                99.28375,
+                99.49375
+              ]
+            ],
+            "wordWindows": [
+              [
+                97.14675,
+                97.31675
+              ],
+              [
+                97.31675,
+                97.48675
+              ],
+              [
+                97.48675,
+                97.66675
+              ],
+              [
+                97.66675,
+                98.21675
+              ],
+              [
+                98.21675,
+                98.43675
+              ],
+              [
+                98.43675,
+                98.78675
+              ],
+              [
+                98.78675,
+                99.09675
+              ],
+              [
+                99.09675,
+                99.30675
+              ]
+            ],
+            "localQrcShift": -0.187
+          },
+          {
+            "row": 38,
+            "oldCue": 99.924,
+            "newCue": 99.846,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 99.92375,
+            "newFirstWordStart": 99.84575,
+            "oldWordWindows": [
+              [
+                99.92375,
+                100.09375
+              ],
+              [
+                100.09375,
+                100.31375
+              ],
+              [
+                100.31375,
+                100.49375
+              ],
+              [
+                100.49375,
+                100.67375
+              ],
+              [
+                100.67375,
+                101.02375
+              ],
+              [
+                101.02375,
+                101.24375
+              ],
+              [
+                101.24375,
+                101.51375
+              ],
+              [
+                101.51375,
+                101.81375
+              ],
+              [
+                101.81375,
+                102.09375
+              ]
+            ],
+            "wordWindows": [
+              [
+                99.84575,
+                100.01575
+              ],
+              [
+                100.01575,
+                100.23575
+              ],
+              [
+                100.23575,
+                100.41575
+              ],
+              [
+                100.41575,
+                100.59575
+              ],
+              [
+                100.59575,
+                100.94575
+              ],
+              [
+                100.94575,
+                101.16575
+              ],
+              [
+                101.16575,
+                101.43575
+              ],
+              [
+                101.43575,
+                101.73575
+              ],
+              [
+                101.73575,
+                102.01575
+              ]
+            ],
+            "localQrcShift": -0.078
+          },
+          {
+            "row": 39,
+            "oldCue": 105.294,
+            "newCue": 104.989,
+            "basis": "same_recording_newly_read_count_in_frames",
+            "oldFirstWordStart": 105.29375,
+            "newFirstWordStart": 104.989375,
+            "oldWordWindows": [
+              [
+                105.29375,
+                105.83375
+              ],
+              [
+                105.83375,
+                105.97375
+              ],
+              [
+                105.97375,
+                106.30375
+              ],
+              [
+                106.30375,
+                106.58375
+              ]
+            ],
+            "wordWindows": [
+              [
+                104.989375,
+                105.256375
+              ],
+              [
+                105.322375,
+                105.689375
+              ],
+              [
+                105.789375,
+                106.156375
+              ],
+              [
+                106.222375,
+                106.389375
+              ]
+            ]
+          },
+          {
+            "row": 40,
+            "oldCue": 106.834,
+            "newCue": 106.686,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 106.83375,
+            "newFirstWordStart": 106.68575,
+            "oldWordWindows": [
+              [
+                106.83375,
+                106.99375
+              ],
+              [
+                106.99375,
+                107.14375
+              ],
+              [
+                107.14375,
+                107.29375
+              ],
+              [
+                107.29375,
+                107.61375
+              ],
+              [
+                107.61375,
+                107.78375
+              ],
+              [
+                107.78375,
+                108.09375
+              ],
+              [
+                108.09375,
+                108.30375
+              ],
+              [
+                108.30375,
+                108.48375
+              ]
+            ],
+            "wordWindows": [
+              [
+                106.68575,
+                106.84575
+              ],
+              [
+                106.84575,
+                106.99575
+              ],
+              [
+                106.99575,
+                107.14575
+              ],
+              [
+                107.14575,
+                107.46575
+              ],
+              [
+                107.46575,
+                107.63575
+              ],
+              [
+                107.63575,
+                107.94575
+              ],
+              [
+                107.94575,
+                108.15575
+              ],
+              [
+                108.15575,
+                108.33575
+              ]
+            ],
+            "localQrcShift": -0.148
+          },
+          {
+            "row": 41,
+            "oldCue": 108.874,
+            "newCue": 108.786,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 108.87375,
+            "newFirstWordStart": 108.78575,
+            "oldWordWindows": [
+              [
+                108.87375,
+                109.03375
+              ],
+              [
+                109.03375,
+                109.20375
+              ],
+              [
+                109.20375,
+                109.35375
+              ],
+              [
+                109.35375,
+                109.49375
+              ],
+              [
+                109.49375,
+                109.64375
+              ],
+              [
+                109.64375,
+                109.79375
+              ],
+              [
+                109.79375,
+                109.96375
+              ],
+              [
+                109.96375,
+                110.17375
+              ],
+              [
+                110.17375,
+                110.38375
+              ]
+            ],
+            "wordWindows": [
+              [
+                108.78575,
+                108.94575
+              ],
+              [
+                108.94575,
+                109.11575
+              ],
+              [
+                109.11575,
+                109.26575
+              ],
+              [
+                109.26575,
+                109.40575
+              ],
+              [
+                109.40575,
+                109.55575
+              ],
+              [
+                109.55575,
+                109.70575
+              ],
+              [
+                109.70575,
+                109.87575
+              ],
+              [
+                109.87575,
+                110.08575
+              ],
+              [
+                110.08575,
+                110.29575
+              ]
+            ],
+            "localQrcShift": -0.088
+          },
+          {
+            "row": 42,
+            "oldCue": 110.544,
+            "newCue": 110.386,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 110.54375,
+            "newFirstWordStart": 110.38575,
+            "oldWordWindows": [
+              [
+                110.54375,
+                110.72375
+              ],
+              [
+                110.72375,
+                110.88375
+              ],
+              [
+                110.88375,
+                111.04375
+              ],
+              [
+                111.04375,
+                111.26375
+              ],
+              [
+                111.26375,
+                111.43375
+              ],
+              [
+                111.43375,
+                111.72375
+              ],
+              [
+                111.72375,
+                111.91375
+              ],
+              [
+                111.91375,
+                112.10375
+              ]
+            ],
+            "wordWindows": [
+              [
+                110.38575,
+                110.56575
+              ],
+              [
+                110.56575,
+                110.72575
+              ],
+              [
+                110.72575,
+                110.88575
+              ],
+              [
+                110.88575,
+                111.10575
+              ],
+              [
+                111.10575,
+                111.27575
+              ],
+              [
+                111.27575,
+                111.56575
+              ],
+              [
+                111.56575,
+                111.75575
+              ],
+              [
+                111.75575,
+                111.94575
+              ]
+            ],
+            "localQrcShift": -0.158
+          },
+          {
+            "row": 43,
+            "oldCue": 112.454,
+            "newCue": 112.347,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 112.45375,
+            "newFirstWordStart": 112.34675,
+            "oldWordWindows": [
+              [
+                112.45375,
+                112.60375
+              ],
+              [
+                112.60375,
+                112.77375
+              ],
+              [
+                112.77375,
+                112.93375
+              ],
+              [
+                112.93375,
+                113.07375
+              ],
+              [
+                113.07375,
+                113.22375
+              ],
+              [
+                113.22375,
+                113.37375
+              ],
+              [
+                113.37375,
+                113.53375
+              ],
+              [
+                113.53375,
+                113.68375
+              ],
+              [
+                113.68375,
+                113.85375
+              ]
+            ],
+            "wordWindows": [
+              [
+                112.34675,
+                112.49675
+              ],
+              [
+                112.49675,
+                112.66675
+              ],
+              [
+                112.66675,
+                112.82675
+              ],
+              [
+                112.82675,
+                112.96675
+              ],
+              [
+                112.96675,
+                113.11675
+              ],
+              [
+                113.11675,
+                113.26675
+              ],
+              [
+                113.26675,
+                113.42675
+              ],
+              [
+                113.42675,
+                113.57675
+              ],
+              [
+                113.57675,
+                113.74675
+              ]
+            ],
+            "localQrcShift": -0.107
+          },
+          {
+            "row": 44,
+            "oldCue": 113.974,
+            "newCue": 113.866,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 113.97375,
+            "newFirstWordStart": 113.86575,
+            "oldWordWindows": [
+              [
+                113.97375,
+                114.13375
+              ],
+              [
+                114.13375,
+                114.30375
+              ],
+              [
+                114.30375,
+                114.46375
+              ],
+              [
+                114.46375,
+                114.60375
+              ],
+              [
+                114.60375,
+                114.80375
+              ],
+              [
+                114.80375,
+                115.16375
+              ],
+              [
+                115.16375,
+                115.35375
+              ],
+              [
+                115.35375,
+                115.56375
+              ]
+            ],
+            "wordWindows": [
+              [
+                113.86575,
+                114.02575
+              ],
+              [
+                114.02575,
+                114.19575
+              ],
+              [
+                114.19575,
+                114.35575
+              ],
+              [
+                114.35575,
+                114.49575
+              ],
+              [
+                114.49575,
+                114.69575
+              ],
+              [
+                114.69575,
+                115.05575
+              ],
+              [
+                115.05575,
+                115.24575
+              ],
+              [
+                115.24575,
+                115.45575
+              ]
+            ],
+            "localQrcShift": -0.108
+          },
+          {
+            "row": 45,
+            "oldCue": 115.764,
+            "newCue": 115.716,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 115.76375,
+            "newFirstWordStart": 115.71575,
+            "oldWordWindows": [
+              [
+                115.76375,
+                115.92375
+              ],
+              [
+                115.92375,
+                116.08375
+              ],
+              [
+                116.08375,
+                116.24375
+              ],
+              [
+                116.24375,
+                116.41375
+              ],
+              [
+                116.41375,
+                116.57375
+              ],
+              [
+                116.57375,
+                116.73375
+              ],
+              [
+                116.73375,
+                116.88375
+              ],
+              [
+                116.88375,
+                117.02375
+              ],
+              [
+                117.02375,
+                117.15375
+              ]
+            ],
+            "wordWindows": [
+              [
+                115.71575,
+                115.87575
+              ],
+              [
+                115.87575,
+                116.03575
+              ],
+              [
+                116.03575,
+                116.19575
+              ],
+              [
+                116.19575,
+                116.36575
+              ],
+              [
+                116.36575,
+                116.52575
+              ],
+              [
+                116.52575,
+                116.68575
+              ],
+              [
+                116.68575,
+                116.83575
+              ],
+              [
+                116.83575,
+                116.97575
+              ],
+              [
+                116.97575,
+                117.10575
+              ]
+            ],
+            "localQrcShift": -0.048
+          },
+          {
+            "row": 46,
+            "oldCue": 117.314,
+            "newCue": 117.204,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 117.31375,
+            "newFirstWordStart": 117.20375,
+            "oldWordWindows": [
+              [
+                117.31375,
+                117.47375
+              ],
+              [
+                117.47375,
+                117.63375
+              ],
+              [
+                117.63375,
+                117.79375
+              ],
+              [
+                117.79375,
+                117.98375
+              ],
+              [
+                117.98375,
+                118.12375
+              ],
+              [
+                118.12375,
+                118.41375
+              ],
+              [
+                118.41375,
+                118.57375
+              ],
+              [
+                118.57375,
+                118.81375
+              ]
+            ],
+            "wordWindows": [
+              [
+                117.20375,
+                117.36375
+              ],
+              [
+                117.36375,
+                117.52375
+              ],
+              [
+                117.52375,
+                117.68375
+              ],
+              [
+                117.68375,
+                117.87375
+              ],
+              [
+                117.87375,
+                118.01375
+              ],
+              [
+                118.01375,
+                118.30375
+              ],
+              [
+                118.30375,
+                118.46375
+              ],
+              [
+                118.46375,
+                118.70375
+              ]
+            ],
+            "localQrcShift": -0.11
+          },
+          {
+            "row": 47,
+            "oldCue": 119.014,
+            "newCue": 118.936,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 119.01375,
+            "newFirstWordStart": 118.93575,
+            "oldWordWindows": [
+              [
+                119.01375,
+                119.01375
+              ],
+              [
+                119.40375,
+                119.56375
+              ],
+              [
+                119.56375,
+                119.69375
+              ],
+              [
+                119.69375,
+                119.84375
+              ],
+              [
+                119.84375,
+                119.98375
+              ],
+              [
+                119.98375,
+                120.12375
+              ],
+              [
+                120.12375,
+                120.26375
+              ],
+              [
+                120.26375,
+                120.37375
+              ],
+              [
+                120.37375,
+                120.54375
+              ]
+            ],
+            "wordWindows": [
+              [
+                118.93575,
+                118.93575
+              ],
+              [
+                119.32575,
+                119.48575
+              ],
+              [
+                119.48575,
+                119.61575
+              ],
+              [
+                119.61575,
+                119.76575
+              ],
+              [
+                119.76575,
+                119.90575
+              ],
+              [
+                119.90575,
+                120.04575
+              ],
+              [
+                120.04575,
+                120.18575
+              ],
+              [
+                120.18575,
+                120.29575
+              ],
+              [
+                120.29575,
+                120.46575
+              ]
+            ],
+            "localQrcShift": -0.078
+          },
+          {
+            "row": 48,
+            "oldCue": 126.444,
+            "newCue": 126.322,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 126.444,
+            "newFirstWordStart": 126.322375,
+            "oldWordWindows": [
+              [
+                126.444,
+                126.689375
+              ],
+              [
+                126.722375,
+                127.022375
+              ],
+              [
+                127.089375,
+                127.456375
+              ]
+            ],
+            "wordWindows": [
+              [
+                126.322375,
+                126.689375
+              ],
+              [
+                126.722375,
+                127.022375
+              ],
+              [
+                127.089375,
+                127.456375
+              ]
+            ]
+          },
+          {
+            "row": 49,
+            "oldCue": 127.72,
+            "newCue": 127.72,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 127.756375,
+            "newFirstWordStart": 127.756375,
+            "oldWordWindows": [
+              [
+                127.756375,
+                128.089375
+              ],
+              [
+                128.122375,
+                128.489375
+              ],
+              [
+                128.556375,
+                129.022375
+              ]
+            ],
+            "wordWindows": [
+              [
+                127.756375,
+                128.089375
+              ],
+              [
+                128.122375,
+                128.489375
+              ],
+              [
+                128.556375,
+                129.022375
+              ]
+            ]
+          },
+          {
+            "row": 50,
+            "oldCue": 129.407,
+            "newCue": 129.256,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 129.407,
+            "newFirstWordStart": 129.256375,
+            "oldWordWindows": [
+              [
+                129.407,
+                129.622375
+              ],
+              [
+                129.689375,
+                129.956375
+              ],
+              [
+                130.022375,
+                130.589375
+              ]
+            ],
+            "wordWindows": [
+              [
+                129.256375,
+                129.622375
+              ],
+              [
+                129.689375,
+                129.956375
+              ],
+              [
+                130.022375,
+                130.589375
+              ]
+            ]
+          },
+          {
+            "row": 51,
+            "oldCue": 130.974,
+            "newCue": 130.722,
+            "basis": "same_recording_original_video_frames",
+            "oldFirstWordStart": 130.974,
+            "newFirstWordStart": 130.722375,
+            "oldWordWindows": [
+              [
+                130.974,
+                131.089375
+              ],
+              [
+                131.156375,
+                131.522375
+              ],
+              [
+                131.556375,
+                132.322375
+              ]
+            ],
+            "wordWindows": [
+              [
+                130.722375,
+                131.089375
+              ],
+              [
+                131.156375,
+                131.522375
+              ],
+              [
+                131.556375,
+                132.322375
+              ]
+            ]
+          },
+          {
+            "row": 52,
+            "oldCue": 132.884,
+            "newCue": 132.556,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 132.88375,
+            "newFirstWordStart": 132.55575,
+            "oldWordWindows": [
+              [
+                132.88375,
+                133.04375
+              ],
+              [
+                133.04375,
+                133.19375
+              ],
+              [
+                133.19375,
+                133.34375
+              ],
+              [
+                133.34375,
+                133.68375
+              ],
+              [
+                133.68375,
+                133.85375
+              ],
+              [
+                133.85375,
+                134.08375
+              ],
+              [
+                134.08375,
+                134.28375
+              ],
+              [
+                134.28375,
+                134.47375
+              ]
+            ],
+            "wordWindows": [
+              [
+                132.55575,
+                132.71575
+              ],
+              [
+                132.71575,
+                132.86575
+              ],
+              [
+                132.86575,
+                133.01575
+              ],
+              [
+                133.01575,
+                133.35575
+              ],
+              [
+                133.35575,
+                133.52575
+              ],
+              [
+                133.52575,
+                133.75575
+              ],
+              [
+                133.75575,
+                133.95575
+              ],
+              [
+                133.95575,
+                134.14575
+              ]
+            ],
+            "localQrcShift": -0.328
+          },
+          {
+            "row": 53,
+            "oldCue": 134.874,
+            "newCue": 134.796,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 134.87375,
+            "newFirstWordStart": 134.79575,
+            "oldWordWindows": [
+              [
+                134.87375,
+                135.03375
+              ],
+              [
+                135.03375,
+                135.18375
+              ],
+              [
+                135.18375,
+                135.34375
+              ],
+              [
+                135.34375,
+                135.49375
+              ],
+              [
+                135.49375,
+                135.66375
+              ],
+              [
+                135.66375,
+                135.94375
+              ],
+              [
+                135.94375,
+                136.17375
+              ],
+              [
+                136.17375,
+                136.39375
+              ],
+              [
+                136.39375,
+                136.61375
+              ]
+            ],
+            "wordWindows": [
+              [
+                134.79575,
+                134.95575
+              ],
+              [
+                134.95575,
+                135.10575
+              ],
+              [
+                135.10575,
+                135.26575
+              ],
+              [
+                135.26575,
+                135.41575
+              ],
+              [
+                135.41575,
+                135.58575
+              ],
+              [
+                135.58575,
+                135.86575
+              ],
+              [
+                135.86575,
+                136.09575
+              ],
+              [
+                136.09575,
+                136.31575
+              ],
+              [
+                136.31575,
+                136.53575
+              ]
+            ],
+            "localQrcShift": -0.078
+          },
+          {
+            "row": 54,
+            "oldCue": 136.804,
+            "newCue": 136.656,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 136.80375,
+            "newFirstWordStart": 136.65575,
+            "oldWordWindows": [
+              [
+                136.80375,
+                136.99375
+              ],
+              [
+                136.99375,
+                137.17375
+              ],
+              [
+                137.17375,
+                137.34375
+              ],
+              [
+                137.34375,
+                137.79375
+              ],
+              [
+                137.79375,
+                138.10375
+              ],
+              [
+                138.10375,
+                138.36375
+              ],
+              [
+                138.36375,
+                138.63375
+              ],
+              [
+                138.63375,
+                138.89375
+              ]
+            ],
+            "wordWindows": [
+              [
+                136.65575,
+                136.84575
+              ],
+              [
+                136.84575,
+                137.02575
+              ],
+              [
+                137.02575,
+                137.19575
+              ],
+              [
+                137.19575,
+                137.64575
+              ],
+              [
+                137.64575,
+                137.95575
+              ],
+              [
+                137.95575,
+                138.21575
+              ],
+              [
+                138.21575,
+                138.48575
+              ],
+              [
+                138.48575,
+                138.74575
+              ]
+            ],
+            "localQrcShift": -0.148
+          },
+          {
+            "row": 55,
+            "oldCue": 139.234,
+            "newCue": 139.156,
+            "basis": "qrc_units_repositioned_to_direct_vocal",
+            "oldFirstWordStart": 139.23375,
+            "newFirstWordStart": 139.15575,
+            "oldWordWindows": [
+              [
+                139.23375,
+                139.38375
+              ],
+              [
+                139.38375,
+                139.55375
+              ],
+              [
+                139.55375,
+                139.71375
+              ],
+              [
+                139.71375,
+                139.88375
+              ],
+              [
+                139.88375,
+                140.07375
+              ],
+              [
+                140.07375,
+                140.31375
+              ],
+              [
+                140.31375,
+                140.65375
+              ],
+              [
+                140.65375,
+                140.99375
+              ],
+              [
+                140.99375,
+                141.18375
+              ]
+            ],
+            "wordWindows": [
+              [
+                139.15575,
+                139.30575
+              ],
+              [
+                139.30575,
+                139.47575
+              ],
+              [
+                139.47575,
+                139.63575
+              ],
+              [
+                139.63575,
+                139.80575
+              ],
+              [
+                139.80575,
+                139.99575
+              ],
+              [
+                139.99575,
+                140.23575
+              ],
+              [
+                140.23575,
+                140.57575
+              ],
+              [
+                140.57575,
+                140.91575
+              ],
+              [
+                140.91575,
+                141.10575
+              ]
+            ],
+            "localQrcShift": -0.078
+          }
+        ],
+        "countIn": {
+          "row": 39,
+          "captionBand": 2,
+          "fps": 30,
+          "independentEvidence": [
+            {
+              "range": [
+                0,
+                1
+              ],
+              "sourcePts": [
+                96.4,
+                96.667
+              ],
+              "game": [
+                104.989375,
+                105.256375
+              ]
+            },
+            {
+              "range": [
+                2,
+                3
+              ],
+              "sourcePts": [
+                96.733,
+                97.1
+              ],
+              "game": [
+                105.322375,
+                105.689375
+              ]
+            },
+            {
+              "range": [
+                4,
+                5
+              ],
+              "sourcePts": [
+                97.2,
+                97.567
+              ],
+              "game": [
+                105.789375,
+                106.156375
+              ]
+            },
+            {
+              "range": [
+                6,
+                8
+              ],
+              "sourcePts": [
+                97.633,
+                97.8
+              ],
+              "game": [
+                106.222375,
+                106.389375
+              ]
+            }
+          ],
+          "visualReviewSha256": "a0b00c8df8516ff1f3d24754d9afb37eecd07afea791f547326ffb811d2b5007"
+        },
+        "intentionalDisplayOnlyRows": [
+          {
+            "playbackRow": 8,
+            "cueStart": 30.124,
+            "displayText": "だんだん早くなる",
+            "decision": "display_only",
+            "reason": "此处是 MV 画面上的固定题名，卡拉没有为题名扫色。已存同唱 QRC 在该窗口标的是感叹声 Wow，双语原档也不另分题名行。实装人声诊断没有检出题名文本，保留题名显示。",
+            "archivedInterjection": {
+              "recordId": "105533390",
+              "sourceRow": 11,
+              "text": "Wow",
+              "sourceBoundsMs": [
+                22281,
+                25931
+              ],
+              "approximateSameRecordingGameBounds": [
+                30.870375,
+                34.520375
+              ],
+              "adopted": false,
+              "reason": "它与当前题名不是同一文字，本次不改播放文本。"
+            },
+            "phoneticReview": {
+              "method": "用实装 28.6–36.7 秒 HTDemucs 人声轨及正文对照窗口，无提示日语转写。",
+              "decision": "diagnostic_only",
+              "reason": "题名窗口的结果只有拉长的拟声，转写在短促变调声乐上不可靠，不作为词界。",
+              "windows": [
+                {
+                  "name": "title_whole",
+                  "gameWindow": [
+                    30.124,
+                    34.7
+                  ],
+                  "pitchFactor": 0.8,
+                  "speed": 0.8,
+                  "output": [
+                    [
+                      "わーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわーわー",
+                      -0.0413,
+                      0.4853
+                    ]
+                  ]
+                },
+                {
+                  "name": "title_front",
+                  "gameWindow": [
+                    30.124,
+                    32.3
+                  ],
+                  "pitchFactor": 0.82,
+                  "speed": 0.68,
+                  "output": [
+                    [
+                      "もーーーーーーーーー",
+                      -1.2663,
+                      0.6591
+                    ]
+                  ]
+                },
+                {
+                  "name": "positive_later_text",
+                  "gameWindow": [
+                    35.5,
+                    39.3
+                  ],
+                  "pitchFactor": 0.9,
+                  "speed": 0.84,
+                  "output": [
+                    [
+                      "良しことがあって 良いんだ ガルキの",
+                      -0.9078,
+                      0.0677
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "wordTimedLines": 55,
+        "playbackLines": 56
+      }
+    }
+  ]
+}

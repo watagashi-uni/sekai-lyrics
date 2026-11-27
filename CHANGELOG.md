@@ -4,6 +4,9 @@
 
 ## 2026-11-28
 
+- 《ONESELF》用分离人声锁定实装末段的第二遍副歌，补回五句共 46 个原生词点。《君に贈る未来》补回两个实唱词组，移除两个剪口没有保留的字幕。[ONESELF](reports/word-timing-search-2026-11-28-native-0227-isolated-closing-vocals.json) · [君に贈る未来](reports/word-timing-search-2026-11-28-native-0802-voice-groups-and-cuts.json)
+- 按实装校准《ワールズエンド・ダンスホール》《難聴系男子が倒せない》《だんだん早くなる》《人マニア》的时间。《人マニア》补回开场采样和两次独立喊声。《だんだん早くなる》保留 MV 题签的逐句显示。[ワールズエンド・ダンスホール](reports/word-timing-search-2026-11-28-0119-native-yrc-delay.json) · [難聴系男子が倒せない](reports/word-timing-search-2026-11-28-0341-native-delay.json) · [だんだん早くなる](reports/word-timing-search-2026-11-28-0485-native-clock-repair.json) · [人マニア](reports/word-timing-search-2026-11-28-0664-native-phase-callouts.json)
+- 对照实装调整《悪徳のジャッジメント》《番凩》《ハジメテノオト》中已确认偏晚的各句，清除《悪徳のジャッジメント》被剪掉后残留的字幕。其余低置信度的时间继续复核。[悪徳のジャッジメント](reports/word-timing-search-2026-11-28-0348-cut-and-lag.json) · [番凩](reports/word-timing-search-2026-11-28-0403-diva-source-lag.json) · [ハジメテノオト](reports/word-timing-search-2026-11-28-0470-recorded-vocal-lag.json)
 - 按实装人声修正《合成するミライ》《レイヤーノート》《陽だまりのセツナ》《Palette》的偏晚时间，分别核对剪辑前后。补回《陽だまりのセツナ》剪口的「伝うよ」，清除《レイヤーノート》剪口多出的「か」。[两处分段校时](reports/word-timing-search-2026-11-28-0512-0532-native-lag.json) · [陽だまりのセツナ、Palette](reports/word-timing-search-2026-11-28-0314-0824-delay-repair.json)
 - 《クイーンオブハート》改用同一巡音ルカ录音的逐字高亮，按实装声部校时，并补回剪口保留的英语词组。[逐行校准记录](reports/word-timing-search-2026-11-28-0592-native-remap.json)
 - 为《心泥夢》《傀儡のうつつ》补入实装可确认的回声和气声时间，为《アイ・メイカー！》补回转场后的「やっと」。《オブソミート》移除纯伴奏尾奏中的重复字幕。[逐曲核验](reports/word-timing-search-2026-11-28-native-0444-0735-0784-echo-and-outro.json)
