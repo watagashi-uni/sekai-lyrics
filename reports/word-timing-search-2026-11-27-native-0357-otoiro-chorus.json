@@ -1,0 +1,1204 @@
+{
+  "date": "2026-11-27",
+  "scope": "0357 末尾 Woah 的官方声乐谱、伴奏控制、同录音和词点。",
+  "songs": [
+    {
+      "musicId": 357,
+      "title": "ブループラネット",
+      "wordTimingSearch": true,
+      "providers": {
+        "otoiro": {
+          "queries": [
+            {
+              "query": "DECO*27 ブループラネット official acapella instrumental OTOIRO stem Blue Planet vocal アカペラ 2mix OTOIRO special ブループラネット",
+              "status": "ok",
+              "candidateIds": [
+                "midi_BluePlanet.zip",
+                "BluePlanet_Inst_186BPM.wav"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "midi_BluePlanet.zip",
+              "title": "ブループラネット MIDI",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://otoiro.co.jp/wp/wp-content/themes/otoirofirst_2024_R_v03/special/midi/midi_BluePlanet.zip",
+              "status": "ok",
+              "pulled": true,
+              "format": "官方原始声乐 MIDI",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "公开原始 MIDI 中 Cho1 Melo 与 Cho1 Harm Melo 两轨同时标出末尾八个独立乐句。乐句由原始休止划分，用两份官方伴奏扣减后的同原唱和实装人声核验。",
+              "rawEvidence": "/tmp/sekai-repeat-stems/0357/blue-planet-midi.zip",
+              "rawSha256": "b67eaf09203cb0705eb40714b2e9f6424e0032e30be487f28e7e0d84c91dc134",
+              "trackNames": [
+                "Lead Melo",
+                "Lead Harm Melo",
+                "Cross Melo",
+                "Cross Harm Melo",
+                "Cho1 Melo",
+                "Cho1 Harm Melo",
+                "Cho2 Melo",
+                "Cho2 Harm Melo"
+              ],
+              "ticksPerQuarter": 480,
+              "microsecondsPerQuarter": 322581,
+              "lyricMetaEvents": 0,
+              "midiFileEvidence": {
+                "rawEvidence": "/tmp/sekai-repeat-stems/0357/official-melo.mid",
+                "rawSha256": "a1456d83ae9de53be5712c1beea209a262ae82b64490ff7ed0f977d5279d3061"
+              },
+              "projectHome": {
+                "url": "https://otoiro.co.jp/special/",
+                "rawEvidence": "/tmp/sekai-repeat-stems/0357/otoiro-special.html",
+                "rawSha256": "34436c512027c1d0c47c55ccea76077f82e528740d69d3b3d501eb6c08638b19"
+              }
+            },
+            {
+              "id": "BluePlanet_Inst_186BPM.wav",
+              "title": "ブループラネット 186BPM",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://otoiro.co.jp/wp/wp-content/themes/otoirofirst_2024_R_v03/special/instrumental/BluePlanet_Inst_186BPM.wav",
+              "status": "ok",
+              "pulled": true,
+              "format": "官方无唱 WAV",
+              "hasLyricWordUnits": false,
+              "decision": "adopted_as_accompaniment_control",
+              "reason": "同一首曲的官方无唱参考，用于相位对齐及扣减，单独检查目标音高在伴奏中不支持人声边界。",
+              "rawEvidence": "/tmp/sekai-repeat-stems/0357/otoiro-instrumental.wav",
+              "rawSha256": "fe513894940533b400fa8df40732fbd41c58ff3ec3dddf55a34d02acc9781b22"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "DECO*27 ブループラネット official acapella instrumental OTOIRO stem Blue Planet vocal アカペラ 2mix OTOIRO special ブループラネット",
+              "status": "ok",
+              "candidateIds": [
+                "5AYzcjOudLQ",
+                "-2KzcaiyBFo"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "5AYzcjOudLQ",
+              "title": "ブループラネット -Instrumental-",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=5AYzcjOudLQ",
+              "status": "ok",
+              "pulled": true,
+              "format": "官方发行无唱 WebM",
+              "hasLyricWordUnits": false,
+              "decision": "adopted_as_accompaniment_control",
+              "reason": "独立发行轨与原唱同相。与官网 WAV 分别扣减后，尾段八组声乐音高在原唱和实装的残差中都保留。",
+              "rawEvidence": "/tmp/sekai-repeat-stems/0357/instrumental.webm",
+              "rawSha256": "660a73de079920ca1a94b56eff48ae165ee16d707d4217af9fa0d14e5ec82dab"
+            },
+            {
+              "id": "-2KzcaiyBFo",
+              "title": "ブループラネット feat. 初音ミク",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=-2KzcaiyBFo",
+              "status": "ok",
+              "pulled": true,
+              "format": "作者原唱 WebM",
+              "hasLyricWordUnits": false,
+              "decision": "adopted_for_same_vocal_validation",
+              "reason": "当前实装末段与该原唱视频稳定同相；曲末声乐与官方 MIDI 轨残差对照。",
+              "rawEvidence": "/tmp/sekai-mid-archive-priority/0357-release.webm",
+              "rawSha256": "7122370e61a2e88ed68a5cd2cba05086054aaf4727e0814d27bf44ade31ba297"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "ブループラネット DECO 27 カラオケ Woah ニコカラ sm 2023 初音ミク on vocal",
+              "status": "ok",
+              "candidateIds": [
+                "sm42695211"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm42695211",
+              "title": "ブループラネット On Vocal",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm42695211",
+              "status": "ok",
+              "pulled": true,
+              "format": "画面卡拉 MP4",
+              "hasLyricWordUnits": false,
+              "decision": "rejected_for_target_no_tail_highlights",
+              "reason": "视频其它唱段有原生扫色，实际检查源 178.9–185.9 秒画面。所查末段未找到目标 Woah 文字或扫色。",
+              "rawEvidence": "/tmp/sekai-mid-archive-priority/0357-karaoke.media.mp4",
+              "rawSha256": "c7506ffaceff999e07ae9147094840eeeff659646f524487810e0b91ef6fd349",
+              "frameCapture": {
+                "rawEvidence": "/tmp/sekai-repeat-stems/0357/woah-grid.jpg",
+                "rawSha256": "5d500f711c6704e7cd14e9c9a0ded9ed36147d00bd9c392d9ccd68c31915195b"
+              }
+            }
+          ]
+        },
+        "joysound": {
+          "queries": [
+            {
+              "query": "ブループラネット DECO 27 カラオケ Woah ニコカラ sm 2023 初音ミク on vocal",
+              "status": "ok",
+              "candidateIds": [
+                "983587"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "983587",
+              "title": "ブループラネット",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://www.joysound.com/web/search/song/983587",
+              "status": "ok",
+              "pulled": true,
+              "format": "歌词正文 HTML",
+              "hasLyricWordUnits": false,
+              "decision": "corroborates_lyric_and_occurrence_count",
+              "reason": "正文末段明确列八个连续 Woah，与更早另一处四连 Woah 分开。网页无词时间。",
+              "rawEvidence": "/tmp/sekai-repeat-stems/0357/joysound.html",
+              "rawSha256": "4dab6b508e992235016a7f0752b3948c418bae5a415ab59254ebc2056f3f4350",
+              "consecutiveTailWords": 8
+            }
+          ]
+        },
+        "karent": {
+          "queries": [
+            {
+              "query": "DECO*27 ブループラネット official acapella instrumental OTOIRO stem Blue Planet vocal アカペラ 2mix OTOIRO special ブループラネット",
+              "status": "ok",
+              "candidateIds": [
+                "3727"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "3727",
+              "title": "ブループラネット",
+              "artists": [
+                "DECO*27",
+                "初音ミク"
+              ],
+              "source_url": "https://karent.jp/album/3727",
+              "status": "ok",
+              "pulled": true,
+              "format": "发行曲目 HTML",
+              "hasLyricWordUnits": false,
+              "decision": "corroborates_instrumental_release",
+              "reason": "曲目列表分开列出演唱原版、混音版及官方无唱版。实际采用原唱与无唱版。",
+              "rawEvidence": "/tmp/sekai-repeat-stems/0357/karent.html",
+              "rawSha256": "b3b932d38d751e86e90841d5dfd68cf9924d355dd987e51fe145785a85e97546"
+            }
+          ]
+        },
+        "web_index": {
+          "queries": [
+            {
+              "query": "ブループラネット DECO 27 UST配布 VSQX Blue Planet UST Woah Vocaloader",
+              "status": "no_matching_public_ust_or_vsqx"
+            },
+            {
+              "query": "DECO27 ブループラネット Blue Planet ust vsqx svp f0 woah acapella sample release files 2023",
+              "status": "no_matching_public_ust_or_vsqx"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "priorReport": "reports/word-timing-search-2026-11-27-native-0357-0554-independent-controls.json",
+        "vocalId": 871,
+        "gameAssetbundle": "vs_0357_01",
+        "gameAudio": {
+          "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0357_01/vs_0357_01.mp3",
+          "rawEvidence": "/tmp/sekai-mid-archive-priority/0357-vs.mp3",
+          "rawSha256": "5bb5f54609b8946d008c75de83f90cc13525738862c16e2ef81937d817e1d1b2"
+        },
+        "startTimePreserved": 118.146,
+        "beforeUntimedRows": 1,
+        "afterUntimedRows": 0,
+        "addedRows": 1,
+        "addedWordUnits": 8,
+        "sourceAnchorSeconds": {
+          "releaseMinusGame": 63.43525,
+          "karaokeMinusGame": 63.575313,
+          "releaseMinusMidi": -0.44,
+          "instrumentalMinusReleaseElectronicRelease": -4.944375,
+          "instrumentalMinusReleaseStudioWav": 0.4679375
+        },
+        "audioWaveformEvidence": {
+          "rawEvidence": "/tmp/sekai-repeat-stems/0357/phase.json",
+          "rawSha256": "d75668cd5f74406624027baf60eadac438da2c9c3b67ee2c027a62034f3dce59"
+        },
+        "accompanimentWholeTrackPhase": {
+          "streamed": {
+            "matchedWindows": 201,
+            "medianCorrelation": 0.893826,
+            "medianReleaseMinusControlSeconds": 4.944375,
+            "rawEvidence": "/tmp/sekai-repeat-stems/0357/inst-map.json",
+            "rawSha256": "881bb0a575b3856b7c501323aced1167a2e287fc3e1a2c544b11fe49f050ae77"
+          },
+          "studio": {
+            "matchedWindows": 209,
+            "medianCorrelation": 0.882408,
+            "medianReleaseMinusControlSeconds": -0.467813,
+            "rawEvidence": "/tmp/sekai-repeat-stems/0357/official-wav-map.json",
+            "rawSha256": "c45d1256d61e04085a57a39ee38eb3e3c9bc7e64523bdf430aa454afba5d8611"
+          }
+        },
+        "verification": "先按原唱和无唱伴奏的采样相位扣减。以 500–3900 Hz 的声纹核实原唱与游戏偏移，再按两条 MIDI 旋律每个音符中央约 0.14 秒的谐波凸度扫描 score 到录音的常量。在两份伴奏扣减下，两条独立来源的歌声最高分均落在 -0.44 到 -0.452 秒；四条证据共同最高分为 -0.44 秒。每组声音位置都高于对应无唱控制，而且组内从第一音音高前窗到起后窗均增加。",
+        "methodNote": "使用官方音符事件的原始时刻，以各次休止划分八个单词发生，单词范围取该次首个和末个带音高的原始事件。未按字母拆分。游戏原句首 118.146 秒仍提供提前显示，最后词结束后结束该行。",
+        "differentialEvidence": {
+          "rawEvidence": "/tmp/sekai-repeat-stems/0357/oit-evidence.json",
+          "rawSha256": "edf24a425c22ab81ea2616407680f780b080c087081ed52316845e6192f38871"
+        },
+        "groupProofParametersAndCurves": {
+          "rawEvidence": "/tmp/sekai-repeat-stems/0357/group-proof.json",
+          "rawSha256": "b08b8ae91132eeba64a91823ca68473a2d50f2f4f421f6d9714cd51cfe0fbd27"
+        },
+        "nativeDecodedEvents": {
+          "rawEvidence": "/tmp/sekai-repeat-stems/0357/official-melo.json",
+          "rawSha256": "49caa444271cd3970be0708ad62e5ac4582d6b7d73092bce736ac95212f87b76"
+        },
+        "rows": [
+          {
+            "occurrence": 1,
+            "midiStartSeconds": 182.258265,
+            "midiEndSeconds": 184.516332,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 118.383015,
+            "gameEnd": 120.641082,
+            "leadPitches": [
+              [
+                72,
+                182.258265,
+                182.580846
+              ],
+              [
+                69,
+                182.580846,
+                182.903427
+              ],
+              [
+                67,
+                182.903427,
+                183.226008
+              ],
+              [
+                67,
+                183.226008,
+                183.70988
+              ],
+              [
+                69,
+                183.70988,
+                183.87117
+              ],
+              [
+                67,
+                183.87117,
+                184.193751
+              ],
+              [
+                65,
+                184.193751,
+                184.516332
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                69,
+                182.258265,
+                182.580846
+              ],
+              [
+                65,
+                182.580846,
+                182.903427
+              ],
+              [
+                64,
+                182.903427,
+                183.226008
+              ],
+              [
+                64,
+                183.226008,
+                183.70988
+              ],
+              [
+                65,
+                183.70988,
+                183.87117
+              ],
+              [
+                64,
+                183.87117,
+                184.193751
+              ],
+              [
+                60,
+                184.193751,
+                184.516332
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.2315,
+                "firstNoteMeanSalienceIncrease": 0.60368
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.29741,
+                "firstNoteMeanSalienceIncrease": 0.5241
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.80981,
+                "firstNoteMeanSalienceIncrease": 0.08347
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.4793,
+                "firstNoteMeanSalienceIncrease": 0.79647
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.27286,
+                "firstNoteMeanSalienceIncrease": 0.54081
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.75448,
+                "firstNoteMeanSalienceIncrease": 0.07147
+              }
+            }
+          },
+          {
+            "occurrence": 2,
+            "midiStartSeconds": 184.838913,
+            "midiEndSeconds": 187.09698,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 120.963663,
+            "gameEnd": 123.22173,
+            "leadPitches": [
+              [
+                72,
+                184.838913,
+                185.161494
+              ],
+              [
+                69,
+                185.161494,
+                185.484075
+              ],
+              [
+                67,
+                185.484075,
+                185.806656
+              ],
+              [
+                67,
+                185.806656,
+                186.290528
+              ],
+              [
+                69,
+                186.290528,
+                186.451818
+              ],
+              [
+                67,
+                186.451818,
+                186.774399
+              ],
+              [
+                65,
+                186.774399,
+                187.09698
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                69,
+                184.838913,
+                185.161494
+              ],
+              [
+                65,
+                185.161494,
+                185.484075
+              ],
+              [
+                64,
+                185.484075,
+                185.806656
+              ],
+              [
+                64,
+                185.806656,
+                186.290528
+              ],
+              [
+                65,
+                186.290528,
+                186.451818
+              ],
+              [
+                64,
+                186.451818,
+                186.774399
+              ],
+              [
+                60,
+                186.774399,
+                187.09698
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.25013,
+                "firstNoteMeanSalienceIncrease": 0.41887
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.22321,
+                "firstNoteMeanSalienceIncrease": 0.35803
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.85538,
+                "firstNoteMeanSalienceIncrease": 0.12468
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.44563,
+                "firstNoteMeanSalienceIncrease": 0.7574
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.2527,
+                "firstNoteMeanSalienceIncrease": 0.46156
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.85625,
+                "firstNoteMeanSalienceIncrease": 0.11181
+              }
+            }
+          },
+          {
+            "occurrence": 3,
+            "midiStartSeconds": 187.419561,
+            "midiEndSeconds": 189.677628,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 123.544311,
+            "gameEnd": 125.802378,
+            "leadPitches": [
+              [
+                72,
+                187.419561,
+                187.742142
+              ],
+              [
+                69,
+                187.742142,
+                188.064723
+              ],
+              [
+                67,
+                188.064723,
+                188.387304
+              ],
+              [
+                67,
+                188.387304,
+                188.871176
+              ],
+              [
+                69,
+                188.871176,
+                189.032466
+              ],
+              [
+                67,
+                189.032466,
+                189.355047
+              ],
+              [
+                65,
+                189.355047,
+                189.677628
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                69,
+                187.419561,
+                187.742142
+              ],
+              [
+                65,
+                187.742142,
+                188.064723
+              ],
+              [
+                64,
+                188.064723,
+                188.387304
+              ],
+              [
+                64,
+                188.387304,
+                188.871176
+              ],
+              [
+                65,
+                188.871176,
+                189.032466
+              ],
+              [
+                64,
+                189.032466,
+                189.355047
+              ],
+              [
+                60,
+                189.355047,
+                189.677628
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.28686,
+                "firstNoteMeanSalienceIncrease": 0.34239
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.35251,
+                "firstNoteMeanSalienceIncrease": 0.16583
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.84617,
+                "firstNoteMeanSalienceIncrease": -0.12494
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.45679,
+                "firstNoteMeanSalienceIncrease": 0.38889
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.35879,
+                "firstNoteMeanSalienceIncrease": 0.29014
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.82035,
+                "firstNoteMeanSalienceIncrease": -0.20484
+              }
+            }
+          },
+          {
+            "occurrence": 4,
+            "midiStartSeconds": 190.000209,
+            "midiEndSeconds": 192.258276,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 126.124959,
+            "gameEnd": 128.383026,
+            "leadPitches": [
+              [
+                62,
+                190.000209,
+                190.32279
+              ],
+              [
+                64,
+                190.32279,
+                190.645371
+              ],
+              [
+                65,
+                190.645371,
+                190.967952
+              ],
+              [
+                69,
+                190.967952,
+                191.451824
+              ],
+              [
+                67,
+                191.451824,
+                191.613114
+              ],
+              [
+                67,
+                191.613114,
+                192.258276
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                58,
+                190.000209,
+                190.32279
+              ],
+              [
+                60,
+                190.32279,
+                190.645371
+              ],
+              [
+                62,
+                190.645371,
+                190.967952
+              ],
+              [
+                65,
+                190.967952,
+                191.451824
+              ],
+              [
+                64,
+                191.451824,
+                191.613114
+              ],
+              [
+                64,
+                191.613114,
+                192.258276
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.0014,
+                "firstNoteMeanSalienceIncrease": 0.50228
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.09099,
+                "firstNoteMeanSalienceIncrease": 0.55964
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.87384,
+                "firstNoteMeanSalienceIncrease": -0.23861
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.26708,
+                "firstNoteMeanSalienceIncrease": 0.85569
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 0.97545,
+                "firstNoteMeanSalienceIncrease": 0.2671
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.80772,
+                "firstNoteMeanSalienceIncrease": -0.24926
+              }
+            }
+          },
+          {
+            "occurrence": 5,
+            "midiStartSeconds": 192.580857,
+            "midiEndSeconds": 194.838924,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 128.705607,
+            "gameEnd": 130.963674,
+            "leadPitches": [
+              [
+                72,
+                192.580857,
+                192.903438
+              ],
+              [
+                69,
+                192.903438,
+                193.226019
+              ],
+              [
+                67,
+                193.226019,
+                193.5486
+              ],
+              [
+                67,
+                193.5486,
+                194.032472
+              ],
+              [
+                69,
+                194.032472,
+                194.193762
+              ],
+              [
+                67,
+                194.193762,
+                194.516343
+              ],
+              [
+                65,
+                194.516343,
+                194.838924
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                69,
+                192.580857,
+                192.903438
+              ],
+              [
+                65,
+                192.903438,
+                193.226019
+              ],
+              [
+                64,
+                193.226019,
+                193.5486
+              ],
+              [
+                64,
+                193.5486,
+                194.032472
+              ],
+              [
+                65,
+                194.032472,
+                194.193762
+              ],
+              [
+                64,
+                194.193762,
+                194.516343
+              ],
+              [
+                60,
+                194.516343,
+                194.838924
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.35981,
+                "firstNoteMeanSalienceIncrease": 0.78735
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.33187,
+                "firstNoteMeanSalienceIncrease": 0.82846
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.79215,
+                "firstNoteMeanSalienceIncrease": 0.26501
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.47836,
+                "firstNoteMeanSalienceIncrease": 0.86617
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.42059,
+                "firstNoteMeanSalienceIncrease": 0.89054
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.79108,
+                "firstNoteMeanSalienceIncrease": 0.27331
+              }
+            }
+          },
+          {
+            "occurrence": 6,
+            "midiStartSeconds": 195.161505,
+            "midiEndSeconds": 197.419572,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 131.286255,
+            "gameEnd": 133.544322,
+            "leadPitches": [
+              [
+                72,
+                195.161505,
+                195.484086
+              ],
+              [
+                69,
+                195.484086,
+                195.806667
+              ],
+              [
+                67,
+                195.806667,
+                196.129248
+              ],
+              [
+                67,
+                196.129248,
+                196.61312
+              ],
+              [
+                69,
+                196.61312,
+                196.77441
+              ],
+              [
+                67,
+                196.77441,
+                197.096991
+              ],
+              [
+                65,
+                197.096991,
+                197.419572
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                69,
+                195.161505,
+                195.484086
+              ],
+              [
+                65,
+                195.484086,
+                195.806667
+              ],
+              [
+                64,
+                195.806667,
+                196.129248
+              ],
+              [
+                64,
+                196.129248,
+                196.61312
+              ],
+              [
+                65,
+                196.61312,
+                196.77441
+              ],
+              [
+                64,
+                196.77441,
+                197.096991
+              ],
+              [
+                60,
+                197.096991,
+                197.419572
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.38716,
+                "firstNoteMeanSalienceIncrease": 0.56076
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.32302,
+                "firstNoteMeanSalienceIncrease": 0.40292
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.81679,
+                "firstNoteMeanSalienceIncrease": 0.03291
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.45021,
+                "firstNoteMeanSalienceIncrease": 0.68726
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.43344,
+                "firstNoteMeanSalienceIncrease": 0.3418
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.83847,
+                "firstNoteMeanSalienceIncrease": 0.13102
+              }
+            }
+          },
+          {
+            "occurrence": 7,
+            "midiStartSeconds": 197.742153,
+            "midiEndSeconds": 200.00022,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 133.866903,
+            "gameEnd": 136.12497,
+            "leadPitches": [
+              [
+                72,
+                197.742153,
+                198.064734
+              ],
+              [
+                69,
+                198.064734,
+                198.387315
+              ],
+              [
+                67,
+                198.387315,
+                198.709896
+              ],
+              [
+                67,
+                198.709896,
+                199.193768
+              ],
+              [
+                69,
+                199.193768,
+                199.355058
+              ],
+              [
+                67,
+                199.355058,
+                199.677639
+              ],
+              [
+                65,
+                199.677639,
+                200.00022
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                69,
+                197.742153,
+                198.064734
+              ],
+              [
+                65,
+                198.064734,
+                198.387315
+              ],
+              [
+                64,
+                198.387315,
+                198.709896
+              ],
+              [
+                64,
+                198.709896,
+                199.193768
+              ],
+              [
+                65,
+                199.193768,
+                199.355058
+              ],
+              [
+                64,
+                199.355058,
+                199.677639
+              ],
+              [
+                60,
+                199.677639,
+                200.00022
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.39733,
+                "firstNoteMeanSalienceIncrease": 0.53413
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.32559,
+                "firstNoteMeanSalienceIncrease": 0.70119
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.84288,
+                "firstNoteMeanSalienceIncrease": -0.03973
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.51029,
+                "firstNoteMeanSalienceIncrease": 0.87193
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.40885,
+                "firstNoteMeanSalienceIncrease": 0.7202
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.84663,
+                "firstNoteMeanSalienceIncrease": -0.04897
+              }
+            }
+          },
+          {
+            "occurrence": 8,
+            "midiStartSeconds": 200.322801,
+            "midiEndSeconds": 202.580868,
+            "referenceMinusMidi": -0.44,
+            "gameStart": 136.447551,
+            "gameEnd": 138.705618,
+            "leadPitches": [
+              [
+                62,
+                200.322801,
+                200.645382
+              ],
+              [
+                64,
+                200.645382,
+                200.967963
+              ],
+              [
+                65,
+                200.967963,
+                201.290544
+              ],
+              [
+                69,
+                201.290544,
+                201.774416
+              ],
+              [
+                67,
+                201.774416,
+                201.935706
+              ],
+              [
+                67,
+                201.935706,
+                202.580868
+              ]
+            ],
+            "harmonicPitches": [
+              [
+                58,
+                200.322801,
+                200.645382
+              ],
+              [
+                60,
+                200.645382,
+                200.967963
+              ],
+              [
+                62,
+                200.967963,
+                201.290544
+              ],
+              [
+                65,
+                201.290544,
+                201.774416
+              ],
+              [
+                64,
+                201.774416,
+                201.935706
+              ],
+              [
+                64,
+                201.935706,
+                202.580868
+              ]
+            ],
+            "observations": {
+              "youtube-release": {
+                "averagePredictedPitchSalience": 1.24848,
+                "firstNoteMeanSalienceIncrease": 0.67368
+              },
+              "youtube-game": {
+                "averagePredictedPitchSalience": 1.01413,
+                "firstNoteMeanSalienceIncrease": 0.58294
+              },
+              "youtube-instrumental": {
+                "averagePredictedPitchSalience": 0.62716,
+                "firstNoteMeanSalienceIncrease": -0.17321
+              },
+              "otoiro-release": {
+                "averagePredictedPitchSalience": 1.32427,
+                "firstNoteMeanSalienceIncrease": 0.85636
+              },
+              "otoiro-game": {
+                "averagePredictedPitchSalience": 1.04055,
+                "firstNoteMeanSalienceIncrease": 0.61408
+              },
+              "otoiro-instrumental": {
+                "averagePredictedPitchSalience": 0.63196,
+                "firstNoteMeanSalienceIncrease": -0.24559
+              }
+            }
+          }
+        ],
+        "textSourceNote": "当前游戏字幕原先只写一次，无词点；实装处完整保留末部八次。将八次写入日文显示和仍使用原英文的译文行。",
+        "playbackRow": 42,
+        "bilingualIndex": 26,
+        "words": [
+          {
+            "from": 0,
+            "to": 4,
+            "start": 118.383015,
+            "end": 120.641082
+          },
+          {
+            "from": 5,
+            "to": 9,
+            "start": 120.963663,
+            "end": 123.22173
+          },
+          {
+            "from": 10,
+            "to": 14,
+            "start": 123.544311,
+            "end": 125.802378
+          },
+          {
+            "from": 15,
+            "to": 19,
+            "start": 126.124959,
+            "end": 128.383026
+          },
+          {
+            "from": 20,
+            "to": 24,
+            "start": 128.705607,
+            "end": 130.963674
+          },
+          {
+            "from": 25,
+            "to": 29,
+            "start": 131.286255,
+            "end": 133.544322
+          },
+          {
+            "from": 30,
+            "to": 34,
+            "start": 133.866903,
+            "end": 136.12497
+          },
+          {
+            "from": 35,
+            "to": 39,
+            "start": 136.447551,
+            "end": 138.705618
+          }
+        ],
+        "beforeWordRows": 42,
+        "wordRows": 43,
+        "outputHashes": {
+          "lyrics.json": "615037900b37377b81f5c3f90ad574f989ad9cc4d9965160f82c880b3e29c980",
+          "game.bilingual.json": "417a3f5ab0225783c6832b255af60e7da274f94efd0212ec7affa6f43a0175b1",
+          "game.lrc": "93ef7e2d5c43127b5505f2e121267437d2752ee4728e7b386743a3a0ce8d3023",
+          "game.zh-CN.lrc": "20c04533374d4c6308e8bc02cd95b8b0a5a493806ee1ee41e6746b1f146872ce",
+          "game.enhanced.lrc": "a51abbe4abc7831fe1163c062c28afa76f68b12dc70c4dfc92edaf6b2dc65158",
+          "sources.json": "2bbdbbc2769ee3a3e5190784f1c82e954e2c68e67fed7bdfe1ecdc04fa774e21"
+        }
+      }
+    }
+  ]
+}
