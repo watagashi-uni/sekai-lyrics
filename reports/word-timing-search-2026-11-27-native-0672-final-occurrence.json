@@ -1,0 +1,835 @@
+{
+  "date": "2026-11-27",
+  "scope": "复查增强 LRC 最后段的首遍遗留标记与同录音末遍原生词点。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 672,
+      "title": "ハウトゥー世界征服",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "4813631",
+              "title": "ハウトゥー世界征服 (HOW TO 世界征服)",
+              "artists": [
+                "镜音双子 (鏡音リン・レン)"
+              ],
+              "album": "世界征服",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001hwnxE1G1NBT",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_correct_final_occurrence",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round2/reparsed-game-upgrades/0672/evidence/source.native.raw.json",
+              "sha256": "da9c414c5ee6adae1b922830a4f8028f0c51ddc27a37347159bd5104aed1eeb2",
+              "recordMetadataEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round2/provider-discovery/reparsed-qq/4813631.json",
+              "reason": "QQ 4813631 为 Neru《世界征服》镜音双子录音。相同发行音频和作者公开视频均与可玩镜音 1229 剪后稳定对应。采用原始 QRC 中末遍 43–45 行的原生字词，独立 LRC 的首遍旧句也按实际末遍和既有双语正文同步。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ハウトゥー世界征服 Neru official 鏡音リン 鏡音レン 世界征服",
+              "status": "ok",
+              "candidateIds": [
+                "hcNczIq2C6c",
+                "HdC2cB_DZok"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "hcNczIq2C6c",
+              "title": "ハウトゥー世界征服",
+              "artists": [
+                "Neru",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=hcNczIq2C6c",
+              "fetched": true,
+              "format": "WebM 音频",
+              "hasLyricWordUnits": false,
+              "decision": "reference_recording_waveform",
+              "reason": "对应剪后可玩镜音同录音、同一次歌唱的波形；取实际 QRC 原生字词。"
+            },
+            {
+              "id": "HdC2cB_DZok",
+              "title": "ハウトゥー世界征服",
+              "artists": [
+                "Neru",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=HdC2cB_DZok",
+              "fetched": true,
+              "format": "WebM 音频",
+              "hasLyricWordUnits": false,
+              "decision": "reference_recording_waveform",
+              "reason": "对应剪后可玩镜音同录音、同一次歌唱的波形；取实际 QRC 原生字词。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "evidenceBasis": "QQ 4813631 为 Neru《世界征服》镜音双子录音。相同发行音频和作者公开视频均与可玩镜音 1229 剪后稳定对应。采用原始 QRC 中末遍 43–45 行的原生字词，独立 LRC 的首遍旧句也按实际末遍和既有双语正文同步。",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0555-0695-retained-phrases.json",
+          "reports/word-timing-search-2026-11-26-native-archive.json"
+        ],
+        "priorCandidates": {
+          "102408610": "仍是松岡侑李翻唱，未采用。4813631 的此前路径检查只见旧 LRC 出口，这次实际取到 round2 重解析的原生 QRC。"
+        },
+        "existingStandaloneProvenance": {
+          "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0672/source-game.words.json",
+          "sha256": "5677ac20bbaa16ebf89bd6918895d3ef86469991f0592fe38ad998c246cc213b",
+          "recordId": "4813631",
+          "providerRowIndex": 22,
+          "reason": "旧增强 LRC 从首遍「肯定していけるかな」迁入，原始文件上仍标该词和首遍词时间。"
+        },
+        "sameGameRecording": {
+          "gameVocalId": 1229,
+          "assetbundle": "vs_0672_01",
+          "defaultVocalId": 1699,
+          "gameMediaUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0672_01/vs_0672_01.mp3",
+          "sampleRateHz": 3200,
+          "windowSeconds": 3,
+          "witnesses": [
+            {
+              "url": "https://www.youtube.com/watch?v=hcNczIq2C6c",
+              "sourceSHA256": "dedca9cc671a13f860a7b614b6b4f0a52444ee9fd60b43a2f984baa7b0cf9ffe",
+              "gameSHA256": "bf8a3180c2b3072bfbdc18110840ea6d14734a5e6ce8c9465a34b979b3be56d8",
+              "sourceMinusGameSeconds": 87.95375,
+              "checkedWindows": [
+                {
+                  "targetStart": 94.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.802952,
+                  "alternativeCorrelation": 0.775353
+                },
+                {
+                  "targetStart": 95.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.94484,
+                  "alternativeCorrelation": 0.703543
+                },
+                {
+                  "targetStart": 96.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.935573,
+                  "alternativeCorrelation": 0.469004
+                },
+                {
+                  "targetStart": 97.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.940345,
+                  "alternativeCorrelation": 0.385696
+                },
+                {
+                  "targetStart": 98.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.939382,
+                  "alternativeCorrelation": 0.303643
+                },
+                {
+                  "targetStart": 99.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.948275,
+                  "alternativeCorrelation": 0.30856
+                },
+                {
+                  "targetStart": 100.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.946876,
+                  "alternativeCorrelation": 0.265573
+                },
+                {
+                  "targetStart": 101.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.942094,
+                  "alternativeCorrelation": 0.325233
+                },
+                {
+                  "targetStart": 102.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.938738,
+                  "alternativeCorrelation": 0.34087
+                },
+                {
+                  "targetStart": 103.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.928232,
+                  "alternativeCorrelation": 0.215254
+                },
+                {
+                  "targetStart": 104.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.92554,
+                  "alternativeCorrelation": 0.12834
+                },
+                {
+                  "targetStart": 105.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.920002,
+                  "alternativeCorrelation": 0.138866
+                },
+                {
+                  "targetStart": 106.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.930463,
+                  "alternativeCorrelation": 0.246589
+                },
+                {
+                  "targetStart": 107.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.944615,
+                  "alternativeCorrelation": 0.323942
+                },
+                {
+                  "targetStart": 108.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.960568,
+                  "alternativeCorrelation": 0.359743
+                },
+                {
+                  "targetStart": 109.0,
+                  "sourceMinusTarget": 87.95375,
+                  "correlation": 0.971611,
+                  "alternativeCorrelation": 0.397977
+                }
+              ]
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=HdC2cB_DZok",
+              "sourceSHA256": "1165cb80d753ec9a1c876e287363b30c554cd9264a716d3432eb5b5b4da45f04",
+              "gameSHA256": "bf8a3180c2b3072bfbdc18110840ea6d14734a5e6ce8c9465a34b979b3be56d8",
+              "sourceMinusGameSeconds": 88.013125,
+              "checkedWindows": [
+                {
+                  "targetStart": 94.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.81248,
+                  "alternativeCorrelation": 0.646428
+                },
+                {
+                  "targetStart": 95.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.975229,
+                  "alternativeCorrelation": 0.672408
+                },
+                {
+                  "targetStart": 96.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.97195,
+                  "alternativeCorrelation": 0.489888
+                },
+                {
+                  "targetStart": 97.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.974113,
+                  "alternativeCorrelation": 0.422459
+                },
+                {
+                  "targetStart": 98.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.973331,
+                  "alternativeCorrelation": 0.30059
+                },
+                {
+                  "targetStart": 99.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.976504,
+                  "alternativeCorrelation": 0.313023
+                },
+                {
+                  "targetStart": 100.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.975286,
+                  "alternativeCorrelation": 0.259846
+                },
+                {
+                  "targetStart": 101.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.973865,
+                  "alternativeCorrelation": 0.325788
+                },
+                {
+                  "targetStart": 102.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.972843,
+                  "alternativeCorrelation": 0.335379
+                },
+                {
+                  "targetStart": 103.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.968739,
+                  "alternativeCorrelation": 0.21331
+                },
+                {
+                  "targetStart": 104.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.967932,
+                  "alternativeCorrelation": 0.133903
+                },
+                {
+                  "targetStart": 105.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.965557,
+                  "alternativeCorrelation": 0.141703
+                },
+                {
+                  "targetStart": 106.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.970293,
+                  "alternativeCorrelation": 0.244904
+                },
+                {
+                  "targetStart": 107.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.975627,
+                  "alternativeCorrelation": 0.311162
+                },
+                {
+                  "targetStart": 108.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.982045,
+                  "alternativeCorrelation": 0.331225
+                },
+                {
+                  "targetStart": 109.0,
+                  "sourceMinusTarget": 88.013125,
+                  "correlation": 0.986009,
+                  "alternativeCorrelation": 0.3705
+                }
+              ]
+            }
+          ],
+          "defaultGameCorrelationRangeForTarget": [
+            [
+              0.182828,
+              0.335268
+            ],
+            [
+              0.1754,
+              0.323843
+            ]
+          ],
+          "archivedCutMap": {
+            "path": "yokohama:/data/watagashi/lyrics-alignment-trial/full-catalog/snapshots/20261110-all-v2/jobs/0672-1229-vocaloid/output/cut-map.json",
+            "sha256": "c753ccdc1cf2772bc4a8a99c76ed655c98f283de62f21d6d07c80e27bb42b4ee",
+            "recordId": "26125000",
+            "format": "waveform",
+            "segments": [
+              {
+                "target_start": 9.0,
+                "target_end": 94.82788,
+                "source_start": 1.5895,
+                "source_end": 87.41738,
+                "source_minus_target": -7.4105,
+                "matched_windows": 43,
+                "median_score": 0.962587,
+                "gain": 0.8234790280937433
+              },
+              {
+                "target_start": 94.82788,
+                "target_end": 126.64325,
+                "source_start": 182.78163,
+                "source_end": 214.597,
+                "source_minus_target": 87.95375,
+                "matched_windows": 13,
+                "median_score": 0.927083,
+                "gain": 0.7720570255818257
+              }
+            ]
+          },
+          "referenceLrcAnchors": [
+            {
+              "nativeRow": 40,
+              "nativeStartMS": 176063,
+              "sourceLrcSeconds": 176.13
+            },
+            {
+              "nativeRow": 42,
+              "nativeStartMS": 182483,
+              "sourceLrcSeconds": 182.57
+            },
+            {
+              "nativeRow": 44,
+              "nativeStartMS": 188992,
+              "sourceLrcSeconds": 188.99
+            }
+          ],
+          "timingMapping": "游戏时间 = QQ 原生毫秒 ÷ 1000 − 87.95375。专辑公开音频与现存同发行参考波形的剪后时钟一致。"
+        },
+        "modifiedRows": [
+          {
+            "playbackRow": 20,
+            "plainPhysicalLine": 24,
+            "oldBounds": [
+              98.169,
+              101.001
+            ],
+            "newBounds": [
+              98.01825,
+              101.03825
+            ],
+            "sourceRow": 43,
+            "sourceRowHeaderMS": [
+              185972,
+              189242
+            ],
+            "firstLrcBefore": "[01:38.166]僕は　僕を　肯定していけるかな",
+            "firstLrcAfter": "[01:38.018]僕は僕を肯定していたい",
+            "newUnits": [
+              {
+                "sourceUnit": 0,
+                "sourceMS": [
+                  185972,
+                  186182
+                ],
+                "gameWord": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 98.01825,
+                  "end": 98.22825
+                },
+                "text": "僕"
+              },
+              {
+                "sourceUnit": 1,
+                "sourceMS": [
+                  186182,
+                  186582
+                ],
+                "gameWord": {
+                  "from": 1,
+                  "to": 2,
+                  "start": 98.22825,
+                  "end": 98.62825
+                },
+                "text": "は"
+              },
+              {
+                "sourceUnit": 2,
+                "sourceMS": [
+                  186582,
+                  186982
+                ],
+                "gameWord": {
+                  "from": 2,
+                  "to": 3,
+                  "start": 98.62825,
+                  "end": 99.02825
+                },
+                "text": "僕"
+              },
+              {
+                "sourceUnit": 3,
+                "sourceMS": [
+                  186982,
+                  187202
+                ],
+                "gameWord": {
+                  "from": 3,
+                  "to": 4,
+                  "start": 99.02825,
+                  "end": 99.24825
+                },
+                "text": "を"
+              },
+              {
+                "sourceUnit": 4,
+                "sourceMS": [
+                  187202,
+                  187622
+                ],
+                "gameWord": {
+                  "from": 4,
+                  "to": 5,
+                  "start": 99.24825,
+                  "end": 99.66825
+                },
+                "text": "肯"
+              },
+              {
+                "sourceUnit": 5,
+                "sourceMS": [
+                  187622,
+                  188042
+                ],
+                "gameWord": {
+                  "from": 5,
+                  "to": 6,
+                  "start": 99.66825,
+                  "end": 100.08825
+                },
+                "text": "定"
+              },
+              {
+                "sourceUnit": 6,
+                "sourceMS": [
+                  188042,
+                  188262
+                ],
+                "gameWord": {
+                  "from": 6,
+                  "to": 7,
+                  "start": 100.08825,
+                  "end": 100.30825
+                },
+                "text": "し"
+              },
+              {
+                "sourceUnit": 7,
+                "sourceMS": [
+                  188262,
+                  188452
+                ],
+                "gameWord": {
+                  "from": 7,
+                  "to": 8,
+                  "start": 100.30825,
+                  "end": 100.49825
+                },
+                "text": "て"
+              },
+              {
+                "sourceUnit": 8,
+                "sourceMS": [
+                  188452,
+                  188612
+                ],
+                "gameWord": {
+                  "from": 8,
+                  "to": 9,
+                  "start": 100.49825,
+                  "end": 100.65825
+                },
+                "text": "い"
+              },
+              {
+                "sourceUnit": 9,
+                "sourceMS": [
+                  188612,
+                  188772
+                ],
+                "gameWord": {
+                  "from": 9,
+                  "to": 10,
+                  "start": 100.65825,
+                  "end": 100.81825
+                },
+                "text": "た"
+              },
+              {
+                "sourceUnit": 10,
+                "sourceMS": [
+                  188772,
+                  188992
+                ],
+                "gameWord": {
+                  "from": 10,
+                  "to": 11,
+                  "start": 100.81825,
+                  "end": 101.03825
+                },
+                "text": "い"
+              }
+            ]
+          },
+          {
+            "playbackRow": 21,
+            "plainPhysicalLine": 25,
+            "oldBounds": [
+              101.001,
+              104.33
+            ],
+            "newBounds": [
+              101.03825,
+              104.17825
+            ],
+            "sourceRow": 44,
+            "sourceRowHeaderMS": [
+              188992,
+              192132
+            ],
+            "firstLrcBefore": "[01:41.001]優しい人にならなくちゃ",
+            "firstLrcAfter": "[01:41.038]優しい人にならなくちゃ",
+            "newUnits": [
+              {
+                "sourceUnit": 0,
+                "sourceMS": [
+                  188992,
+                  189162
+                ],
+                "gameWord": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 101.03825,
+                  "end": 101.20825
+                },
+                "text": "優"
+              },
+              {
+                "sourceUnit": 1,
+                "sourceMS": [
+                  189162,
+                  189312
+                ],
+                "gameWord": {
+                  "from": 1,
+                  "to": 2,
+                  "start": 101.20825,
+                  "end": 101.35825
+                },
+                "text": "し"
+              },
+              {
+                "sourceUnit": 2,
+                "sourceMS": [
+                  189312,
+                  189512
+                ],
+                "gameWord": {
+                  "from": 2,
+                  "to": 3,
+                  "start": 101.35825,
+                  "end": 101.55825
+                },
+                "text": "い"
+              },
+              {
+                "sourceUnit": 3,
+                "sourceMS": [
+                  189512,
+                  189972
+                ],
+                "gameWord": {
+                  "from": 3,
+                  "to": 4,
+                  "start": 101.55825,
+                  "end": 102.01825
+                },
+                "text": "人"
+              },
+              {
+                "sourceUnit": 4,
+                "sourceMS": [
+                  189972,
+                  190182
+                ],
+                "gameWord": {
+                  "from": 4,
+                  "to": 5,
+                  "start": 102.01825,
+                  "end": 102.22825
+                },
+                "text": "に"
+              },
+              {
+                "sourceUnit": 5,
+                "sourceMS": [
+                  190182,
+                  190422
+                ],
+                "gameWord": {
+                  "from": 5,
+                  "to": 6,
+                  "start": 102.22825,
+                  "end": 102.46825
+                },
+                "text": "な"
+              },
+              {
+                "sourceUnit": 6,
+                "sourceMS": [
+                  190422,
+                  190932
+                ],
+                "gameWord": {
+                  "from": 6,
+                  "to": 7,
+                  "start": 102.46825,
+                  "end": 102.97825
+                },
+                "text": "ら"
+              },
+              {
+                "sourceUnit": 7,
+                "sourceMS": [
+                  190932,
+                  191432
+                ],
+                "gameWord": {
+                  "from": 7,
+                  "to": 8,
+                  "start": 102.97825,
+                  "end": 103.47825
+                },
+                "text": "な"
+              },
+              {
+                "sourceUnit": 8,
+                "sourceMS": [
+                  191432,
+                  191682
+                ],
+                "gameWord": {
+                  "from": 8,
+                  "to": 9,
+                  "start": 103.47825,
+                  "end": 103.72825
+                },
+                "text": "く"
+              },
+              {
+                "sourceUnit": 9,
+                "sourceMS": [
+                  191682,
+                  191872
+                ],
+                "gameWord": {
+                  "from": 9,
+                  "to": 10,
+                  "start": 103.72825,
+                  "end": 103.91825
+                },
+                "text": "ち"
+              },
+              {
+                "sourceUnit": 10,
+                "sourceMS": [
+                  191872,
+                  192132
+                ],
+                "gameWord": {
+                  "from": 10,
+                  "to": 11,
+                  "start": 103.91825,
+                  "end": 104.17825
+                },
+                "text": "ゃ"
+              }
+            ]
+          },
+          {
+            "playbackRow": 22,
+            "plainPhysicalLine": 26,
+            "oldBounds": [
+              104.33,
+              110.58
+            ],
+            "newBounds": [
+              104.17825,
+              110.58
+            ],
+            "sourceRow": 45,
+            "sourceRowHeaderMS": [
+              192132,
+              197421
+            ],
+            "firstLrcBefore": "[01:44.330]心が悴む前に",
+            "firstLrcAfter": "[01:44.178]心が悴む前に",
+            "newUnits": [
+              {
+                "sourceUnit": 0,
+                "sourceMS": [
+                  192132,
+                  192872
+                ],
+                "gameWord": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 104.17825,
+                  "end": 104.91825
+                },
+                "text": "心"
+              },
+              {
+                "sourceUnit": 1,
+                "sourceMS": [
+                  192872,
+                  193562
+                ],
+                "gameWord": {
+                  "from": 1,
+                  "to": 2,
+                  "start": 104.91825,
+                  "end": 105.60825
+                },
+                "text": "が"
+              },
+              {
+                "sourceUnit": 2,
+                "sourceMS": [
+                  193562,
+                  194871
+                ],
+                "gameWord": {
+                  "from": 2,
+                  "to": 3,
+                  "start": 105.60825,
+                  "end": 106.91725
+                },
+                "text": "悴"
+              },
+              {
+                "sourceUnit": 3,
+                "sourceMS": [
+                  194871,
+                  195281
+                ],
+                "gameWord": {
+                  "from": 3,
+                  "to": 4,
+                  "start": 106.91725,
+                  "end": 107.32725
+                },
+                "text": "む"
+              },
+              {
+                "sourceUnit": 4,
+                "sourceMS": [
+                  195281,
+                  195971
+                ],
+                "gameWord": {
+                  "from": 4,
+                  "to": 5,
+                  "start": 107.32725,
+                  "end": 108.01725
+                },
+                "text": "前"
+              },
+              {
+                "sourceUnit": 5,
+                "sourceMS": [
+                  195971,
+                  197421
+                ],
+                "gameWord": {
+                  "from": 5,
+                  "to": 6,
+                  "start": 108.01725,
+                  "end": 109.46725
+                },
+                "text": "に"
+              }
+            ]
+          }
+        ],
+        "newWordTimedRows": 3,
+        "newWordUnits": 28,
+        "priorLineBriefOverlap": "保留前面既有双语播放行 19 及逐字，过渡到可用镜音参照的行 20 时显示区间有约 0.15 秒相叠。",
+        "standaloneSynchronization": "独立 LRC 前遍误置句换成既有双语的实际末遍，独立中文沿用原译；三个相关 cue 使用相同词起点。"
+      }
+    }
+  ]
+}
