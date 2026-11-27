@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-27",
+  "scope": "将已见于增强 LRC 的独立剪口符号同步至播放 JSON。",
+  "songs": [
+    {
+      "musicId": 335,
+      "title": "トラッシュ・アンド・トラッシュ！",
+      "wordTimingSearch": false,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "499307473",
+              "title": "トラッシュ・アンド・トラッシュ！",
+              "artists": [
+                "和田たけあき (くらげP)"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/00171wbs2xSDS5",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "nativeSourceUnitCount": 683,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/499307473/source.words.json",
+              "rawSha256": "85ded9bdf3176bb74fe2a43f4e3dfb42d2a10f385fd948eb33fa34d1dc0dc174",
+              "decision": "adopted_additional_units",
+              "reason": "原生 QRC 及同录音旧归档明确给问号一个时段，该行在剪口后保留符号。独立增强 LRC 已有同一时段；本次同步为播放用符号，不把它归作歌唱字。",
+              "rawRowIndex": 34,
+              "rawWordIndex": 11,
+              "rawUnit": {
+                "text": "?",
+                "start_ms": 102419,
+                "duration_ms": 417,
+                "end_ms": 102836,
+                "end_is_explicit": true,
+                "gap_before_ms": 0
+              }
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "added_native_display_unit",
+        "previousPlaybackSha256": "8b84387965dddb1ee2f8e88acbe855c2dcb9834a0c7e88c78bf2490d7eebce39",
+        "priorEvidence": "reports/word-timing-search-2026-11-27-native-mv-cut-and-backing-review.json",
+        "recordId": "499307473",
+        "vocalId": 824,
+        "stagePath": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0335",
+        "stageArtifactSha256": {
+          "game.words.json": "dac397ae4e1c246c77bd031a231c9f59894e035feabc759794f12662bd965718",
+          "source-game.words.json": "e3d14f19292699fc6465e3434bed7153a14288b7e8e992edc53523d28e2a229a",
+          "source-snapshot/karaoke-words.json": "e5d90a295f7466a000b9f8e784c9977f4700189b5d9326b556f446e4503dbeba",
+          "source-snapshot/provider-evidence.json": "101f213154256c0c0473d49bb2cccc2292697478884f3a65f83ff649145ab513",
+          "song-result.json": "8d0eaccb88f77de0f2a9b14219693bd7019d4e703ce8d7d8890f28ee8861507d",
+          "game.bilingual.json": "e8977d173cf8f3ff19699ece171a86f668bd096af72021995cb8de1630784a32"
+        },
+        "rows": [
+          {
+            "playbackRow": 16,
+            "nativeSourceText": "愛してくれないあの人も?",
+            "sourceUnit": {
+              "text": "?",
+              "start_ms": 102419,
+              "duration_ms": 417,
+              "end_ms": 102836,
+              "end_is_explicit": true,
+              "gap_before_ms": 0
+            },
+            "gameUnit": {
+              "from": 0,
+              "to": 1,
+              "start": 66.35062,
+              "end": 66.602833
+            },
+            "projectedLocations": [
+              [
+                "game.words.json",
+                "rows",
+                16
+              ],
+              [
+                "source-game.words.json",
+                "rows",
+                16
+              ],
+              [
+                "source-snapshot/karaoke-words.json",
+                "rows",
+                71
+              ],
+              [
+                "source-snapshot/provider-evidence.json",
+                "records.2.projected_rows",
+                11
+              ]
+            ],
+            "enhancedLrcRow": 19,
+            "bilingualDisposition": "独立双语底稿没有对应符号，无需添加唱词或译文。"
+          }
+        ]
+      }
+    }
+  ]
+}

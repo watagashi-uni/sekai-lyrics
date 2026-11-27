@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 64 首补回 152 个原生时间单元。独立增强 LRC 中已有明确起止的音符、星号、长音符号和问号同步到播放 JSON。《トラッシュ・アンド・トラッシュ！》独立的剪口问号也恢复了时间。《抜錨》按游戏录音的交叉淡化范围，补回前段保留的五个字。 [行内符号](reports/word-timing-search-2026-11-27-native-symbol-cues.json) · [剪口问号](reports/word-timing-search-2026-11-27-native-trash-cut-symbol.json) · [抜錨](reports/word-timing-search-2026-11-27-native-batsubyou-crossfade.json) · [アイリッド实装录音复查](reports/word-timing-search-2026-11-27-native-0560-short-vocal-review.json)
+
 - 为 20 首净增 37 个原生时间单元，新增 2 行逐字。《ツギハギスタッカート》按作者画面恢复间奏音符，并作为一个整体标记显示。《limbo》用实际剪接保留的后一次演唱校正开头及「また考えている。」并同步译文。另从已有原生来源补回 18 首曲目的括注、异体字、剪接保留词尾和错过旧句界的字。 [间奏符号](reports/word-timing-search-2026-11-27-low-native-eighteenth-visual-cues.json) · [limbo](reports/word-timing-search-2026-11-27-mid-opening-verses.json) · [归档行内词点](reports/word-timing-search-2026-11-27-native-inline-archived-unit-mirrors.json) · [边界及剪口](reports/word-timing-search-2026-11-27-native-retained-inline-words.json) · [JUMPIN’ OVER !](reports/word-timing-search-2026-11-27-native-stage-final-and-radical.json)
 
 - 《深海少女》采用日野森雫实装录音的独立拟声字幕，补上结尾长音的原生起点。《プロトディスコ》按同录音卡拉 OK 纠正错位的三个字，并补回剪口前第一遍「もっと」的三个词点。共新增 2 行、净增 4 个原生单元。 [深海少女](reports/word-timing-search-2026-11-27-native-shinkai-sustain.json) · [プロトディスコ](reports/word-timing-search-2026-11-27-mid-independent-cut-cues.json) · [剪口和叠唱复查](reports/word-timing-search-2026-11-27-native-mv-cut-and-backing-review.json) · [ニア等替代录音](reports/word-timing-search-2026-11-27-low-native-seventeenth-lookups.json) · [初音ミクの消失−劇場版−](reports/word-timing-search-2026-11-27-native-high-theatrical-cues.json)
