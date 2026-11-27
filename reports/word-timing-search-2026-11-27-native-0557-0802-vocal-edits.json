@@ -1,0 +1,1890 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "051e989b",
+  "scope": "实装剪口处的分离人声与独立伴奏对照。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 557,
+      "title": "花溺れ",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "586642179",
+              "title": "花溺れ",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002UTCk91fYkyO",
+              "format": "QRC",
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/586642179/source.words.json",
+              "sha256": "59e23743d8785388008cf3fe7f1e9293d64054b68ffc6e0bce3beb521e70d619",
+              "decision": "adopted_additional_units",
+              "reason": "采用实装剪前独立第二遍原生「ト」的确认保留部分。剪后第三遍的「ト」仍未采用。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "t6jj-Y_0Qso",
+              "title": "花溺れ",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=t6jj-Y_0Qso",
+              "format": "WebM",
+              "status": "ok",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "sha256": "870ef48fe2bdd56697a790508c37e6a51a479cf73de1328eb90a2390b36048b3",
+              "decision": "audio_corroboration",
+              "reason": "档案已留的同实装团体录音。两种原版时段切成相同实装参考时间比较。"
+            }
+          ]
+        },
+        "game_audio": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "1539",
+              "title": "花溺れ セカイver.",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0557_01/se_0557_01.mp3",
+              "format": "MP3",
+              "status": "ok",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "sha256": "492e64d3ddcb3cd040d787e116772b0093a74fcb7e878fb7abb6129ca861c7f0",
+              "decision": "audio_corroboration",
+              "reason": "实装目标的剪辑音轨。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "decision": "adopted_additional_units",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0557-0695-extra-edges.json"
+        ],
+        "gameVocalId": 1539,
+        "gameAssetbundle": "se_0557_01",
+        "previousPlaybackSHA256": "077b0134ba68e0436f9400a96409c00eff5ef5457c2f38e53497a6335ba65a55",
+        "separatedVocalExperiment": {
+          "method": "FFmpeg 44.1 kHz 双声道裁片。CPU HTDemucs 4.1.0 两声部模式，分段 6 秒、shifts=0。声部转 24 kHz 再作中置及指定频带分析。",
+          "checkpointSha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+          "cropSeconds": 8.0,
+          "cropStarts": {
+            "gameSeconds": 28,
+            "albumBeforeCutSeconds": 19.433333,
+            "albumAfterCutSeconds": 26.93375
+          },
+          "additionalPhaseSecondsAfterCrop": {
+            "before": 0.008333333333,
+            "after": 0.0074166666667
+          },
+          "phaseHitColumns": [
+            "bestRelativeLagSeconds",
+            "normalizedCorrelation",
+            "targetRms"
+          ],
+          "phaseProbeWindows": {
+            "[160, 1800]": [
+              {
+                "gameStart": 31.78,
+                "before": [
+                  0.008333,
+                  0.78143,
+                  0.0503021
+                ],
+                "after": [
+                  -0.002958,
+                  0.47446,
+                  0.0503021
+                ]
+              },
+              {
+                "gameStart": 31.8,
+                "before": [
+                  0.008333,
+                  0.79078,
+                  0.047588
+                ],
+                "after": [
+                  -0.003,
+                  0.45851,
+                  0.047588
+                ]
+              },
+              {
+                "gameStart": 31.82,
+                "before": [
+                  0.008333,
+                  0.76569,
+                  0.0507218
+                ],
+                "after": [
+                  0.012833,
+                  0.37666,
+                  0.0507218
+                ]
+              },
+              {
+                "gameStart": 31.84,
+                "before": [
+                  0.008333,
+                  0.65837,
+                  0.054508
+                ],
+                "after": [
+                  0.005167,
+                  0.3048,
+                  0.054508
+                ]
+              },
+              {
+                "gameStart": 31.86,
+                "before": [
+                  0.008333,
+                  0.59395,
+                  0.0535698
+                ],
+                "after": [
+                  0.005292,
+                  0.21769,
+                  0.0535698
+                ]
+              },
+              {
+                "gameStart": 31.88,
+                "before": [
+                  0.008375,
+                  0.50541,
+                  0.0449314
+                ],
+                "after": [
+                  0.001333,
+                  0.10534,
+                  0.0449314
+                ]
+              },
+              {
+                "gameStart": 31.9,
+                "before": [
+                  0.008375,
+                  0.46735,
+                  0.0520288
+                ],
+                "after": [
+                  0.00125,
+                  0.14028,
+                  0.0520288
+                ]
+              },
+              {
+                "gameStart": 31.92,
+                "before": [
+                  0.008333,
+                  0.60328,
+                  0.0629726
+                ],
+                "after": [
+                  -0.003667,
+                  0.1005,
+                  0.0629726
+                ]
+              },
+              {
+                "gameStart": 31.94,
+                "before": [
+                  0.008333,
+                  0.77212,
+                  0.0981647
+                ],
+                "after": [
+                  0.01225,
+                  0.27811,
+                  0.0981647
+                ]
+              },
+              {
+                "gameStart": 31.96,
+                "before": [
+                  0.008333,
+                  0.88131,
+                  0.1276822
+                ],
+                "after": [
+                  0.01225,
+                  0.72372,
+                  0.1276822
+                ]
+              },
+              {
+                "gameStart": 31.98,
+                "before": [
+                  -0.013208,
+                  0.65501,
+                  0.1682494
+                ],
+                "after": [
+                  0.009833,
+                  0.89663,
+                  0.1682494
+                ]
+              },
+              {
+                "gameStart": 32.0,
+                "before": [
+                  0.013417,
+                  0.59325,
+                  0.1909172
+                ],
+                "after": [
+                  0.007417,
+                  0.91592,
+                  0.1909172
+                ]
+              },
+              {
+                "gameStart": 32.02,
+                "before": [
+                  0.004,
+                  0.6533,
+                  0.2042539
+                ],
+                "after": [
+                  0.007458,
+                  0.93431,
+                  0.2042539
+                ]
+              },
+              {
+                "gameStart": 32.04,
+                "before": [
+                  -0.002917,
+                  0.78607,
+                  0.1914133
+                ],
+                "after": [
+                  0.007417,
+                  0.90893,
+                  0.1914133
+                ]
+              }
+            ],
+            "[450, 3200]": [
+              {
+                "gameStart": 31.78,
+                "before": [
+                  0.008333,
+                  0.7492,
+                  0.0588225
+                ],
+                "after": [
+                  -0.002958,
+                  0.39413,
+                  0.0588225
+                ]
+              },
+              {
+                "gameStart": 31.8,
+                "before": [
+                  0.008333,
+                  0.74357,
+                  0.0552634
+                ],
+                "after": [
+                  -0.003,
+                  0.37371,
+                  0.0552634
+                ]
+              },
+              {
+                "gameStart": 31.82,
+                "before": [
+                  0.008333,
+                  0.73394,
+                  0.056745
+                ],
+                "after": [
+                  0.012833,
+                  0.34926,
+                  0.056745
+                ]
+              },
+              {
+                "gameStart": 31.84,
+                "before": [
+                  0.008333,
+                  0.78497,
+                  0.0612531
+                ],
+                "after": [
+                  0.005208,
+                  0.27688,
+                  0.0612531
+                ]
+              },
+              {
+                "gameStart": 31.86,
+                "before": [
+                  0.008333,
+                  0.78995,
+                  0.0599543
+                ],
+                "after": [
+                  0.005292,
+                  0.20289,
+                  0.0599543
+                ]
+              },
+              {
+                "gameStart": 31.88,
+                "before": [
+                  0.008375,
+                  0.74416,
+                  0.0513525
+                ],
+                "after": [
+                  0.005417,
+                  0.09386,
+                  0.0513525
+                ]
+              },
+              {
+                "gameStart": 31.9,
+                "before": [
+                  0.008375,
+                  0.68175,
+                  0.0564185
+                ],
+                "after": [
+                  0.001292,
+                  0.13756,
+                  0.0564185
+                ]
+              },
+              {
+                "gameStart": 31.92,
+                "before": [
+                  0.008375,
+                  0.7293,
+                  0.0681468
+                ],
+                "after": [
+                  0.012667,
+                  0.10538,
+                  0.0681468
+                ]
+              },
+              {
+                "gameStart": 31.94,
+                "before": [
+                  0.008375,
+                  0.75947,
+                  0.1060738
+                ],
+                "after": [
+                  0.01225,
+                  0.29242,
+                  0.1060738
+                ]
+              },
+              {
+                "gameStart": 31.96,
+                "before": [
+                  0.008333,
+                  0.83689,
+                  0.1362012
+                ],
+                "after": [
+                  0.012208,
+                  0.71194,
+                  0.1362012
+                ]
+              },
+              {
+                "gameStart": 31.98,
+                "before": [
+                  -0.013208,
+                  0.6268,
+                  0.1757172
+                ],
+                "after": [
+                  0.012208,
+                  0.88366,
+                  0.1757172
+                ]
+              },
+              {
+                "gameStart": 32.0,
+                "before": [
+                  0.013417,
+                  0.55806,
+                  0.1976275
+                ],
+                "after": [
+                  0.007417,
+                  0.91332,
+                  0.1976275
+                ]
+              },
+              {
+                "gameStart": 32.02,
+                "before": [
+                  0.004,
+                  0.63958,
+                  0.2105335
+                ],
+                "after": [
+                  0.007458,
+                  0.93251,
+                  0.2105335
+                ]
+              },
+              {
+                "gameStart": 32.04,
+                "before": [
+                  -0.002917,
+                  0.77865,
+                  0.1969366
+                ],
+                "after": [
+                  0.007417,
+                  0.90849,
+                  0.1969366
+                ]
+              }
+            ],
+            "[1100, 5200]": [
+              {
+                "gameStart": 31.78,
+                "before": [
+                  0.008333,
+                  0.8319,
+                  0.0400197
+                ],
+                "after": [
+                  -0.002125,
+                  0.24385,
+                  0.0400197
+                ]
+              },
+              {
+                "gameStart": 31.8,
+                "before": [
+                  0.008333,
+                  0.82201,
+                  0.0372843
+                ],
+                "after": [
+                  0.012208,
+                  0.23063,
+                  0.0372843
+                ]
+              },
+              {
+                "gameStart": 31.82,
+                "before": [
+                  0.008333,
+                  0.81018,
+                  0.0342864
+                ],
+                "after": [
+                  0.001625,
+                  0.27019,
+                  0.0342864
+                ]
+              },
+              {
+                "gameStart": 31.84,
+                "before": [
+                  0.008375,
+                  0.85068,
+                  0.0365608
+                ],
+                "after": [
+                  -0.002708,
+                  0.2892,
+                  0.0365608
+                ]
+              },
+              {
+                "gameStart": 31.86,
+                "before": [
+                  0.008375,
+                  0.84078,
+                  0.0375044
+                ],
+                "after": [
+                  -0.002708,
+                  0.34275,
+                  0.0375044
+                ]
+              },
+              {
+                "gameStart": 31.88,
+                "before": [
+                  0.008333,
+                  0.81769,
+                  0.0355099
+                ],
+                "after": [
+                  0.0075,
+                  0.21403,
+                  0.0355099
+                ]
+              },
+              {
+                "gameStart": 31.9,
+                "before": [
+                  0.008333,
+                  0.74801,
+                  0.0365574
+                ],
+                "after": [
+                  0.003375,
+                  0.21489,
+                  0.0365574
+                ]
+              },
+              {
+                "gameStart": 31.92,
+                "before": [
+                  0.008333,
+                  0.60912,
+                  0.0413951
+                ],
+                "after": [
+                  0.007458,
+                  0.29583,
+                  0.0413951
+                ]
+              },
+              {
+                "gameStart": 31.94,
+                "before": [
+                  0.008375,
+                  0.6886,
+                  0.0799356
+                ],
+                "after": [
+                  0.007458,
+                  0.64752,
+                  0.0799356
+                ]
+              },
+              {
+                "gameStart": 31.96,
+                "before": [
+                  0.008333,
+                  0.79139,
+                  0.1076339
+                ],
+                "after": [
+                  0.007458,
+                  0.82509,
+                  0.1076339
+                ]
+              },
+              {
+                "gameStart": 31.98,
+                "before": [
+                  -0.013208,
+                  0.60732,
+                  0.1389077
+                ],
+                "after": [
+                  0.007458,
+                  0.91091,
+                  0.1389077
+                ]
+              },
+              {
+                "gameStart": 32.0,
+                "before": [
+                  0.012625,
+                  0.53211,
+                  0.1566659
+                ],
+                "after": [
+                  0.007417,
+                  0.94852,
+                  0.1566659
+                ]
+              },
+              {
+                "gameStart": 32.02,
+                "before": [
+                  0.004,
+                  0.60594,
+                  0.1680916
+                ],
+                "after": [
+                  0.007458,
+                  0.95928,
+                  0.1680916
+                ]
+              },
+              {
+                "gameStart": 32.04,
+                "before": [
+                  -0.002917,
+                  0.76177,
+                  0.1529055
+                ],
+                "after": [
+                  0.007458,
+                  0.95608,
+                  0.1529055
+                ]
+              }
+            ]
+          },
+          "mixtureProbeColumns": [
+            "beforeCut",
+            "afterCut"
+          ],
+          "mixtureMethod": "以固定相位把剪前和剪后两个原唱人声投影到游戏分离音轨，比较单独相似度及联合拟合权重。",
+          "mixtureProbes": {
+            "[160, 1800]": [
+              {
+                "center": 31.945,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.591059,
+                  0.032118
+                ],
+                "jointNormGain": [
+                  0.590711,
+                  0.008839
+                ],
+                "jointR2": 0.349429
+              },
+              {
+                "center": 31.955,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.669449,
+                  -0.024889
+                ],
+                "jointNormGain": [
+                  0.669349,
+                  -0.021809
+                ],
+                "jointR2": 0.448638
+              },
+              {
+                "center": 31.965,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.700086,
+                  0.029003
+                ],
+                "jointNormGain": [
+                  0.699906,
+                  0.023713
+                ],
+                "jointR2": 0.490682
+              },
+              {
+                "center": 31.975,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.831846,
+                  0.541923
+                ],
+                "jointNormGain": [
+                  0.732587,
+                  0.244422
+                ],
+                "jointR2": 0.741857
+              },
+              {
+                "center": 31.98,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.856426,
+                  0.766307
+                ],
+                "jointNormGain": [
+                  0.62143,
+                  0.355353
+                ],
+                "jointR2": 0.804518
+              },
+              {
+                "center": 31.995,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.91723,
+                  0.835035
+                ],
+                "jointNormGain": [
+                  0.675728,
+                  0.312012
+                ],
+                "jointR2": 0.880338
+              },
+              {
+                "center": 32.005,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.74184,
+                  0.867239
+                ],
+                "jointNormGain": [
+                  0.288905,
+                  0.672724
+                ],
+                "jointR2": 0.797734
+              },
+              {
+                "center": 32.01,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.43058,
+                  0.89866
+                ],
+                "jointNormGain": [
+                  0.096392,
+                  0.861258
+                ],
+                "jointR2": 0.815483
+              }
+            ],
+            "[450, 3200]": [
+              {
+                "center": 31.945,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.76558,
+                  0.029884
+                ],
+                "jointNormGain": [
+                  0.76556,
+                  0.000523
+                ],
+                "jointR2": 0.586113
+              },
+              {
+                "center": 31.955,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.738588,
+                  0.024616
+                ],
+                "jointNormGain": [
+                  0.738673,
+                  0.026951
+                ],
+                "jointR2": 0.546238
+              },
+              {
+                "center": 31.965,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.617061,
+                  0.106986
+                ],
+                "jointNormGain": [
+                  0.613525,
+                  0.079789
+                ],
+                "jointR2": 0.387119
+              },
+              {
+                "center": 31.975,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.751157,
+                  0.59733
+                ],
+                "jointNormGain": [
+                  0.606737,
+                  0.338362
+                ],
+                "jointR2": 0.657868
+              },
+              {
+                "center": 31.98,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.789609,
+                  0.783592
+                ],
+                "jointNormGain": [
+                  0.486715,
+                  0.469778
+                ],
+                "jointR2": 0.752428
+              },
+              {
+                "center": 31.995,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.908415,
+                  0.831266
+                ],
+                "jointNormGain": [
+                  0.655648,
+                  0.331823
+                ],
+                "jointR2": 0.871434
+              },
+              {
+                "center": 32.005,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.73541,
+                  0.859489
+                ],
+                "jointNormGain": [
+                  0.298167,
+                  0.662787
+                ],
+                "jointR2": 0.788934
+              },
+              {
+                "center": 32.01,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.435809,
+                  0.894815
+                ],
+                "jointNormGain": [
+                  0.104274,
+                  0.854351
+                ],
+                "jointR2": 0.809929
+              }
+            ],
+            "[900, 3600]": [
+              {
+                "center": 31.945,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.796446,
+                  0.025248
+                ],
+                "jointNormGain": [
+                  0.796316,
+                  0.005167
+                ],
+                "jointR2": 0.634353
+              },
+              {
+                "center": 31.955,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.65917,
+                  0.092512
+                ],
+                "jointNormGain": [
+                  0.658668,
+                  0.088791
+                ],
+                "jointR2": 0.442389
+              },
+              {
+                "center": 31.965,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.484427,
+                  0.220137
+                ],
+                "jointNormGain": [
+                  0.472402,
+                  0.190284
+                ],
+                "jointR2": 0.270732
+              },
+              {
+                "center": 31.975,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.725395,
+                  0.715162
+                ],
+                "jointNormGain": [
+                  0.488483,
+                  0.467748
+                ],
+                "jointR2": 0.688859
+              },
+              {
+                "center": 31.98,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.773643,
+                  0.824993
+                ],
+                "jointNormGain": [
+                  0.4071,
+                  0.557181
+                ],
+                "jointR2": 0.77462
+              },
+              {
+                "center": 31.995,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.911584,
+                  0.849547
+                ],
+                "jointNormGain": [
+                  0.633011,
+                  0.360799
+                ],
+                "jointR2": 0.883558
+              },
+              {
+                "center": 32.005,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.728427,
+                  0.879468
+                ],
+                "jointNormGain": [
+                  0.270347,
+                  0.703411
+                ],
+                "jointR2": 0.815556
+              },
+              {
+                "center": 32.01,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.412549,
+                  0.913913
+                ],
+                "jointNormGain": [
+                  0.094674,
+                  0.879703
+                ],
+                "jointR2": 0.843029
+              }
+            ],
+            "[1100, 5200]": [
+              {
+                "center": 31.945,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.760962,
+                  0.047191
+                ],
+                "jointNormGain": [
+                  0.761522,
+                  -0.007761
+                ],
+                "jointR2": 0.579123
+              },
+              {
+                "center": 31.955,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.55765,
+                  0.317688
+                ],
+                "jointNormGain": [
+                  0.537871,
+                  0.279646
+                ],
+                "jointR2": 0.388784
+              },
+              {
+                "center": 31.965,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.438367,
+                  0.488204
+                ],
+                "jointNormGain": [
+                  0.363282,
+                  0.423849
+                ],
+                "jointR2": 0.366176
+              },
+              {
+                "center": 31.975,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.681425,
+                  0.773581
+                ],
+                "jointNormGain": [
+                  0.378977,
+                  0.573836
+                ],
+                "jointR2": 0.702153
+              },
+              {
+                "center": 31.98,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.737592,
+                  0.842343
+                ],
+                "jointNormGain": [
+                  0.32514,
+                  0.629213
+                ],
+                "jointR2": 0.769834
+              },
+              {
+                "center": 31.995,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.897717,
+                  0.862979
+                ],
+                "jointNormGain": [
+                  0.573323,
+                  0.417323
+                ],
+                "jointR2": 0.874822
+              },
+              {
+                "center": 32.005,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.7168,
+                  0.892086
+                ],
+                "jointNormGain": [
+                  0.244267,
+                  0.735059
+                ],
+                "jointR2": 0.830825
+              },
+              {
+                "center": 32.01,
+                "windowSeconds": 0.03,
+                "phaseBefore": 0.008333333333,
+                "phaseAfter": 0.0074166666667,
+                "ncc": [
+                  0.413445,
+                  0.931842
+                ],
+                "jointNormGain": [
+                  0.079297,
+                  0.902482
+                ],
+                "jointR2": 0.873756
+              }
+            ]
+          },
+          "finding": "剪前模版 31.78–31.94 连续稳定；两模版在交叉淡化中重叠，31.975 的 160–1800 Hz 与 450–3200 Hz 仍由剪前主导，32.005 多个频带已转由剪后主导。以 31.975 作为可明确保留的保守词尾。"
+        },
+        "wordUnitsAdded": 1,
+        "appliedRows": [
+          {
+            "playbackRow": 5,
+            "existingLineBounds": [
+              31.832,
+              36.186
+            ],
+            "recordId": "586642179",
+            "sourceRow": 9,
+            "sourceUnit": 1,
+            "sourceText": "ト",
+            "sourceMsRange": [
+              23435,
+              23659
+            ],
+            "earlierQrcClock": {
+              "rate": 1,
+              "offsetSeconds": 8.377875,
+              "anchorPlaybackRows": [
+                3,
+                4
+              ],
+              "sourceEvidence": "reports/word-timing-search-2026-11-27-native-0557-0695-extra-edges.json"
+            },
+            "unclippedGameRange": [
+              31.812875,
+              32.036875
+            ],
+            "adoptedWord": {
+              "from": 1,
+              "to": 2,
+              "start": 31.832,
+              "end": 31.975
+            },
+            "displayStartPolicy": "沿用显示句首 31.832 秒，舍去原生标记在句首前的 19.125 ms。",
+            "retainedAudioCutoffSeconds": 31.975,
+            "followingExistingWordStarts": 32.00925,
+            "otherOccurrenceExcluded": {
+              "sourceRow": 11,
+              "sourceUnit": 1,
+              "sourceMsRange": [
+                30912,
+                31131
+              ],
+              "reason": "游戏对应的新段在这一遍「ト」结束附近才重接。不能把该单位投回旧段。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 802,
+      "title": "君に贈る未来",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "718483193",
+              "title": "君に贈る未来",
+              "artists": [
+                "木瀬のん",
+                "初音未来",
+                "镜音铃"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000VSqyi21GVTZ",
+              "format": "QRC",
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/718483193/source.words.json",
+              "sha256": "e4d7ad3a65d6cb1238e6b2a700c322883acf067ab53a9dee73db837a0b1a313d",
+              "decision": "held_lost_at_game_edit",
+              "reason": "第 12 行首字的同唱在 Piapro 原版可辨，未在实装剪口保留。其余已用时段遵从既有报告。"
+            }
+          ]
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "\"君に贈る未来\" 初音ミク offvocal piapro ボーカル MIDI UST VSQx 配布",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "xeuq",
+                  "title": "君に贈る未来 / 初音ミク・鏡音リン",
+                  "artists": [
+                    "木瀬のん",
+                    "初音ミク",
+                    "鏡音リン"
+                  ],
+                  "source_url": "https://piapro.jp/t/xeuq",
+                  "format": "MP3",
+                  "status": "ok",
+                  "fetchedInPreviousBatch": true,
+                  "hasLyricWordUnits": false,
+                  "sha256": "843beef2fdb82e5229942c2b938a9df31e5a8665957e05cfda91e880a095bab7",
+                  "decision": "audio_corroboration",
+                  "reason": "复用实际存下的 Piapro 原唱预览。作者 2026-09-29 在同页评论给出 off vocal 下载。"
+                }
+              ]
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "xeuq",
+              "title": "君に贈る未来 / 初音ミク・鏡音リン",
+              "artists": [
+                "木瀬のん",
+                "初音ミク",
+                "鏡音リン"
+              ],
+              "source_url": "https://piapro.jp/t/xeuq",
+              "format": "MP3",
+              "status": "ok",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "sha256": "843beef2fdb82e5229942c2b938a9df31e5a8665957e05cfda91e880a095bab7",
+              "decision": "audio_corroboration",
+              "reason": "复用实际存下的 Piapro 原唱预览。作者 2026-09-29 在同页评论给出 off vocal 下载。"
+            }
+          ]
+        },
+        "drive": {
+          "queries": [
+            {
+              "query": "木瀬のん Piapro 2026-09-29 作者附注 off vocal BPM186",
+              "status": "ok",
+              "requestUrl": "https://drive.google.com/drive/folders/1qjiKM7OZNU1tKbLi3I6_zIcijr7isW0r",
+              "hits": [
+                {
+                  "id": "1C8tLK6PQ5N2hE9ZJRTk9Qg2cj10NFpb3",
+                  "title": "君に贈る未来_BPM186_Offvocal[マスタリング済].wav",
+                  "artists": [
+                    "木瀬のん"
+                  ],
+                  "source_url": "https://drive.google.com/file/d/1C8tLK6PQ5N2hE9ZJRTk9Qg2cj10NFpb3/view",
+                  "format": "WAV PCM 48 kHz stereo 24-bit",
+                  "status": "ok",
+                  "fetched": true,
+                  "hasLyricWordUnits": false,
+                  "sha256": "e784c75f8e1393b500164264be3fa423604c683210fc2cbe03d237ccdbc97da0",
+                  "decision": "audio_corroboration",
+                  "reason": "作者公开分享文件，实际取回。伴奏用于差分校验。"
+                },
+                {
+                  "id": "16ChG-pmDy8CN16s6VcJ26pOWMX6_-YY1",
+                  "title": "君に贈る未来_BPM186_Offvocal[マスタリング前].wav",
+                  "artists": [
+                    "木瀬のん"
+                  ],
+                  "source_url": "https://drive.google.com/file/d/16ChG-pmDy8CN16s6VcJ26pOWMX6_-YY1/view",
+                  "format": "WAV PCM 48 kHz stereo 24-bit",
+                  "status": "ok",
+                  "fetched": true,
+                  "hasLyricWordUnits": false,
+                  "sha256": "bdbce546315ea6f944365ad8f96c8ec342b96ace8252bd6fbf317fdd9009c1c2",
+                  "decision": "audio_corroboration",
+                  "reason": "作者公开分享文件，实际取回。伴奏用于差分校验。"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1C8tLK6PQ5N2hE9ZJRTk9Qg2cj10NFpb3",
+              "title": "君に贈る未来_BPM186_Offvocal[マスタリング済].wav",
+              "artists": [
+                "木瀬のん"
+              ],
+              "source_url": "https://drive.google.com/file/d/1C8tLK6PQ5N2hE9ZJRTk9Qg2cj10NFpb3/view",
+              "format": "WAV PCM 48 kHz stereo 24-bit",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "sha256": "e784c75f8e1393b500164264be3fa423604c683210fc2cbe03d237ccdbc97da0",
+              "decision": "audio_corroboration",
+              "reason": "作者公开分享文件，实际取回。伴奏用于差分校验。"
+            },
+            {
+              "id": "16ChG-pmDy8CN16s6VcJ26pOWMX6_-YY1",
+              "title": "君に贈る未来_BPM186_Offvocal[マスタリング前].wav",
+              "artists": [
+                "木瀬のん"
+              ],
+              "source_url": "https://drive.google.com/file/d/16ChG-pmDy8CN16s6VcJ26pOWMX6_-YY1/view",
+              "format": "WAV PCM 48 kHz stereo 24-bit",
+              "status": "ok",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "sha256": "bdbce546315ea6f944365ad8f96c8ec342b96ace8252bd6fbf317fdd9009c1c2",
+              "decision": "audio_corroboration",
+              "reason": "作者公开分享文件，实际取回。伴奏用于差分校验。"
+            }
+          ]
+        },
+        "game_audio": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "1846",
+              "title": "君に贈る未来 バーチャル・シンガーver.",
+              "artists": [
+                "木瀬のん",
+                "初音ミク",
+                "鏡音リン"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0802_01/vs_0802_01.mp3",
+              "format": "MP3",
+              "status": "ok",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "sha256": "6f97406e73ea120804173017798cfac5ebb2257271f206eb0863f57f746ff6dd",
+              "decision": "audio_corroboration",
+              "reason": "游戏剪辑对照。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "decision": "held_word_audibly_absent_in_playable_edit",
+        "gameVocalId": 1846,
+        "gameAssetbundle": "vs_0802_01",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0802-shared-clock.json",
+          "reports/word-timing-search-2026-11-27-native-0402-0809-audible-fragments.json"
+        ],
+        "row": 12,
+        "gameExistingLineBounds": [
+          74.475,
+          74.824
+        ],
+        "rawSourceWord": {
+          "recordId": "718483193",
+          "row": 23,
+          "unit": 0,
+          "text": "暗",
+          "nativeMs": [
+            65681,
+            66001
+          ],
+          "gameProjectionByExistingClock": [
+            74.459374,
+            74.779374
+          ]
+        },
+        "voiceSeparation": {
+          "method": "FFmpeg 44.1 kHz 双声道裁片。CPU HTDemucs 4.1.0 两声部模式，分段 6 秒、shifts=0。声部转 24 kHz 再作中置及指定频带分析。",
+          "checkpointSha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+          "cropSeconds": 9,
+          "gameCropStart": 70,
+          "piaproCropStart": 62.2905,
+          "nominalSourceMinusGameSeconds": -7.7095,
+          "nccSearchRadiusSeconds": 0.023,
+          "nccWindowSeconds": 0.075,
+          "selectedCenterVoiceChecks": {
+            "['center', 'vocal', [250, 1600]]": [
+              {
+                "time": 74.475,
+                "phaseSec": 0.009,
+                "ncc": 0.24661,
+                "gameRms": 1.25e-05,
+                "sourceRms": 3.13e-05
+              },
+              {
+                "time": 74.52,
+                "phaseSec": -0.006208,
+                "ncc": 0.29207,
+                "gameRms": 1.37e-05,
+                "sourceRms": 0.000158
+              },
+              {
+                "time": 74.6,
+                "phaseSec": 0.009292,
+                "ncc": 0.20839,
+                "gameRms": 2.39e-05,
+                "sourceRms": 0.0380822
+              },
+              {
+                "time": 74.69,
+                "phaseSec": -0.019333,
+                "ncc": 0.21621,
+                "gameRms": 3.18e-05,
+                "sourceRms": 0.0472715
+              },
+              {
+                "time": 74.75,
+                "phaseSec": 0.019,
+                "ncc": 0.134,
+                "gameRms": 8.19e-05,
+                "sourceRms": 0.0657684
+              },
+              {
+                "time": 74.805,
+                "phaseSec": -0.012833,
+                "ncc": 0.14835,
+                "gameRms": 0.0001223,
+                "sourceRms": 0.1198034
+              },
+              {
+                "time": 74.88,
+                "phaseSec": 0.022542,
+                "ncc": 0.20612,
+                "gameRms": 7.83e-05,
+                "sourceRms": 0.1128706
+              }
+            ],
+            "['center', 'vocal', [850, 4500]]": [
+              {
+                "time": 74.475,
+                "phaseSec": -0.019083,
+                "ncc": 0.25054,
+                "gameRms": 1.32e-05,
+                "sourceRms": 2.95e-05
+              },
+              {
+                "time": 74.52,
+                "phaseSec": -0.008292,
+                "ncc": 0.17442,
+                "gameRms": 1.42e-05,
+                "sourceRms": 0.0003303
+              },
+              {
+                "time": 74.6,
+                "phaseSec": 0.01575,
+                "ncc": 0.12484,
+                "gameRms": 2.08e-05,
+                "sourceRms": 0.0223133
+              },
+              {
+                "time": 74.69,
+                "phaseSec": 0.019625,
+                "ncc": 0.12082,
+                "gameRms": 2.36e-05,
+                "sourceRms": 0.0047571
+              },
+              {
+                "time": 74.75,
+                "phaseSec": 0.008583,
+                "ncc": 0.17599,
+                "gameRms": 8.3e-05,
+                "sourceRms": 0.0132727
+              },
+              {
+                "time": 74.805,
+                "phaseSec": -0.013625,
+                "ncc": 0.1042,
+                "gameRms": 0.0001749,
+                "sourceRms": 0.0946532
+              },
+              {
+                "time": 74.88,
+                "phaseSec": -0.021542,
+                "ncc": 0.13053,
+                "gameRms": 0.0001001,
+                "sourceRms": 0.1029995
+              }
+            ]
+          },
+          "spectrogramObservation": "原版首字有约 74.61 秒的明显辅音及后续共振。游戏目标范围里没有该模式，约 75.13 秒才有清晰主声。",
+          "voiceMagnitudeComparisonDb": "74.600、74.690、74.750 秒窗中的原版与游戏分离人声相差约 58–64 dB（250–1600 Hz）。"
+        },
+        "officialOffVocalControl": {
+          "authorFolderId": "1qjiKM7OZNU1tKbLi3I6_zIcijr7isW0r",
+          "offCropStartSeconds": 58,
+          "offCropMinusPiaproCropBaseSeconds": 3.04125,
+          "offsetChecks": {
+            "master-side": [
+              [
+                3.041292,
+                0.72973,
+                0.1594457
+              ],
+              [
+                3.041208,
+                0.77428,
+                0.1778205
+              ],
+              [
+                3.041292,
+                0.82308,
+                0.107831
+              ],
+              [
+                3.041458,
+                0.9254,
+                0.0463234
+              ],
+              [
+                3.041208,
+                0.63406,
+                0.0874599
+              ],
+              [
+                3.041208,
+                0.55417,
+                0.0972005
+              ],
+              [
+                3.041542,
+                0.54485,
+                0.0740608
+              ]
+            ],
+            "master-center": [
+              [
+                3.04125,
+                0.64986,
+                0.0641063
+              ],
+              [
+                3.041125,
+                0.64176,
+                0.0671499
+              ],
+              [
+                3.04125,
+                0.69935,
+                0.0522214
+              ],
+              [
+                3.03975,
+                0.48788,
+                0.0204505
+              ],
+              [
+                3.041417,
+                0.30166,
+                0.1200835
+              ],
+              [
+                3.041458,
+                0.43472,
+                0.1005011
+              ],
+              [
+                3.0415,
+                0.26396,
+                0.095025
+              ]
+            ],
+            "premaster-side": [
+              [
+                3.041292,
+                0.72973,
+                0.1594457
+              ],
+              [
+                3.041208,
+                0.77428,
+                0.1778205
+              ],
+              [
+                3.041292,
+                0.82308,
+                0.107831
+              ],
+              [
+                3.041458,
+                0.9254,
+                0.0463234
+              ],
+              [
+                3.041208,
+                0.63406,
+                0.0874599
+              ],
+              [
+                3.041208,
+                0.55417,
+                0.0972005
+              ],
+              [
+                3.041542,
+                0.54584,
+                0.0740608
+              ]
+            ],
+            "premaster-center": [
+              [
+                3.04125,
+                0.64986,
+                0.0641063
+              ],
+              [
+                3.041125,
+                0.64176,
+                0.0671499
+              ],
+              [
+                3.04125,
+                0.69935,
+                0.0522214
+              ],
+              [
+                3.03975,
+                0.48788,
+                0.0204505
+              ],
+              [
+                3.041417,
+                0.30166,
+                0.1200835
+              ],
+              [
+                3.041458,
+                0.43472,
+                0.1005011
+              ],
+              [
+                3.0415,
+                0.26718,
+                0.095025
+              ]
+            ]
+          },
+          "cancellationMethod": "拟合立体声两个通道各 81 个 24 kHz FIR 系数，校准窗游戏等效 72.0–74.2 秒，对齐已验证伴奏前相位。比较原混与伴奏差分。游戏新剪辑后新伴奏不在该对齐相位里，不将剪后差分视为声轨。",
+          "cancellationColumns": [
+            "equivalentGameWindowStart",
+            "fullCenterRms",
+            "cancellationResidualRms",
+            "fittedOffVocalRms"
+          ],
+          "cancellationWindows": {
+            "['master', 'piapro', [250, 1600]]": [
+              [
+                73.95,
+                0.0275355,
+                0.0021897,
+                0.0270421
+              ],
+              [
+                74.1,
+                0.0187791,
+                0.0049107,
+                0.0186435
+              ],
+              [
+                74.21,
+                0.0040321,
+                0.0011393,
+                0.0037145
+              ],
+              [
+                74.475,
+                0.0007143,
+                0.0005999,
+                0.0004308
+              ],
+              [
+                74.52,
+                0.0007699,
+                0.0006716,
+                0.000446
+              ],
+              [
+                74.6,
+                0.0379114,
+                0.0379065,
+                0.0004166
+              ],
+              [
+                74.69,
+                0.0472737,
+                0.0472826,
+                0.0003265
+              ],
+              [
+                74.75,
+                0.088658,
+                0.0805858,
+                0.0474231
+              ]
+            ],
+            "['master', 'piapro', [850, 4500]]": [
+              [
+                73.95,
+                0.0060163,
+                0.0062306,
+                0.005105
+              ],
+              [
+                74.1,
+                0.019048,
+                0.0076567,
+                0.0158318
+              ],
+              [
+                74.21,
+                0.0066487,
+                0.0026179,
+                0.005693
+              ],
+              [
+                74.475,
+                0.0022437,
+                0.0021829,
+                0.0005899
+              ],
+              [
+                74.52,
+                0.0024254,
+                0.0023723,
+                0.0005771
+              ],
+              [
+                74.6,
+                0.0236704,
+                0.0236626,
+                0.0005503
+              ],
+              [
+                74.69,
+                0.0049933,
+                0.0049975,
+                0.0004372
+              ],
+              [
+                74.75,
+                0.0365102,
+                0.0302466,
+                0.0273467
+              ]
+            ],
+            "['master', 'game', [250, 1600]]": [
+              [
+                73.95,
+                0.0320492,
+                0.001673,
+                0.032127
+              ],
+              [
+                74.1,
+                0.0225703,
+                0.0053292,
+                0.0220869
+              ],
+              [
+                74.21,
+                0.0256671,
+                0.0253567,
+                0.0040061
+              ],
+              [
+                74.475,
+                0.0120792,
+                0.0120635,
+                0.0004746
+              ],
+              [
+                74.52,
+                0.010101,
+                0.0100993,
+                0.0004774
+              ],
+              [
+                74.6,
+                0.0087555,
+                0.008736,
+                0.0004566
+              ],
+              [
+                74.69,
+                0.0064616,
+                0.006444,
+                0.0003419
+              ],
+              [
+                74.75,
+                0.056017,
+                0.0532781,
+                0.0562287
+              ]
+            ],
+            "['master', 'game', [850, 4500]]": [
+              [
+                73.95,
+                0.007131,
+                0.0036001,
+                0.0062017
+              ],
+              [
+                74.1,
+                0.0223128,
+                0.0055374,
+                0.0210861
+              ],
+              [
+                74.21,
+                0.0115346,
+                0.0095427,
+                0.0063902
+              ],
+              [
+                74.475,
+                0.0041029,
+                0.0040838,
+                0.0006355
+              ],
+              [
+                74.52,
+                0.0036437,
+                0.0036123,
+                0.0006247
+              ],
+              [
+                74.6,
+                0.003561,
+                0.003481,
+                0.0005908
+              ],
+              [
+                74.69,
+                0.0032672,
+                0.0032078,
+                0.0004625
+              ],
+              [
+                74.75,
+                0.0481656,
+                0.0466707,
+                0.0360983
+              ]
+            ]
+          },
+          "finding": "原版 74.60 与 74.69 的辅音／共振在抵消伴奏后保留。实装旧段对应在此前结束，分离轨没有首字。"
+        },
+        "appliedRows": []
+      }
+    }
+  ]
+}

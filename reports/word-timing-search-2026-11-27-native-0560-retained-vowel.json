@@ -1,0 +1,549 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "051e989b",
+  "scope": "实装剪口前保留的 0560 末元音。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 560,
+      "title": "アイリッド",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "659875108",
+              "title": "アイリッド (EYELID)",
+              "artists": [
+                "ワンダーランズ×ショウタイム"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0017cSyI4fNb2R",
+              "format": "QRC",
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/659875108/source.words.json",
+              "sha256": "95a51c6e7b530487999956f882747c8a2c4b302c796cec9f2ff04626578f56c5",
+              "reason": "实装与正式发行分离声可确认剪口前保留末元音。采用原生开始，按声部衰减限制结束。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "xRFsByC7gSM",
+              "title": "アイリッド (EYELID)",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "巡音ルカ"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=xRFsByC7gSM",
+              "format": "WebM audio",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "decision": "audio_corroboration",
+              "sha256": "53f78d2cf29ef9b9ff77cdf4410a0e74928803bfaf735a636bc586da9fa1d3bd"
+            }
+          ]
+        },
+        "game_audio": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "1646",
+              "title": "アイリッド セカイver.",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "巡音ルカ"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0560_01/se_0560_01.mp3",
+              "format": "MP3",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": false,
+              "decision": "game_reference",
+              "sha256": "ed8ab9b77007ef59f956e39fa7124526f47fc09937a63fdf789ce29c88c4f8bf"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "decision": "adopted_additional_units",
+        "gameVocalId": 1646,
+        "gameAssetbundle": "se_0560_01",
+        "priorPlaybackSHA256": "a4469e567865154f4eab19668d6afd1cc01b23c8d2e224882182ee94916369a0",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0557-0695-extra-edges.json",
+          "reports/word-timing-search-2026-11-27-native-0415-0560-0583-cut-and-score.json"
+        ],
+        "separation": {
+          "inputs": {
+            "game": {
+              "record": {
+                "id": "1646",
+                "title": "アイリッド セカイver.",
+                "artists": [
+                  "ワンダーランズ×ショウタイム",
+                  "巡音ルカ"
+                ],
+                "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0560_01/se_0560_01.mp3",
+                "format": "MP3",
+                "fetchedInPreviousBatch": true,
+                "hasLyricWordUnits": false,
+                "decision": "game_reference",
+                "sha256": "ed8ab9b77007ef59f956e39fa7124526f47fc09937a63fdf789ce29c88c4f8bf"
+              },
+              "cropStartSeconds": 60.8
+            },
+            "albumBeforeCut": {
+              "record": {
+                "id": "xRFsByC7gSM",
+                "title": "アイリッド (EYELID)",
+                "artists": [
+                  "ワンダーランズ×ショウタイム",
+                  "巡音ルカ"
+                ],
+                "source_url": "https://www.youtube.com/watch?v=xRFsByC7gSM",
+                "format": "WebM audio",
+                "fetchedInPreviousBatch": true,
+                "hasLyricWordUnits": false,
+                "decision": "audio_corroboration",
+                "sha256": "53f78d2cf29ef9b9ff77cdf4410a0e74928803bfaf735a636bc586da9fa1d3bd"
+              },
+              "cropStartSeconds": 52.379375
+            },
+            "albumAfterCut": {
+              "record": {
+                "id": "xRFsByC7gSM",
+                "title": "アイリッド (EYELID)",
+                "artists": [
+                  "ワンダーランズ×ショウタイム",
+                  "巡音ルカ"
+                ],
+                "source_url": "https://www.youtube.com/watch?v=xRFsByC7gSM",
+                "format": "WebM audio",
+                "fetchedInPreviousBatch": true,
+                "hasLyricWordUnits": false,
+                "decision": "audio_corroboration",
+                "sha256": "53f78d2cf29ef9b9ff77cdf4410a0e74928803bfaf735a636bc586da9fa1d3bd"
+              },
+              "cropStartSeconds": 102.703125
+            }
+          },
+          "cropDurationSeconds": 8,
+          "method": "FFmpeg 44.1 kHz 立体声，CPU HTDemucs 4.1.0，分段 6 秒、shifts=0。24 kHz 中置频带上逐窗比较归一化波形。",
+          "checkpointSha256": "d9fa14133cfcc034a6758923bb3a8ca9f8dfd0b582134643bbf83f72c17576dd",
+          "windowSeconds": 0.05,
+          "lagSearchRadiusSeconds": 0.014,
+          "windowColumns": [
+            "bestRelativePhaseSeconds",
+            "normalizedCorrelation",
+            "gameStemRms"
+          ],
+          "windows": {
+            "[160, 1800]": [
+              {
+                "gameStart": 64.63,
+                "before": [
+                  0.00875,
+                  0.79617,
+                  0.1121354
+                ],
+                "after": [
+                  0.013,
+                  0.16963,
+                  0.1121354
+                ]
+              },
+              {
+                "gameStart": 64.65,
+                "before": [
+                  0.00875,
+                  0.87922,
+                  0.1442921
+                ],
+                "after": [
+                  0.00625,
+                  0.08669,
+                  0.1442921
+                ]
+              },
+              {
+                "gameStart": 64.67,
+                "before": [
+                  0.00875,
+                  0.93571,
+                  0.1286999
+                ],
+                "after": [
+                  0.0125,
+                  0.15061,
+                  0.1286999
+                ]
+              },
+              {
+                "gameStart": 64.69,
+                "before": [
+                  0.00875,
+                  0.8403,
+                  0.0596298
+                ],
+                "after": [
+                  0.001667,
+                  0.26363,
+                  0.0596298
+                ]
+              },
+              {
+                "gameStart": 64.71,
+                "before": [
+                  0.008792,
+                  0.44215,
+                  0.0184081
+                ],
+                "after": [
+                  -0.012875,
+                  0.24985,
+                  0.0184081
+                ]
+              },
+              {
+                "gameStart": 64.73,
+                "before": [
+                  0.011833,
+                  0.28356,
+                  0.006573
+                ],
+                "after": [
+                  0.002583,
+                  0.32432,
+                  0.006573
+                ]
+              },
+              {
+                "gameStart": 64.75,
+                "before": [
+                  -0.00375,
+                  0.25991,
+                  0.0052542
+                ],
+                "after": [
+                  -0.013292,
+                  0.40955,
+                  0.0052542
+                ]
+              },
+              {
+                "gameStart": 64.77,
+                "before": [
+                  0.008667,
+                  0.38997,
+                  0.0040234
+                ],
+                "after": [
+                  -0.013292,
+                  0.55,
+                  0.0040234
+                ]
+              },
+              {
+                "gameStart": 64.79,
+                "before": [
+                  0.008792,
+                  0.61943,
+                  0.0028578
+                ],
+                "after": [
+                  -0.013208,
+                  0.34754,
+                  0.0028578
+                ]
+              }
+            ],
+            "[450, 3200]": [
+              {
+                "gameStart": 64.63,
+                "before": [
+                  0.008792,
+                  0.79915,
+                  0.1169549
+                ],
+                "after": [
+                  0.013,
+                  0.15248,
+                  0.1169549
+                ]
+              },
+              {
+                "gameStart": 64.65,
+                "before": [
+                  0.00875,
+                  0.88253,
+                  0.1455558
+                ],
+                "after": [
+                  0.006208,
+                  0.0755,
+                  0.1455558
+                ]
+              },
+              {
+                "gameStart": 64.67,
+                "before": [
+                  0.00875,
+                  0.9367,
+                  0.1286226
+                ],
+                "after": [
+                  0.012542,
+                  0.13542,
+                  0.1286226
+                ]
+              },
+              {
+                "gameStart": 64.69,
+                "before": [
+                  0.00875,
+                  0.85463,
+                  0.0589073
+                ],
+                "after": [
+                  0.001667,
+                  0.23116,
+                  0.0589073
+                ]
+              },
+              {
+                "gameStart": 64.71,
+                "before": [
+                  0.008792,
+                  0.46706,
+                  0.0186145
+                ],
+                "after": [
+                  -0.012875,
+                  0.21777,
+                  0.0186145
+                ]
+              },
+              {
+                "gameStart": 64.73,
+                "before": [
+                  0.011833,
+                  0.2959,
+                  0.0066632
+                ],
+                "after": [
+                  0.002583,
+                  0.31054,
+                  0.0066632
+                ]
+              },
+              {
+                "gameStart": 64.75,
+                "before": [
+                  -0.003792,
+                  0.24646,
+                  0.0052153
+                ],
+                "after": [
+                  -0.013292,
+                  0.40404,
+                  0.0052153
+                ]
+              },
+              {
+                "gameStart": 64.77,
+                "before": [
+                  0.008667,
+                  0.37977,
+                  0.0040099
+                ],
+                "after": [
+                  -0.013333,
+                  0.55007,
+                  0.0040099
+                ]
+              },
+              {
+                "gameStart": 64.79,
+                "before": [
+                  0.008792,
+                  0.61288,
+                  0.002854
+                ],
+                "after": [
+                  -0.01325,
+                  0.34099,
+                  0.002854
+                ]
+              }
+            ],
+            "[1100, 5200]": [
+              {
+                "gameStart": 64.63,
+                "before": [
+                  0.008792,
+                  0.79498,
+                  0.0601528
+                ],
+                "after": [
+                  -0.00625,
+                  0.10603,
+                  0.0601528
+                ]
+              },
+              {
+                "gameStart": 64.65,
+                "before": [
+                  0.008792,
+                  0.70452,
+                  0.0510609
+                ],
+                "after": [
+                  -0.00625,
+                  0.11212,
+                  0.0510609
+                ]
+              },
+              {
+                "gameStart": 64.67,
+                "before": [
+                  0.008792,
+                  0.66167,
+                  0.0337618
+                ],
+                "after": [
+                  -0.009792,
+                  0.1271,
+                  0.0337618
+                ]
+              },
+              {
+                "gameStart": 64.69,
+                "before": [
+                  0.00875,
+                  0.4237,
+                  0.0146175
+                ],
+                "after": [
+                  0.00475,
+                  0.15964,
+                  0.0146175
+                ]
+              },
+              {
+                "gameStart": 64.71,
+                "before": [
+                  0.00875,
+                  0.26732,
+                  0.0069565
+                ],
+                "after": [
+                  0.009042,
+                  0.19064,
+                  0.0069565
+                ]
+              },
+              {
+                "gameStart": 64.73,
+                "before": [
+                  0.007833,
+                  0.20219,
+                  0.0026804
+                ],
+                "after": [
+                  -0.01325,
+                  0.17463,
+                  0.0026804
+                ]
+              },
+              {
+                "gameStart": 64.75,
+                "before": [
+                  0.007333,
+                  0.17794,
+                  0.0018017
+                ],
+                "after": [
+                  0.006708,
+                  0.20631,
+                  0.0018017
+                ]
+              },
+              {
+                "gameStart": 64.77,
+                "before": [
+                  0.01225,
+                  0.19177,
+                  0.0014479
+                ],
+                "after": [
+                  0.008,
+                  0.22336,
+                  0.0014479
+                ]
+              },
+              {
+                "gameStart": 64.79,
+                "before": [
+                  0.007375,
+                  0.15632,
+                  0.0012948
+                ],
+                "after": [
+                  0.008,
+                  0.42402,
+                  0.0012948
+                ]
+              }
+            ]
+          },
+          "finding": "剪前模版的 64.65、64.67、64.69 秒窗相位恒约 +8.75 ms，低中频相关 .84–.94，剪后模版 .08–.27。游戏与原版均有该末元音谐波，游戏声部在 64.71 附近开始急降，64.73 起相位和音量均不再稳定。"
+        },
+        "appliedRows": [
+          {
+            "playbackRow": 18,
+            "bilingualIndex": 18,
+            "sourceRow": 19,
+            "sourceUnit": 12,
+            "rawRangeMs": [
+              56017,
+              56208
+            ],
+            "wholeMappedInterval": [
+              64.661353,
+              64.852355
+            ],
+            "sourceClock": {
+              "rate": 1.0000115563464838,
+              "offsetSeconds": 8.643705239831306,
+              "previousEvidence": "reports/word-timing-search-2026-11-27-native-0557-0695-extra-edges.json"
+            },
+            "playbackLineBoundsBefore": [
+              55.969,
+              64.661353
+            ],
+            "playbackLineBoundsAfter": [
+              55.969,
+              64.725
+            ],
+            "adoptedWord": {
+              "from": 12,
+              "to": 13,
+              "start": 64.661353,
+              "end": 64.725
+            },
+            "conservativeEndExplanation": "保留已证实相位对应的持续元音；以稳定窗和声部衰减限定在 64.725 秒。保留原唱另起乐句以及既有重叠显示。"
+          }
+        ],
+        "wordUnitsAdded": 1
+      }
+    }
+  ]
+}
