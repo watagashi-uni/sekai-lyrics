@@ -4,6 +4,11 @@
 
 ## 2026-11-28
 
+- 按实装录音校准《リモコン》《メモリア》《傀儡のうつつ》的字词边界。《リモコン》和《メモリア》按各个保留唱段映射原生 QRC。《傀儡のうつつ》调整七处可确认的偏晚唱句。[リモコン](reports/word-timing-search-2026-11-28-0146-native-album-clock.json) · [メモリア](reports/word-timing-search-2026-11-28-0488-native-clock.json) · [傀儡のうつつ](reports/word-timing-search-2026-11-28-0735-local-vocal-clock.json)
+- 《1925》按同录音校准 21 行，保留开头剪过的原生词点。《スノーマン》校准 19 行，《Snow Fairy Story》提前前 17 行并保留原剪口。[1925](reports/word-timing-search-2026-11-28-0306-native-phase.json) · [スノーマン](reports/word-timing-search-2026-11-28-0343-native-phase.json) · [Snow Fairy Story](reports/word-timing-search-2026-11-28-0612-native-delay.json)
+- 《脳天》恢复实装首遍的词点、译文和注音，另校准偏晚唱句。《導火愛》按实装与作者伴奏校准 20 个句首，并撤下剪口中未保留的字幕。[脳天](reports/word-timing-search-2026-11-28-0545-native-delay.json) · [導火愛](reports/word-timing-search-2026-11-28-0737-line-delay-and-cut.json)
+- 《デビルじゃないもん》补回开头的两声呼喊。《ハッピーチートデー》移除淡出后残留的字幕，《アイリッド》撤下实装剪去的一句，并同步译文。[デビルじゃないもん](reports/word-timing-search-2026-11-28-native-0412-intro-tags.json) · [ハッピーチートデー](reports/word-timing-search-2026-11-28-native-0463-final-cut-display.json) · [アイリッド](reports/word-timing-search-2026-11-28-native-0560-cut-phrase-display.json)
+
 - 《神のまにまに》用同录音卡拉字幕补回尾声前两组合唱，按实唱同步七组合唱词点。《生命性シンドロウム》补上四次括号应答。《正解》补上实装气声「はー」。[神のまにまに](reports/word-timing-search-2026-11-28-0201-choir-and-vocal-lag.json) · [生命性シンドロウム](reports/word-timing-search-2026-11-28-native-0543-bridge-sung-responses.json) · [正解](reports/word-timing-search-2026-11-28-0804-game-breath.json)
 - 按实装校准《RAD DOGS》《Decade》和《METEOR》。核对《RAD DOGS》四个实装演唱版本后移除都已被剪掉的「Hey Yo！」，保留剪接后实际进入的「アー」。[RAD DOGS](reports/word-timing-search-2026-11-28-0101-native-delay.json) · [Decade](reports/word-timing-search-2026-11-28-0319-native-delay.json) · [METEOR](reports/word-timing-search-2026-11-28-0337-exact-release-clock.json)
 - 修正《拝啓ドッペルゲンガー》《妄想アスパルテーム》《ハウトゥー世界征服》已确认偏晚的唱句，余下难辨的快速口白和唱段继续复核。[拝啓ドッペルゲンガー](reports/word-timing-search-2026-11-28-0175-local-delay.json) · [妄想アスパルテーム](reports/word-timing-search-2026-11-28-0544-local-vocal-delays.json) · [ハウトゥー世界征服](reports/word-timing-search-2026-11-28-0672-local-vocal-delays.json)
