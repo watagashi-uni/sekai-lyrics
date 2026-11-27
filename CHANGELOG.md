@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 从游戏内实装的演唱版本核对共用逐字轴，为 13 首补入 47 行、310 个原生时间单元。《LEMON MELON COOKIE》采用初音未来版的 35 行。《ゴーストルール》保留原唱来源的四行，另外七行也有逐字。《帝国少女》《ちがう!!!》补回剪口实际保留的唱词，《リモコン》补入作者视频标注的拟声和口令。另按发行歌词校正《光線歌》等曲的对应字词。 [演唱版本、剪口与原文](reports/word-timing-search-2026-11-27-native-high-original-spelling.json) · [ゴーストルール](reports/word-timing-search-2026-11-27-low-native-fifteenth-0199-shared.json) · [帝国少女](reports/word-timing-search-2026-11-27-native-teikoku-splice.json) · [ちがう!!!](reports/word-timing-search-2026-11-27-mid-variant-cut-prefix.json) · [リモコン](reports/word-timing-search-2026-11-27-low-native-fifteenth-0146.json) · [候选检索](reports/word-timing-search-2026-11-27-native-fifteenth-video-index.json)
+
 - 为 15 首补回 74 个时间单元。《ゴーストルール》的四次主唱分别对应原生 QRC 的四个词位，新增 4 行逐字。另核对了相邻来源分行，补上《豚になってyeah yeah》等曲的行内漏词。《月光》《虚ろを扇ぐ》《正解》按作者歌词核正相关文字和读音后补回原生时间。 [主唱与剪口](reports/word-timing-search-2026-11-27-native-cropped-stage-recovery.json) · [相邻来源分行](reports/word-timing-search-2026-11-27-native-inline-across-source-rows.json) · [歌词写法](reports/word-timing-search-2026-11-27-native-publisher-spelling-corrections.json) · [正解与人工修订](reports/word-timing-search-2026-11-27-native-high-licensed-lyrics-and-songle.json)
 
 - 为 41 首恢复 89 个时间单元。37 首已带逐字的歌曲从同一 QRC 补回 52 行的漏字或漏词，保留原有文字和注音。另为《ヒビカセ》《アイリッド》《スマイル*シンフォニー》和《ラビットホール》补入 4 行逐字，含剪接前实际保留的单词起点。 [行内词位与时间](reports/word-timing-search-2026-11-27-native-inline-spellings.json) · [ヒビカセ](reports/word-timing-search-2026-11-27-low-native-thirteenth-0109.json) · [重叠辅唱](reports/word-timing-search-2026-11-27-mid-bilibili-vocal-continuations.json) · [ラビットホール](reports/word-timing-search-2026-11-27-native-high-puyo-cut-and-revisions.json)
