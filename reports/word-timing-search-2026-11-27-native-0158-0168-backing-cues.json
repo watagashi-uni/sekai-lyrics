@@ -1,0 +1,959 @@
+{
+  "date": "2026-11-27",
+  "scope": "新查并核验 0158、0168 已逐字行中的回唱与应声。",
+  "rowIndex": "zero-based",
+  "assLine": "one-based",
+  "songs": [
+    {
+      "musicId": 168,
+      "title": "ダーリンダンス",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ダーリンダンス ねえ 変われない／分からない 原始 QRC 与同录音游戏归档",
+              "requestUrl": "https://y.qq.com/n/ryqq/songDetail/002nRuGl4WUWA6",
+              "candidateIds": [
+                "467443944"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "467443944",
+              "title": "ダーリンダンス",
+              "artists": [
+                "MORE MORE JUMP!",
+                "初音ミク"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002nRuGl4WUWA6",
+              "format": "QRC 归档",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "同队 QQ 原始第 21/23 行及游戏归档第 18/20 行中分别有首两字。独立高亮确认是每句尾部的同一声。",
+              "sha256": "08a4c0d0ec88e88fbe5a4cfcb597b60f858e9a2595c43710a40fbada63a069b7",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443944/source.words.json"
+            }
+          ]
+        },
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "ダーリンダンス Darling Dance 游戏短版 独立 nee 标时",
+              "requestUrl": "https://github.com/karamoe/karaokebase/tree/eb32412cd1eeece03ed6a178f6ac79404413cd8b",
+              "candidateIds": [
+                "7df60c0d-73dc-4b0f-893d-039472d885ad"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "7df60c0d-73dc-4b0f-893d-039472d885ad",
+              "title": "ダーリンダンス",
+              "artists": [
+                "MORE MORE JUMP!",
+                "初音ミク"
+              ],
+              "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/7df60c0d-73dc-4b0f-893d-039472d885ad.ass",
+              "format": "ASS karaoke",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "timing_late_for_same_occurrences",
+              "reason": "实取两次独立 nee。配套媒体在游戏录音处波形一致，原始标记分别比 QQ 及独立原唱画面的词高亮晚，保留为辨认旁证。",
+              "sha256": "1fd01f4a40a0498d4c99557e26c54accd4159aa41f1e7fe9c0bb50853b7ad644",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json",
+              "mediaSha256": "0ef1f5838bde77a1aff6fff43abe08ea418aafbc3eb371df3076a34829901bd8"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "ダーリンダンス on vocal ねえ 初音ミク ニコカラ",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm37586545",
+              "candidateIds": [
+                "sm37586545"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm37586545",
+              "title": "ダーリンダンス",
+              "artists": [
+                "かいりきベア",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm37586545",
+              "format": "MP4 烧录卡拉 OK",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "independent_highlight_corroboration",
+              "reason": "两处「ねえ」都有独立渐进变色。音频与可玩初音原唱剪辑的两个位置均可核对，用作选择同队 QQ 原生时间的旁证。",
+              "sha256": "e1d063921bce5b84cea00dc8d7d13422da417e6411b029c25ce595794a924fe4",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            }
+          ]
+        },
+        "native_vocal_score": {
+          "queries": [
+            {
+              "query": "ダーリンダンス UST お水 / とかげ",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm37612016",
+              "candidateIds": [
+                "236244",
+                "235181",
+                "20200913145243894578"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "236244",
+              "title": "ダーリンダンス",
+              "artists": [
+                "お水"
+              ],
+              "source_url": "https://bowlroll.net/file/236244",
+              "format": "UST 下载页",
+              "status": "file_endpoint_403",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "archive_access_failed",
+              "reason": "从公开发布视频说明取得公开下载指引，校验成功后文件端点实际返回 HTTP 403。",
+              "sha256": "fdce9504bfb20fd1732cdb9d11bfddddfb3ed60d0558bd146b50de2245f841ff",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            },
+            {
+              "id": "235181",
+              "title": "ダーリンダンス",
+              "artists": [
+                "とかげ"
+              ],
+              "source_url": "https://bowlroll.net/file/235181",
+              "format": "UST 下载页",
+              "status": "permission_required",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "archive_permission_required",
+              "reason": "实取下载说明页。未取得可下载的公开谱件。",
+              "sha256": "3a7f6fa4f284eb2e25e43ac2c4a307d721faa131ae17205fb1b9cb0044c9e344",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            },
+            {
+              "id": "20200913145243894578",
+              "title": "ダーリンダンス",
+              "artists": [
+                "お水"
+              ],
+              "source_url": "https://utaloader.net/music/20200913145243894578",
+              "format": "页面",
+              "status": "no_file_delivered",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "no_file_delivered",
+              "reason": "实取作者另一发布页的网页响应，未得到 UST。",
+              "sha256": "94a6716a022b202fffd1a464cafbf64aab5e8bcbc245898cab607a244ef2d7a3",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "beforeHashes": {
+          "lyrics.json": "342d3899aae2cba20a73cee239d4e1531cfa5a6969c14f7620d841e488ad2fce",
+          "game.bilingual.json": "043352bc4f53995d15b63ef7c4e6b3cc724f0e3b917c512dd995bb3466ef7386",
+          "sources.json": "1a77723b44b2e79ac9debbb7dd10886585443000e4f92b3859806d6a381872fd",
+          "game.lrc": "8d3808a7a2298a784e2d07d2116710e517668cd8374ece202f18f294c177432b",
+          "game.enhanced.lrc": "a9454b285d243876484cc57adf6d2cc5e3ca7ea8da2cd33dcabebc696b9f7065",
+          "game.zh-CN.lrc": "6c30d1ce5dafbe8ae88874f5bb221b974185bd7faf54b4a54f64475337fdc008"
+        },
+        "rows": [
+          {
+            "playbackRow": 17,
+            "bilingualRow": 17,
+            "projectTextRange": [
+              8,
+              9
+            ],
+            "existingIndependentLrcNextLine": 22,
+            "sourceGameStageRow": 18,
+            "rawQrcRow": 21,
+            "sourceUnits": [
+              {
+                "text": "ね",
+                "sourceStartMs": 50499,
+                "sourceEndMs": 50614,
+                "gameStart": 58.907806,
+                "gameEnd": 59.02273,
+                "outputFrom": 8,
+                "outputTo": 9
+              },
+              {
+                "text": "え",
+                "sourceStartMs": 50614,
+                "sourceEndMs": 50729,
+                "gameStart": 59.02273,
+                "gameEnd": 59.137654,
+                "outputFrom": 9,
+                "outputTo": 10
+              }
+            ]
+          },
+          {
+            "playbackRow": 19,
+            "bilingualRow": 19,
+            "projectTextRange": [
+              8,
+              9
+            ],
+            "existingIndependentLrcNextLine": 24,
+            "sourceGameStageRow": 20,
+            "rawQrcRow": 23,
+            "sourceUnits": [
+              {
+                "text": "ね",
+                "sourceStartMs": 53574,
+                "sourceEndMs": 53691,
+                "gameStart": 61.980779,
+                "gameEnd": 62.097702,
+                "outputFrom": 8,
+                "outputTo": 9
+              },
+              {
+                "text": "え",
+                "sourceStartMs": 53691,
+                "sourceEndMs": 53808,
+                "gameStart": 62.097702,
+                "gameEnd": 62.214625,
+                "outputFrom": 9,
+                "outputTo": 10
+              }
+            ]
+          }
+        ],
+        "existingLrcAlreadyCarriesUnits": true,
+        "gameVocal": {
+          "vocalId": 589,
+          "assetbundle": "se_0168_01",
+          "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0168_01/se_0168_01.mp3",
+          "sha256": "9a768980dab50ee33565206fd4def19f9a0845d87f0e89e90b650f43e5de71c5"
+        },
+        "sameOriginalPlayableReference": {
+          "vocalId": 363,
+          "assetbundle": "vs_0168_01",
+          "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0168_01/vs_0168_01.mp3",
+          "sha256": "40aa5ce57c409e6833caa326e965c654db01f4ab458b0a80535a293b568b548d"
+        },
+        "originalVideoWaveWindows": [
+          {
+            "targetStart": 55.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.905568,
+            "alternativeCorrelation": 0.346083
+          },
+          {
+            "targetStart": 56.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.921368,
+            "alternativeCorrelation": 0.424927
+          },
+          {
+            "targetStart": 57.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.913719,
+            "alternativeCorrelation": 0.480905
+          },
+          {
+            "targetStart": 58.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.920547,
+            "alternativeCorrelation": 0.437468
+          },
+          {
+            "targetStart": 59.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.915214,
+            "alternativeCorrelation": 0.395715
+          },
+          {
+            "targetStart": 60.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.914308,
+            "alternativeCorrelation": 0.451406
+          },
+          {
+            "targetStart": 61.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.905093,
+            "alternativeCorrelation": 0.416331
+          },
+          {
+            "targetStart": 62.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.905564,
+            "alternativeCorrelation": 0.37775
+          },
+          {
+            "targetStart": 63.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.911901,
+            "alternativeCorrelation": 0.424336
+          },
+          {
+            "targetStart": 64.0,
+            "sourceMinusTarget": -7.646875,
+            "correlation": 0.923327,
+            "alternativeCorrelation": 0.3356
+          }
+        ],
+        "gameRecordingMugenWaveWindows": [
+          {
+            "targetStart": 55.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.966692,
+            "alternativeCorrelation": 0.256133
+          },
+          {
+            "targetStart": 56.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.973659,
+            "alternativeCorrelation": 0.354803
+          },
+          {
+            "targetStart": 57.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.977952,
+            "alternativeCorrelation": 0.422747
+          },
+          {
+            "targetStart": 58.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.978726,
+            "alternativeCorrelation": 0.422449
+          },
+          {
+            "targetStart": 59.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.977106,
+            "alternativeCorrelation": 0.404135
+          },
+          {
+            "targetStart": 60.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.975703,
+            "alternativeCorrelation": 0.438522
+          },
+          {
+            "targetStart": 61.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.974119,
+            "alternativeCorrelation": 0.417564
+          },
+          {
+            "targetStart": 62.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.970872,
+            "alternativeCorrelation": 0.39322
+          },
+          {
+            "targetStart": 63.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.969322,
+            "alternativeCorrelation": 0.425767
+          },
+          {
+            "targetStart": 64.0,
+            "sourceMinusTarget": -9.363125,
+            "correlation": 0.967874,
+            "alternativeCorrelation": 0.275308
+          }
+        ],
+        "gameStage": {
+          "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0168/game.words.json",
+          "sha256": "86cfb16bed5c22933e23f45a0add95b71f961dc202b86416a0f33c867bb28a39"
+        },
+        "assetMapping": "同阵容 589 版的原始 QQ 及游戏归档在这两处均保留同样的原文字符和实际毫秒，原生独立 LRC 已使用。按现有双语分行补入这两个位置。独立 LRC 原来按照原源分句将同两声写在下一行开头，因此保留原布局、原时刻及原译文。",
+        "comparisonWithMugen": {
+          "rawAssPhysicalLines": [
+            48,
+            51
+          ],
+          "rawAssIntervalsMs": [
+            [
+              49830,
+              50060
+            ],
+            [
+              52970,
+              53280
+            ]
+          ],
+          "sourceMinusGame": -9.363125,
+          "assMappedIntervals": [
+            [
+              59.193125,
+              59.423125
+            ],
+            [
+              62.333125,
+              62.643125
+            ]
+          ],
+          "whyNotUsed": "该字幕制作时间较晚，第一处开始晚约 0.285 秒，第二处开始晚约 0.352 秒，都晚于独立原唱卡拉 OK 同一词高亮。两处都未采用 ASS 词时，原 ASS 只用于确认有两次不同的词组。"
+        },
+        "independentOriginalNicoFrameEvidence": {
+          "sourceMinusPlayable": -7.646875,
+          "frames": [
+            {
+              "sourceStartComparison": [
+                51.24,
+                51.36,
+                51.48
+              ],
+              "firstSeenProgressAt": 51.36,
+              "fullyColoredNoLaterThan": 51.48,
+              "compareGameWindow": [
+                58.907806,
+                59.137654
+              ]
+            },
+            {
+              "sourceStartComparison": [
+                54.31,
+                54.44,
+                54.57,
+                54.7
+              ],
+              "firstSeenProgressAt": 54.44,
+              "fullyColoredNoLaterThan": 54.7,
+              "compareGameWindow": [
+                61.980779,
+                62.214625
+              ]
+            }
+          ],
+          "decision": "原唱画面有单独手写提示，制作的前景卡拉 OK 把两处明确写作上句末尾「ねえ」，渐进变色。此旁证用来排除较晚的 Mugen 时间，实际采用的是同游戏阵容的 QQ 原生时钟。"
+        }
+      }
+    },
+    {
+      "musicId": 158,
+      "title": "ナンセンス文学",
+      "wordTimingSearch": true,
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "ナンセンス文学 初音ミク ラッタッタ ニコカラ on vocal 修正版",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm35863119",
+              "candidateIds": [
+                "sm35863119",
+                "sm31241401"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm35863119",
+              "title": "ナンセンス文学",
+              "artists": [
+                "Eve",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm35863119",
+              "format": "MP4 烧录卡拉 OK",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "backing_text_without_own_highlight",
+              "reason": "四处第二个括号词确实显示，所有检查帧中始终使用深色前景。主唱用独立粉色逐字颜色，括号回唱没有可分辨的独立首末时间。",
+              "sha256": "ea1b572a2d051ee7ff8af117d8e81d50c3787591762a108f4a1e3da5bdf9992f",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            },
+            {
+              "id": "sm31241401",
+              "title": "ナンセンス文学",
+              "artists": [
+                "Eve",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm31241401",
+              "format": "MP4 原唱",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "wave_clock_reference",
+              "reason": "实取原始演唱，独立确认对应可玩虚拟歌手版的前后两段，用于校核卡拉 OK 参考，不提供回唱词时。",
+              "sha256": "19dafbaefe399d2e5825090fef5fb1aed0ca06f7b2b7e3a36d99ca31b73e05f8",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "Nonsense Bungaku Project Sekai Tsukasa Rui Len color coded lyrics",
+              "requestUrl": "https://www.youtube.com/watch?v=CwGsz47wbz0",
+              "candidateIds": [
+                "CwGsz47wbz0",
+                "1AMrJ0rNB0A"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "CwGsz47wbz0",
+              "title": "ナンセンス文学",
+              "artists": [
+                "天馬司",
+                "神代類",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=CwGsz47wbz0",
+              "format": "MP4 全曲分色字幕",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "whole_phrase_timed",
+              "reason": "同实装完整录音。文本中四处括号都有，但整句着色。头像在其中一部分有明显变化，未能从文本层获得每次独立起止。",
+              "sha256": "6e9bf70a257ace752cc6743096129e89f1a914d3c0681db0d7ededa800add429",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            },
+            {
+              "id": "1AMrJ0rNB0A",
+              "title": "ナンセンス文学",
+              "artists": [
+                "天馬司",
+                "神代類",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=1AMrJ0rNB0A",
+              "format": "MP4 游戏长度分色字幕",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "whole_phrase_timed",
+              "reason": "实取与游戏短版基本相同的音轨。四处括号词随整行出现，无单独填色。",
+              "sha256": "e32f8a494edcaa54a0c0a402c3ffacdd0bfb4c10c52ebcd4f5e417d76ab07ed3",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            }
+          ]
+        },
+        "native_vocal_score": {
+          "queries": [
+            {
+              "query": "ナンセンス文学 縫音カテル UST 配布",
+              "requestUrl": "https://www.nicovideo.jp/watch/sm31296074",
+              "candidateIds": [
+                "137993"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "137993",
+              "title": "ナンセンス文学",
+              "artists": [
+                "縫音カテル",
+                "Eve"
+              ],
+              "source_url": "https://bowlroll.net/file/137993",
+              "format": "UST 下载页",
+              "status": "permission_required",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "download_permission_required",
+              "reason": "重新找到独立于旧 403 谱件的公开发布页及档案入口。作者的视频说明缺少取得该权限的方法，下载验证未通过，尚未取得谱档。",
+              "sha256": "aa07e8bb1a290468d5c704746cfcd0be471e97eba777093f63196d4e6adb6ebf",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0158-0168-backing-cues.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "remainingRows": [
+          11,
+          15,
+          29,
+          33
+        ],
+        "gameVocal": {
+          "vocalId": 343,
+          "assetbundle": "se_0158_01",
+          "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0158_01/se_0158_01.mp3",
+          "sha256": "814b4e7a73dd8533eac62be8c588afb03348431f91f11156e5fb3b3cd8213190"
+        },
+        "playableOriginalVocal": {
+          "vocalId": 342,
+          "assetbundle": "vs_0158_01",
+          "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0158_01/vs_0158_01.mp3",
+          "sha256": "bf8eba522163254e5609db9c51ac3b88a3a6311a73f63706a26a38fa2b783d67"
+        },
+        "visualReviewWindows": {
+          "sm35863119": [
+            49.1,
+            49.5,
+            49.9,
+            50.2,
+            50.5,
+            61.6,
+            62,
+            62.4,
+            62.8,
+            63.1,
+            168.9,
+            169.4,
+            169.8,
+            170.2,
+            181.45,
+            181.9,
+            182.26,
+            182.62,
+            182.97
+          ],
+          "CwGsz47wbz0": [
+            49.9,
+            50.4,
+            50.8,
+            62.2,
+            62.7,
+            63.05,
+            169.5,
+            170.1,
+            170.48,
+            182.2,
+            182.7,
+            183.06
+          ],
+          "1AMrJ0rNB0A": [
+            43.7,
+            44.1,
+            44.55,
+            56,
+            56.5,
+            56.95,
+            99.8,
+            100.3,
+            100.7,
+            112.2,
+            112.7,
+            113.12
+          ]
+        },
+        "mediaWaveWindows": {
+          "0158-nicokara-new--0158-vs.json": [
+            {
+              "targetStart": 50.0,
+              "sourceMinusTarget": -2.645938,
+              "correlation": 0.768595,
+              "alternativeCorrelation": 0.58172
+            },
+            {
+              "targetStart": 52.0,
+              "sourceMinusTarget": -2.645938,
+              "correlation": 0.743761,
+              "alternativeCorrelation": 0.56513
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": -2.645938,
+              "correlation": 0.802013,
+              "alternativeCorrelation": 0.33573
+            },
+            {
+              "targetStart": 62.0,
+              "sourceMinusTarget": -2.645938,
+              "correlation": 0.811881,
+              "alternativeCorrelation": 0.601849
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": -2.645938,
+              "correlation": 0.766432,
+              "alternativeCorrelation": 0.516178
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -2.645938,
+              "correlation": 0.882253,
+              "alternativeCorrelation": 0.389024
+            },
+            {
+              "targetStart": 106.0,
+              "sourceMinusTarget": 61.250312,
+              "correlation": 0.99443,
+              "alternativeCorrelation": 0.579424
+            },
+            {
+              "targetStart": 108.0,
+              "sourceMinusTarget": 61.250312,
+              "correlation": 0.993922,
+              "alternativeCorrelation": 0.557714
+            },
+            {
+              "targetStart": 110.0,
+              "sourceMinusTarget": 61.250312,
+              "correlation": 0.994518,
+              "alternativeCorrelation": 0.363213
+            },
+            {
+              "targetStart": 118.0,
+              "sourceMinusTarget": 61.250312,
+              "correlation": 0.994776,
+              "alternativeCorrelation": 0.525883
+            },
+            {
+              "targetStart": 120.0,
+              "sourceMinusTarget": 61.250312,
+              "correlation": 0.99357,
+              "alternativeCorrelation": 0.503679
+            },
+            {
+              "targetStart": 122.0,
+              "sourceMinusTarget": 61.250312,
+              "correlation": 0.993312,
+              "alternativeCorrelation": 0.392366
+            }
+          ],
+          "0158-original-nico--0158-vs.json": [
+            {
+              "targetStart": 50.0,
+              "sourceMinusTarget": -2.6575,
+              "correlation": 0.979505,
+              "alternativeCorrelation": 0.504769
+            },
+            {
+              "targetStart": 52.0,
+              "sourceMinusTarget": -2.6575,
+              "correlation": 0.977655,
+              "alternativeCorrelation": 0.470968
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": -2.6575,
+              "correlation": 0.982546,
+              "alternativeCorrelation": 0.315586
+            },
+            {
+              "targetStart": 62.0,
+              "sourceMinusTarget": -2.6575,
+              "correlation": 0.983051,
+              "alternativeCorrelation": 0.496473
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": -2.6575,
+              "correlation": 0.979145,
+              "alternativeCorrelation": 0.436266
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -2.6575,
+              "correlation": 0.988331,
+              "alternativeCorrelation": 0.402893
+            },
+            {
+              "targetStart": 106.0,
+              "sourceMinusTarget": 61.23875,
+              "correlation": 0.886506,
+              "alternativeCorrelation": 0.534037
+            },
+            {
+              "targetStart": 108.0,
+              "sourceMinusTarget": 61.23875,
+              "correlation": 0.863762,
+              "alternativeCorrelation": 0.508643
+            },
+            {
+              "targetStart": 110.0,
+              "sourceMinusTarget": 61.23875,
+              "correlation": 0.892147,
+              "alternativeCorrelation": 0.400665
+            },
+            {
+              "targetStart": 118.0,
+              "sourceMinusTarget": 61.23875,
+              "correlation": 0.90175,
+              "alternativeCorrelation": 0.546263
+            },
+            {
+              "targetStart": 120.0,
+              "sourceMinusTarget": 61.23875,
+              "correlation": 0.87444,
+              "alternativeCorrelation": 0.471636
+            },
+            {
+              "targetStart": 122.0,
+              "sourceMinusTarget": 61.23875,
+              "correlation": 0.91748,
+              "alternativeCorrelation": 0.380278
+            }
+          ],
+          "0158-wxs-subs--0158-game.json": [
+            {
+              "targetStart": 50.0,
+              "sourceMinusTarget": -1.877188,
+              "correlation": 0.961207,
+              "alternativeCorrelation": 0.29632
+            },
+            {
+              "targetStart": 52.0,
+              "sourceMinusTarget": -1.877188,
+              "correlation": 0.957783,
+              "alternativeCorrelation": 0.293271
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": -1.877188,
+              "correlation": 0.964371,
+              "alternativeCorrelation": 0.320606
+            },
+            {
+              "targetStart": 62.0,
+              "sourceMinusTarget": -1.877188,
+              "correlation": 0.961262,
+              "alternativeCorrelation": 0.282643
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": -1.877188,
+              "correlation": 0.958422,
+              "alternativeCorrelation": 0.302839
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -1.877188,
+              "correlation": 0.982067,
+              "alternativeCorrelation": 0.305
+            },
+            {
+              "targetStart": 106.0,
+              "sourceMinusTarget": 62.019062,
+              "correlation": 0.944553,
+              "alternativeCorrelation": 0.30081
+            },
+            {
+              "targetStart": 108.0,
+              "sourceMinusTarget": 62.019062,
+              "correlation": 0.949299,
+              "alternativeCorrelation": 0.267966
+            },
+            {
+              "targetStart": 110.0,
+              "sourceMinusTarget": 62.019062,
+              "correlation": 0.966734,
+              "alternativeCorrelation": 0.277957
+            },
+            {
+              "targetStart": 118.0,
+              "sourceMinusTarget": 62.019062,
+              "correlation": 0.953115,
+              "alternativeCorrelation": 0.319187
+            },
+            {
+              "targetStart": 120.0,
+              "sourceMinusTarget": 62.019062,
+              "correlation": 0.947622,
+              "alternativeCorrelation": 0.321474
+            },
+            {
+              "targetStart": 122.0,
+              "sourceMinusTarget": 62.019062,
+              "correlation": 0.967567,
+              "alternativeCorrelation": 0.301194
+            }
+          ],
+          "0158-wxs-subs2--0158-game.json": [
+            {
+              "targetStart": 50.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.988824,
+              "alternativeCorrelation": 0.302009
+            },
+            {
+              "targetStart": 52.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.989279,
+              "alternativeCorrelation": 0.286557
+            },
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.995115,
+              "alternativeCorrelation": 0.293086
+            },
+            {
+              "targetStart": 62.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.99378,
+              "alternativeCorrelation": 0.269611
+            },
+            {
+              "targetStart": 64.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.990456,
+              "alternativeCorrelation": 0.279438
+            },
+            {
+              "targetStart": 66.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.994531,
+              "alternativeCorrelation": 0.262894
+            },
+            {
+              "targetStart": 106.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.992473,
+              "alternativeCorrelation": 0.283166
+            },
+            {
+              "targetStart": 108.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.992278,
+              "alternativeCorrelation": 0.262505
+            },
+            {
+              "targetStart": 110.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.995315,
+              "alternativeCorrelation": 0.277419
+            },
+            {
+              "targetStart": 118.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.994031,
+              "alternativeCorrelation": 0.321736
+            },
+            {
+              "targetStart": 120.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.988693,
+              "alternativeCorrelation": 0.292929
+            },
+            {
+              "targetStart": 122.0,
+              "sourceMinusTarget": -8.0675,
+              "correlation": 0.992604,
+              "alternativeCorrelation": 0.241048
+            }
+          ]
+        },
+        "disposition": "Miku 卡拉 OK 的前景有四处括号，但只给主唱逐字变色。两份同唱分色包含括号文字，会切换演员头像，仍无法分别通过歌词或独立分轨核对四次逐字起止。原歌词维持现有覆盖。"
+      }
+    }
+  ]
+}

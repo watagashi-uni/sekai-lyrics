@@ -1,0 +1,765 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核三首歌的行内括号、同一实装的独立重复呼词与正文注音。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 788,
+      "title": "アンチサイノウ",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "syudou アンチサイノウ HEY HEY Hoz3qH0iA5U プロセカ カラオケ",
+              "status": "ok",
+              "candidateIds": [
+                "Hoz3qH0iA5U",
+                "KAr6jeGCOrI",
+                "pfT4CQfQFsk"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Hoz3qH0iA5U",
+              "title": "アンチサイノウ / プロジェクトセカイ公式 2DMV",
+              "artists": [
+                "桃井愛莉",
+                "東雲彰人",
+                "草薙寧々",
+                "東雲絵名",
+                "MEIKO"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=Hoz3qH0iA5U",
+              "fetched": true,
+              "sha256": "78ea4f01501d9cc8973ea307d724a55650c82f32e5fafee94429973620d3a6d4",
+              "format": "MP4/WebM 同阵容原生词框帧",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_four_native_chorus_response_onsets",
+              "reason": "官方 2DMV 与默认 2066 实装录音对应。两句之后各有两次独立 HEY 装饰字框闪现，中间一段没有同字，分别在对应画面帧建立时点。按已有括号内顺序补词，不依据字框停留时间推定声长。"
+            },
+            {
+              "id": "KAr6jeGCOrI",
+              "title": "アンチサイノウ プロセカ offvocal ニコカラ",
+              "artists": [
+                "syudou（原曲）"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=KAr6jeGCOrI",
+              "fetched": true,
+              "sha256": "cf7e821c86a22374a6f4e6e9322a09f5882a527efbc54b5946f800f14c4b5995",
+              "format": "MP4 伴奏卡拉高亮",
+              "hasLyricWordUnits": true,
+              "decision": "target_only_in_reused_original_background",
+              "reason": "另制的红色滚动字幕只标主唱，背景 HEY 引用同一 2DMV。用官方同唱视频核准目标时刻。"
+            },
+            {
+              "id": "pfT4CQfQFsk",
+              "title": "【初音ミク】アンチサイノウ【syudou】",
+              "artists": [
+                "syudou",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=pfT4CQfQFsk",
+              "fetched": true,
+              "sha256": "71706afddb07024bd4c0b7f77101a8547c51829a6549434d24c723d28437df65",
+              "format": "MP4 原作者完整版",
+              "hasLyricWordUnits": true,
+              "decision": "related_miku_release_other_visuals",
+              "reason": "作者版本保留主词的动画字效，目标窗没见与游戏 2DMV 相同的四次独立 HEY 词框。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "720494237",
+              "title": "アンチサイノウ",
+              "artists": [
+                "桃井愛莉",
+                "東雲彰人",
+                "草薙寧々",
+                "東雲絵名",
+                "MEIKO"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001vHDy01Lk2xG",
+              "path": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/720494237/source.words.json",
+              "format": "QRC",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "sha256": "9a726faf4099c0cfce02d2f4bd53067708a35b19ceacebcdf2bf5282eb46f8c4",
+              "decision": "retain_existing_main_vocal",
+              "reason": "本次核查归档 QRC 对应的第 27、29 行及完整录音末尾重复段，均只写主唱。未使用另一重复段。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-official-word-cues.json",
+          "reports/word-timing-search-2026-11-26-complete-native-between-anchors.json"
+        ],
+        "priorPlaybackSha256": "2b4587e6258c980bf45f69c226675dd3b76583a4a508e5840f04c4ba14b30d70",
+        "gameVocalId": 2066,
+        "gameAssetbundle": "se_0788_01",
+        "gameMediaSha256": "c77f0f25d683603c392b41d48caf5691df108a8f50aab1505e9ec7f7a87091f7",
+        "alternateGameVocalIdReviewed": 1345,
+        "alternateGameAssetbundle": "vs_0788_01",
+        "alternateGameMediaSha256": "4aea04337a7983122f64f7b48a1d43a59db13a0d40114e82646da935d462fb48",
+        "sourceVideoFrameRate": 24,
+        "localSourceMinusGameSeconds": -7.721438,
+        "shortWindowChecks": [
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.119563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.991447
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.159563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.991941
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.199562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.991767
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.239563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.989083
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.536563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.896913
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.576562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.939295
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.616563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.969082
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.656563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.980657
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.661563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.993824
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.701562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.993625
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.741563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.992673
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.781563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.99233
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.078563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.935185
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.118562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.939866
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.158563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.936711
+          },
+          {
+            "bandHz": [
+              350,
+              3600
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.198562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.954734
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.119563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.979125
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.159563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.974808
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.199562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.973053
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.458,
+            "gameWindowStart": 79.239563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.973149
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.536563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.920358
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.576562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.952075
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.616563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.965554
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 71.875,
+            "gameWindowStart": 79.656563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.97232
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.661563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.962006
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.701562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.970523
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.741563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.969533
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76,
+            "gameWindowStart": 83.781563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.969318
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.078563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.921319
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.118562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.923678
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.158563,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.933353
+          },
+          {
+            "bandHz": [
+              1000,
+              6200
+            ],
+            "nativeVisibleStartSeconds": 76.417,
+            "gameWindowStart": 84.198562,
+            "sourceMinusGameSeconds": -7.721438,
+            "correlation": 0.938015
+          }
+        ],
+        "comparisonWindowSummaries": {
+          "kara": [
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.325929,
+              "alternativeCorrelation": 0.276954
+            },
+            {
+              "targetStart": 78.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.364945,
+              "alternativeCorrelation": 0.254745
+            },
+            {
+              "targetStart": 79.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.352781,
+              "alternativeCorrelation": 0.270192
+            },
+            {
+              "targetStart": 80.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.359926,
+              "alternativeCorrelation": 0.327738
+            },
+            {
+              "targetStart": 82.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.331984,
+              "alternativeCorrelation": 0.220626
+            },
+            {
+              "targetStart": 83.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.356265,
+              "alternativeCorrelation": 0.16763
+            },
+            {
+              "targetStart": 84.0,
+              "sourceMinusTarget": -7.667813,
+              "correlation": 0.303242,
+              "alternativeCorrelation": 0.151113
+            }
+          ],
+          "sega": [
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.926912,
+              "alternativeCorrelation": 0.638297
+            },
+            {
+              "targetStart": 78.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.928194,
+              "alternativeCorrelation": 0.630369
+            },
+            {
+              "targetStart": 79.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.934488,
+              "alternativeCorrelation": 0.685158
+            },
+            {
+              "targetStart": 80.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.944548,
+              "alternativeCorrelation": 0.658656
+            },
+            {
+              "targetStart": 82.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.917712,
+              "alternativeCorrelation": 0.538753
+            },
+            {
+              "targetStart": 83.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.914358,
+              "alternativeCorrelation": 0.353113
+            },
+            {
+              "targetStart": 84.0,
+              "sourceMinusTarget": -7.721563,
+              "correlation": 0.917838,
+              "alternativeCorrelation": 0.296234
+            }
+          ],
+          "syudou": [
+            {
+              "targetStart": 77.0,
+              "sourceMinusTarget": -8.696875,
+              "correlation": 0.493366,
+              "alternativeCorrelation": 0.422268
+            },
+            {
+              "targetStart": 78.0,
+              "sourceMinusTarget": -8.696875,
+              "correlation": 0.498394,
+              "alternativeCorrelation": 0.381979
+            },
+            {
+              "targetStart": 79.0,
+              "sourceMinusTarget": -8.696875,
+              "correlation": 0.463278,
+              "alternativeCorrelation": 0.344413
+            },
+            {
+              "targetStart": 80.0,
+              "sourceMinusTarget": -8.696563,
+              "correlation": 0.406681,
+              "alternativeCorrelation": 0.29035
+            },
+            {
+              "targetStart": 82.0,
+              "sourceMinusTarget": -8.691875,
+              "correlation": 0.378485,
+              "alternativeCorrelation": 0.362163
+            },
+            {
+              "targetStart": 83.0,
+              "sourceMinusTarget": -8.691875,
+              "correlation": 0.40494,
+              "alternativeCorrelation": 0.316334
+            },
+            {
+              "targetStart": 84.0,
+              "sourceMinusTarget": -8.691875,
+              "correlation": 0.370219,
+              "alternativeCorrelation": 0.13569
+            }
+          ]
+        },
+        "shortWindowMethod": "2DMV 和实装先按连续音乐段对齐，再对四个字框附近的两个频带、每带四个 80ms 窗核查。只使用每次独立出现的原生起点。",
+        "nativeRows": [
+          {
+            "playbackRow": 17,
+            "previousOriginalWordEndSeconds": 79.33402,
+            "nativeVisualEvents": [
+              {
+                "lastFrameBefore": 71.417,
+                "firstVisible": 71.458,
+                "firstFrameAfter": 71.708
+              },
+              {
+                "lastFrameBefore": 71.833,
+                "firstVisible": 71.875,
+                "firstFrameAfter": 72.167
+              }
+            ],
+            "sameOccurrenceQrcMainLyricRow": 27,
+            "sharedInGameCueSeconds": 77.673053,
+            "words": [
+              {
+                "from": 12,
+                "to": 15,
+                "start": 79.179438,
+                "end": 79.179438
+              },
+              {
+                "from": 16,
+                "to": 19,
+                "start": 79.596438,
+                "end": 79.596438
+              }
+            ]
+          },
+          {
+            "playbackRow": 19,
+            "previousOriginalWordEndSeconds": 83.982128,
+            "nativeVisualEvents": [
+              {
+                "lastFrameBefore": 75.958,
+                "firstVisible": 76,
+                "firstFrameAfter": 76.25
+              },
+              {
+                "lastFrameBefore": 76.375,
+                "firstVisible": 76.417,
+                "firstFrameAfter": 76.708
+              }
+            ],
+            "sameOccurrenceQrcMainLyricRow": 29,
+            "sharedInGameCueSeconds": 82.233216,
+            "words": [
+              {
+                "from": 11,
+                "to": 14,
+                "start": 83.721438,
+                "end": 83.721438
+              },
+              {
+                "from": 15,
+                "to": 18,
+                "start": 84.138438,
+                "end": 84.138438
+              }
+            ]
+          }
+        ],
+        "newNativeUnits": 4,
+        "existingPlaybackTextAndPerformersPreserved": true,
+        "mirrors": "独立日文 LRC 原有分句保持原时间，在两句补入同双语播放稿的括号内容，增强 LRC 同步四个时刻。译文已有括号。"
+      }
+    },
+    {
+      "musicId": 709,
+      "title": "初音ミクの消失−劇場版−",
+      "wordTimingSearch": true,
+      "providers": {
+        "utaten": {
+          "queries": [
+            {
+              "query": "初音ミクの消失 劇場版 cosMo 初 はじめ CPU あたま 高速部分 ふりがな",
+              "status": "ok",
+              "candidateIds": [
+                "iz17022329"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "iz17022329",
+              "title": "初音ミクの消失-劇場版-",
+              "artists": [
+                "cosMo(暴走P)",
+                "初音ミク"
+              ],
+              "source_url": "https://utaten.com/lyric/iz17022329/",
+              "fetched": true,
+              "sha256": "c765242ca7d9bb11a51244aeac8b33b4d0860982fbbb4158f8e9a784e345ad89",
+              "format": "HTML 歌词与注音说明",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_readings_and_editorial_marker",
+              "reason": "はじめ 是「初」的注音。「CPU(あたま)」是特意写在一起的同一次用词。「◆高速部分◆」作为段落标题标识。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "rowsInspected": [
+          2,
+          11,
+          22
+        ],
+        "existingTimedDisplay": [
+          "初",
+          "CPU"
+        ],
+        "editorialDisplay": "（高速部分）",
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-high-theatrical-cues.json"
+        ],
+        "decision": "括号内读音已经由正文单元承载，说明标签没有发声，不新增单位。"
+      }
+    },
+    {
+      "musicId": 726,
+      "title": "アルカリレットウセイ",
+      "wordTimingSearch": true,
+      "providers": {
+        "text_review": {
+          "queries": [
+            {
+              "query": "アルカリレットウセイ かいりきベア 徒 いたずら 真っ赤っ赤 まっかっか 未来 あす ふりがな",
+              "status": "ok",
+              "candidateIds": [
+                "502726"
+              ]
+            }
+          ],
+          "fetched": [],
+          "searchHits": [
+            {
+              "id": "502726",
+              "title": "アルカリレットウセイ",
+              "artists": [
+                "かいりきベア",
+                "初音ミク"
+              ],
+              "source_url": "https://typing.twi1.me/game/502726",
+              "format": "网页歌词及读音",
+              "fetched": false,
+              "hasLyricWordUnits": false,
+              "decision": "index_supports_display_readings",
+              "reason": "搜索索引的同文注音支持已有原生单元；未在该站请求同步数据。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "rowsInspected": [
+          3,
+          8,
+          20
+        ],
+        "readings": [
+          {
+            "display": "徒",
+            "reading": "いたずら",
+            "existingGameSeconds": [
+              30.048438,
+              31.007438
+            ]
+          },
+          {
+            "display": "真っ赤っ赤",
+            "reading": "まっかっか",
+            "existingGameSeconds": [
+              49.839438,
+              51.194438
+            ]
+          },
+          {
+            "display": "未来",
+            "reading": "あす",
+            "existingGameSeconds": [
+              104.721813,
+              105.191813
+            ]
+          }
+        ],
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0699-0726-vocal-score-cuts.json"
+        ],
+        "decision": "已有原生正文记录各对应一次发声，括注用作读音。保留现有时间。"
+      }
+    }
+  ]
+}
