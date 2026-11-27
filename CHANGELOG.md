@@ -4,6 +4,10 @@
 
 ## 2026-11-27
 
+- 收录《再会》的游戏版歌词。以初音ミク虚拟歌姬版为参考，按三个保留唱段映射 28 行、317 个原生逐字点，并同步 Mes 中文译文、注音和罗马音。第一处剪口的末字保留原文显示。[版本及剪辑证据](reports/word-timing-search-2026-11-27-0830-miku-game-cut.json) · [平台检索](reports/word-timing-search-2026-11-27-native-0830-saikai-source-candidates.json)
+
+- 补齐《星屑ユートピア》《アヤノの幸福理論》《空想フォレスト》的剩余逐字，并为《だんだん早くなる》补回 35 行，含四次分别对时的绕口令。四首共新增 56 个逐字行、360 个词点。《だんだん早くなる》的画面题名保留原显示。《彗惺》两句仍缺可核验的词界。[和声和剪口](reports/word-timing-search-2026-11-27-native-0261-middle-and-splice.json) · [じん初音新录](reports/word-timing-search-2026-11-27-native-jin-new-recordings.json) · [绕口令](reports/word-timing-search-2026-11-27-native-0485-matched-karaoke.json) · [彗惺](reports/word-timing-search-2026-11-27-native-0755-typing-lyrics.json)
+
 - 新增 18 行逐字，词点净增 278 个。《ダブルラリアット》按同录音卡拉补齐 13 行并校正已有三行，《ジグソーパズル》用实装人声核过的声乐谱补齐最后三句。《星屑ユートピア》补入最后两行，《豚になってyeah yeah》补了 5 处行内字音。重新核对了最初清单未收录的完整来源。《彗惺》的两句仍待确认可用词界。 [来源复核](reports/word-timing-search-2026-11-27-native-cohort-and-source-recheck.json)
 
 - 为 4 首歌补齐 7 处字音。《帝国少女》《快晴》按同录音卡拉和实装人声找回剪口后的句首，《ラッキー☆オーブ》用同录音卡拉和独立声乐谱校正三处缺字及相邻词界，《limbo》补齐第三遍的「こ」。《ハッピーチートデー》撤下落在实装尾部静音里的 6 个旧词点，保留原文和译文。行内还有 2 首的 6 个候选待核查，《彗惺》还有 2 句需要确认词界。 [剩余候选和证据](reports/word-timing-search-2026-11-27-native-remaining-candidate-audit.json) · [尾部剪辑复核](reports/word-timing-search-2026-11-27-native-0463-0709-vocal-edge-controls.json)

@@ -1,0 +1,326 @@
+{
+  "date": "2026-11-27",
+  "scope": "0755 第 49 行的发行方正文、制作目录、字幕与乐谱独立检索。",
+  "songs": [
+    {
+      "musicId": 755,
+      "title": "初音狂奏曲第01番「彗惺」",
+      "wordTimingSearch": true,
+      "providers": {
+        "tunecore": {
+          "queries": [
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" (line music OR recochoku OR kkbox OR mora OR AWA) 歌詞 タイミング",
+              "status": "ok",
+              "candidateIds": [
+                "4561607"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "4561607",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "format": "发行方正文 HTML",
+              "source_url": "https://linkco.re/84d3Z0AR/songs/4561607/lyrics?lang=ja",
+              "decision": "official_plain_text_only",
+              "reason": "实际取得官方发行页里另链的歌词正文。末句是一个无时间属性的普通段落，页面没有逐字数据或字幕项目。",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "htmlChecks": {
+                "targetLineHasParagraph": true,
+                "ttml": 0,
+                "timedLyrics": 0,
+                "data-start": 0,
+                "data-end": 0,
+                "karaoke": 0
+              },
+              "rawEvidence": "/tmp/sekai-early-0755-final/tunecore-r49.html",
+              "rawSha256": "eacc621e65b0cdbdbbfc55ba523cb70f494962ed389826c3bb0ac344493d5ad1"
+            }
+          ]
+        },
+        "line_music": {
+          "queries": [
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" (line music OR recochoku OR kkbox OR mora OR AWA) 歌詞 タイミング",
+              "status": "ok",
+              "candidateIds": [
+                "mb000000000532e5c0"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "mb000000000532e5c0",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "format": "LINE MUSIC web app HTML",
+              "source_url": "https://music.line.me/album/mb000000000532e5c0",
+              "decision": "public_app_shell_without_lyric_response",
+              "reason": "发行方列出的日本同版条目。公开 URL 与 Web App 的相应专辑路径均返回通用应用壳，未取得歌曲歌词响应。",
+              "status": "lyrics_response_not_reached",
+              "pulled": true,
+              "hasLyricWordUnits": null,
+              "accessedAlternateUrl": "https://music.line.me/webapp/album/mb000000000532e5c0",
+              "rawEvidence": "/tmp/sekai-early-0755-final/line-release.html",
+              "rawSha256": "0afb3e0371b0f306722866ed9e915339b43e8545f5c640746f5d884c9d6e457e"
+            }
+          ]
+        },
+        "director_portfolio": {
+          "queries": [
+            {
+              "query": "\"彗惺\" \"藍瀬まなみ\" (After Effects OR AEP OR 制作 OR MVメイキング OR 素材 OR 字幕) よみぃ",
+              "status": "ok",
+              "candidateIds": [
+                "m44b08439d113"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "m44b08439d113",
+              "title": "制作関係｜藍瀬 まなみ",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "format": "MV 制作者的公开制作文章目录 HTML",
+              "source_url": "https://note.com/aisemanami/m/m44b08439d113",
+              "decision": "no_work_specific_project_link_in_catalog",
+              "reason": "原作者简介指向的 MV 制作者公开目录列有两篇一般制作文章。实际检查目录，未出现《彗惺》的工程、字幕或素材链接。",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": null,
+              "creditedCreator": "藍瀬 まなみ",
+              "rawEvidence": "/tmp/sekai-early-0755-final/director-index.html",
+              "rawSha256": "f32b2b240bc58ef4ec9731bb51fbffd53f18fa2d95d05031411ec9acdb9a6cd7"
+            }
+          ]
+        },
+        "bilibili": {
+          "queries": [
+            {
+              "query": "\"彗惺\" \"よみぃ\" site:bilibili.com (karaoke OR \"字幕\" OR \"卡拉OK\" OR 逐字)",
+              "status": "ok",
+              "candidateIds": [
+                "BV1fYj16NEjG"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "BV1fYj16NEjG",
+              "title": "[CHUNITHM自制/UMIGURI] 初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "format": "公开帖 HTML + MP4 实际截段",
+              "source_url": "https://www.bilibili.com/video/BV1fYj16NEjG/",
+              "decision": "matched_audio_rhythm_chart_without_lyrics",
+              "reason": "页面字幕清单为空。实际拉取 146–164 秒。同录音对齐后的目标段，屏幕的谱面和背景均无该日文逐字标记；按键不是可识别的声乐音符。",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "creator": "CHUNITHM狂奏曲第39番「Bywj」",
+              "cid": 39334775184,
+              "subtitlesFromPublicPlayer": [],
+              "sampleOriginalVideoSeconds": [
+                146,
+                164
+              ],
+              "rawEvidence": "/tmp/sekai-early-0755-final/umiguri-tail.mp4",
+              "rawSha256": "52812bb4c99689706cd7784a5349af017f65bb2db0a9a7250675059b0b1de9ae"
+            }
+          ]
+        },
+        "community_chart": {
+          "queries": [
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" MIDI ダウンロード vocal ピアノ ボーカロイド UST",
+              "status": "ok",
+              "candidateIds": [
+                "baramontaiko/164"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "baramontaiko/164",
+              "title": "初音狂奏曲第01番「彗惺」",
+              "artists": [
+                "よみぃ",
+                "初音ミク"
+              ],
+              "format": "谱件发布 HTML；ZIP 未取得",
+              "source_url": "https://uu.getuploader.com/baramontaiko/download/164",
+              "decision": "archive_download_zero_bytes",
+              "reason": "下载页显示 5.9 MB 的同名自制太鼓谱包。提交正常公开下载表单后，发行链接两次返回 HTTP 200、application/octet-stream、实际 0 字节，无法查其文件内容。",
+              "status": "empty_media_response",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "catalogFetched": true,
+              "shownPackageSize": "5.9 MB",
+              "catalogEvidence": {
+                "rawEvidence": "/tmp/sekai-early-0755-final/bara-file.html",
+                "rawSha256": "6ca6b7800fd3669760a0c7b10de3c0b0626d537ecc12f7f0b38e459c24863118"
+              },
+              "rawEvidence": "/tmp/sekai-early-0755-final/bara-chart.zip",
+              "rawSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ]
+        },
+        "web_index": {
+          "queries": [
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" \"人生を\" (字幕 SRT ASS LRC YRC KFN) OR \"タイミング\" 歌詞",
+              "status": "no_new_independent_word_clock"
+            },
+            {
+              "query": "\"初音狂奏曲第01番\" \"彗惺\" 歌唱楽譜 ボーカル 譜面 五線譜 Musescore Piascore",
+              "status": "no_vocal_score_identified"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "playbackRow": 49,
+        "gameVocalId": 1312,
+        "gameAssetbundle": "vs_0755_01",
+        "category": "unresolved",
+        "target": "『好き』な人生を",
+        "addedWordUnits": 0,
+        "audioMatchingNewCandidate": {
+          "source": "BV1fYj16NEjG",
+          "sourceMinusGameSeconds": 4.344688,
+          "targetCueSeconds": 154.348,
+          "videoSecondsAtCue": 158.692688,
+          "noOverlayObservedVideoSeconds": [
+            157,
+            163
+          ],
+          "measurement": {
+            "windowSeconds": 3,
+            "sampleRate": 3200,
+            "gameSha256": "92747b9b0c7b9f0eed3dcb67dd6bcfcb9c8add4d9b66da942eb0609e198069a2",
+            "sha256": "52812bb4c99689706cd7784a5349af017f65bb2db0a9a7250675059b0b1de9ae",
+            "length": 18.0025,
+            "rows": [
+              {
+                "targetStart": 146.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.857032,
+                "alternativeCorrelation": 0.492709,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 147.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.852486,
+                "alternativeCorrelation": 0.478795,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 148.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.861664,
+                "alternativeCorrelation": 0.4686,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 149.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.863633,
+                "alternativeCorrelation": 0.481277,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 150.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.856553,
+                "alternativeCorrelation": 0.445283,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 151.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.85292,
+                "alternativeCorrelation": 0.431701,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 152.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.850056,
+                "alternativeCorrelation": 0.404571,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 153.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.834294,
+                "alternativeCorrelation": 0.300268,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 154.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.81172,
+                "alternativeCorrelation": 0.242655,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 155.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.797063,
+                "alternativeCorrelation": 0.290364,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 156.0,
+                "sourceMinusTarget": 4.344688,
+                "correlation": 0.795082,
+                "alternativeCorrelation": 0.268845,
+                "originalVideoMinusGame": 4.344687999999991
+              },
+              {
+                "targetStart": 157.0,
+                "sourceMinusTarget": 2.163125,
+                "correlation": 0.139164,
+                "alternativeCorrelation": 0.108951,
+                "originalVideoMinusGame": 2.163125000000008
+              },
+              {
+                "targetStart": 158.0,
+                "sourceMinusTarget": -11.894375,
+                "correlation": 0.056332,
+                "alternativeCorrelation": 0.053969,
+                "originalVideoMinusGame": -11.894374999999997
+              }
+            ]
+          },
+          "frameEvidence": {
+            "rawEvidence": "/tmp/sekai-early-0755-final/umiguri-tail-grid.jpg",
+            "rawSha256": "433bcb30f4db4fa33c4b745657f9d44c75ae52907a5bb2c65f97561d051fadb1"
+          }
+        },
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0755-terminal-original-publication.json",
+          "reports/word-timing-search-2026-11-27-native-late-score-rechecks.json"
+        ],
+        "conclusion": "本轮实际取得发行方纯文字、制作者目录和同录音社区谱预览，均没有独立词界。另查谱包未下载成功，保留待核。现行逐句轴未改。"
+      }
+    }
+  ]
+}
