@@ -1,0 +1,1796 @@
+{
+  "date": "2026-11-27",
+  "scope": "同录音前后两端的原生歌词词点。",
+  "songs": [
+    {
+      "musicId": 495,
+      "title": "スーパーヒーロー",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "583032029",
+              "title": "スーパーヒーロー",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000gBjSB0CrA6e",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "两频带短时声纹证实同阵容 2DMV 的同唱次，保留到下一句起点以前的句尾。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/583032029/source.words.json",
+              "sha256": "0640fb76acce60e285d72f931017e8810acc8b85606b97e4286b642cde413aa8",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0495-0763-preserved-ends.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "I9ruCukmnO4",
+              "source_url": "https://www.youtube.com/watch?v=I9ruCukmnO4",
+              "title": "スーパーヒーロー",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "format": "published matching audio reference",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "verified_playable_recording",
+              "reason": "两频带短时声纹证实同阵容 2DMV 的同唱次，保留到下一句起点以前的句尾。",
+              "gameMediaSha256": "7e2fe2b7b9297a311dc15eb40dbd906bcd9ef03c647ddad31d4c9626f8e6ffa1",
+              "sourceMediaSha256": "a7f6f40cc9126f5a1df0760f96d1c983dd604c4dbf67a1e33baf2f7ac8045f00",
+              "matchingBands": [
+                {
+                  "target_start": 22.0,
+                  "target_end": 72.0,
+                  "source_start": 14.0175,
+                  "source_end": 64.0175,
+                  "source_minus_target": -7.9825,
+                  "matched_windows": 48,
+                  "median_score": 0.9009400000000001,
+                  "min_peak_margin": 0.08953699999999998
+                },
+                {
+                  "target_start": 85.0,
+                  "target_end": 101.0,
+                  "source_start": 107.926875,
+                  "source_end": 123.926875,
+                  "source_minus_target": 22.926875,
+                  "matched_windows": 11,
+                  "median_score": 0.748223,
+                  "min_peak_margin": 0.05036499999999999
+                },
+                {
+                  "target_start": 108.0,
+                  "target_end": 121.0,
+                  "source_start": 145.472187,
+                  "source_end": 158.472187,
+                  "source_minus_target": 37.472187,
+                  "matched_windows": 11,
+                  "median_score": 0.993894,
+                  "min_peak_margin": 0.12828800000000007
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "heldUnits": [],
+        "existingFullGameStage": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0495/source-game.words.json",
+        "savedGameStageSha256": "64425c38dad24dfac9d1d22b759650df2ef25594cc9136af14598d884cc001c5",
+        "audioMediaToGameOffsets": 22.926875,
+        "standaloneLrcEdits": [
+          {
+            "physicalLine": 29,
+            "addedWords": [
+              {
+                "from": 8,
+                "to": 9,
+                "start": 86.918,
+                "end": 87.454
+              }
+            ]
+          }
+        ],
+        "title": "スーパーヒーロー",
+        "vocalId": 1502,
+        "appliedToPlaybackVocalId": 1502,
+        "assetbundle": "se_0495_01",
+        "addedWordUnits": 1,
+        "appliedRows": [
+          {
+            "row": 23,
+            "bilingualRow": 23,
+            "text": "なんて君が言うんだ",
+            "former": [
+              84.89,
+              87.33
+            ],
+            "newBounds": [
+              84.89,
+              87.454
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 8,
+                  "to": 9,
+                  "start": 86.918,
+                  "end": 87.454
+                },
+                "display": "だ",
+                "nativeRow": 46,
+                "nativeUnit": 8,
+                "nativeMS": [
+                  109158,
+                  109694
+                ],
+                "sourceText": "だ",
+                "audioVerification": {
+                  "localShortWindows": [
+                    {
+                      "bandHz": [
+                        250,
+                        3200
+                      ],
+                      "medianNcc": 0.7584965,
+                      "medianAdvantage": 0.318427,
+                      "windows": [
+                        {
+                          "gameStart": 86.925,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              22.926813,
+                              0.529392
+                            ],
+                            [
+                              37.47225,
+                              0.30115
+                            ],
+                            [
+                              -7.99175,
+                              0.239558
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.05,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              22.926813,
+                              0.765731
+                            ],
+                            [
+                              37.472125,
+                              0.222558
+                            ],
+                            [
+                              -7.986438,
+                              0.14979
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.175,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              22.926875,
+                              0.704473
+                            ],
+                            [
+                              37.472187,
+                              0.277786
+                            ],
+                            [
+                              -7.9845,
+                              0.202787
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.3,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              22.921375,
+                              0.71681
+                            ],
+                            [
+                              37.472187,
+                              0.541955
+                            ],
+                            [
+                              -7.976562,
+                              0.327929
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.425,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              22.92675,
+                              0.869588
+                            ],
+                            [
+                              37.472187,
+                              0.539367
+                            ],
+                            [
+                              -7.98725,
+                              0.3955
+                            ]
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "bandHz": [
+                        900,
+                        5100
+                      ],
+                      "medianNcc": 0.668532,
+                      "medianAdvantage": 0.342743,
+                      "windows": [
+                        {
+                          "gameStart": 86.925,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              22.9215,
+                              0.401602
+                            ],
+                            [
+                              37.472187,
+                              0.358203
+                            ],
+                            [
+                              -7.988562,
+                              0.146875
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.05,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              22.926875,
+                              0.754596
+                            ],
+                            [
+                              37.472125,
+                              0.154662
+                            ],
+                            [
+                              -7.990875,
+                              0.101607
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.175,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              22.9215,
+                              0.687351
+                            ],
+                            [
+                              37.471375,
+                              0.142153
+                            ],
+                            [
+                              -7.981,
+                              0.150776
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.3,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              22.918688,
+                              0.481781
+                            ],
+                            [
+                              37.472187,
+                              0.461142
+                            ],
+                            [
+                              -7.989187,
+                              0.112011
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 87.425,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              22.92675,
+                              0.782032
+                            ],
+                            [
+                              37.472187,
+                              0.370006
+                            ],
+                            [
+                              -7.97475,
+                              0.1265
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": -22.24,
+                  "matchedOldUnitCount": 8,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    492,
+                    499
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 548,
+      "title": "ぼくのかみさま",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "601942537",
+              "title": "ぼくのかみさま",
+              "artists": [
+                "ワンダーランズ×ショウタイム"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0005J23X21c6a7",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "实装末句和同阵容发行在两频带的短窗连续对应，恢复末尾「行く」并按原生长音延展句末。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/601942537/source.words.json",
+              "sha256": "c66a5a3a6b96b0769dc591d5d93d32ccf54ab7ed8c7f87b7b2c92a3e6d3a57d1",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0495-0763-preserved-ends.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "Yap_untrXKc",
+              "source_url": "https://www.youtube.com/watch?v=Yap_untrXKc",
+              "title": "ぼくのかみさま",
+              "artists": [
+                "ワンダーランズ×ショウタイム"
+              ],
+              "format": "published matching audio reference",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "verified_playable_recording",
+              "reason": "实装末句和同阵容发行在两频带的短窗连续对应，恢复末尾「行く」并按原生长音延展句末。",
+              "gameMediaSha256": "b0ea71dde051a84dd5b4c13edfc31fb32559b57c4954c68fa77c2213d48ed01b",
+              "sourceMediaSha256": "a5570c90afea224d71ae26b3fa06721cc80b9ab8914e99c7698147b583ef2b91",
+              "matchingBands": [
+                {
+                  "target_start": 13.0,
+                  "target_end": 67.0,
+                  "source_start": 4.506718500000002,
+                  "source_end": 58.506718500000005,
+                  "source_minus_target": -8.493281499999998,
+                  "matched_windows": 44,
+                  "median_score": 0.7654615,
+                  "min_peak_margin": 0.057975
+                },
+                {
+                  "target_start": 68.0,
+                  "target_end": 86.0,
+                  "source_start": 59.507188,
+                  "source_end": 77.507188,
+                  "source_minus_target": -8.492812,
+                  "matched_windows": 14,
+                  "median_score": 0.6960595,
+                  "min_peak_margin": 0.127849
+                },
+                {
+                  "target_start": 99.0,
+                  "target_end": 115.0,
+                  "source_start": 90.5075,
+                  "source_end": 106.5075,
+                  "source_minus_target": -8.4925,
+                  "matched_windows": 12,
+                  "median_score": 0.7375425,
+                  "min_peak_margin": 0.11911499999999997
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "heldUnits": [],
+        "existingFullGameStage": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0548/source-game.words.json",
+        "savedGameStageSha256": "923861d4146d349ff830aaf25c2fcff2a3ac752bf9e5eacd52283942e3d573b9",
+        "audioMediaToGameOffsets": -8.4925,
+        "standaloneLrcEdits": [
+          {
+            "physicalLine": 26,
+            "addedWords": [
+              {
+                "from": 12,
+                "to": 13,
+                "start": 114.897,
+                "end": 115.217
+              },
+              {
+                "from": 13,
+                "to": 14,
+                "start": 115.217,
+                "end": 116.609
+              }
+            ]
+          }
+        ],
+        "title": "ぼくのかみさま",
+        "vocalId": 1530,
+        "appliedToPlaybackVocalId": 1530,
+        "assetbundle": "se_0548_01",
+        "addedWordUnits": 2,
+        "appliedRows": [
+          {
+            "row": 23,
+            "bilingualRow": 23,
+            "text": "だから、また貴方に会いに行く",
+            "former": [
+              112.169,
+              115.298
+            ],
+            "newBounds": [
+              112.169,
+              116.609
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 12,
+                  "to": 13,
+                  "start": 114.897,
+                  "end": 115.217
+                },
+                "display": "行",
+                "nativeRow": 26,
+                "nativeUnit": 10,
+                "nativeMS": [
+                  106420,
+                  106740
+                ],
+                "sourceText": "行",
+                "audioVerification": {
+                  "localShortWindows": [
+                    {
+                      "bandHz": [
+                        250,
+                        3200
+                      ],
+                      "medianNcc": 0.901215,
+                      "medianAdvantage": 0.743117,
+                      "windows": [
+                        {
+                          "gameStart": 114.9,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.907876
+                            ],
+                            [
+                              -15.344312,
+                              0.120753
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.025,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.902363
+                            ],
+                            [
+                              -15.349625,
+                              0.221907
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.15,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.920813
+                            ],
+                            [
+                              -15.347,
+                              0.131084
+                            ]
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "bandHz": [
+                        900,
+                        5100
+                      ],
+                      "medianNcc": 0.849819,
+                      "medianAdvantage": 0.604572,
+                      "windows": [
+                        {
+                          "gameStart": 114.9,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.893397
+                            ],
+                            [
+                              -15.34425,
+                              0.101908
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.025,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.870231
+                            ],
+                            [
+                              -15.349625,
+                              0.218549
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.15,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.845945
+                            ],
+                            [
+                              -15.349625,
+                              0.173909
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.477,
+                  "matchedOldUnitCount": 10,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    268,
+                    277
+                  ]
+                }
+              },
+              {
+                "word": {
+                  "from": 13,
+                  "to": 14,
+                  "start": 115.217,
+                  "end": 116.609
+                },
+                "display": "く",
+                "nativeRow": 26,
+                "nativeUnit": 11,
+                "nativeMS": [
+                  106740,
+                  108132
+                ],
+                "sourceText": "く",
+                "audioVerification": {
+                  "localShortWindows": [
+                    {
+                      "bandHz": [
+                        250,
+                        3200
+                      ],
+                      "medianNcc": 0.7264595,
+                      "medianAdvantage": 0.4882205,
+                      "windows": [
+                        {
+                          "gameStart": 115.225,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.744528
+                            ],
+                            [
+                              -15.358875,
+                              0.191691
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.35,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.488062,
+                              0.737407
+                            ],
+                            [
+                              -15.350375,
+                              0.199608
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.475,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.483875,
+                              0.728862
+                            ],
+                            [
+                              -15.349063,
+                              0.398517
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.6,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.501,
+                              0.789919
+                            ],
+                            [
+                              -15.349625,
+                              0.20301
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.725,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.665353
+                            ],
+                            [
+                              -15.340125,
+                              0.250194
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.85,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.785387
+                            ],
+                            [
+                              -15.355875,
+                              0.359322
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.975,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.842294
+                            ],
+                            [
+                              -15.349562,
+                              0.256702
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.1,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.500438,
+                              0.727022
+                            ],
+                            [
+                              -15.34425,
+                              0.213709
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.225,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.484312,
+                              0.701433
+                            ],
+                            [
+                              -15.359438,
+                              0.208284
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.35,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.484188,
+                              0.63828
+                            ],
+                            [
+                              -15.349562,
+                              0.208614
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.475,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.494375,
+                              0.687407
+                            ],
+                            [
+                              -15.354563,
+                              0.123475
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.6,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            250,
+                            3200
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.588159
+                            ],
+                            [
+                              -15.342125,
+                              0.139059
+                            ]
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "bandHz": [
+                        900,
+                        5100
+                      ],
+                      "medianNcc": 0.643589,
+                      "medianAdvantage": 0.459788,
+                      "windows": [
+                        {
+                          "gameStart": 115.225,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.682177
+                            ],
+                            [
+                              -15.349625,
+                              0.150393
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.35,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.488062,
+                              0.590227
+                            ],
+                            [
+                              -15.350375,
+                              0.177088
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.475,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.582663
+                            ],
+                            [
+                              -15.357625,
+                              0.255853
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.6,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.496688,
+                              0.712547
+                            ],
+                            [
+                              -15.349625,
+                              0.141021
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.725,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.560548
+                            ],
+                            [
+                              -15.349625,
+                              0.24037
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.85,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.671921
+                            ],
+                            [
+                              -15.346438,
+                              0.202749
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 115.975,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.802407
+                            ],
+                            [
+                              -15.349625,
+                              0.242966
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.1,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.674028
+                            ],
+                            [
+                              -15.343125,
+                              0.201999
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.225,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.494375,
+                              0.683497
+                            ],
+                            [
+                              -15.359375,
+                              0.128376
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.35,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.590747
+                            ],
+                            [
+                              -15.349562,
+                              0.212622
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.475,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.488312,
+                              0.6698
+                            ],
+                            [
+                              -15.349625,
+                              0.224876
+                            ]
+                          ]
+                        },
+                        {
+                          "gameStart": 116.6,
+                          "windowSeconds": 0.085,
+                          "bandHz": [
+                            900,
+                            5100
+                          ],
+                          "phases": [
+                            [
+                              -8.492375,
+                              0.537034
+                            ],
+                            [
+                              -15.340938,
+                              0.145339
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.477,
+                  "matchedOldUnitCount": 10,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    268,
+                    277
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 549,
+      "title": "化けの花",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "572141176",
+              "title": "化けの花",
+              "artists": [
+                "25時、ナイトコードで。"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002K7oEM2nsB2w",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "正式同阵容录音开始和末段都与实装同相位。把原生句首实际唱过的音节补回播放文字。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/572141176/source.words.json",
+              "sha256": "e84dbc173a11ded96c6b041ceb22c8790995407441bb3b9a86205c418feca7c3",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0495-0763-preserved-ends.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "Xd_euaZau4Y",
+              "source_url": "https://www.youtube.com/watch?v=Xd_euaZau4Y",
+              "title": "化けの花",
+              "artists": [
+                "25時、ナイトコードで。"
+              ],
+              "format": "published matching audio reference",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "verified_playable_recording",
+              "reason": "正式同阵容录音开始和末段都与实装同相位。把原生句首实际唱过的音节补回播放文字。",
+              "gameMediaSha256": "7e9d76c41ee5fb200ecb73796911fd273b1b1057956703492cd5fad8cc905f69",
+              "sourceMediaSha256": "306f70f6ff7c6932dbfbc3516c053a23cb7ad972aaa6364aab6813a2809acc5d",
+              "matchingBands": [
+                {
+                  "target_start": 20.0,
+                  "target_end": 64.0,
+                  "source_start": 11.550313,
+                  "source_end": 55.550313,
+                  "source_minus_target": -8.449687,
+                  "matched_windows": 42,
+                  "median_score": 0.987168,
+                  "min_peak_margin": 0.072546
+                },
+                {
+                  "target_start": 72.0,
+                  "target_end": 126.0,
+                  "source_start": 63.550937,
+                  "source_end": 117.550937,
+                  "source_minus_target": -8.449063,
+                  "matched_windows": 46,
+                  "median_score": 0.9735484999999999,
+                  "min_peak_margin": 0.07116500000000003
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "heldUnits": [],
+        "existingFullGameStage": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0549/source-game.words.json",
+        "savedGameStageSha256": "14beb6a2c5c73cd887d5ab20c87c89e92a7dd69b176d08379cb80e5f6f78163e",
+        "audioMediaToGameOffsets": -8.449063,
+        "standaloneLrcEdits": [
+          {
+            "physicalLine": 3,
+            "addedWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 22.177655,
+                "end": 22.368797
+              }
+            ]
+          },
+          {
+            "physicalLine": 30,
+            "addedWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 110.155031,
+                "end": 110.320154
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 110.320154,
+                "end": 110.485277
+              }
+            ]
+          }
+        ],
+        "title": "化けの花",
+        "vocalId": 1518,
+        "appliedToPlaybackVocalId": 1518,
+        "assetbundle": "se_0549_01",
+        "addedWordUnits": 3,
+        "appliedRows": [
+          {
+            "row": 0,
+            "bilingualRow": 0,
+            "text": "なにその目やっぱその目",
+            "former": [
+              22.28825,
+              24.71525
+            ],
+            "newBounds": [
+              22.177655,
+              24.71525
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 22.177655,
+                  "end": 22.368797
+                },
+                "display": "な",
+                "nativeRow": 4,
+                "nativeUnit": 0,
+                "nativeMS": [
+                  13711,
+                  13902
+                ],
+                "sourceText": "な",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 21.0,
+                    "sourceMinusTarget": -8.45,
+                    "correlation": 0.986719,
+                    "alternativeCorrelation": 0.85656
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.000743702,
+                  "offsetSeconds": 8.456458536,
+                  "matchedOldUnitCount": 10,
+                  "maxResidualSeconds": 1e-06,
+                  "anchorRawUnitIndices": [
+                    5,
+                    14
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "row": 27,
+            "bilingualRow": 27,
+            "text": "あーもういいや",
+            "former": [
+              110.40525,
+              125.3705
+            ],
+            "newBounds": [
+              110.155031,
+              125.3705
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 110.155031,
+                  "end": 110.320154
+                },
+                "display": "あ",
+                "nativeRow": 34,
+                "nativeUnit": 0,
+                "nativeMS": [
+                  101623,
+                  101788
+                ],
+                "sourceText": "あ",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 108.0,
+                    "sourceMinusTarget": -8.449063,
+                    "correlation": 0.986707,
+                    "alternativeCorrelation": 0.530074
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.000743602,
+                  "offsetSeconds": 8.456464286,
+                  "matchedOldUnitCount": 5,
+                  "maxResidualSeconds": 1e-06,
+                  "anchorRawUnitIndices": [
+                    313,
+                    317
+                  ]
+                }
+              },
+              {
+                "word": {
+                  "from": 1,
+                  "to": 2,
+                  "start": 110.320154,
+                  "end": 110.485277
+                },
+                "display": "ー",
+                "nativeRow": 34,
+                "nativeUnit": 1,
+                "nativeMS": [
+                  101788,
+                  101953
+                ],
+                "sourceText": "ー",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 108.0,
+                    "sourceMinusTarget": -8.449063,
+                    "correlation": 0.986707,
+                    "alternativeCorrelation": 0.530074
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.000743602,
+                  "offsetSeconds": 8.456464286,
+                  "matchedOldUnitCount": 5,
+                  "maxResidualSeconds": 1e-06,
+                  "anchorRawUnitIndices": [
+                    313,
+                    317
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 763,
+      "title": "ハイドレンジア",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "739794612",
+              "title": "ハイドレンジア (绣球花)",
+              "artists": [
+                "25時、ナイトコードで。;巡音ルカ"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000Zrgl80Optjr",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "reason": "正式 3DMV 和可玩版在前后两处都连续匹配。补上旧播放句界前的正文，保持分唱和已采用的括注。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/739794612/source.words.json",
+              "sha256": "353796792e40a8b9af0e752984ed1d8d253e1d2feaf824ce06374578b517a906",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0495-0763-preserved-ends.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "j06fgipGf0c",
+              "source_url": "https://www.youtube.com/watch?v=j06fgipGf0c",
+              "title": "ハイドレンジア (绣球花)",
+              "artists": [
+                "25時、ナイトコードで。;巡音ルカ"
+              ],
+              "format": "published matching audio reference",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "verified_playable_recording",
+              "reason": "正式 3DMV 和可玩版在前后两处都连续匹配。补上旧播放句界前的正文，保持分唱和已采用的括注。",
+              "gameMediaSha256": "76c68a9b28975a414c7649301f20198abaa21a778307bbaeab688ec13ffc2bf5",
+              "sourceMediaSha256": "6619e75dff8b045e8769e8e5317a425e9efc98fc1e448d5026e8d3adc1992762",
+              "matchingBands": [
+                {
+                  "target_start": 7.0,
+                  "target_end": 138.0,
+                  "source_start": 6.273125,
+                  "source_end": 137.273125,
+                  "source_minus_target": -0.726875,
+                  "matched_windows": 129,
+                  "median_score": 0.973815,
+                  "min_peak_margin": 0.259984
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "heldUnits": [],
+        "existingFullGameStage": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0763/source-game.words.json",
+        "savedGameStageSha256": "4d7eff3f44fc5192a13e1b3e6a0567c1c63f68685ec3d53036c92d663592cf43",
+        "audioMediaToGameOffsets": -0.726875,
+        "standaloneLrcEdits": [
+          {
+            "physicalLine": 16,
+            "addedWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 70.011,
+                "end": 70.808
+              }
+            ]
+          },
+          {
+            "physicalLine": 27,
+            "addedWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 112.49,
+                "end": 112.817
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 112.817,
+                "end": 113.378
+              }
+            ]
+          },
+          {
+            "physicalLine": 28,
+            "addedWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 116.705,
+                "end": 116.922
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 116.922,
+                "end": 117.17
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 117.17,
+                "end": 117.423
+              }
+            ]
+          }
+        ],
+        "title": "ハイドレンジア",
+        "vocalId": 2092,
+        "appliedToPlaybackVocalId": 2092,
+        "assetbundle": "se_0763_01",
+        "addedWordUnits": 6,
+        "appliedRows": [
+          {
+            "row": 13,
+            "bilingualRow": 13,
+            "text": "閑静な 感性は 喚声以て 完成す",
+            "former": [
+              70.754,
+              74.317
+            ],
+            "newBounds": [
+              70.011,
+              74.317
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 70.011,
+                  "end": 70.808
+                },
+                "display": "閑",
+                "nativeRow": 16,
+                "nativeUnit": 0,
+                "nativeMS": [
+                  61066,
+                  61863
+                ],
+                "sourceText": "閑",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 69.0,
+                    "sourceMinusTarget": -0.726875,
+                    "correlation": 0.976028,
+                    "alternativeCorrelation": 0.555969
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.945,
+                  "matchedOldUnitCount": 12,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    155,
+                    166
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "row": 23,
+            "bilingualRow": 23,
+            "text": "雨に濡れた 窓辺の紫色は",
+            "former": [
+              113.116,
+              117.364
+            ],
+            "newBounds": [
+              112.49,
+              117.364
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 112.49,
+                  "end": 112.817
+                },
+                "display": "雨",
+                "nativeRow": 27,
+                "nativeUnit": 0,
+                "nativeMS": [
+                  103545,
+                  103872
+                ],
+                "sourceText": "雨",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 112.0,
+                    "sourceMinusTarget": -0.726875,
+                    "correlation": 0.974016,
+                    "alternativeCorrelation": 0.698558
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.945,
+                  "matchedOldUnitCount": 9,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    277,
+                    285
+                  ]
+                }
+              },
+              {
+                "word": {
+                  "from": 1,
+                  "to": 2,
+                  "start": 112.817,
+                  "end": 113.378
+                },
+                "display": "に",
+                "nativeRow": 27,
+                "nativeUnit": 1,
+                "nativeMS": [
+                  103872,
+                  104433
+                ],
+                "sourceText": "に",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 112.0,
+                    "sourceMinusTarget": -0.726875,
+                    "correlation": 0.974016,
+                    "alternativeCorrelation": 0.698558
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.945,
+                  "matchedOldUnitCount": 9,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    277,
+                    285
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "row": 24,
+            "bilingualRow": 24,
+            "text": "キミに良くお似合いのハイドレンジア！",
+            "former": [
+              117.364,
+              136.27037
+            ],
+            "newBounds": [
+              116.705,
+              136.27037
+            ],
+            "added": [
+              {
+                "word": {
+                  "from": 0,
+                  "to": 1,
+                  "start": 116.705,
+                  "end": 116.922
+                },
+                "display": "キ",
+                "nativeRow": 28,
+                "nativeUnit": 0,
+                "nativeMS": [
+                  107760,
+                  107977
+                ],
+                "sourceText": "キ",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 116.0,
+                    "sourceMinusTarget": -0.726875,
+                    "correlation": 0.97592,
+                    "alternativeCorrelation": 0.644746
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.945,
+                  "matchedOldUnitCount": 14,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    289,
+                    302
+                  ]
+                }
+              },
+              {
+                "word": {
+                  "from": 1,
+                  "to": 2,
+                  "start": 116.922,
+                  "end": 117.17
+                },
+                "display": "ミ",
+                "nativeRow": 28,
+                "nativeUnit": 1,
+                "nativeMS": [
+                  107977,
+                  108225
+                ],
+                "sourceText": "ミ",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 116.0,
+                    "sourceMinusTarget": -0.726875,
+                    "correlation": 0.97592,
+                    "alternativeCorrelation": 0.644746
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.945,
+                  "matchedOldUnitCount": 14,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    289,
+                    302
+                  ]
+                }
+              },
+              {
+                "word": {
+                  "from": 2,
+                  "to": 3,
+                  "start": 117.17,
+                  "end": 117.423
+                },
+                "display": "に",
+                "nativeRow": 28,
+                "nativeUnit": 2,
+                "nativeMS": [
+                  108225,
+                  108478
+                ],
+                "sourceText": "に",
+                "audioVerification": {
+                  "matchedRecordingWindow": {
+                    "targetStart": 116.0,
+                    "sourceMinusTarget": -0.726875,
+                    "correlation": 0.97592,
+                    "alternativeCorrelation": 0.644746
+                  }
+                },
+                "sourceToGameClock": {
+                  "rate": 1.0,
+                  "offsetSeconds": 8.945,
+                  "matchedOldUnitCount": 14,
+                  "maxResidualSeconds": 0.0,
+                  "anchorRawUnitIndices": [
+                    289,
+                    302
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
