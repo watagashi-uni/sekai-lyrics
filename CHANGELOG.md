@@ -4,6 +4,10 @@
 
 ## 2026-11-27
 
+- 为 9 首歌补入 100 行逐字、1,166 个原生字词单元。《ドーナツホール 2024》《Cool Me Down》《カゲロウデイズ》和《ウィーアーピコピコハンマーズ!!!!》的所有现有播放行都有逐字。《それでもいいんだよ》按实际演唱恢复前置叠唱，《あちこちデートさん》保留有证据的剪口字音。《スターダストメドレー》《好き！雪！本気マジック》和《ジャンキーナイトタウンオーケストラ》补入已核实唱段。[两首归档 QRC](reports/word-timing-search-2026-11-27-native-0220-0425-archived-qrc.json) · [首段归档](reports/word-timing-search-2026-11-27-native-0171-0688-0632-openings.json) · [叠唱和剪口](reports/word-timing-search-2026-11-27-native-0274-0516-karaoke-gap-recovery.json) · [メドレー](reports/word-timing-search-2026-11-27-native-0380-verified-provider-windows.json) · [雪ミク](reports/word-timing-search-2026-11-27-native-0611-retained-album-words.json) · [ジャンキーナイト](reports/word-timing-search-2026-11-27-native-0084-opening-karaoke.json)
+
+- 为 46 首已有逐字但仍有缺行的旧歌复核历史阶段文件，其中 42 首读到了带词点的归档。记录来源编号、路径和哈希，录音及唱次待逐曲核验。[阶段资料清单](reports/word-timing-search-2026-11-27-native-unbounded-stage-candidates.json)
+
 - 收录《再会》的游戏版歌词。以初音ミク虚拟歌姬版为参考，按三个保留唱段映射 28 行、317 个原生逐字点，并同步 Mes 中文译文、注音和罗马音。第一处剪口的末字保留原文显示。[版本及剪辑证据](reports/word-timing-search-2026-11-27-0830-miku-game-cut.json) · [平台检索](reports/word-timing-search-2026-11-27-native-0830-saikai-source-candidates.json)
 
 - 补齐《星屑ユートピア》《アヤノの幸福理論》《空想フォレスト》的剩余逐字，并为《だんだん早くなる》补回 35 行，含四次分别对时的绕口令。四首共新增 56 个逐字行、360 个词点。《だんだん早くなる》的画面题名保留原显示。《彗惺》两句仍缺可核验的词界。[和声和剪口](reports/word-timing-search-2026-11-27-native-0261-middle-and-splice.json) · [じん初音新录](reports/word-timing-search-2026-11-27-native-jin-new-recordings.json) · [绕口令](reports/word-timing-search-2026-11-27-native-0485-matched-karaoke.json) · [彗惺](reports/word-timing-search-2026-11-27-native-0755-typing-lyrics.json)
