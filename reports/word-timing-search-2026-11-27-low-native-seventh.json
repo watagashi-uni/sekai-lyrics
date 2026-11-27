@@ -1,0 +1,924 @@
+{
+  "date": "2026-11-27",
+  "scope": "比较正式发行音频与游戏音频的波形或声谱，并从当前已用的原生单元起止确认原始 QRC 时钟。",
+  "rowIndex": "zero-based",
+  "nativeUnitColumns": [
+    "cutSegment",
+    "providerRow",
+    "providerUnit",
+    "sourceStartMs",
+    "sourceEndMs",
+    "clippedAtEdit"
+  ],
+  "songs": [
+    {
+      "musicId": 41,
+      "title": "スイートマジック",
+      "wordTimingSearch": false,
+      "providers": {
+        "kugou": {
+          "queries": [],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "vocalId": 38,
+        "assetbundle": "0041_02",
+        "previousPlaybackSha256": "a6d325e28b2da87b0ba0996e67804c6da191baa603da22a06b28b00cf212a18b",
+        "wordTimedRowsBefore": 27,
+        "wordTimedRowsAfter": 30,
+        "playbackRows": 30,
+        "recording": {
+          "recordId": "103941978",
+          "rawFile": {
+            "path": "reports/word-timing-search-2026-11-27-low-native-seventh-kugou.json",
+            "sha256": "d992fa59448a330c287b542808fd3839959a50057cfd06164bddcbd1a4bf48ba"
+          },
+          "sourceClock": {
+            "offset": -0.6195,
+            "rate": 1,
+            "basis": "separate_KRC_onsets_against_existing_retained_game_words_and_verified_release_waveform",
+            "phaseAnchors": {
+              "offset": -0.6195,
+              "p90": 0.1415,
+              "anchors": [
+                [
+                  -0.571,
+                  26.671,
+                  26.1
+                ],
+                [
+                  -0.667,
+                  30.561,
+                  29.894
+                ],
+                [
+                  -0.685,
+                  34.4,
+                  33.715
+                ],
+                [
+                  -1.051,
+                  37.708,
+                  36.657
+                ],
+                [
+                  -0.601,
+                  42.19,
+                  41.589
+                ],
+                [
+                  -0.604,
+                  50.005,
+                  49.401
+                ],
+                [
+                  -0.627,
+                  57.33,
+                  56.703
+                ],
+                [
+                  -0.608,
+                  61.189,
+                  60.581
+                ],
+                [
+                  -0.685,
+                  64.953,
+                  64.268
+                ],
+                [
+                  -0.612,
+                  68.799,
+                  68.187
+                ],
+                [
+                  -0.73,
+                  89.542,
+                  88.812
+                ],
+                [
+                  -0.61,
+                  154.913,
+                  154.303
+                ],
+                [
+                  -0.855,
+                  157.972,
+                  157.117
+                ],
+                [
+                  -0.478,
+                  175.122,
+                  174.644
+                ]
+              ],
+              "span": 148.451,
+              "alignmentInputs": "既有 QQ 逐字实际首词转入正式发行的声学时钟，再和不同 KRC 唱词句比较。"
+            }
+          },
+          "cutMap": {
+            "freshWaveform": {
+              "sourceUrl": "https://www.youtube.com/watch?v=71WHfAKAMcw",
+              "sourceSha256": "fe00af758f7936c51c0f1f64d5f93d3aa95e321e38b27f36a33ab3c575bdb249",
+              "gameSha256": "8f0f84ddf95b309fd866b3f21980736829a24ef0f7788e02ebee097ce9e9cd4b",
+              "sourceDuration": 211.64,
+              "gameDuration": 157.96625,
+              "sampleRate": 3200,
+              "windowSeconds": 3,
+              "bands": [
+                {
+                  "gameSpan": [
+                    9.0,
+                    103.0
+                  ],
+                  "phase": -8.705,
+                  "medianCorrelation": 0.9643349999999999,
+                  "minimumMargin": 0.3582719999999999,
+                  "windows": 92
+                },
+                {
+                  "gameSpan": [
+                    104.0,
+                    144.0
+                  ],
+                  "phase": 49.799062,
+                  "medianCorrelation": 0.9542275,
+                  "minimumMargin": 0.37880199999999997,
+                  "windows": 38
+                },
+                {
+                  "gameSpan": [
+                    144.0,
+                    154.0
+                  ],
+                  "phase": 57.636562,
+                  "medianCorrelation": 0.96539,
+                  "minimumMargin": 0.494524,
+                  "windows": 8
+                }
+              ]
+            }
+          },
+          "cutSegments": [
+            {
+              "source_start": 0.29499999999999993,
+              "source_end": 94.295,
+              "source_minus_target": -8.705,
+              "target_start": 9.0,
+              "target_end": 103.0,
+              "median_score": 0.9643349999999999,
+              "matched_windows": 92
+            },
+            {
+              "source_start": 153.799062,
+              "source_end": 193.799062,
+              "source_minus_target": 49.799062,
+              "target_start": 104.0,
+              "target_end": 144.0,
+              "median_score": 0.9542275,
+              "matched_windows": 38
+            },
+            {
+              "source_start": 201.636562,
+              "source_end": 211.636562,
+              "source_minus_target": 57.636562,
+              "target_start": 144.0,
+              "target_end": 154.0,
+              "median_score": 0.96539,
+              "matched_windows": 8
+            }
+          ],
+          "recordingBasis": "同唱酷狗完整发行 103941978（211.67 秒）含三段实际拟声源行。官方同唱与游戏三处录音均在全段近乎同一波形，另与 14 个采用中的独立歌词起点校验时钟。",
+          "waveformReference": {
+            "freshWaveform": {
+              "sourceUrl": "https://www.youtube.com/watch?v=71WHfAKAMcw",
+              "sourceSha256": "fe00af758f7936c51c0f1f64d5f93d3aa95e321e38b27f36a33ab3c575bdb249",
+              "gameSha256": "8f0f84ddf95b309fd866b3f21980736829a24ef0f7788e02ebee097ce9e9cd4b",
+              "sourceDuration": 211.64,
+              "gameDuration": 157.96625,
+              "sampleRate": 3200,
+              "windowSeconds": 3,
+              "bands": [
+                {
+                  "gameSpan": [
+                    9.0,
+                    103.0
+                  ],
+                  "phase": -8.705,
+                  "medianCorrelation": 0.9643349999999999,
+                  "minimumMargin": 0.3582719999999999,
+                  "windows": 92
+                },
+                {
+                  "gameSpan": [
+                    104.0,
+                    144.0
+                  ],
+                  "phase": 49.799062,
+                  "medianCorrelation": 0.9542275,
+                  "minimumMargin": 0.37880199999999997,
+                  "windows": 38
+                },
+                {
+                  "gameSpan": [
+                    144.0,
+                    154.0
+                  ],
+                  "phase": 57.636562,
+                  "medianCorrelation": 0.96539,
+                  "minimumMargin": 0.494524,
+                  "windows": 8
+                }
+              ]
+            }
+          }
+        },
+        "rows": [
+          {
+            "playbackRow": 0,
+            "match": "同唱同一母带，三处拟声各选该处的同音转写。原生片段多出的起拍、当前显示没有独立对应的声音均保持空白。",
+            "normalizedCoverage": 1.0,
+            "units": [
+              [
+                0,
+                1,
+                1,
+                4736,
+                4965,
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4965,
+                5168,
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5168,
+                5390,
+                0
+              ],
+              [
+                0,
+                1,
+                4,
+                5390,
+                5611,
+                0
+              ],
+              [
+                0,
+                1,
+                5,
+                5611,
+                5820,
+                0
+              ],
+              [
+                0,
+                1,
+                6,
+                5820,
+                6054,
+                0
+              ],
+              [
+                0,
+                1,
+                7,
+                6054,
+                6252,
+                0
+              ],
+              [
+                0,
+                1,
+                8,
+                6252,
+                6338,
+                0
+              ]
+            ],
+            "time": [
+              12.8215,
+              14.4235
+            ],
+            "displayEquivalentUnits": [
+              {
+                "displayFrom": 0,
+                "displayTo": 2,
+                "sourceUnit": [
+                  0,
+                  1,
+                  1
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 2,
+                "displayTo": 4,
+                "sourceUnit": [
+                  0,
+                  1,
+                  2
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 4,
+                "displayTo": 5,
+                "sourceUnit": [
+                  0,
+                  1,
+                  3
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              },
+              {
+                "displayFrom": 5,
+                "displayTo": 7,
+                "sourceUnit": [
+                  0,
+                  1,
+                  4
+                ],
+                "sourceSpelling": "ラ",
+                "displaySpelling": "らっ"
+              },
+              {
+                "displayFrom": 7,
+                "displayTo": 8,
+                "sourceUnit": [
+                  0,
+                  1,
+                  5
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              },
+              {
+                "displayFrom": 8,
+                "displayTo": 10,
+                "sourceUnit": [
+                  0,
+                  1,
+                  6
+                ],
+                "sourceSpelling": "ラ",
+                "displaySpelling": "らっ"
+              },
+              {
+                "displayFrom": 10,
+                "displayTo": 12,
+                "sourceUnit": [
+                  0,
+                  1,
+                  7
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 12,
+                "displayTo": 13,
+                "sourceUnit": [
+                  0,
+                  1,
+                  8
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              }
+            ]
+          },
+          {
+            "playbackRow": 1,
+            "match": "同唱同一母带，三处拟声各选该处的同音转写。原生片段多出的起拍、当前显示没有独立对应的声音均保持空白。",
+            "normalizedCoverage": 0.923,
+            "units": [
+              [
+                0,
+                3,
+                1,
+                8643,
+                8859,
+                0
+              ],
+              [
+                0,
+                3,
+                2,
+                8859,
+                9049,
+                0
+              ],
+              [
+                0,
+                3,
+                3,
+                9049,
+                9257,
+                0
+              ],
+              [
+                0,
+                3,
+                4,
+                9257,
+                9453,
+                0
+              ],
+              [
+                0,
+                3,
+                5,
+                9453,
+                9638,
+                0
+              ],
+              [
+                0,
+                3,
+                6,
+                9638,
+                9818,
+                0
+              ],
+              [
+                0,
+                3,
+                7,
+                9818,
+                10001,
+                0
+              ]
+            ],
+            "time": [
+              16.7285,
+              18.0865
+            ],
+            "displayEquivalentUnits": [
+              {
+                "displayFrom": 0,
+                "displayTo": 2,
+                "sourceUnit": [
+                  0,
+                  3,
+                  1
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 2,
+                "displayTo": 4,
+                "sourceUnit": [
+                  0,
+                  3,
+                  2
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 4,
+                "displayTo": 5,
+                "sourceUnit": [
+                  0,
+                  3,
+                  3
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              },
+              {
+                "displayFrom": 5,
+                "displayTo": 7,
+                "sourceUnit": [
+                  0,
+                  3,
+                  4
+                ],
+                "sourceSpelling": "ラ",
+                "displaySpelling": "らっ"
+              },
+              {
+                "displayFrom": 7,
+                "displayTo": 8,
+                "sourceUnit": [
+                  0,
+                  3,
+                  5
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              },
+              {
+                "displayFrom": 8,
+                "displayTo": 10,
+                "sourceUnit": [
+                  0,
+                  3,
+                  6
+                ],
+                "sourceSpelling": "ラ",
+                "displaySpelling": "らっ"
+              },
+              {
+                "displayFrom": 10,
+                "displayTo": 12,
+                "sourceUnit": [
+                  0,
+                  3,
+                  7
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              }
+            ]
+          },
+          {
+            "playbackRow": 14,
+            "match": "同唱同一母带，三处拟声各选该处的同音转写。原生片段多出的起拍、当前显示没有独立对应的声音均保持空白。",
+            "normalizedCoverage": 1.0,
+            "units": [
+              [
+                0,
+                18,
+                1,
+                75227,
+                75436,
+                0
+              ],
+              [
+                0,
+                18,
+                2,
+                75436,
+                75632,
+                0
+              ],
+              [
+                0,
+                18,
+                3,
+                75632,
+                75854,
+                0
+              ],
+              [
+                0,
+                18,
+                4,
+                75854,
+                76063,
+                0
+              ],
+              [
+                0,
+                18,
+                5,
+                76063,
+                76248,
+                0
+              ],
+              [
+                0,
+                18,
+                6,
+                76248,
+                76441,
+                0
+              ],
+              [
+                0,
+                18,
+                7,
+                76441,
+                76638,
+                0
+              ],
+              [
+                0,
+                18,
+                8,
+                76638,
+                76843,
+                0
+              ]
+            ],
+            "time": [
+              83.3125,
+              84.9285
+            ],
+            "displayEquivalentUnits": [
+              {
+                "displayFrom": 0,
+                "displayTo": 2,
+                "sourceUnit": [
+                  0,
+                  18,
+                  1
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 2,
+                "displayTo": 4,
+                "sourceUnit": [
+                  0,
+                  18,
+                  2
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 4,
+                "displayTo": 5,
+                "sourceUnit": [
+                  0,
+                  18,
+                  3
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              },
+              {
+                "displayFrom": 5,
+                "displayTo": 7,
+                "sourceUnit": [
+                  0,
+                  18,
+                  4
+                ],
+                "sourceSpelling": "ラ",
+                "displaySpelling": "らっ"
+              },
+              {
+                "displayFrom": 7,
+                "displayTo": 8,
+                "sourceUnit": [
+                  0,
+                  18,
+                  5
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              },
+              {
+                "displayFrom": 8,
+                "displayTo": 10,
+                "sourceUnit": [
+                  0,
+                  18,
+                  6
+                ],
+                "sourceSpelling": "ラ",
+                "displaySpelling": "らっ"
+              },
+              {
+                "displayFrom": 10,
+                "displayTo": 12,
+                "sourceUnit": [
+                  0,
+                  18,
+                  7
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱっ"
+              },
+              {
+                "displayFrom": 12,
+                "displayTo": 13,
+                "sourceUnit": [
+                  0,
+                  18,
+                  8
+                ],
+                "sourceSpelling": "バ",
+                "displaySpelling": "ぱ"
+              }
+            ]
+          }
+        ],
+        "remainingLineOnlyRows": [],
+        "standaloneEnhancedCuesChanged": 6,
+        "standaloneEvidence": [
+          {
+            "cueSecond": 10.724,
+            "nativeProviderRow": 0,
+            "recordId": "103941978",
+            "playbackRow": null,
+            "nativeUnits": [
+              {
+                "providerRow": 0,
+                "providerUnit": 0,
+                "sourceStartMs": 2715,
+                "sourceEndMs": 2908,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱっ",
+                "displayFrom": 0,
+                "displayTo": 2
+              },
+              {
+                "providerRow": 0,
+                "providerUnit": 1,
+                "sourceStartMs": 2908,
+                "sourceEndMs": 3130,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱっ",
+                "displayFrom": 2,
+                "displayTo": 4
+              },
+              {
+                "providerRow": 0,
+                "providerUnit": 2,
+                "sourceStartMs": 3130,
+                "sourceEndMs": 3341,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱ",
+                "displayFrom": 4,
+                "displayTo": 5
+              },
+              {
+                "providerRow": 0,
+                "providerUnit": 3,
+                "sourceStartMs": 3341,
+                "sourceEndMs": 3536,
+                "originalSpelling": "ラ",
+                "displaySpelling": "らっ",
+                "displayFrom": 5,
+                "displayTo": 7
+              },
+              {
+                "providerRow": 0,
+                "providerUnit": 4,
+                "sourceStartMs": 3536,
+                "sourceEndMs": 3744,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱ",
+                "displayFrom": 7,
+                "displayTo": 8
+              }
+            ],
+            "newPlayableUnitCountOnCue": 5
+          },
+          {
+            "cueSecond": 12.635,
+            "nativeProviderRow": 1,
+            "recordId": "103941978",
+            "playbackRow": 0,
+            "nativeUnits": [],
+            "newPlayableUnitCountOnCue": 8
+          },
+          {
+            "cueSecond": 14.566,
+            "nativeProviderRow": 2,
+            "recordId": "103941978",
+            "playbackRow": null,
+            "nativeUnits": [
+              {
+                "providerRow": 2,
+                "providerUnit": 0,
+                "sourceStartMs": 6538,
+                "sourceEndMs": 6747,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱっ",
+                "displayFrom": 0,
+                "displayTo": 2
+              },
+              {
+                "providerRow": 2,
+                "providerUnit": 1,
+                "sourceStartMs": 6747,
+                "sourceEndMs": 6943,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱっ",
+                "displayFrom": 2,
+                "displayTo": 4
+              },
+              {
+                "providerRow": 2,
+                "providerUnit": 2,
+                "sourceStartMs": 6943,
+                "sourceEndMs": 7170,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱ",
+                "displayFrom": 4,
+                "displayTo": 5
+              },
+              {
+                "providerRow": 2,
+                "providerUnit": 3,
+                "sourceStartMs": 7170,
+                "sourceEndMs": 7375,
+                "originalSpelling": "ラ",
+                "displaySpelling": "らっ",
+                "displayFrom": 5,
+                "displayTo": 7
+              },
+              {
+                "providerRow": 2,
+                "providerUnit": 4,
+                "sourceStartMs": 7375,
+                "sourceEndMs": 7609,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱ",
+                "displayFrom": 7,
+                "displayTo": 8
+              }
+            ],
+            "newPlayableUnitCountOnCue": 5
+          },
+          {
+            "cueSecond": 16.647,
+            "nativeProviderRow": 3,
+            "recordId": "103941978",
+            "playbackRow": 1,
+            "nativeUnits": [],
+            "newPlayableUnitCountOnCue": 7
+          },
+          {
+            "cueSecond": 81.073,
+            "nativeProviderRow": 17,
+            "recordId": "103941978",
+            "playbackRow": null,
+            "nativeUnits": [
+              {
+                "providerRow": 17,
+                "providerUnit": 0,
+                "sourceStartMs": 73138,
+                "sourceEndMs": 73389,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱっ",
+                "displayFrom": 0,
+                "displayTo": 2
+              },
+              {
+                "providerRow": 17,
+                "providerUnit": 1,
+                "sourceStartMs": 73389,
+                "sourceEndMs": 73582,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱっ",
+                "displayFrom": 2,
+                "displayTo": 4
+              },
+              {
+                "providerRow": 17,
+                "providerUnit": 2,
+                "sourceStartMs": 73582,
+                "sourceEndMs": 73792,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱ",
+                "displayFrom": 4,
+                "displayTo": 5
+              },
+              {
+                "providerRow": 17,
+                "providerUnit": 3,
+                "sourceStartMs": 73792,
+                "sourceEndMs": 74014,
+                "originalSpelling": "ラ",
+                "displaySpelling": "らっ",
+                "displayFrom": 5,
+                "displayTo": 7
+              },
+              {
+                "providerRow": 17,
+                "providerUnit": 4,
+                "sourceStartMs": 74014,
+                "sourceEndMs": 74235,
+                "originalSpelling": "バ",
+                "displaySpelling": "ぱ",
+                "displayFrom": 7,
+                "displayTo": 8
+              }
+            ],
+            "newPlayableUnitCountOnCue": 5
+          },
+          {
+            "cueSecond": 82.994,
+            "nativeProviderRow": 18,
+            "recordId": "103941978",
+            "playbackRow": 14,
+            "nativeUnits": [],
+            "newPlayableUnitCountOnCue": 8
+          }
+        ],
+        "mirrorReview": "播放 JSON 与双语快照每处使用后半真实拟声，独立增强歌词按已有的六个显示 cue 分开同步；前三个短段仅采用字音顺序相符的五个源单元。"
+      }
+    }
+  ]
+}
