@@ -1,0 +1,676 @@
+{
+  "date": "2026-11-27",
+  "priorCheckpoint": "74ca82c7",
+  "scope": "补查两个待核查的独立来源及 0700 遮罩声的替代录音。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 565,
+      "title": "夏に透明",
+      "wordTimingSearch": true,
+      "providers": {
+        "midishow": {
+          "queries": [
+            {
+              "query": "夏に透明 Twinfield MIDI 262497 梦若子韵 Singer",
+              "status": "indexed_metadata_only",
+              "hits": [
+                {
+                  "id": "262497",
+                  "title": "夏に透明",
+                  "artists": [
+                    "梦若子韵（编谱）",
+                    "Twinfield"
+                  ],
+                  "source_url": "https://www.midishow.com/en/midi/262497.html",
+                  "format": "MIDI Type 1（索引元数据）",
+                  "fetched": false,
+                  "status": "provider_page_403",
+                  "hasLyricWordUnits": null,
+                  "decision": "not_adopted",
+                  "reason": "本轮索引补见轨道 12 是 Singer／Voice Oohs，445 个音符，但未能取得原始 MIDI 或确认歌词事件。中英文页面 403 的实际失败另见上轮报告。"
+                }
+              ]
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "rows": [
+          0,
+          1
+        ],
+        "decision": "no_new_verified_native_clock",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0560-0578-score-and-cut.json",
+          "reports/word-timing-search-2026-11-27-native-0565-0659-vocal-boundaries.json"
+        ]
+      }
+    },
+    {
+      "musicId": 700,
+      "title": "魔法少女とチョコレゐト",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "ピノキオピー 魔法少女とチョコレゐト T2kS1gAbxhc 公式 Off vocal",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "T2kS1gAbxhc",
+                  "title": "ピノキオピー - 魔法少女とチョコレゐト feat. 初音ミク / Magical Girl and Chocolate",
+                  "artists": [
+                    "ピノキオピー",
+                    "初音ミク"
+                  ],
+                  "source_url": "https://www.youtube.com/watch?v=T2kS1gAbxhc",
+                  "format": "公开视频元数据",
+                  "fetched": true,
+                  "hasLyricWordUnits": null,
+                  "decision": "author_source_link_confirmed",
+                  "offVocalFolder": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+                  "descriptionSHA256": "3c5a9e8595bc4837b7321ef8d65b275200e9e582c24d78606a55ae5acb13d27c"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "T2kS1gAbxhc",
+              "title": "ピノキオピー - 魔法少女とチョコレゐト feat. 初音ミク / Magical Girl and Chocolate",
+              "artists": [
+                "ピノキオピー",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=T2kS1gAbxhc",
+              "format": "公开视频元数据",
+              "fetched": true,
+              "hasLyricWordUnits": null,
+              "decision": "author_source_link_confirmed",
+              "offVocalFolder": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+              "descriptionSHA256": "3c5a9e8595bc4837b7321ef8d65b275200e9e582c24d78606a55ae5acb13d27c"
+            }
+          ]
+        },
+        "dropbox": {
+          "queries": [
+            {
+              "query": "作者公开 off-vocal 文件夹与同包歌词",
+              "status": "members_ok_archive_incomplete",
+              "hits": [
+                {
+                  "artists": [
+                    "ピノキオピー"
+                  ],
+                  "source_url": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+                  "fetched": true,
+                  "hasLyricWordUnits": false,
+                  "decision": "plain_lyrics_confirm_display_masks",
+                  "id": "magical_girl_and_chocolate_Lyric_BPM150.txt",
+                  "title": "魔法少女とチョコレゐト 作者歌詞",
+                  "format": "UTF-8 txt",
+                  "sha256": "6b4cd2a091333f943f4af92ede842ee315d5d5ddfe69c9e1e34f538be43856d1",
+                  "archiveMemberCrcVerified": true
+                },
+                {
+                  "artists": [
+                    "ピノキオピー"
+                  ],
+                  "source_url": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+                  "fetched": true,
+                  "hasLyricWordUnits": false,
+                  "decision": "off_vocal_mask_corroboration",
+                  "id": "offvocal/magical_girl_and_chocolate_offvocal_2mix-3.wav",
+                  "title": "offvocal/magical_girl_and_chocolate_offvocal_2mix-3.wav",
+                  "format": "WAV PCM 48 kHz/24 bit stereo",
+                  "sha256": "fe55aeb7490b6873f26504888cb4494ab53cc7abed177f4d7ecd2b31f25b9a36",
+                  "sizeBytes": 54029502,
+                  "archiveMemberCrcVerified": true
+                },
+                {
+                  "artists": [
+                    "ピノキオピー"
+                  ],
+                  "source_url": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+                  "fetched": true,
+                  "hasLyricWordUnits": false,
+                  "decision": "off_vocal_mask_corroboration",
+                  "id": "offvocal/magical_girl_and_chocolate_offvocal_2mix+1.wav",
+                  "title": "offvocal/magical_girl_and_chocolate_offvocal_2mix+1.wav",
+                  "format": "WAV PCM 48 kHz/24 bit stereo",
+                  "sha256": "796ec621c59550a34023574a766de06ef357830fc3a27a9d42c5b131b0ef74fb",
+                  "sizeBytes": 54029502,
+                  "archiveMemberCrcVerified": true
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "artists": [
+                "ピノキオピー"
+              ],
+              "source_url": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "plain_lyrics_confirm_display_masks",
+              "id": "magical_girl_and_chocolate_Lyric_BPM150.txt",
+              "title": "魔法少女とチョコレゐト 作者歌詞",
+              "format": "UTF-8 txt",
+              "sha256": "6b4cd2a091333f943f4af92ede842ee315d5d5ddfe69c9e1e34f538be43856d1",
+              "archiveMemberCrcVerified": true
+            },
+            {
+              "artists": [
+                "ピノキオピー"
+              ],
+              "source_url": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "off_vocal_mask_corroboration",
+              "id": "offvocal/magical_girl_and_chocolate_offvocal_2mix-3.wav",
+              "title": "offvocal/magical_girl_and_chocolate_offvocal_2mix-3.wav",
+              "format": "WAV PCM 48 kHz/24 bit stereo",
+              "sha256": "fe55aeb7490b6873f26504888cb4494ab53cc7abed177f4d7ecd2b31f25b9a36",
+              "sizeBytes": 54029502,
+              "archiveMemberCrcVerified": true
+            },
+            {
+              "artists": [
+                "ピノキオピー"
+              ],
+              "source_url": "https://www.dropbox.com/sh/v7825y8rxk0s7y7/AACPIxisY2EibVFw-p7tAhyfa?dl=0",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "off_vocal_mask_corroboration",
+              "id": "offvocal/magical_girl_and_chocolate_offvocal_2mix+1.wav",
+              "title": "offvocal/magical_girl_and_chocolate_offvocal_2mix+1.wav",
+              "format": "WAV PCM 48 kHz/24 bit stereo",
+              "sha256": "796ec621c59550a34023574a766de06ef357830fc3a27a9d42c5b131b0ef74fb",
+              "sizeBytes": 54029502,
+              "archiveMemberCrcVerified": true
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "魔法少女とチョコレゐト ニコカラ off vocal sm40563804",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "sm40563804",
+                  "title": "ニコカラ 魔法少女とチョコレゐト off vocal",
+                  "artists": [
+                    "ピノキオピー"
+                  ],
+                  "source_url": "https://www.nicovideo.jp/watch/sm40563804",
+                  "format": "AAC in MP4",
+                  "fetched": true,
+                  "hasLyricWordUnits": false,
+                  "decision": "off_vocal_mask_corroboration",
+                  "sha256": "e158d1d05a88f16b87736296c31e084595429fcc0870877b3de74eba1d3c390f"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm40563804",
+              "title": "ニコカラ 魔法少女とチョコレゐト off vocal",
+              "artists": [
+                "ピノキオピー"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm40563804",
+              "format": "AAC in MP4",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "off_vocal_mask_corroboration",
+              "sha256": "e158d1d05a88f16b87736296c31e084595429fcc0870877b3de74eba1d3c390f"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "decision": "display_mask_is_same_continuous_effect",
+        "rows": [
+          28,
+          29
+        ],
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0691-0700-0703-playable.json",
+          "reports/word-timing-search-2026-11-27-native-0557-0695-extra-edges.json"
+        ],
+        "rawCandidateWindows": {
+          "28": [
+            [
+              81.48,
+              81.713
+            ],
+            [
+              81.713,
+              81.874
+            ]
+          ],
+          "29": [
+            [
+              84.574,
+              84.791
+            ],
+            [
+              84.791,
+              85.093
+            ]
+          ]
+        },
+        "independentAudioControl": {
+          "playableAndRecordedTracks": {
+            "gameVs": {
+              "sha256": "74c49188216d390290119b43b0e90c432243a0e4c0d3cb572eb6d1e816eafc22",
+              "equivalentGameOrigin": 78,
+              "cropStart": 78,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0700_01/vs_0700_01.mp3"
+            },
+            "gameSekai": {
+              "sha256": "1bbd0650f979ea88f1266b8abc5ebf723a0c3089cfb0e8745ea7d0119c1a72f2",
+              "equivalentGameOrigin": 78,
+              "cropStart": 78,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0700_01/se_0700_01.mp3"
+            },
+            "officialSong": {
+              "sha256": "d0866661bc76d405f13313c07376a9847774b41a4b9ff62a04e4de67bcb9d64a",
+              "equivalentGameOrigin": 78,
+              "cropStart": 123.8,
+              "url": "https://www.youtube.com/watch?v=TxznsM3BmTs"
+            }
+          },
+          "analysisSampleRateHz": 24000,
+          "fftSize": 8192,
+          "sampleWindowSeconds": 0.055,
+          "offVocalFolderDownload": {
+            "expectedArchiveBytes": 756430491,
+            "receivedBytes": 453006581,
+            "reason": "网页公开 ZIP 限时中止。三个目标成员已连续收到并各自通过 ZIP 数据描述符 CRC 校验。"
+          },
+          "nicoOffClock": {
+            "cropStartSeconds": 119,
+            "cropRelativeOffsetSeconds": 4.932042,
+            "selectedBandHz": [
+              100,
+              1800
+            ],
+            "sideCorrelation": 0.616783,
+            "otherBandHz": [
+              450,
+              4300
+            ],
+            "otherSideCorrelation": 0.745561
+          },
+          "keyShiftedAuthorOffTracks": {
+            "cropStartSeconds": 123.8,
+            "observedMaskFrequencyRepeatHz": 999.0,
+            "note": "独立的 -3、+1 两个官方伴奏都保留同一固定音高的遮罩。其他伴奏音符会随移调变化。"
+          },
+          "sameRecordingControlWindows": [
+            {
+              "targetStart": 80.0,
+              "sourceMinusTarget": 45.8,
+              "correlation": 0.997086,
+              "alternativeCorrelation": 0.483095
+            },
+            {
+              "targetStart": 81.0,
+              "sourceMinusTarget": 45.8,
+              "correlation": 0.99706,
+              "alternativeCorrelation": 0.410834
+            },
+            {
+              "targetStart": 82.0,
+              "sourceMinusTarget": 45.8,
+              "correlation": 0.997033,
+              "alternativeCorrelation": 0.604325
+            },
+            {
+              "targetStart": 83.0,
+              "sourceMinusTarget": 45.8,
+              "correlation": 0.997355,
+              "alternativeCorrelation": 0.530648
+            },
+            {
+              "targetStart": 84.0,
+              "sourceMinusTarget": 45.8,
+              "correlation": 0.99765,
+              "alternativeCorrelation": 0.422489
+            },
+            {
+              "targetStart": 85.0,
+              "sourceMinusTarget": 45.8,
+              "correlation": 0.997624,
+              "alternativeCorrelation": 0.28393
+            }
+          ],
+          "targetAndControlPeaks": {
+            "gameVs": [
+              {
+                "equivalentGameWindowStart": 81.45,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 29.3
+              },
+              {
+                "equivalentGameWindowStart": 81.56,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 29.2
+              },
+              {
+                "equivalentGameWindowStart": 81.64,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 12.5
+              },
+              {
+                "equivalentGameWindowStart": 81.72,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 15.4
+              },
+              {
+                "equivalentGameWindowStart": 81.8,
+                "highestPeakHz": 618.2,
+                "peakMarginDb": 3.7
+              },
+              {
+                "equivalentGameWindowStart": 84.6,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 22.7
+              },
+              {
+                "equivalentGameWindowStart": 84.68,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 26.6
+              },
+              {
+                "equivalentGameWindowStart": 84.78,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 15.6
+              },
+              {
+                "equivalentGameWindowStart": 84.9,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 9.2
+              },
+              {
+                "equivalentGameWindowStart": 85.0,
+                "highestPeakHz": 433.6,
+                "peakMarginDb": 4.9
+              }
+            ],
+            "gameSekai": [
+              {
+                "equivalentGameWindowStart": 81.45,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 25.8
+              },
+              {
+                "equivalentGameWindowStart": 81.56,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 23.1
+              },
+              {
+                "equivalentGameWindowStart": 81.64,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 8.7
+              },
+              {
+                "equivalentGameWindowStart": 81.72,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 13.2
+              },
+              {
+                "equivalentGameWindowStart": 81.8,
+                "highestPeakHz": 931.6,
+                "peakMarginDb": 1.1
+              },
+              {
+                "equivalentGameWindowStart": 84.6,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 29.5
+              },
+              {
+                "equivalentGameWindowStart": 84.68,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 25.8
+              },
+              {
+                "equivalentGameWindowStart": 84.78,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 10.6
+              },
+              {
+                "equivalentGameWindowStart": 84.9,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 10.3
+              },
+              {
+                "equivalentGameWindowStart": 85.0,
+                "highestPeakHz": 1148.4,
+                "peakMarginDb": 3.8
+              }
+            ],
+            "officialSong": [
+              {
+                "equivalentGameWindowStart": 81.45,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 28.8
+              },
+              {
+                "equivalentGameWindowStart": 81.56,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 31.1
+              },
+              {
+                "equivalentGameWindowStart": 81.64,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 14.0
+              },
+              {
+                "equivalentGameWindowStart": 81.72,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 14.4
+              },
+              {
+                "equivalentGameWindowStart": 81.8,
+                "highestPeakHz": 618.2,
+                "peakMarginDb": 3.1
+              },
+              {
+                "equivalentGameWindowStart": 84.6,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 20.2
+              },
+              {
+                "equivalentGameWindowStart": 84.68,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 26.1
+              },
+              {
+                "equivalentGameWindowStart": 84.78,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 21.3
+              },
+              {
+                "equivalentGameWindowStart": 84.9,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 18.6
+              },
+              {
+                "equivalentGameWindowStart": 85.0,
+                "highestPeakHz": 436.5,
+                "peakMarginDb": 6.3
+              }
+            ],
+            "nicoKaraokeOff": [
+              {
+                "equivalentGameWindowStart": 81.45,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 28.1
+              },
+              {
+                "equivalentGameWindowStart": 81.56,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 30.8
+              },
+              {
+                "equivalentGameWindowStart": 81.64,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 14.0
+              },
+              {
+                "equivalentGameWindowStart": 81.72,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 14.6
+              },
+              {
+                "equivalentGameWindowStart": 81.8,
+                "highestPeakHz": 418.9,
+                "peakMarginDb": 6.7
+              },
+              {
+                "equivalentGameWindowStart": 84.6,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 25.2
+              },
+              {
+                "equivalentGameWindowStart": 84.68,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 30.5
+              },
+              {
+                "equivalentGameWindowStart": 84.78,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 21.3
+              },
+              {
+                "equivalentGameWindowStart": 84.9,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 19.6
+              },
+              {
+                "equivalentGameWindowStart": 85.0,
+                "highestPeakHz": 2197.3,
+                "peakMarginDb": 0.2
+              }
+            ],
+            "author-minus3": [
+              {
+                "equivalentGameWindowStart": 81.45,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 29.6
+              },
+              {
+                "equivalentGameWindowStart": 81.56,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 31.1
+              },
+              {
+                "equivalentGameWindowStart": 81.64,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 12.2
+              },
+              {
+                "equivalentGameWindowStart": 81.72,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 12.3
+              },
+              {
+                "equivalentGameWindowStart": 81.8,
+                "highestPeakHz": 562.5,
+                "peakMarginDb": 5.8
+              },
+              {
+                "equivalentGameWindowStart": 84.6,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 31.5
+              },
+              {
+                "equivalentGameWindowStart": 84.68,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 26.6
+              },
+              {
+                "equivalentGameWindowStart": 84.78,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 15.1
+              },
+              {
+                "equivalentGameWindowStart": 84.9,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 20.5
+              },
+              {
+                "equivalentGameWindowStart": 85.0,
+                "highestPeakHz": 2182.6,
+                "peakMarginDb": 0.9
+              }
+            ],
+            "author-plus1": [
+              {
+                "equivalentGameWindowStart": 81.45,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 28.3
+              },
+              {
+                "equivalentGameWindowStart": 81.56,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 31.2
+              },
+              {
+                "equivalentGameWindowStart": 81.64,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 12.2
+              },
+              {
+                "equivalentGameWindowStart": 81.72,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 15.1
+              },
+              {
+                "equivalentGameWindowStart": 81.8,
+                "highestPeakHz": 439.5,
+                "peakMarginDb": 6.2
+              },
+              {
+                "equivalentGameWindowStart": 84.6,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 31.6
+              },
+              {
+                "equivalentGameWindowStart": 84.68,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 26.6
+              },
+              {
+                "equivalentGameWindowStart": 84.78,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 14.9
+              },
+              {
+                "equivalentGameWindowStart": 84.9,
+                "highestPeakHz": 999.0,
+                "peakMarginDb": 12.0
+              },
+              {
+                "equivalentGameWindowStart": 85.0,
+                "highestPeakHz": 2194.3,
+                "peakMarginDb": 1.4
+              }
+            ]
+          },
+          "finding": "实装两个版本、发行原唱、同录音卡拉去人声以及作者两个移调伴奏都在这两个位置出现一次连续的约 999 Hz 音效。越过两份 QRC 圆圈间的时间会继续听到同音，没有分开的歌词声节。作者文本保留遮罩字。"
+        },
+        "reason": "保留显示原样，不给属于同一遮罩音效的两个符号分别配歌词时间。",
+        "appliedRows": []
+      }
+    }
+  ]
+}
