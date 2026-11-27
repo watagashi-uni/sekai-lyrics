@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-27",
+  "scope": "恢复剪辑切点前一个本来已保留在独立逐字 LRC 的原生片段。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 95,
+      "title": "威風堂々",
+      "wordTimingSearch": false,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "524236481",
+              "title": "威風堂々 (Pomp and Circumstance) (Pomp and Circumstance)",
+              "artists": [
+                "青柳冬弥"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000vuo290l65YH",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "fetchedInPreviousBatch": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/524236481/source.words.json",
+              "rawSha256": "bd4fd94f5d18a74e34fdd0400d902af5b39839141941ae0cbad01a9d48e1e06a",
+              "decision": "adopted_additional_units",
+              "reason": "游戏 47.770 秒从 QQ 原生第 11 行剪到第 28 行的后半。这里恢复剪口前「いらない 全て」六个歌词单元，其余文字保留现有显示且不补时。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "baselinePlaybackSha256": "3761c28687e128daacf87c86e28c67fee6059372fd7bebf3ce700d568a532bd1",
+        "selectedJobId": "0095-230-sekai",
+        "vocalId": 230,
+        "assetbundle": "se_0095_01",
+        "wordTimedRowsBefore": 21,
+        "wordTimedRowsAfter": 22,
+        "archiveArtifact": {
+          "path": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0095/game.words.json",
+          "sha256": "85deb938d927a0a79b310cd7dd7f2e56d21ee21875ed2b1d0f0fe7e48bc71763"
+        },
+        "rows": [
+          {
+            "playbackRow": 5,
+            "archiveRow": 8,
+            "nativeProviderRow": 11,
+            "sourceInstance": "source-instance-0009",
+            "boundaryGameSecond": 47.77,
+            "afterBoundaryNativeProviderRow": 28,
+            "standaloneCue": "00:46.968",
+            "units": [
+              {
+                "displaySpan": [
+                  0,
+                  1
+                ],
+                "text": "い",
+                "start": 46.967698,
+                "end": 47.057615,
+                "provider_word_index": 0,
+                "provider_row_index": 11,
+                "source_start_ms": 45904,
+                "source_end_ms": 45994,
+                "source_duration_ms": 90,
+                "end_is_explicit": true,
+                "segment": 1,
+                "boundary_clipped": false
+              },
+              {
+                "displaySpan": [
+                  1,
+                  2
+                ],
+                "text": "ら",
+                "start": 47.057615,
+                "end": 47.177503,
+                "provider_word_index": 1,
+                "provider_row_index": 11,
+                "source_start_ms": 45994,
+                "source_end_ms": 46114,
+                "source_duration_ms": 120,
+                "end_is_explicit": true,
+                "segment": 1,
+                "boundary_clipped": false
+              },
+              {
+                "displaySpan": [
+                  2,
+                  3
+                ],
+                "text": "な",
+                "start": 47.177503,
+                "end": 47.327363,
+                "provider_word_index": 2,
+                "provider_row_index": 11,
+                "source_start_ms": 46114,
+                "source_end_ms": 46264,
+                "source_duration_ms": 150,
+                "end_is_explicit": true,
+                "segment": 1,
+                "boundary_clipped": false
+              },
+              {
+                "displaySpan": [
+                  3,
+                  4
+                ],
+                "text": "い",
+                "start": 47.327363,
+                "end": 47.337353,
+                "provider_word_index": 3,
+                "provider_row_index": 11,
+                "source_start_ms": 46264,
+                "source_end_ms": 46274,
+                "source_duration_ms": 10,
+                "end_is_explicit": true,
+                "segment": 1,
+                "boundary_clipped": false
+              },
+              {
+                "displaySpan": [
+                  5,
+                  6
+                ],
+                "text": "全",
+                "start": 47.357335,
+                "end": 47.582125,
+                "provider_word_index": 5,
+                "provider_row_index": 11,
+                "source_start_ms": 46294,
+                "source_end_ms": 46519,
+                "source_duration_ms": 225,
+                "end_is_explicit": true,
+                "segment": 1,
+                "boundary_clipped": false
+              },
+              {
+                "displaySpan": [
+                  6,
+                  7
+                ],
+                "text": "て",
+                "start": 47.582125,
+                "end": 47.77,
+                "provider_word_index": 6,
+                "provider_row_index": 11,
+                "source_start_ms": 46519,
+                "source_end_ms": 46744,
+                "source_duration_ms": 225,
+                "end_is_explicit": true,
+                "segment": 1,
+                "boundary_clipped": true
+              }
+            ]
+          }
+        ],
+        "remainingLineOnlyRows": [],
+        "intentionalPartialDisplayRows": [
+          5
+        ]
+      }
+    }
+  ]
+}
