@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 6 首歌补齐 8 个逐字行、30 个字词时间点。《ネクストネスト》同步两组独立拟声，《悪ノ娘》恢复笑声和两次口白，《悪徳のジャッジメント》同步开场的两段口白。《脳漿炸裂ガール》两处括注用同录音扫色分组，《キャットフード》和《人マニア》按实装人声核对开场音节。补存未采用的喊声、伴奏、消音和幕字候选证据。[拟声、口白与原唱](reports/word-timing-search-2026-11-27-native-0043-0190-0348-0530-raster.json) · [括注](reports/word-timing-search-2026-11-27-native-0174-0229-old-karaoke.json) · [喊声和消音](reports/word-timing-search-2026-11-27-native-0664-0700-stem-and-censor-clock.json)
+
 - 为《マトリョシカ》《コスモスパイス》《ドレミファロンド》新增 4 个逐字行、36 个原生字词单元。用作者 MV 恢复四声倒数，用同录音卡拉扫色补齐《コスモスパイス》首句和三处独立叠唱，并分别核对《ドレミファロンド》首尾六次「はい」的实装发声。记录《生命性シンドロウム》《彗惺》《正解》的新候选来源及缺词核验。[倒数](reports/word-timing-search-2026-11-27-native-0221-count-in-official-mv.json) · [首句及叠唱](reports/word-timing-search-2026-11-27-native-0233-independent-karaoke.json) · [喊声](reports/word-timing-search-2026-11-27-native-0603-karaoke-callouts.json) · [桥段](reports/word-timing-search-2026-11-27-native-0543-album-and-mod-bridge.json) · [末段](reports/word-timing-search-2026-11-27-native-0755-0804-chart-and-karaoke.json)
 
 - 按当前可玩录音复核《Tell Your World》《ODDS＆ENDS》《Miku》《Change me》《ストロボラスト》《インタビュア》和《ラッキー☆オーブ》，从游戏歌词移除 9 条确认被剪掉的旧显示。保留同词的实际唱次与原生逐字。记录《ジェヘナ》英语采样和《ÅMARA(大未来電脳)》口白的新来源核验结果。[实装剪口](reports/word-timing-search-2026-11-27-native-cut-placeholder-removal.json) · [英语采样](reports/word-timing-search-2026-11-27-native-0272-f777-sample-leads.json) · [作者口白工程](reports/word-timing-search-2026-11-27-native-0285-author-speech-project.json)
