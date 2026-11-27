@@ -123,7 +123,6 @@
         7,
         8,
         9,
-        10,
         14,
         17,
         18,
@@ -134,9 +133,18 @@
         24,
         25
       ],
-      "wordUnits": 180,
+      "wordUnits": 177,
       "evidence": "reports/word-timing-search-2026-11-26-native-audio-late.json",
-      "note": "已拉取ぬゆり发布的原声并与默认游戏录音做波形核查。加入相邻独立重复、交界处实际保留的词块，以及可跳过显示括号读音的部分；剪接后不同唱词和来源未转写的拟声继续使用逐句。"
+      "note": "已拉取ぬゆり发布的原声并与默认游戏录音做波形核查。加入相邻独立重复、交界处实际保留的词块，以及可跳过显示括号读音的部分；剪接后不同唱词和来源未转写的拟声继续使用逐句。",
+      "supersededPlaybackRows": [
+        10
+      ],
+      "supersededBy": {
+        "provider": "ニコニコ動画",
+        "recordId": "sm32237491",
+        "alignmentEvidence": "reports/word-timing-search-2026-11-27-mid-independent-cut-cues.json",
+        "reason": "旧投影的「どうか」高亮落在后续第一次「もっと」；同录音的独立逐帧源确认真实先后位置。"
+      }
     },
     {
       "usage": "逐字时间轴（YRC 拟声原生词块）",
@@ -151,6 +159,23 @@
       "wordUnits": 3,
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-mid-yrc-vocal-groups.json",
       "note": "采用相同 v flower 录音的 YRC 原始拟声词块，单元与内容对应来源标注的连续声部。在游戏剪辑保留范围内映射，不将原词块拆成猜测的音节。"
+    },
+    {
+      "usage": "逐字时间轴（独立视频高亮与剪前残词）",
+      "provider": "ニコニコ動画",
+      "recordId": "sm32237491",
+      "url": "https://www.nicovideo.jp/watch/sm32237491",
+      "license": null,
+      "format": "mp4_visual_karaoke",
+      "vocalId": 1118,
+      "assetbundle": "vs_0561_01",
+      "rows": [
+        10,
+        11
+      ],
+      "wordUnits": 6,
+      "alignmentEvidence": "reports/word-timing-search-2026-11-27-mid-independent-cut-cues.json",
+      "note": "同一 v flower 录音的独立 30 fps 卡拉 OK 逐字高亮。纠正剪前的「どうか」，并只采用同次「もっと」确实保留到淡变中的部分。"
     }
   ]
 }
