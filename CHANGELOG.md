@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 6 首歌复核实装歌词，新增 16 行逐字、79 个原生字词单元。《脱法ロック》补开场发声及两遍合唱，《メルト》补齐首尾拟声，《セカイはまだ始まってすらいない》恢复两次各六声叠唱。《イレヴンス》补回开场两遍，并为八个实际唱次同步首声。《好き！雪！本気マジック》采用原作者独立拼读字幕的完整区间。《それでもいいんだよ》移除重复显示和被剪去的旧句，并将保留唱次的逐字同步到双语稿。[脱法ロック](reports/word-timing-search-2026-11-27-native-0021-original-chant-score.json) · [メルト](reports/word-timing-search-2026-11-27-native-0047-melt-scat-ass.json) · [叠唱 Hey](reports/word-timing-search-2026-11-27-native-0051-overlapping-hey-scores.json) · [イレヴンス](reports/word-timing-search-2026-11-27-native-0539-ad-lib-score.json) · [拼读字幕](reports/word-timing-search-2026-11-27-native-0611-sapporo-cue.json) · [剪辑和重复显示](reports/word-timing-search-2026-11-27-native-0274-duplicated-occurrence.json)
+
 - 补齐《Surges》五处重叠唱句，恢复《私は、私達は》此前只显示后半的长音，共补 6 行、63 个原生词点。[Surges](reports/word-timing-search-2026-11-27-native-0632-overlap-sweeps.json) · [私は、私達は](reports/word-timing-search-2026-11-27-native-0287-melisma-score.json)
 
 - 为 6 首歌补入 9 行逐字、71 个字词单元。《こちら、幸福安心委員会です。》用初音同录音卡拉补齐两处口白，按原唱修正一处省音。《アイロニ》《ラズベリー＊モンスター》《ブループラネット》按实际保留唱次补回呼声，移除《ラズベリー＊モンスター》剪口孤立问号的旧逐字标签。《snooze》分别核验初音原唱和声乐谱时钟，补回末次口白。《サイバーパンクデッドボーイ》用分离人声核实两次拼接词界，末句保留两字的逐句显示。来源清单保留已有核验结论，同时记录后续读取的原始档案。[口白扫色](reports/word-timing-search-2026-11-27-native-0279-spoken-karaoke.json) · [アイロニ](reports/word-timing-search-2026-11-27-native-0293-yeah-score-and-sweeps.json) · [ラズベリー＊モンスター](reports/word-timing-search-2026-11-27-native-0705-chant-score.json) · [作者和声 MIDI](reports/word-timing-search-2026-11-27-native-0357-otoiro-chorus.json) · [snooze](reports/word-timing-search-2026-11-27-native-0554-vocal-score-clock.json) · [实装拼接](reports/word-timing-search-2026-11-27-native-0452-vocal-splice.json)
