@@ -1,0 +1,258 @@
+{
+  "date": "2026-11-27",
+  "scope": "同录音六个被播放排版省略的连贯拟声",
+  "songs": [
+    {
+      "musicId": 200,
+      "title": "ガランド",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "467443957",
+              "title": "ガランド",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001oW44M4XXI0Z",
+              "status": "ok",
+              "pulled": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "sha256": "34d8d58a88ae47ead1a5ca39968b39c3c2cf3246c704d282490ffaa699b9b1a8",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443957/source.words.json",
+              "decision": "adopted_additional_units",
+              "reason": "每个括号内的两个 Oh 是源中一个连贯的 QRC 单元。采用同阵容发行的各次原生起止，六次分别对应原始第 23–25、46–48 行。独立增强 LRC 已有相同时间单元，核对后同步到两个播放 JSON。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ガランド ピコン 初音ミク UST配布 CerifREFLECT れりぃな ニコカラ oh",
+              "status": "ok",
+              "candidateIds": [
+                "sQwnXGhztjQ",
+                "UD_r3SjnyFU"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sQwnXGhztjQ",
+              "title": "「OpenUTAU Demoカバー」ガランド「CerifREFLECT」+UST/USTx",
+              "artists": [
+                "CerifUTAU",
+                "ピコン（原曲）"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=sQwnXGhztjQ",
+              "format": "UST/USTx",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "archiveId": "ehr4mg5fmw7nz5g",
+              "sha256": "65eb7b17c9926ebcbd001e16a3040cd849aecc43aa56af3efd2e9480354427e1",
+              "mainUstSha256": "edffcc6cf7860d19875a0a78062831f149a5e08b3a02ce127cbfa642fe7577be",
+              "decision": "recording_arrangement_confirmation",
+              "reason": "两遍副歌各自独立记谱。同一 Oh 记为一组下降后延续的拟声音符，与单个 QRC 显示单元一致，游戏采用同录音 QRC 时间。"
+            },
+            {
+              "id": "UD_r3SjnyFU",
+              "title": "ガランド",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=UD_r3SjnyFU",
+              "format": "发行音频",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "f4c4036ad64fdfe53ce8bebd41e01dc241132dadd287c021dab56ffb293313c7",
+              "decision": "recording_clock_confirmation",
+              "reason": "两段可玩的默认录音分别与完整发行测得固定偏移。"
+            }
+          ]
+        },
+        "bowlroll": {
+          "queries": [
+            {
+              "query": "ガランド UST れりぃな sm33241020",
+              "status": "ok",
+              "candidateIds": [
+                "168091"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "168091",
+              "title": "ガランド USTファイル",
+              "artists": [
+                "れりぃな"
+              ],
+              "source_url": "https://bowlroll.net/file/168091",
+              "format": "UST",
+              "status": "search_hit",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "not_used",
+              "reason": "已核对发布页附件名和作者，未拉取此附件。原 QRC 已覆盖六次。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "vocalId": 476,
+        "assetbundle": "se_0200_01",
+        "sameGameAudioSha256": "1e0c7a2f03b45f5bf3974ca58df9df6416691ffbc73725a9b11fec127d9a6ccb",
+        "waveformBands": [
+          {
+            "target_start": 9.0,
+            "target_end": 91.0,
+            "source_start": 0.5856250000000003,
+            "source_end": 82.585625,
+            "source_minus_target": -8.414375,
+            "matched_windows": 80,
+            "median_score": 0.965271,
+            "min_peak_margin": 0.07208499999999995
+          },
+          {
+            "target_start": 92.0,
+            "target_end": 138.0,
+            "source_start": 124.87718699999999,
+            "source_end": 170.877187,
+            "source_minus_target": 32.877187,
+            "matched_windows": 44,
+            "median_score": 0.944485,
+            "min_peak_margin": 0.10064200000000001
+          }
+        ],
+        "newNativeUnits": 6,
+        "rows": [
+          {
+            "playbackRow": 21,
+            "nativeQrcRow": 23,
+            "nativeMarker": {
+              "text": "Oh ",
+              "start_ms": 63485,
+              "duration_ms": 752,
+              "end_ms": 64237,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "localGameMinusSourceSeconds": 8.4145,
+            "projection": {
+              "from": 1,
+              "to": 6,
+              "start": 71.8995,
+              "end": 72.6515
+            },
+            "standaloneEnhancedLrcCue": "01:11.744"
+          },
+          {
+            "playbackRow": 22,
+            "nativeQrcRow": 24,
+            "nativeMarker": {
+              "text": "Oh ",
+              "start_ms": 66013,
+              "duration_ms": 728,
+              "end_ms": 66741,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "localGameMinusSourceSeconds": 8.4145,
+            "projection": {
+              "from": 1,
+              "to": 6,
+              "start": 74.4275,
+              "end": 75.1555
+            },
+            "standaloneEnhancedLrcCue": "01:11.744"
+          },
+          {
+            "playbackRow": 23,
+            "nativeQrcRow": 25,
+            "nativeMarker": {
+              "text": "Oh ",
+              "start_ms": 68638,
+              "duration_ms": 982,
+              "end_ms": 69620,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "localGameMinusSourceSeconds": 8.4145,
+            "projection": {
+              "from": 1,
+              "to": 6,
+              "start": 77.0525,
+              "end": 78.0345
+            },
+            "standaloneEnhancedLrcCue": "01:16.860"
+          },
+          {
+            "playbackRow": 28,
+            "nativeQrcRow": 46,
+            "nativeMarker": {
+              "text": "Oh ",
+              "start_ms": 135720,
+              "duration_ms": 809,
+              "end_ms": 136529,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "localGameMinusSourceSeconds": -32.87725,
+            "projection": {
+              "from": 1,
+              "to": 6,
+              "start": 102.84275,
+              "end": 103.65175
+            },
+            "standaloneEnhancedLrcCue": "01:42.643"
+          },
+          {
+            "playbackRow": 29,
+            "nativeQrcRow": 47,
+            "nativeMarker": {
+              "text": "Oh ",
+              "start_ms": 138270,
+              "duration_ms": 744,
+              "end_ms": 139014,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "localGameMinusSourceSeconds": -32.87725,
+            "projection": {
+              "from": 1,
+              "to": 6,
+              "start": 105.39275,
+              "end": 106.13675
+            },
+            "standaloneEnhancedLrcCue": "01:42.643"
+          },
+          {
+            "playbackRow": 30,
+            "nativeQrcRow": 48,
+            "nativeMarker": {
+              "text": "Oh ",
+              "start_ms": 140870,
+              "duration_ms": 848,
+              "end_ms": 141718,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "localGameMinusSourceSeconds": -32.87725,
+            "projection": {
+              "from": 1,
+              "to": 6,
+              "start": 107.99275,
+              "end": 108.84075
+            },
+            "standaloneEnhancedLrcCue": "01:47.851"
+          }
+        ]
+      }
+    }
+  ]
+}

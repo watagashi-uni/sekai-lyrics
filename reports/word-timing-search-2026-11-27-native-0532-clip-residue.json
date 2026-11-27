@@ -1,0 +1,477 @@
+{
+  "date": "2026-11-27",
+  "scope": "复核 0532 剪歌界的单字显示残留是否有能映射的独立原生单位。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 532,
+      "title": "レイヤーノート",
+      "wordTimingSearch": true,
+      "providers": {
+        "karent": {
+          "queries": [
+            {
+              "query": "レイヤーノート 吉田ヨシユキ 初音ミク 原版 KARENT か",
+              "status": "ok",
+              "candidateIds": [
+                "4271"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "4271",
+              "title": "レイヤーノート",
+              "artists": [
+                "吉田ヨシユキ",
+                "初音ミク"
+              ],
+              "source_url": "https://karent.jp/album/4271",
+              "fetched": true,
+              "format": "发行网页元数据",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_metadata",
+              "reason": "发行页确认原唱与作者身份，页面没有原生单元。"
+            }
+          ]
+        },
+        "joysound": {
+          "queries": [
+            {
+              "query": "レイヤーノート 吉田ヨシユキ 書いて日またいで JOYSOUND 字幕",
+              "status": "ok",
+              "candidateIds": [
+                "1073254"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1073254",
+              "title": "レイヤーノート",
+              "artists": [
+                "吉田ヨシユキ"
+              ],
+              "source_url": "https://www.joysound.com/web/search/song/1073254",
+              "fetched": true,
+              "format": "曲目页与纯文本歌词",
+              "hasLyricWordUnits": false,
+              "decision": "reviewed_public_text_only",
+              "reason": "公开歌词含「書いて」原句。曲目页无视频高亮和逐字时刻，未取得终端卡拉 OK 数据。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "レイヤーノート 吉田ヨシユキ 原曲 UST VSQX 声乐谱",
+              "status": "no_matching_score",
+              "candidateIds": []
+            }
+          ],
+          "fetched": [
+            {
+              "id": "y9U8Q8_3N88",
+              "title": "[KAN/ROM/ENG] レイヤーノート",
+              "artists": [
+                "吉田ヨシユキ",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=y9U8Q8_3N88",
+              "format": "原唱录音及独立整句字幕 MP4",
+              "fetched": true,
+              "sha256": "200d7b26a348735ac87d954bc91e57d34313b0c2216c82be898c489bdc10a6bd",
+              "hasLyricWordUnits": false,
+              "decision": "reused_recording_for_phonetic_check",
+              "reason": "使用原唱录音和已知的两段剪辑时钟检查残字发声，整句字幕没有独立词点。"
+            }
+          ]
+        },
+        "piapro": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "q0cL",
+              "title": "レイヤーノート off vocal",
+              "artists": [
+                "吉田ヨシユキ"
+              ],
+              "source_url": "https://piapro.jp/t/q0cL",
+              "fetched": true,
+              "format": "同一作者伴奏 MP3",
+              "sha256": "0b0a9909b020b2b132dc6d066990ca4563dd85ccc6d49c96e56d24d0d0f89ff7",
+              "hasLyricWordUnits": false,
+              "decision": "reused_control_for_residual_spectrum",
+              "reason": "复用已保存的作者伴奏作声纹对照。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "504081155",
+              "title": "レイヤーノート",
+              "artists": [
+                "吉田ヨシユキ",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002kTrR23LXSVk",
+              "format": "QRC",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "path": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/504081155/source.words.json",
+              "sha256": "58436df7da951322a605ad3021470c3898ed446c3301f4fd7bc6a3c8fcd9a06e",
+              "decision": "outside_retained_edit",
+              "reason": "旧段与显示残字相似的「書」开始已晚于实装剪口，新的段落没有相应读音单元。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-mid-cut-subwindows.json",
+          "reports/word-timing-search-2026-11-27-mid-owner-tracks-and-cut.json",
+          "reports/word-timing-search-2026-11-27-mid-bilibili-vocal-continuations.json"
+        ],
+        "gameVocalId": 1089,
+        "gameAssetbundle": "vs_0532_01",
+        "gameMediaSha256": "3d5d34f4266a698d5e98ec3ec681ff64e52ef3682c4c7e25dfde74a6fed5a198",
+        "playbackRow": 18,
+        "display": "か",
+        "gameLineCueSeconds": 77.963,
+        "bilingualCueEndSeconds": 78.13187,
+        "projectedNativeUnits": [
+          {
+            "sourceRow": 21,
+            "nativeText": "り",
+            "nativeMilliseconds": [
+              68037,
+              68509
+            ],
+            "projectedGameSeconds": [
+              77.43172,
+              77.90372
+            ]
+          },
+          {
+            "sourceRow": 22,
+            "nativeText": "書",
+            "nativeMilliseconds": [
+              69133,
+              69389
+            ],
+            "projectedGameSeconds": [
+              78.52772,
+              78.78372
+            ]
+          },
+          {
+            "sourceRow": 47,
+            "nativeText": "ー",
+            "nativeMilliseconds": [
+              156778,
+              156971
+            ],
+            "projectedGameSeconds": [
+              77.812718,
+              78.005718
+            ]
+          },
+          {
+            "sourceRow": 48,
+            "nativeText": "去",
+            "nativeMilliseconds": [
+              157668,
+              157891
+            ],
+            "projectedGameSeconds": [
+              78.702718,
+              78.925718
+            ]
+          }
+        ],
+        "captionClipSourceMinusGameSeconds": [
+          -9.6753125,
+          78.78625
+        ],
+        "harmonicCheck": {
+          "intervalGameSeconds": [
+            77.62,
+            79.1
+          ],
+          "sampleRate": 16000,
+          "peakBandHz": [
+            1040,
+            1240
+          ],
+          "hannWindowSeconds": 0.032,
+          "method": "复用旧批次的同唱次及官方伴奏两段时钟。重算拟合的主声残差，并与实装谱图对比，检查显示行首是否存在独立发声。对照峰记录为频率 Hz 及相对幅值 dB。",
+          "peaks": [
+            {
+              "gameSeconds": 77.83,
+              "oldResidual": [
+                1212.89,
+                -50.96
+              ],
+              "newResidual": [
+                1160.16,
+                -46.86
+              ],
+              "game": [
+                1230.47,
+                -52.27
+              ]
+            },
+            {
+              "gameSeconds": 77.9,
+              "oldResidual": [
+                1111.33,
+                -34.16
+              ],
+              "newResidual": [
+                1123.05,
+                -32.29
+              ],
+              "game": [
+                1111.33,
+                -33.75
+              ]
+            },
+            {
+              "gameSeconds": 77.94,
+              "oldResidual": [
+                1140.62,
+                -32.82
+              ],
+              "newResidual": [
+                1152.34,
+                -29.3
+              ],
+              "game": [
+                1140.62,
+                -33.23
+              ]
+            },
+            {
+              "gameSeconds": 77.963,
+              "oldResidual": [
+                1150.39,
+                -29.13
+              ],
+              "newResidual": [
+                1160.16,
+                -30.3
+              ],
+              "game": [
+                1150.39,
+                -29.56
+              ]
+            },
+            {
+              "gameSeconds": 77.98,
+              "oldResidual": [
+                1158.2,
+                -29.26
+              ],
+              "newResidual": [
+                1162.11,
+                -31.14
+              ],
+              "game": [
+                1158.2,
+                -29.52
+              ]
+            },
+            {
+              "gameSeconds": 78,
+              "oldResidual": [
+                1160.16,
+                -29.28
+              ],
+              "newResidual": [
+                1162.11,
+                -31.08
+              ],
+              "game": [
+                1162.11,
+                -29.8
+              ]
+            },
+            {
+              "gameSeconds": 78.03,
+              "oldResidual": [
+                1162.11,
+                -30.67
+              ],
+              "newResidual": [
+                1162.11,
+                -30.61
+              ],
+              "game": [
+                1162.11,
+                -31.96
+              ]
+            },
+            {
+              "gameSeconds": 78.06,
+              "oldResidual": [
+                1164.06,
+                -31.08
+              ],
+              "newResidual": [
+                1162.11,
+                -31.26
+              ],
+              "game": [
+                1164.06,
+                -30.87
+              ]
+            },
+            {
+              "gameSeconds": 78.09,
+              "oldResidual": [
+                1158.2,
+                -34.21
+              ],
+              "newResidual": [
+                1158.2,
+                -31.74
+              ],
+              "game": [
+                1158.2,
+                -34.5
+              ]
+            },
+            {
+              "gameSeconds": 78.12,
+              "oldResidual": [
+                1234.38,
+                -48.67
+              ],
+              "newResidual": [
+                1238.28,
+                -45.23
+              ],
+              "game": [
+                1232.42,
+                -47.16
+              ]
+            },
+            {
+              "gameSeconds": 78.145,
+              "oldResidual": [
+                1148.44,
+                -61.61
+              ],
+              "newResidual": [
+                1238.28,
+                -62.56
+              ],
+              "game": [
+                1041.02,
+                -54.96
+              ]
+            },
+            {
+              "gameSeconds": 78.18,
+              "oldResidual": [
+                1236.33,
+                -64.12
+              ],
+              "newResidual": [
+                1166.02,
+                -54.95
+              ],
+              "game": [
+                1199.22,
+                -50.16
+              ]
+            },
+            {
+              "gameSeconds": 78.22,
+              "oldResidual": [
+                1171.88,
+                -42.49
+              ],
+              "newResidual": [
+                1156.25,
+                -51.95
+              ],
+              "game": [
+                1044.92,
+                -41.57
+              ]
+            },
+            {
+              "gameSeconds": 78.24,
+              "oldResidual": [
+                1179.69,
+                -43.28
+              ],
+              "newResidual": [
+                1179.69,
+                -46.08
+              ],
+              "game": [
+                1238.28,
+                -39.41
+              ]
+            },
+            {
+              "gameSeconds": 78.27,
+              "oldResidual": [
+                1041.02,
+                -28.29
+              ],
+              "newResidual": [
+                1103.52,
+                -35.02
+              ],
+              "game": [
+                1105.47,
+                -32.37
+              ]
+            },
+            {
+              "gameSeconds": 78.3,
+              "oldResidual": [
+                1041.02,
+                -28.24
+              ],
+              "newResidual": [
+                1160.16,
+                -25.18
+              ],
+              "game": [
+                1162.11,
+                -24.87
+              ]
+            },
+            {
+              "gameSeconds": 78.35,
+              "oldResidual": [
+                1111.33,
+                -28.6
+              ],
+              "newResidual": [
+                1167.97,
+                -25.22
+              ],
+              "game": [
+                1167.97,
+                -24.81
+              ]
+            }
+          ]
+        },
+        "decision": "keep_line_only_missing_usable_unit",
+        "reason": "行首 77.963 前的 77.900 秒，游戏与旧相位已有约 1.11 kHz 的声纹。该声纹连续穿过 77.963 秒并到 78.090 秒，行首未见独立的新发声边界。横跨实装剪口的短暂间隔后，新增声纹和新相位同向，旧段「書」对应范围仍然在该声部退出后。现有来源未证明独立的「か」发音或边界。",
+        "remainingLineOnlyRows": [
+          18
+        ]
+      }
+    }
+  ]
+}
