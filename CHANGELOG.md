@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 补齐 3 首歌余下的 10 个播放行，共新增 111 个原生时间单元。《アイデンティティ》按声乐谱与官方人声分轨补齐六行拟声。《悪食娘コンチータ》从尾段独立声部补齐拟声。《カレシのジュード》按调声录像里的三个独立唱段补齐呼声。 [アイデンティティ、悪食娘コンチータ](reports/word-timing-search-2026-11-27-native-0231-0349-chorus-tracks.json) · [カレシのジュード](reports/word-timing-search-2026-11-27-native-0652-vocal-roll.json)
+
 - 为 6 首歌新增 15 行逐字和 86 个原生时间单元，5 首的每个播放行都有逐字。《ちがう!!!》按实装剪辑分别匹配开头、剪口后和片尾的「HEY!」。《愛されなくても君がいる》补入实装中各次英文呼声，《阿吽のビーツ》和《バイオレンストリガー》按字幕的独立转色补入重复句。《ロンリーユニバース》增加一行和声，《初音ミクの消失−劇場版−》补齐末段四行。 [愛されなくても君がいる](reports/word-timing-search-2026-11-27-native-0108-0174-0195-chorus-score-rechecks.json) · [阿吽のビーツ](reports/word-timing-search-2026-11-27-native-0245-distinct-visual-phrases.json) · [ロンリーユニバース](reports/word-timing-search-2026-11-27-native-0227-0269-0336-voice-overlays.json) · [ちがう!!!](reports/word-timing-search-2026-11-27-native-0475-distinct-score-chant.json) · [バイオレンストリガー](reports/word-timing-search-2026-11-27-native-0703-distinct-visual-phrases.json) · [初音ミクの消失−劇場版−](reports/word-timing-search-2026-11-27-native-late-score-rechecks.json)
 
 - 补齐《ニア》《0.0000034》《YY》余下 37 个播放行，共新增 331 个原生时间单元。《ニア》的八遍英文应答采用各自卡拉字幕的着色帧。《0.0000034》和《YY》用原唱发行及实装音频校验独立声乐谱。《YY》也核对了升调的默认 Vivid BAD SQUAD 版。《生命性シンドロウム》另复查了同录音中段的两份字幕发布。 [ニア](reports/word-timing-search-2026-11-27-native-0073-english-responses.json) · [0.0000034](reports/word-timing-search-2026-11-27-native-0691-score-clock.json) · [YY](reports/word-timing-search-2026-11-27-native-0266-tail-score.json) · [生命性シンドロウム中段](reports/word-timing-search-2026-11-27-native-0543-morisumi-recheck.json)
