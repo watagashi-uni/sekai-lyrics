@@ -4,6 +4,8 @@
 
 ## 2026-11-27
 
+- 为 11 首歌补回 14 个原生逐字单元。《LEMON MELON COOKIE》补回剪口前一遍的「かじ」，《花溺れ》与《アイリッド》按实装保留截到的起音和尾音。分离人声并对照作者伴奏后，确认《君に贈る未来》的候选字音随实装剪辑删掉。整行仍有两处待核验，均在《初音狂奏曲第01番「彗惺」》。 [句尾与唱次](reports/word-timing-search-2026-11-27-native-low-continuous-tail-units.json) · [分轨与剪口](reports/word-timing-search-2026-11-27-native-mid-separated-track-cut-cues.json) · [花溺れ、君に贈る未来](reports/word-timing-search-2026-11-27-native-0557-0802-vocal-edits.json) · [アイリッド](reports/word-timing-search-2026-11-27-native-0560-retained-vowel.json) · [LEMON MELON COOKIE、彗惺](reports/word-timing-search-2026-11-27-native-0709-0755-alternate-edit-evidence.json)
+
 - 为 8 首歌补入 33 个原生逐字单元，新增 2 行逐字。《すきなことだけでいいです》恢复尾段第一次叠唱，《Catch the Wave》补上实装中的「もっと」整词。《エンヴィーベイビー》按原生歌词和独立 LRC 修正最后一遍的「クレイジー」并补齐字点。还有 3 处整行待核对独立词点。 [叠唱](reports/word-timing-search-2026-11-27-native-0367-first-overlapping-reply.json) · [Catch the Wave](reports/word-timing-search-2026-11-27-native-0699-vocal-occurrence.json) · [剪口与唱次](reports/word-timing-search-2026-11-27-native-nearby-edit-instances.json) · [末段核验及整行跟进](reports/word-timing-search-2026-11-27-native-0402-0809-audible-fragments.json)
 
 - 为 19 首歌补回 47 个原生逐字单元。《アイ・メイカー！》补回括号内的「どうする？」，《Be The MUSIC!》补回第一遍独立应答，《転生林檎》和《ももいろの鍵》按实装剪口保留对应字音。逐曲复核目前 59 处只有逐句时间的播放行，其中 5 处仍待核实独立词点或确认实际唱次。 [前段歌曲](reports/word-timing-search-2026-11-27-native-early-intact-recording-edges.json) · [括号应答和剪接唱段](reports/word-timing-search-2026-11-27-native-mid-distinct-replies-and-readings.json) · [句首、句尾和回唱](reports/word-timing-search-2026-11-27-native-0522-0802-recording-edges.json) · [句末录音核对](reports/word-timing-search-2026-11-27-native-0565-0659-vocal-boundaries.json) · [未覆盖播放行](reports/word-timing-search-2026-11-27-native-line-only-residual-audit.json)
