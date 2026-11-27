@@ -1,0 +1,629 @@
+{
+  "date": "2026-11-27",
+  "scope": "核对另一个已实装正式发行和新取同期卡拉／字幕的缺口。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 73,
+      "title": "ニア",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ニア 桐谷遥 570385497 已保存实装歌手档案衬唱复核",
+              "status": "review_saved",
+              "candidateIds": [
+                "570385497"
+              ]
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "570385497",
+              "title": "ニア",
+              "artists": [
+                "桐谷遥"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004f4xm91KzKGv",
+              "format": "qrc",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": true,
+              "decision": "same_title_target_background_units_absent",
+              "reason": "正式发行是实装桐谷遥 124。档案逐字从头至尾可查，共 45 行含标题署名。英文两组衬唱在该 QRC 没有行或词点。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/570385497/source.words.json",
+              "rawSourceSha256": "a94f557d41701228c95ef4758798800fc439b4d4a4a7474c56b535b2cb33a75f",
+              "originalQrcXmlSha256": "bcacd95b9df3fb500b46b44541084e02273f8149c307d430b476f15a10f55f68",
+              "officialReleaseUrl": "https://segaplaza.jp/lp/special/pjsekai/unit04/",
+              "visibleQrcRows": 45
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameDefaultVocalId": 120,
+        "availableReferenceVocalId": 124,
+        "remainingOnlyLineRows": [
+          9,
+          10,
+          11,
+          12,
+          24,
+          25,
+          26,
+          27
+        ],
+        "publishedAlternateRendition": "https://music.orimyu.com/php/music/MusicTop.php?dc=SPA06285929&music=11849339",
+        "closestOnVocalKaraokeHistory": "reports/word-timing-search-2026-11-27-low-native-sixteenth.json",
+        "relatedNicoOffVocalDerivation": [
+          "https://www.nicovideo.jp/watch/sm31492975",
+          "https://www.nicovideo.jp/watch/sm31534868",
+          "https://www.nicovideo.jp/watch/sm31534992"
+        ],
+        "conclusion": "这些调整调高的 Nico 版本按目录描述沿用此前已经检查的 on vocal 卡拉画面。没有独立的新字幕。"
+      }
+    },
+    {
+      "musicId": 124,
+      "title": "みくみくにしてあげる♪【してやんよ】",
+      "wordTimingSearch": true,
+      "providers": {
+        "nicovideo": {
+          "queries": [
+            {
+              "query": "みくみくにしてあげる 2007 on vocal カラオケ字幕 sm1268383",
+              "status": "ok",
+              "candidateIds": [
+                "sm1268383"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm1268383",
+              "title": "みくみくにしてあげる♪【してやんよ】",
+              "artists": [
+                "ika",
+                "初音ミク"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm1268383",
+              "format": "video with lyric captions",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "decision": "karaoke_starts_at_first_sung_line",
+              "reason": "2007 同期卡拉声明使用作者 sm1097445 的图像和声音。实取前 16 秒画面，题名是背景固定字号，署名未作为单独擦亮词，原生擦色只从第一句实际演唱开始。",
+              "sha256": "86903b439074facdce52433fb5c25aca65db6bd5c915a8693a01318a768dd2c9"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "みくみくにしてあげる on vocal ZZt0Bo8FdqY",
+              "status": "ok",
+              "candidateIds": [
+                "ZZt0Bo8FdqY"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "ZZt0Bo8FdqY",
+              "title": "みくみくにしてあげる♪【してやんよ】",
+              "artists": [
+                "ika",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=ZZt0Bo8FdqY",
+              "format": "video with lyric captions",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "decision": "main_vocal_caption_only",
+              "reason": "新 on vocal 卡拉前 10 秒保留原图，第一批擦色字幕用于实际首唱两句，未提供题签或演唱署名字点。",
+              "sha256": "eb5848a89125098d0a476d624ac7d1a258e8b7091c456a9fab745b6b4dbbb975"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "referenceGameVocalId": 215,
+        "inspectedVideoSeconds": [
+          0,
+          16
+        ],
+        "soundReference": {
+          "2007": {
+            "gameDuration": 109.875,
+            "sourceDuration": 99.0565625,
+            "windowSeconds": 3,
+            "sampleRate": 3200,
+            "gameSha256": "4cc54f8eadbeda4899d7420193ca7648ae979f31d815867bc1415bf1246a554c",
+            "sourceSha256": "86903b439074facdce52433fb5c25aca65db6bd5c915a8693a01318a768dd2c9",
+            "bands": [
+              {
+                "target_start": 9.0,
+                "target_end": 26.0,
+                "source_start": 0.06546850000000148,
+                "source_end": 17.0654685,
+                "source_minus_target": -8.934531499999999,
+                "matched_windows": 8,
+                "median_score": 0.6595955,
+                "min_peak_margin": 0.06587399999999999
+              },
+              {
+                "target_start": 97.0,
+                "target_end": 106.0,
+                "source_start": 88.064375,
+                "source_end": 97.064375,
+                "source_minus_target": -8.935625,
+                "matched_windows": 4,
+                "median_score": 0.658882,
+                "min_peak_margin": 0.11166799999999999
+              }
+            ],
+            "windows": [
+              {
+                "targetStart": 9.0,
+                "sourceMinusTarget": -8.935,
+                "correlation": 0.654715,
+                "alternativeCorrelation": 0.416351
+              },
+              {
+                "targetStart": 10.0,
+                "sourceMinusTarget": -8.934688,
+                "correlation": 0.653567,
+                "alternativeCorrelation": 0.575897
+              },
+              {
+                "targetStart": 11.0,
+                "sourceMinusTarget": -8.934688,
+                "correlation": 0.668099,
+                "alternativeCorrelation": 0.646992
+              },
+              {
+                "targetStart": 12.0,
+                "sourceMinusTarget": -8.934062,
+                "correlation": 0.665311,
+                "alternativeCorrelation": 0.636391
+              },
+              {
+                "targetStart": 13.0,
+                "sourceMinusTarget": -8.934688,
+                "correlation": 0.662696,
+                "alternativeCorrelation": 0.596822
+              },
+              {
+                "targetStart": 14.0,
+                "sourceMinusTarget": -8.934688,
+                "correlation": 0.656495,
+                "alternativeCorrelation": 0.574284
+              },
+              {
+                "targetStart": 15.0,
+                "sourceMinusTarget": -8.934375,
+                "correlation": 0.639962,
+                "alternativeCorrelation": 0.538288
+              },
+              {
+                "targetStart": 16.0,
+                "sourceMinusTarget": -8.934375,
+                "correlation": 0.656272,
+                "alternativeCorrelation": 0.558078
+              },
+              {
+                "targetStart": 17.0,
+                "sourceMinusTarget": -8.934062,
+                "correlation": 0.662511,
+                "alternativeCorrelation": 0.634125
+              },
+              {
+                "targetStart": 18.0,
+                "sourceMinusTarget": -8.935,
+                "correlation": 0.667917,
+                "alternativeCorrelation": 0.647496
+              },
+              {
+                "targetStart": 19.0,
+                "sourceMinusTarget": -8.935,
+                "correlation": 0.662056,
+                "alternativeCorrelation": 0.614767
+              },
+              {
+                "targetStart": 20.0,
+                "sourceMinusTarget": -8.934062,
+                "correlation": 0.633643,
+                "alternativeCorrelation": 0.549727
+              },
+              {
+                "targetStart": 21.0,
+                "sourceMinusTarget": -8.934375,
+                "correlation": 0.692964,
+                "alternativeCorrelation": 0.499726
+              },
+              {
+                "targetStart": 22.0,
+                "sourceMinusTarget": -8.934375,
+                "correlation": 0.705207,
+                "alternativeCorrelation": 0.500671
+              },
+              {
+                "targetStart": 23.0,
+                "sourceMinusTarget": -8.934375,
+                "correlation": 0.67791,
+                "alternativeCorrelation": 0.426962
+              },
+              {
+                "targetStart": 24.0,
+                "sourceMinusTarget": -8.934375,
+                "correlation": 0.580478,
+                "alternativeCorrelation": 0.293965
+              }
+            ]
+          },
+          "new": {
+            "gameDuration": 109.875,
+            "sourceDuration": 99.1259375,
+            "windowSeconds": 3,
+            "sampleRate": 3200,
+            "gameSha256": "4cc54f8eadbeda4899d7420193ca7648ae979f31d815867bc1415bf1246a554c",
+            "sourceSha256": "eb5848a89125098d0a476d624ac7d1a258e8b7091c456a9fab745b6b4dbbb975",
+            "bands": [],
+            "windows": [
+              {
+                "targetStart": 9.0,
+                "sourceMinusTarget": -8.885625,
+                "correlation": 0.654052,
+                "alternativeCorrelation": 0.410717
+              },
+              {
+                "targetStart": 10.0,
+                "sourceMinusTarget": -8.885625,
+                "correlation": 0.639789,
+                "alternativeCorrelation": 0.563543
+              },
+              {
+                "targetStart": 11.0,
+                "sourceMinusTarget": -8.885312,
+                "correlation": 0.65226,
+                "alternativeCorrelation": 0.637702
+              },
+              {
+                "targetStart": 12.0,
+                "sourceMinusTarget": -8.885625,
+                "correlation": 0.648701,
+                "alternativeCorrelation": 0.623336
+              },
+              {
+                "targetStart": 13.0,
+                "sourceMinusTarget": -8.885312,
+                "correlation": 0.644702,
+                "alternativeCorrelation": 0.585155
+              },
+              {
+                "targetStart": 14.0,
+                "sourceMinusTarget": -8.885312,
+                "correlation": 0.639701,
+                "alternativeCorrelation": 0.57281
+              },
+              {
+                "targetStart": 15.0,
+                "sourceMinusTarget": -8.885312,
+                "correlation": 0.624722,
+                "alternativeCorrelation": 0.519915
+              },
+              {
+                "targetStart": 16.0,
+                "sourceMinusTarget": -8.885938,
+                "correlation": 0.648765,
+                "alternativeCorrelation": 0.549477
+              },
+              {
+                "targetStart": 17.0,
+                "sourceMinusTarget": -8.884688,
+                "correlation": 0.646346,
+                "alternativeCorrelation": 0.62348
+              },
+              {
+                "targetStart": 18.0,
+                "sourceMinusTarget": -8.885625,
+                "correlation": 0.649792,
+                "alternativeCorrelation": 0.635932
+              },
+              {
+                "targetStart": 19.0,
+                "sourceMinusTarget": -8.885312,
+                "correlation": 0.655799,
+                "alternativeCorrelation": 0.603603
+              },
+              {
+                "targetStart": 20.0,
+                "sourceMinusTarget": -8.884688,
+                "correlation": 0.623031,
+                "alternativeCorrelation": 0.535294
+              },
+              {
+                "targetStart": 21.0,
+                "sourceMinusTarget": -8.885,
+                "correlation": 0.638124,
+                "alternativeCorrelation": 0.487045
+              },
+              {
+                "targetStart": 22.0,
+                "sourceMinusTarget": -8.885,
+                "correlation": 0.639945,
+                "alternativeCorrelation": 0.490299
+              },
+              {
+                "targetStart": 23.0,
+                "sourceMinusTarget": -8.884688,
+                "correlation": 0.614027,
+                "alternativeCorrelation": 0.417597
+              },
+              {
+                "targetStart": 24.0,
+                "sourceMinusTarget": -8.884688,
+                "correlation": 0.601942,
+                "alternativeCorrelation": 0.284939
+              }
+            ]
+          }
+        },
+        "previousOriginalArtifact": "reports/word-timing-search-2026-11-27-low-native-eighteenth-visual-cues.json",
+        "remainingStandaloneLrcCueIndices": [
+          0,
+          1
+        ],
+        "remainingGameSeconds": [
+          10.24,
+          19.72
+        ],
+        "conclusion": "只有伴奏前过场的题名与署名仍为逐句。两个卡拉本身有正式人声逐字，均未标此两 cue。"
+      }
+    },
+    {
+      "musicId": 192,
+      "title": "去り人達のワルツ",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "去り人達のワルツ 同录音 中文字 11.5 chapter karaoke",
+              "status": "ok",
+              "candidateIds": [
+                "Vx6SfRmMSpE"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Vx6SfRmMSpE",
+              "title": "去り人達のワルツ",
+              "artists": [
+                "mothy",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=Vx6SfRmMSpE",
+              "format": "same-audio line captions and static title card",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "decision": "only_static_chapter_card_for_target_rows",
+              "reason": "确有中文字幕和同一原作音频。逐帧抽查目标区间，英语两行同一张章名卡同时出现并固定，中文字幕只给前后日语。",
+              "sha256": "7c2d076bf920175e6b26baf1fe04355be3827fa9f35e891a41cee552493aff43"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "去り人達のワルツ 474802889 章名 native units",
+              "status": "review_saved",
+              "candidateIds": [
+                "474802889"
+              ]
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "474802889",
+              "title": "去り人達のワルツ",
+              "artists": [
+                "mothy",
+                "镜音铃"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003FY1on1SyVIi",
+              "format": "qrc",
+              "fetchedInPreviousBatch": true,
+              "hasLyricWordUnits": true,
+              "decision": "partial_use",
+              "reason": "同录音日语主唱的原生 QRC 继续使用。原生行 6 去り人達が踊り出す以后，下一个实际有源唱词原生行 7 貴族が仕立て屋を誘い。两行英文不在 QRC。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/474802889/source.words.json",
+              "rawSourceSha256": "268dca8a2ed91f748d717dc01b95e335b9c7b4e8c3adcee9f6a164915e0d56ef",
+              "originalQrcXmlSha256": "988095476eea51fedac3ab177b2db0b6f62079f997a15ad98a6ae4dc500dc1e3"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "sourceGameVocalId": 444,
+        "captionInspectionSourceSeconds": [
+          43,
+          62
+        ],
+        "reviewedNativeRowsSurroundingGap": [
+          6,
+          7
+        ],
+        "remainingStandaloneLrcCueIndices": [
+          4,
+          5
+        ],
+        "targetGameSeconds": [
+          27.742,
+          41.52
+        ],
+        "sameRecordingWavesInOriginalEdit": {
+          "gameDuration": 108.7753125,
+          "sourceDuration": 244.9821875,
+          "windowSeconds": 3,
+          "sampleRate": 3200,
+          "gameSha256": "ca7c820e9b28e76f555df8130390154152fca886351f4cfb12d021293d6efba6",
+          "sourceSha256": "7c2d076bf920175e6b26baf1fe04355be3827fa9f35e891a41cee552493aff43",
+          "bands": [
+            {
+              "target_start": 7.0,
+              "target_end": 92.0,
+              "source_start": 27.301875,
+              "source_end": 112.301875,
+              "source_minus_target": 20.301875,
+              "matched_windows": 76,
+              "median_score": 0.870488,
+              "min_peak_margin": 0.05222399999999994
+            },
+            {
+              "target_start": 93.0,
+              "target_end": 106.0,
+              "source_start": 48.582813,
+              "source_end": 61.582813,
+              "source_minus_target": -44.417187,
+              "matched_windows": 10,
+              "median_score": 0.897627,
+              "min_peak_margin": 0.05006299999999997
+            }
+          ],
+          "windows": [
+            {
+              "targetStart": 24.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.913407,
+              "alternativeCorrelation": 0.787285
+            },
+            {
+              "targetStart": 25.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.897488,
+              "alternativeCorrelation": 0.804613
+            },
+            {
+              "targetStart": 26.0,
+              "sourceMinusTarget": 93.110938,
+              "correlation": 0.889813,
+              "alternativeCorrelation": 0.884278
+            },
+            {
+              "targetStart": 27.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.884412,
+              "alternativeCorrelation": 0.862599
+            },
+            {
+              "targetStart": 28.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.864307,
+              "alternativeCorrelation": 0.818103
+            },
+            {
+              "targetStart": 29.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.83077,
+              "alternativeCorrelation": 0.758951
+            },
+            {
+              "targetStart": 30.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.806307,
+              "alternativeCorrelation": 0.723092
+            },
+            {
+              "targetStart": 31.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.824775,
+              "alternativeCorrelation": 0.761582
+            },
+            {
+              "targetStart": 32.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.846322,
+              "alternativeCorrelation": 0.817342
+            },
+            {
+              "targetStart": 33.0,
+              "sourceMinusTarget": 85.020938,
+              "correlation": 0.888113,
+              "alternativeCorrelation": 0.873
+            },
+            {
+              "targetStart": 34.0,
+              "sourceMinusTarget": 76.93125,
+              "correlation": 0.905421,
+              "alternativeCorrelation": 0.896937
+            },
+            {
+              "targetStart": 35.0,
+              "sourceMinusTarget": 76.93125,
+              "correlation": 0.870776,
+              "alternativeCorrelation": 0.857699
+            },
+            {
+              "targetStart": 36.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.85159,
+              "alternativeCorrelation": 0.798522
+            },
+            {
+              "targetStart": 37.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.811206,
+              "alternativeCorrelation": 0.733195
+            },
+            {
+              "targetStart": 38.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.805792,
+              "alternativeCorrelation": 0.753568
+            },
+            {
+              "targetStart": 39.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.831856,
+              "alternativeCorrelation": 0.753636
+            },
+            {
+              "targetStart": 40.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.888837,
+              "alternativeCorrelation": 0.76221
+            },
+            {
+              "targetStart": 41.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.918713,
+              "alternativeCorrelation": 0.715283
+            },
+            {
+              "targetStart": 42.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.89392,
+              "alternativeCorrelation": 0.690481
+            },
+            {
+              "targetStart": 43.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.901422,
+              "alternativeCorrelation": 0.709391
+            },
+            {
+              "targetStart": 44.0,
+              "sourceMinusTarget": 20.301875,
+              "correlation": 0.897016,
+              "alternativeCorrelation": 0.717926
+            }
+          ]
+        },
+        "conclusion": "夹在日语演唱间的章节题与章节号仍使用原展示行，翻译版和已保存 QRC 都没有独立章名词点。"
+      }
+    }
+  ]
+}
