@@ -115,10 +115,10 @@
         9,
         10,
         11,
+        12,
+        13,
         14,
-        15,
-        16,
-        17
+        15
       ],
       "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。"
     },
@@ -142,9 +142,9 @@
         8,
         9,
         10,
-        14,
-        15,
-        16
+        12,
+        13,
+        14
       ],
       "wordUnits": 230,
       "sourceToGameOffsets": [
@@ -169,6 +169,35 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search-2026-11-27-native-0522-0802-recording-edges.json",
       "note": "同一实装主唱音轨在第一段延续原相位。QRC 首字直接位于前一行的末词和本行后续十四个完全一致的原生词点之间。"
+    },
+    {
+      "usage": "逐字时间轴（实装长音与片尾拟声）",
+      "provider": "实装、作者 Piapro、Nico Nico 及作者伴奏",
+      "recordId": "xeuq",
+      "url": "https://piapro.jp/t/xeuq",
+      "voiceVocalId": 1846,
+      "assetbundle": "vs_0802_01",
+      "playbackRows": [
+        11,
+        17
+      ],
+      "wordUnits": 2,
+      "evidence": "reports/word-timing-search-2026-11-28-native-0802-voice-groups-and-cuts.json",
+      "note": "从实装和作者媒体分别抵消同一伴奏，验证长气音和片尾合唱的声纹后给两个组各留可确认的连续区间。作者视频显示片尾 La la la。"
+    },
+    {
+      "usage": "历史时间轴（剪除的歌词残影）",
+      "provider": "QQ 音乐、作者录音及实装剪辑",
+      "recordId": "718483193",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000VSqyi21GVTZ",
+      "retiredPlaybackRows": [
+        12,
+        13
+      ],
+      "voiceVocalId": 1846,
+      "assetbundle": "vs_0802_01",
+      "evidence": "reports/word-timing-search-2026-11-28-native-0802-voice-groups-and-cuts.json",
+      "note": "这两条分别压在新旧剪段边界，源录音的整句均没有保留。已从逐句字幕移除，保留原生 QRC 查证记录。"
     }
   ]
 }

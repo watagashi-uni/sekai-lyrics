@@ -480,6 +480,15 @@ def main():
             for item in group["lateCandidates"]
         }
     )
+    # A local correction can invalidate the old aggregate before the audio review is complete.
+    leads.update(
+        mid
+        for mid, review in verified.items()
+        if review["status"] in {
+            "confirmed_late_pending_mapping",
+            "local_correction_followup",
+        }
+    )
     report = {
         "date": a.date,
         "baselineCommit": a.base,
