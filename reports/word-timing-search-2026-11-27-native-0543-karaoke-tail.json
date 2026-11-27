@@ -1,0 +1,1607 @@
+{
+  "date": "2026-11-27",
+  "scope": "恢复同录音卡拉 OK 的三个独立叠唱句和随后主声部。",
+  "songs": [
+    {
+      "musicId": 543,
+      "title": "生命性シンドロウム",
+      "wordTimingSearch": true,
+      "providers": {
+        "niconico": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム かめりあ ニコカラ on vocal 歌唱",
+              "status": "ok",
+              "candidateIds": [
+                "sm44204189"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm44204189",
+              "title": "【ニコカラ】生命性シンドロウム／かめりあ on vocal",
+              "artists": [
+                "かめりあ",
+                "初音ミク"
+              ],
+              "timingAuthor": "Amphion Join",
+              "source_url": "https://www.nicovideo.jp/watch/sm44204189",
+              "format": "MP4/日语动态字幕",
+              "pulled": true,
+              "status": "ok",
+              "sha256": "9e3806454352b467fc2a31783936b2bfc9c099192bdbc3c637693394644cea8c",
+              "hasLyricWordUnits": true,
+              "decision": "adopted_additional_units",
+              "wordUnits": 63,
+              "reason": "原唱游戏音频与视频尾段稳定匹配；含各次句子的逐帧着色。中段黑底动画缺目标日语字点。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-karaoke-tail.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム ニコカラ on vocal",
+              "status": "ok",
+              "candidateIds": [
+                "lfIX6VwzZI8"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "lfIX6VwzZI8",
+              "source_url": "https://www.youtube.com/watch?v=lfIX6VwzZI8",
+              "title": "生命性シンドロウム on vocal",
+              "artists": [
+                "かめりあ",
+                "初音ミク"
+              ],
+              "timingAuthor": "Amphion Join",
+              "status": "search_hit_only",
+              "pulled": false,
+              "format": null,
+              "hasLyricWordUnits": null,
+              "decision": "not_adopted",
+              "reason": "同一字幕制作者和同称谓候选，采用实取的 Nico 版本。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-karaoke-tail.json"
+            }
+          ]
+        },
+        "bilibili": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム ニコカラ morisumi",
+              "status": "api_error",
+              "httpStatus": 412,
+              "searchIndexUrl": "https://search.bilibili.com/all?keyword=%E3%83%95%E3%83%AA%E3%82%B3%E3%83%89%E3%82%A6%E3%83%AB",
+              "candidateTitle": "【ニコカラ】生命性シンドロウム - かめりあ feat. 初音ミク (on/off vocal)",
+              "candidateUploader": "morisumi",
+              "pulled": false,
+              "reason": "网页索引显示候选，公开结构化检索未返回 BV 编号。",
+              "curatorCollectionExamples": [
+                "https://www.bilibili.com/video/BV1okHjz5EAg/",
+                "https://www.bilibili.com/video/BV1L3CtYHEBf/"
+              ],
+              "curatorAdditionalOutcome": "同一用户合集索引显示 4:01 on vocal，展开集合/API 也返回 412，无法读取目标编号或字幕。"
+            }
+          ],
+          "fetched": []
+        },
+        "liriqo": {
+          "queries": [
+            {
+              "query": "生命性シンドロウム / かめりあ feat. 初音ミク full=1",
+              "requestUrl": "https://api.liriqo-alfarrizi.my.id/v1/lyrics?title=%E7%94%9F%E5%91%BD%E6%80%A7%E3%82%B7%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A6%E3%83%A0&artist=%E3%81%8B%E3%82%81%E3%82%8A%E3%81%82+feat.+%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF&full=1",
+              "status": "ok",
+              "httpStatus": 200,
+              "responseSha256": "dac8abb2e08243d66aea2c29699c39d371418125393c2386693df91ea6f49c7a",
+              "reportedProviderOutcomes": [
+                {
+                  "provider": "apple_music_liriqo",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 2191,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "kugou_legato",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 429,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "kuwo",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 1345,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "unison_community",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 3161,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "lrclib",
+                  "status": "SUCCESS_WITH_LYRICS",
+                  "latencyMs": 2184,
+                  "httpStatus": 200
+                },
+                {
+                  "provider": "netease",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 639,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "qq_portato",
+                  "status": "CIRCUIT_OPEN",
+                  "latencyMs": 0,
+                  "httpStatus": 0
+                },
+                {
+                  "provider": "ytm_line",
+                  "status": "SUCCESS_WITH_LYRICS",
+                  "latencyMs": 1788,
+                  "httpStatus": 200
+                },
+                {
+                  "provider": "petitlyrics",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 2124,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "migu",
+                  "status": "SUCCESS_NO_LYRICS",
+                  "latencyMs": 1366,
+                  "httpStatus": 204
+                },
+                {
+                  "provider": "musixmatch_richsync",
+                  "status": "DISABLED",
+                  "latencyMs": 0,
+                  "httpStatus": 0
+                }
+              ],
+              "candidateIds": [
+                "lrclib:upstream_record_id_unavailable",
+                "ytm_line:upstream_record_id_unavailable"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "lrclib:upstream_record_id_unavailable",
+              "title": "生命性シンドロウム",
+              "artists": [
+                "かめりあ feat. 初音ミク"
+              ],
+              "source_url": "https://api.liriqo-alfarrizi.my.id/v1/lyrics?title=%E7%94%9F%E5%91%BD%E6%80%A7%E3%82%B7%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A6%E3%83%A0&artist=%E3%81%8B%E3%82%81%E3%82%8A%E3%81%82+feat.+%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF&full=1",
+              "upstreamProvider": "LRCLib",
+              "format": "纯文本",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "dac8abb2e08243d66aea2c29699c39d371418125393c2386693df91ea6f49c7a",
+              "timedRows": 0,
+              "decision": "reviewed_not_adopted",
+              "reason": "聚合接口实际返回文字或句轴，缺目标段落的逐字时间。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-karaoke-tail.json"
+            },
+            {
+              "id": "ytm_line:upstream_record_id_unavailable",
+              "title": "生命性シンドロウム",
+              "artists": [
+                "かめりあ feat. 初音ミク"
+              ],
+              "source_url": "https://api.liriqo-alfarrizi.my.id/v1/lyrics?title=%E7%94%9F%E5%91%BD%E6%80%A7%E3%82%B7%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A6%E3%83%A0&artist=%E3%81%8B%E3%82%81%E3%82%8A%E3%81%82+feat.+%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF&full=1",
+              "upstreamProvider": "LyricFind",
+              "format": "逐句 JSON",
+              "status": "ok",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "dac8abb2e08243d66aea2c29699c39d371418125393c2386693df91ea6f49c7a",
+              "timedRows": 89,
+              "decision": "reviewed_not_adopted",
+              "reason": "聚合接口实际返回文字或句轴，缺目标段落的逐字时间。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0543-karaoke-tail.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "priorPlaybackSha256": "64e6a99f28e7694bf3bb951f3be983e72b99d0a76598161f5a689d681d4ccc84",
+        "sourceGameVocalId": 1100,
+        "sourceGameSha256": "dac5dc099f4c2e4c1e0b33420f64ec3509aabc480f9be6c91ca7cdeecb560e87",
+        "sourceGameAssetUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0543_01/vs_0543_01.mp3",
+        "affirmedWaveformBands": [
+          {
+            "target_start": 7.0,
+            "target_end": 12.0,
+            "source_start": 6.620937,
+            "source_end": 11.620937,
+            "source_minus_target": -0.379063,
+            "matched_windows": 3,
+            "median_score": 0.774367,
+            "min_peak_margin": 0.5907659999999999
+          },
+          {
+            "target_start": 12.0,
+            "target_end": 89.0,
+            "source_start": 15.8875,
+            "source_end": 92.8875,
+            "source_minus_target": 3.8875,
+            "matched_windows": 75,
+            "median_score": 0.980476,
+            "min_peak_margin": 0.25174699999999994
+          },
+          {
+            "target_start": 88.0,
+            "target_end": 122.0,
+            "source_start": 177.48781300000002,
+            "source_end": 211.48781300000002,
+            "source_minus_target": 89.487813,
+            "matched_windows": 29,
+            "median_score": 0.821749,
+            "min_peak_margin": 0.286639
+          },
+          {
+            "target_start": 122.0,
+            "target_end": 141.0,
+            "source_start": 220.554375,
+            "source_end": 239.554375,
+            "source_minus_target": 98.554375,
+            "matched_windows": 17,
+            "median_score": 0.989808,
+            "min_peak_margin": 0.238552
+          }
+        ],
+        "finalVideoMinusGameSeconds": 98.554375,
+        "framesPerSecond": 24,
+        "croppedReferencePixels": [
+          810,
+          160,
+          20,
+          290
+        ],
+        "characterBoxData": [
+          [
+            "rep_top",
+            13,
+            60,
+            [
+              32,
+              73,
+              114,
+              155,
+              212,
+              253,
+              294,
+              335,
+              398,
+              438,
+              478,
+              518,
+              558,
+              598,
+              638,
+              678,
+              718
+            ],
+            [
+              [
+                219.6,
+                220.4
+              ],
+              [
+                223.72,
+                224.5
+              ]
+            ],
+            [
+              [
+                222.5,
+                223.1
+              ]
+            ]
+          ],
+          [
+            "rep_bottom",
+            94,
+            147,
+            [
+              48,
+              89,
+              130,
+              171,
+              228,
+              269,
+              310,
+              351,
+              414,
+              454,
+              494,
+              534,
+              574,
+              614,
+              654,
+              694,
+              734
+            ],
+            [
+              [
+                222.0,
+                222.65
+              ]
+            ],
+            [
+              [
+                224.4,
+                224.85
+              ]
+            ]
+          ],
+          [
+            "final_bottom",
+            94,
+            147,
+            [
+              292,
+              332,
+              372,
+              412,
+              452,
+              492,
+              532,
+              572,
+              612,
+              652,
+              692,
+              732
+            ],
+            [
+              [
+                225.85,
+                226.4
+              ]
+            ],
+            [
+              [
+                227.6,
+                227.85
+              ]
+            ]
+          ]
+        ],
+        "explicitFrameRule": "各字的候选像素由同位置未着色白色与已着色红色帧共同确认。取两帧持续的红色阈值（至少 20 像素或该字最终红色占比 15%）作为起点，完成帧采用 86% 阈值或下一个原生起点。瞬时变色至少保留一帧显示；剪口受现有标题起点限制。",
+        "previousCoverageEvidence": "reports/word-timing-search-2026-11-27-mid-qrc-affine-and-omitted-parts.json",
+        "rows": [
+          {
+            "row": 53,
+            "bilingualRow": 54,
+            "text": "（イキタイ イキタイ シアワセニイキタイ）",
+            "before": [
+              122.037,
+              124.278
+            ],
+            "after": [
+              122.195625,
+              124.153958
+            ],
+            "visualMarks": [
+              {
+                "glyphIndex": 0,
+                "sourceFrameStart": 5298,
+                "sourceFrameEnd": 5299,
+                "redPixelsAtThresholds": [
+                  44,
+                  252
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 255,
+                "selectedEndFrameBeforeGameBoundary": 5299
+              },
+              {
+                "glyphIndex": 1,
+                "sourceFrameStart": 5300,
+                "sourceFrameEnd": 5302,
+                "redPixelsAtThresholds": [
+                  83,
+                  411
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 412,
+                "selectedEndFrameBeforeGameBoundary": 5302
+              },
+              {
+                "glyphIndex": 2,
+                "sourceFrameStart": 5303,
+                "sourceFrameEnd": 5305,
+                "redPixelsAtThresholds": [
+                  81,
+                  384
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 389,
+                "selectedEndFrameBeforeGameBoundary": 5305
+              },
+              {
+                "glyphIndex": 3,
+                "sourceFrameStart": 5306,
+                "sourceFrameEnd": 5306,
+                "redPixelsAtThresholds": [
+                  250,
+                  250
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 251,
+                "selectedEndFrameBeforeGameBoundary": 5307
+              },
+              {
+                "glyphIndex": 4,
+                "sourceFrameStart": 5310,
+                "sourceFrameEnd": 5310,
+                "redPixelsAtThresholds": [
+                  233,
+                  233
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 261,
+                "selectedEndFrameBeforeGameBoundary": 5311
+              },
+              {
+                "glyphIndex": 5,
+                "sourceFrameStart": 5311,
+                "sourceFrameEnd": 5313,
+                "redPixelsAtThresholds": [
+                  62,
+                  401
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 404,
+                "selectedEndFrameBeforeGameBoundary": 5313
+              },
+              {
+                "glyphIndex": 6,
+                "sourceFrameStart": 5314,
+                "sourceFrameEnd": 5315,
+                "redPixelsAtThresholds": [
+                  131,
+                  354
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 381,
+                "selectedEndFrameBeforeGameBoundary": 5315
+              },
+              {
+                "glyphIndex": 7,
+                "sourceFrameStart": 5316,
+                "sourceFrameEnd": 5316,
+                "redPixelsAtThresholds": [
+                  254,
+                  254
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 254,
+                "selectedEndFrameBeforeGameBoundary": 5317
+              },
+              {
+                "glyphIndex": 8,
+                "sourceFrameStart": 5322,
+                "sourceFrameEnd": 5323,
+                "redPixelsAtThresholds": [
+                  220,
+                  271
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 274,
+                "selectedEndFrameBeforeGameBoundary": 5323
+              },
+              {
+                "glyphIndex": 9,
+                "sourceFrameStart": 5324,
+                "sourceFrameEnd": 5325,
+                "redPixelsAtThresholds": [
+                  200,
+                  299
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 301,
+                "selectedEndFrameBeforeGameBoundary": 5325
+              },
+              {
+                "glyphIndex": 10,
+                "sourceFrameStart": 5326,
+                "sourceFrameEnd": 5327,
+                "redPixelsAtThresholds": [
+                  135,
+                  334
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 336,
+                "selectedEndFrameBeforeGameBoundary": 5327
+              },
+              {
+                "glyphIndex": 11,
+                "sourceFrameStart": 5329,
+                "sourceFrameEnd": 5330,
+                "redPixelsAtThresholds": [
+                  274,
+                  409
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 414,
+                "selectedEndFrameBeforeGameBoundary": 5330
+              },
+              {
+                "glyphIndex": 12,
+                "sourceFrameStart": 5331,
+                "sourceFrameEnd": 5333,
+                "redPixelsAtThresholds": [
+                  76,
+                  273
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 275,
+                "selectedEndFrameBeforeGameBoundary": 5333
+              },
+              {
+                "glyphIndex": 13,
+                "sourceFrameStart": 5334,
+                "sourceFrameEnd": 5336,
+                "redPixelsAtThresholds": [
+                  46,
+                  263
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 268,
+                "selectedEndFrameBeforeGameBoundary": 5336
+              },
+              {
+                "glyphIndex": 14,
+                "sourceFrameStart": 5337,
+                "sourceFrameEnd": 5338,
+                "redPixelsAtThresholds": [
+                  142,
+                  345
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 399,
+                "selectedEndFrameBeforeGameBoundary": 5338
+              },
+              {
+                "glyphIndex": 15,
+                "sourceFrameStart": 5340,
+                "sourceFrameEnd": 5341,
+                "redPixelsAtThresholds": [
+                  168,
+                  383
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 387,
+                "selectedEndFrameBeforeGameBoundary": 5341
+              },
+              {
+                "glyphIndex": 16,
+                "sourceFrameStart": 5343,
+                "sourceFrameEnd": 5345,
+                "redPixelsAtThresholds": [
+                  43,
+                  273
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 274,
+                "selectedEndFrameBeforeGameBoundary": 5345
+              }
+            ],
+            "words": [
+              {
+                "from": 1,
+                "to": 2,
+                "start": 122.195625,
+                "end": 122.237292
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 122.278958,
+                "end": 122.362292
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 122.403958,
+                "end": 122.487292
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 122.528958,
+                "end": 122.570625
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 122.695625,
+                "end": 122.737292
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 122.737292,
+                "end": 122.820625
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 122.862292,
+                "end": 122.903958
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 122.945625,
+                "end": 122.987292
+              },
+              {
+                "from": 11,
+                "to": 12,
+                "start": 123.195625,
+                "end": 123.237292
+              },
+              {
+                "from": 12,
+                "to": 13,
+                "start": 123.278958,
+                "end": 123.320625
+              },
+              {
+                "from": 13,
+                "to": 14,
+                "start": 123.362292,
+                "end": 123.403958
+              },
+              {
+                "from": 14,
+                "to": 15,
+                "start": 123.487292,
+                "end": 123.528958
+              },
+              {
+                "from": 15,
+                "to": 16,
+                "start": 123.570625,
+                "end": 123.653958
+              },
+              {
+                "from": 16,
+                "to": 17,
+                "start": 123.695625,
+                "end": 123.778958
+              },
+              {
+                "from": 17,
+                "to": 18,
+                "start": 123.820625,
+                "end": 123.862292
+              },
+              {
+                "from": 18,
+                "to": 19,
+                "start": 123.945625,
+                "end": 123.987292
+              },
+              {
+                "from": 19,
+                "to": 20,
+                "start": 124.070625,
+                "end": 124.153958
+              }
+            ]
+          },
+          {
+            "row": 54,
+            "bilingualRow": 55,
+            "text": "（イキタイ イキタイ シアワセニイキタイ）",
+            "before": [
+              124.278,
+              126.17
+            ],
+            "after": [
+              124.320625,
+              126.028958
+            ],
+            "visualMarks": [
+              {
+                "glyphIndex": 0,
+                "sourceFrameStart": 5349,
+                "sourceFrameEnd": 5350,
+                "redPixelsAtThresholds": [
+                  233,
+                  274
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 275,
+                "selectedEndFrameBeforeGameBoundary": 5350
+              },
+              {
+                "glyphIndex": 1,
+                "sourceFrameStart": 5351,
+                "sourceFrameEnd": 5352,
+                "redPixelsAtThresholds": [
+                  221,
+                  400
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 416,
+                "selectedEndFrameBeforeGameBoundary": 5352
+              },
+              {
+                "glyphIndex": 2,
+                "sourceFrameStart": 5354,
+                "sourceFrameEnd": 5355,
+                "redPixelsAtThresholds": [
+                  226,
+                  389
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 392,
+                "selectedEndFrameBeforeGameBoundary": 5355
+              },
+              {
+                "glyphIndex": 3,
+                "sourceFrameStart": 5356,
+                "sourceFrameEnd": 5356,
+                "redPixelsAtThresholds": [
+                  268,
+                  268
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 273,
+                "selectedEndFrameBeforeGameBoundary": 5357
+              },
+              {
+                "glyphIndex": 4,
+                "sourceFrameStart": 5360,
+                "sourceFrameEnd": 5361,
+                "redPixelsAtThresholds": [
+                  137,
+                  273
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 275,
+                "selectedEndFrameBeforeGameBoundary": 5361
+              },
+              {
+                "glyphIndex": 5,
+                "sourceFrameStart": 5362,
+                "sourceFrameEnd": 5363,
+                "redPixelsAtThresholds": [
+                  115,
+                  359
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 406,
+                "selectedEndFrameBeforeGameBoundary": 5363
+              },
+              {
+                "glyphIndex": 6,
+                "sourceFrameStart": 5365,
+                "sourceFrameEnd": 5367,
+                "redPixelsAtThresholds": [
+                  76,
+                  377
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 387,
+                "selectedEndFrameBeforeGameBoundary": 5367
+              },
+              {
+                "glyphIndex": 7,
+                "sourceFrameStart": 5368,
+                "sourceFrameEnd": 5368,
+                "redPixelsAtThresholds": [
+                  270,
+                  270
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 273,
+                "selectedEndFrameBeforeGameBoundary": 5369
+              },
+              {
+                "glyphIndex": 8,
+                "sourceFrameStart": 5371,
+                "sourceFrameEnd": 5371,
+                "redPixelsAtThresholds": [
+                  234,
+                  234
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 272,
+                "selectedEndFrameBeforeGameBoundary": 5372
+              },
+              {
+                "glyphIndex": 9,
+                "sourceFrameStart": 5373,
+                "sourceFrameEnd": 5374,
+                "redPixelsAtThresholds": [
+                  245,
+                  302
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 302,
+                "selectedEndFrameBeforeGameBoundary": 5374
+              },
+              {
+                "glyphIndex": 10,
+                "sourceFrameStart": 5374,
+                "sourceFrameEnd": 5376,
+                "redPixelsAtThresholds": [
+                  76,
+                  326
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 336,
+                "selectedEndFrameBeforeGameBoundary": 5376
+              },
+              {
+                "glyphIndex": 11,
+                "sourceFrameStart": 5377,
+                "sourceFrameEnd": 5379,
+                "redPixelsAtThresholds": [
+                  145,
+                  415
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 416,
+                "selectedEndFrameBeforeGameBoundary": 5379
+              },
+              {
+                "glyphIndex": 12,
+                "sourceFrameStart": 5380,
+                "sourceFrameEnd": 5381,
+                "redPixelsAtThresholds": [
+                  156,
+                  274
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 275,
+                "selectedEndFrameBeforeGameBoundary": 5381
+              },
+              {
+                "glyphIndex": 13,
+                "sourceFrameStart": 5383,
+                "sourceFrameEnd": 5384,
+                "redPixelsAtThresholds": [
+                  206,
+                  265
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 266,
+                "selectedEndFrameBeforeGameBoundary": 5384
+              },
+              {
+                "glyphIndex": 14,
+                "sourceFrameStart": 5385,
+                "sourceFrameEnd": 5386,
+                "redPixelsAtThresholds": [
+                  261,
+                  399
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 407,
+                "selectedEndFrameBeforeGameBoundary": 5386
+              },
+              {
+                "glyphIndex": 15,
+                "sourceFrameStart": 5387,
+                "sourceFrameEnd": 5388,
+                "redPixelsAtThresholds": [
+                  102,
+                  374
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 390,
+                "selectedEndFrameBeforeGameBoundary": 5388
+              },
+              {
+                "glyphIndex": 16,
+                "sourceFrameStart": 5389,
+                "sourceFrameEnd": 5389,
+                "redPixelsAtThresholds": [
+                  261,
+                  261
+                ],
+                "inactiveRoiEvidence": "rep_bottom",
+                "redPixelsPlateau": 261,
+                "selectedEndFrameBeforeGameBoundary": 5390
+              }
+            ],
+            "words": [
+              {
+                "from": 1,
+                "to": 2,
+                "start": 124.320625,
+                "end": 124.362292
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 124.403958,
+                "end": 124.445625
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 124.528958,
+                "end": 124.570625
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 124.612292,
+                "end": 124.653958
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 124.778958,
+                "end": 124.820625
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 124.862292,
+                "end": 124.903958
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 124.987292,
+                "end": 125.070625
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 125.112292,
+                "end": 125.153958
+              },
+              {
+                "from": 11,
+                "to": 12,
+                "start": 125.237292,
+                "end": 125.278958
+              },
+              {
+                "from": 12,
+                "to": 13,
+                "start": 125.320625,
+                "end": 125.362292
+              },
+              {
+                "from": 13,
+                "to": 14,
+                "start": 125.362292,
+                "end": 125.445625
+              },
+              {
+                "from": 14,
+                "to": 15,
+                "start": 125.487292,
+                "end": 125.570625
+              },
+              {
+                "from": 15,
+                "to": 16,
+                "start": 125.612292,
+                "end": 125.653958
+              },
+              {
+                "from": 16,
+                "to": 17,
+                "start": 125.737292,
+                "end": 125.778958
+              },
+              {
+                "from": 17,
+                "to": 18,
+                "start": 125.820625,
+                "end": 125.862292
+              },
+              {
+                "from": 18,
+                "to": 19,
+                "start": 125.903958,
+                "end": 125.945625
+              },
+              {
+                "from": 19,
+                "to": 20,
+                "start": 125.987292,
+                "end": 126.028958
+              }
+            ]
+          },
+          {
+            "row": 55,
+            "bilingualRow": 56,
+            "text": "（イキタイ イキタイ シアワセニイキタイ）",
+            "before": [
+              126.17,
+              128.003
+            ],
+            "after": [
+              126.278958,
+              127.820625
+            ],
+            "visualMarks": [
+              {
+                "glyphIndex": 0,
+                "sourceFrameStart": 5396,
+                "sourceFrameEnd": 5396,
+                "redPixelsAtThresholds": [
+                  231,
+                  231
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 252,
+                "selectedEndFrameBeforeGameBoundary": 5397
+              },
+              {
+                "glyphIndex": 1,
+                "sourceFrameStart": 5397,
+                "sourceFrameEnd": 5398,
+                "redPixelsAtThresholds": [
+                  131,
+                  399
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 409,
+                "selectedEndFrameBeforeGameBoundary": 5398
+              },
+              {
+                "glyphIndex": 2,
+                "sourceFrameStart": 5399,
+                "sourceFrameEnd": 5400,
+                "redPixelsAtThresholds": [
+                  76,
+                  353
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 387,
+                "selectedEndFrameBeforeGameBoundary": 5400
+              },
+              {
+                "glyphIndex": 3,
+                "sourceFrameStart": 5401,
+                "sourceFrameEnd": 5402,
+                "redPixelsAtThresholds": [
+                  200,
+                  249
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 249,
+                "selectedEndFrameBeforeGameBoundary": 5402
+              },
+              {
+                "glyphIndex": 4,
+                "sourceFrameStart": 5404,
+                "sourceFrameEnd": 5405,
+                "redPixelsAtThresholds": [
+                  47,
+                  259
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 260,
+                "selectedEndFrameBeforeGameBoundary": 5405
+              },
+              {
+                "glyphIndex": 5,
+                "sourceFrameStart": 5406,
+                "sourceFrameEnd": 5407,
+                "redPixelsAtThresholds": [
+                  233,
+                  397
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 399,
+                "selectedEndFrameBeforeGameBoundary": 5407
+              },
+              {
+                "glyphIndex": 6,
+                "sourceFrameStart": 5408,
+                "sourceFrameEnd": 5410,
+                "redPixelsAtThresholds": [
+                  91,
+                  377
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 381,
+                "selectedEndFrameBeforeGameBoundary": 5410
+              },
+              {
+                "glyphIndex": 7,
+                "sourceFrameStart": 5410,
+                "sourceFrameEnd": 5411,
+                "redPixelsAtThresholds": [
+                  83,
+                  251
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 251,
+                "selectedEndFrameBeforeGameBoundary": 5411
+              },
+              {
+                "glyphIndex": 8,
+                "sourceFrameStart": 5413,
+                "sourceFrameEnd": 5415,
+                "redPixelsAtThresholds": [
+                  118,
+                  266
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 269,
+                "selectedEndFrameBeforeGameBoundary": 5415
+              },
+              {
+                "glyphIndex": 9,
+                "sourceFrameStart": 5416,
+                "sourceFrameEnd": 5417,
+                "redPixelsAtThresholds": [
+                  171,
+                  297
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 297,
+                "selectedEndFrameBeforeGameBoundary": 5417
+              },
+              {
+                "glyphIndex": 10,
+                "sourceFrameStart": 5418,
+                "sourceFrameEnd": 5419,
+                "redPixelsAtThresholds": [
+                  136,
+                  329
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 329,
+                "selectedEndFrameBeforeGameBoundary": 5419
+              },
+              {
+                "glyphIndex": 11,
+                "sourceFrameStart": 5420,
+                "sourceFrameEnd": 5421,
+                "redPixelsAtThresholds": [
+                  151,
+                  390
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 407,
+                "selectedEndFrameBeforeGameBoundary": 5421
+              },
+              {
+                "glyphIndex": 12,
+                "sourceFrameStart": 5422,
+                "sourceFrameEnd": 5423,
+                "redPixelsAtThresholds": [
+                  93,
+                  258
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 272,
+                "selectedEndFrameBeforeGameBoundary": 5423
+              },
+              {
+                "glyphIndex": 13,
+                "sourceFrameStart": 5425,
+                "sourceFrameEnd": 5426,
+                "redPixelsAtThresholds": [
+                  130,
+                  264
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 264,
+                "selectedEndFrameBeforeGameBoundary": 5426
+              },
+              {
+                "glyphIndex": 14,
+                "sourceFrameStart": 5427,
+                "sourceFrameEnd": 5428,
+                "redPixelsAtThresholds": [
+                  225,
+                  374
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 383,
+                "selectedEndFrameBeforeGameBoundary": 5428
+              },
+              {
+                "glyphIndex": 15,
+                "sourceFrameStart": 5430,
+                "sourceFrameEnd": 5431,
+                "redPixelsAtThresholds": [
+                  259,
+                  384
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 384,
+                "selectedEndFrameBeforeGameBoundary": 5431
+              },
+              {
+                "glyphIndex": 16,
+                "sourceFrameStart": 5432,
+                "sourceFrameEnd": 5432,
+                "redPixelsAtThresholds": [
+                  261,
+                  261
+                ],
+                "inactiveRoiEvidence": "rep_top",
+                "redPixelsPlateau": 262,
+                "selectedEndFrameBeforeGameBoundary": 5433
+              }
+            ],
+            "words": [
+              {
+                "from": 1,
+                "to": 2,
+                "start": 126.278958,
+                "end": 126.320625
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 126.320625,
+                "end": 126.362292
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 126.403958,
+                "end": 126.445625
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 126.487292,
+                "end": 126.528958
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 126.612292,
+                "end": 126.653958
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 126.695625,
+                "end": 126.737292
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 126.778958,
+                "end": 126.862292
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 126.862292,
+                "end": 126.903958
+              },
+              {
+                "from": 11,
+                "to": 12,
+                "start": 126.987292,
+                "end": 127.070625
+              },
+              {
+                "from": 12,
+                "to": 13,
+                "start": 127.112292,
+                "end": 127.153958
+              },
+              {
+                "from": 13,
+                "to": 14,
+                "start": 127.195625,
+                "end": 127.237292
+              },
+              {
+                "from": 14,
+                "to": 15,
+                "start": 127.278958,
+                "end": 127.320625
+              },
+              {
+                "from": 15,
+                "to": 16,
+                "start": 127.362292,
+                "end": 127.403958
+              },
+              {
+                "from": 16,
+                "to": 17,
+                "start": 127.487292,
+                "end": 127.528958
+              },
+              {
+                "from": 17,
+                "to": 18,
+                "start": 127.570625,
+                "end": 127.612292
+              },
+              {
+                "from": 18,
+                "to": 19,
+                "start": 127.695625,
+                "end": 127.737292
+              },
+              {
+                "from": 19,
+                "to": 20,
+                "start": 127.778958,
+                "end": 127.820625
+              }
+            ]
+          },
+          {
+            "row": 56,
+            "bilingualRow": 57,
+            "text": "ワタシノナカシンドロウム",
+            "before": [
+              128.003,
+              128.972
+            ],
+            "after": [
+              128.028958,
+              128.972
+            ],
+            "visualMarks": [
+              {
+                "glyphIndex": 0,
+                "sourceFrameStart": 5438,
+                "sourceFrameEnd": 5461,
+                "redPixelsAtThresholds": [
+                  121,
+                  396
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 396,
+                "selectedEndFrameBeforeGameBoundary": 5441
+              },
+              {
+                "glyphIndex": 1,
+                "sourceFrameStart": 5441,
+                "sourceFrameEnd": 5442,
+                "redPixelsAtThresholds": [
+                  262,
+                  381
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 384,
+                "selectedEndFrameBeforeGameBoundary": 5442
+              },
+              {
+                "glyphIndex": 2,
+                "sourceFrameStart": 5442,
+                "sourceFrameEnd": 5443,
+                "redPixelsAtThresholds": [
+                  68,
+                  222
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 253,
+                "selectedEndFrameBeforeGameBoundary": 5443
+              },
+              {
+                "glyphIndex": 3,
+                "sourceFrameStart": 5445,
+                "sourceFrameEnd": 5446,
+                "redPixelsAtThresholds": [
+                  151,
+                  205
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 210,
+                "selectedEndFrameBeforeGameBoundary": 5446
+              },
+              {
+                "glyphIndex": 4,
+                "sourceFrameStart": 5447,
+                "sourceFrameEnd": 5447,
+                "redPixelsAtThresholds": [
+                  279,
+                  279
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 303,
+                "selectedEndFrameBeforeGameBoundary": 5448
+              },
+              {
+                "glyphIndex": 5,
+                "sourceFrameStart": 5449,
+                "sourceFrameEnd": 5450,
+                "redPixelsAtThresholds": [
+                  323,
+                  436
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 436,
+                "selectedEndFrameBeforeGameBoundary": 5450
+              },
+              {
+                "glyphIndex": 6,
+                "sourceFrameStart": 5450,
+                "sourceFrameEnd": 5451,
+                "redPixelsAtThresholds": [
+                  91,
+                  245
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 264,
+                "selectedEndFrameBeforeGameBoundary": 5451
+              },
+              {
+                "glyphIndex": 7,
+                "sourceFrameStart": 5452,
+                "sourceFrameEnd": 5453,
+                "redPixelsAtThresholds": [
+                  87,
+                  212
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 223,
+                "selectedEndFrameBeforeGameBoundary": 5453
+              },
+              {
+                "glyphIndex": 8,
+                "sourceFrameStart": 5454,
+                "sourceFrameEnd": 5456,
+                "redPixelsAtThresholds": [
+                  66,
+                  319
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 329,
+                "selectedEndFrameBeforeGameBoundary": 5456
+              },
+              {
+                "glyphIndex": 9,
+                "sourceFrameStart": 5456,
+                "sourceFrameEnd": 5458,
+                "redPixelsAtThresholds": [
+                  115,
+                  376
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 379,
+                "selectedEndFrameBeforeGameBoundary": 5458
+              },
+              {
+                "glyphIndex": 10,
+                "sourceFrameStart": 5458,
+                "sourceFrameEnd": 5460,
+                "redPixelsAtThresholds": [
+                  76,
+                  353
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 359,
+                "selectedEndFrameBeforeGameBoundary": 5460
+              },
+              {
+                "glyphIndex": 11,
+                "sourceFrameStart": 5460,
+                "sourceFrameEnd": 5460,
+                "redPixelsAtThresholds": [
+                  319,
+                  319
+                ],
+                "inactiveRoiEvidence": "final_bottom",
+                "redPixelsPlateau": 322,
+                "selectedEndFrameBeforeGameBoundary": 5461,
+                "clippedByExistingNextCueGameSeconds": 128.972
+              }
+            ],
+            "words": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 128.028958,
+                "end": 128.153958
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 128.153958,
+                "end": 128.195625
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "start": 128.195625,
+                "end": 128.237292
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "start": 128.320625,
+                "end": 128.362292
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "start": 128.403958,
+                "end": 128.445625
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "start": 128.487292,
+                "end": 128.528958
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "start": 128.528958,
+                "end": 128.570625
+              },
+              {
+                "from": 7,
+                "to": 8,
+                "start": 128.612292,
+                "end": 128.653958
+              },
+              {
+                "from": 8,
+                "to": 9,
+                "start": 128.695625,
+                "end": 128.778958
+              },
+              {
+                "from": 9,
+                "to": 10,
+                "start": 128.778958,
+                "end": 128.862292
+              },
+              {
+                "from": 10,
+                "to": 11,
+                "start": 128.862292,
+                "end": 128.945625
+              },
+              {
+                "from": 11,
+                "to": 12,
+                "start": 128.945625,
+                "end": 128.972
+              }
+            ]
+          }
+        ],
+        "remainingRows": [
+          {
+            "rows": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31
+            ],
+            "videoSourceSeconds": [
+              84.1,
+              92.8
+            ],
+            "reason": "实装中段与该视频录音对应，但该段影像只有快速抽象动画，没有相关日语卡拉字幕。"
+          }
+        ]
+      }
+    }
+  ]
+}
