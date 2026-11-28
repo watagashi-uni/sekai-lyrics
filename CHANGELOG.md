@@ -2,6 +2,10 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)。逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 在「说明与统计」标注生成时间和播放数据提交。
 
+## 2026-11-29
+
+- 全库核对错位注音和误入正文的行内读音，修正 78 首。《拝啓ドッペルゲンガー》把「エージェント」恢复为「代行者」的注音，并同步 LRC、双语资料与罗马音。保留原始逐句、逐字时间与特意使用的当て字。括号本身占用原有词点的行保留该段文字。[逐行复核](reports/word-timing-search-2026-11-29-inline-ruby.json)
+
 ## 2026-11-28
 
 - 《ジグソーパズル》按镜音レン实装音轨逐句复核。校正 25 行，其中 23 行的逐字起点提前 0.11–0.28 秒，并分别核对三次长音的起声。[延迟复核](reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json)
