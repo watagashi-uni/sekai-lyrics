@@ -1,0 +1,1054 @@
+{
+  "date": "2026-11-28",
+  "scope": "ザムザ 实装候选延迟与同唱录音复核。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 300,
+      "title": "ザムザ",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "no_delay_confirmed",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "446063275",
+              "title": "ザムザ",
+              "artists": [
+                "25時、ナイトコードで。"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002Mv2Te2mrkRf",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/446063275/source.words.json",
+              "rawSha256": "e53d0994de3f209efdb78cc977e3b7ba6f13f49ea8fa860246ac72e38d5cc3dc",
+              "decision": "historical_candidate",
+              "reason": "放回前个唱句及同一实际唱次后，未复现可采用的迟滞。",
+              "reviewPurpose": "existing_native_units_retained"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "tuNljG57psU",
+              "title": "ザムザ (feat. 宵崎奏 & 朝比奈まふゆ & 東雲絵名 & 暁山瑞希 & KAITO)",
+              "artists": [
+                "25時、ナイトコードで。",
+                "KAITO"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=tuNljG57psU",
+              "format": "正式同唱 WebM 音轨",
+              "hasLyricWordUnits": false,
+              "pulled": true,
+              "sha256": "3b3ee4998972578084374c8b9c30dd65eabdfa5fdb7ec660f92c7b5dccfb1fe7",
+              "decision": "verified_connected_singing_audio_control",
+              "reason": "读取对应实装唱次的同录音上下文。使用有前句的声学窗口测量本句首音。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "ad17d366fc6d4bb07c13dea1adab1c726adbccd2df53b560eb62bd466ca53c05",
+        "playbackAfterSha256": "ad17d366fc6d4bb07c13dea1adab1c726adbccd2df53b560eb62bd466ca53c05",
+        "vocalId": 757,
+        "assetbundle": "se_0300_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0300_01/se_0300_01.mp3",
+        "gameAudioSha256": "4204dc50edc768a92eac8026aa140d1b0ed7662025e0296365077ad6940151eb",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-symbol-cues.json"
+        ],
+        "method": "复用授权发行音源与真实游戏资产的波形剪辑相位，放入上一句和下一句词音复验。路过机筛起点的前句尾音不会计入本行延迟。",
+        "wholeRecordingWaveBands": {
+          "release": [
+            {
+              "target_start": 12.0,
+              "target_end": 68.0,
+              "source_start": 3.6549999999999994,
+              "source_end": 59.655,
+              "source_minus_target": -8.345,
+              "matched_windows": 54,
+              "median_score": 0.9002435,
+              "min_peak_margin": 0.07651199999999991
+            },
+            {
+              "target_start": 67.0,
+              "target_end": 122.0,
+              "source_start": 157.830313,
+              "source_end": 212.830313,
+              "source_minus_target": 90.830313,
+              "matched_windows": 52,
+              "median_score": 0.8949944999999999,
+              "min_peak_margin": 0.04879699999999998
+            }
+          ]
+        },
+        "localWaveformWindows": {
+          "release": [
+            {
+              "targetStart": 54.0,
+              "sourceMinusTarget": -8.344687,
+              "correlation": 0.897126,
+              "alternativeCorrelation": 0.583908
+            },
+            {
+              "targetStart": 55.0,
+              "sourceMinusTarget": -8.344687,
+              "correlation": 0.868739,
+              "alternativeCorrelation": 0.451465
+            },
+            {
+              "targetStart": 56.0,
+              "sourceMinusTarget": -8.344687,
+              "correlation": 0.842066,
+              "alternativeCorrelation": 0.399504
+            },
+            {
+              "targetStart": 57.0,
+              "sourceMinusTarget": -8.344687,
+              "correlation": 0.839413,
+              "alternativeCorrelation": 0.281744
+            },
+            {
+              "targetStart": 58.0,
+              "sourceMinusTarget": -8.344687,
+              "correlation": 0.873552,
+              "alternativeCorrelation": 0.278016
+            },
+            {
+              "targetStart": 78.0,
+              "sourceMinusTarget": 90.830313,
+              "correlation": 0.877572,
+              "alternativeCorrelation": 0.277977
+            },
+            {
+              "targetStart": 79.0,
+              "sourceMinusTarget": 90.830313,
+              "correlation": 0.89317,
+              "alternativeCorrelation": 0.271999
+            },
+            {
+              "targetStart": 80.0,
+              "sourceMinusTarget": 90.830313,
+              "correlation": 0.908582,
+              "alternativeCorrelation": 0.298769
+            },
+            {
+              "targetStart": 81.0,
+              "sourceMinusTarget": 90.830313,
+              "correlation": 0.916678,
+              "alternativeCorrelation": 0.311534
+            },
+            {
+              "targetStart": 82.0,
+              "sourceMinusTarget": 90.830313,
+              "correlation": 0.931291,
+              "alternativeCorrelation": 0.28691
+            }
+          ]
+        },
+        "waveSampleRate": 3200,
+        "waveWindowSeconds": 3,
+        "screenCandidates": [
+          {
+            "row": 14,
+            "previousText": "悪夢にどの指立ててやるべきかってね",
+            "targetText": "ズキズキズキ　『ズキズキズキ』",
+            "screenCandidate": {
+              "row": 14,
+              "currentStart": 56.547261,
+              "modelOnset": 55.662,
+              "displayMinusOnset": 0.885261,
+              "modelConfidence": 0.83042,
+              "jobId": "0300-757-sekai"
+            },
+            "currentPlaybackFirstWord": 56.547261,
+            "connectedAudio": [
+              {
+                "source": "game",
+                "sourceMinusGame": 0,
+                "gameWindow": [
+                  52.370000000000005,
+                  60.737294999999996
+                ],
+                "phraseRange": [
+                  56.5825,
+                  58.8625
+                ],
+                "firstThreePosteriorMean": 0.391,
+                "previousLastPhones": [
+                  [
+                    "t",
+                    55.2625,
+                    55.2825,
+                    0.519
+                  ],
+                  [
+                    "t",
+                    55.3025,
+                    55.4025,
+                    0.808
+                  ],
+                  [
+                    "e",
+                    55.4025,
+                    55.4625,
+                    0.608
+                  ],
+                  [
+                    "n",
+                    55.4625,
+                    55.7225,
+                    0.753
+                  ],
+                  [
+                    "e",
+                    55.7225,
+                    55.9625,
+                    0.647
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "z",
+                    56.5825,
+                    56.6625,
+                    0.537
+                  ],
+                  [
+                    "u",
+                    56.6625,
+                    56.6825,
+                    0.058
+                  ],
+                  [
+                    "k",
+                    56.6825,
+                    56.7825,
+                    0.577
+                  ],
+                  [
+                    "i",
+                    56.7825,
+                    56.8825,
+                    0.531
+                  ],
+                  [
+                    "z",
+                    56.9225,
+                    57.0425,
+                    0.437
+                  ],
+                  [
+                    "u",
+                    57.0425,
+                    57.0625,
+                    0.008
+                  ],
+                  [
+                    "k",
+                    57.0625,
+                    57.1625,
+                    0.647
+                  ],
+                  [
+                    "i",
+                    57.1625,
+                    57.2425,
+                    0.561
+                  ],
+                  [
+                    "z",
+                    57.3025,
+                    57.4025,
+                    0.395
+                  ],
+                  [
+                    "u",
+                    57.4025,
+                    57.4225,
+                    0.009
+                  ]
+                ]
+              },
+              {
+                "source": "game",
+                "sourceMinusGame": 0,
+                "gameWindow": [
+                  48.072189,
+                  58.929278999999994
+                ],
+                "phraseRange": [
+                  56.62469,
+                  58.90469
+                ],
+                "firstThreePosteriorMean": 0.234,
+                "previousLastPhones": [
+                  [
+                    "t",
+                    55.26469,
+                    55.30469,
+                    0.68
+                  ],
+                  [
+                    "t",
+                    55.32469,
+                    55.40469,
+                    0.781
+                  ],
+                  [
+                    "e",
+                    55.40469,
+                    55.46469,
+                    0.536
+                  ],
+                  [
+                    "n",
+                    55.46469,
+                    55.74469,
+                    0.803
+                  ],
+                  [
+                    "e",
+                    55.74469,
+                    55.94469,
+                    0.634
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "z",
+                    56.62469,
+                    56.64469,
+                    0.0
+                  ],
+                  [
+                    "u",
+                    56.66469,
+                    56.68469,
+                    0.002
+                  ],
+                  [
+                    "k",
+                    56.68469,
+                    56.80469,
+                    0.7
+                  ],
+                  [
+                    "i",
+                    56.80469,
+                    56.98469,
+                    0.738
+                  ],
+                  [
+                    "z",
+                    56.98469,
+                    57.00469,
+                    0.0
+                  ],
+                  [
+                    "u",
+                    57.00469,
+                    57.02469,
+                    0.0
+                  ],
+                  [
+                    "k",
+                    57.02469,
+                    57.18469,
+                    0.703
+                  ],
+                  [
+                    "i",
+                    57.18469,
+                    57.36469,
+                    0.716
+                  ],
+                  [
+                    "z",
+                    57.36469,
+                    57.38469,
+                    0.0
+                  ],
+                  [
+                    "u",
+                    57.38469,
+                    57.40469,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "source": "release",
+                "sourceMinusGame": -8.345,
+                "gameWindow": [
+                  52.370000000000005,
+                  60.737294999999996
+                ],
+                "phraseRange": [
+                  56.6025,
+                  58.8625
+                ],
+                "firstThreePosteriorMean": 0.477,
+                "previousLastPhones": [
+                  [
+                    "t",
+                    55.2625,
+                    55.2825,
+                    0.503
+                  ],
+                  [
+                    "t",
+                    55.3025,
+                    55.4025,
+                    0.801
+                  ],
+                  [
+                    "e",
+                    55.4025,
+                    55.4625,
+                    0.593
+                  ],
+                  [
+                    "n",
+                    55.4625,
+                    55.7425,
+                    0.783
+                  ],
+                  [
+                    "e",
+                    55.7425,
+                    55.9425,
+                    0.653
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "z",
+                    56.6025,
+                    56.6625,
+                    0.407
+                  ],
+                  [
+                    "u",
+                    56.6625,
+                    56.7225,
+                    0.386
+                  ],
+                  [
+                    "k",
+                    56.7225,
+                    56.7825,
+                    0.638
+                  ],
+                  [
+                    "i",
+                    56.7825,
+                    56.9025,
+                    0.533
+                  ],
+                  [
+                    "z",
+                    56.9425,
+                    57.0225,
+                    0.567
+                  ],
+                  [
+                    "u",
+                    57.0225,
+                    57.0825,
+                    0.421
+                  ],
+                  [
+                    "k",
+                    57.0825,
+                    57.1625,
+                    0.685
+                  ],
+                  [
+                    "i",
+                    57.1625,
+                    57.2625,
+                    0.54
+                  ],
+                  [
+                    "z",
+                    57.3025,
+                    57.4025,
+                    0.49
+                  ],
+                  [
+                    "u",
+                    57.4025,
+                    57.4425,
+                    0.35
+                  ]
+                ]
+              },
+              {
+                "source": "release",
+                "sourceMinusGame": -8.345,
+                "gameWindow": [
+                  48.072189,
+                  58.929278999999994
+                ],
+                "phraseRange": [
+                  56.62469,
+                  58.86469
+                ],
+                "firstThreePosteriorMean": 0.279,
+                "previousLastPhones": [
+                  [
+                    "t",
+                    55.26469,
+                    55.28469,
+                    0.583
+                  ],
+                  [
+                    "t",
+                    55.30469,
+                    55.40469,
+                    0.767
+                  ],
+                  [
+                    "e",
+                    55.40469,
+                    55.44469,
+                    0.576
+                  ],
+                  [
+                    "n",
+                    55.44469,
+                    55.72469,
+                    0.793
+                  ],
+                  [
+                    "e",
+                    55.72469,
+                    55.96469,
+                    0.644
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "z",
+                    56.62469,
+                    56.64469,
+                    0.007
+                  ],
+                  [
+                    "u",
+                    56.68469,
+                    56.70469,
+                    0.22
+                  ],
+                  [
+                    "k",
+                    56.70469,
+                    56.80469,
+                    0.611
+                  ],
+                  [
+                    "i",
+                    56.80469,
+                    56.96469,
+                    0.557
+                  ],
+                  [
+                    "z",
+                    56.96469,
+                    56.98469,
+                    0.007
+                  ],
+                  [
+                    "u",
+                    56.98469,
+                    57.08469,
+                    0.315
+                  ],
+                  [
+                    "k",
+                    57.08469,
+                    57.16469,
+                    0.636
+                  ],
+                  [
+                    "i",
+                    57.16469,
+                    57.34469,
+                    0.587
+                  ],
+                  [
+                    "z",
+                    57.34469,
+                    57.36469,
+                    0.014
+                  ],
+                  [
+                    "u",
+                    57.36469,
+                    57.44469,
+                    0.308
+                  ]
+                ]
+              }
+            ],
+            "decision": "55.662 秒仍在前句「かってね」。相同歌手实装／正式发行的「ズ」从约 56.58–56.64 开始，现首字 56.547。"
+          },
+          {
+            "row": 22,
+            "previousText": "だのに何故だろう今も ズキズキズキって",
+            "targetText": "林檎をかじるようにザザザムザ",
+            "screenCandidate": {
+              "row": 22,
+              "currentStart": 80.38933,
+              "modelOnset": 79.855,
+              "displayMinusOnset": 0.53433,
+              "modelConfidence": 0.82457,
+              "jobId": "0300-757-sekai"
+            },
+            "currentPlaybackFirstWord": 80.38933,
+            "connectedAudio": [
+              {
+                "source": "game",
+                "sourceMinusGame": 0,
+                "gameWindow": [
+                  75.470734,
+                  88.197396
+                ],
+                "phraseRange": [
+                  80.40323,
+                  83.42323
+                ],
+                "firstThreePosteriorMean": 0.464,
+                "previousLastPhones": [
+                  [
+                    "k",
+                    79.28323,
+                    79.38323,
+                    0.784
+                  ],
+                  [
+                    "i",
+                    79.38323,
+                    79.48323,
+                    0.576
+                  ],
+                  [
+                    "t",
+                    79.48323,
+                    79.74323,
+                    0.83
+                  ],
+                  [
+                    "t",
+                    79.90323,
+                    80.28323,
+                    0.347
+                  ],
+                  [
+                    "e",
+                    80.30323,
+                    80.32323,
+                    0.138
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "r",
+                    80.40323,
+                    80.48323,
+                    0.388
+                  ],
+                  [
+                    "i",
+                    80.48323,
+                    80.56323,
+                    0.576
+                  ],
+                  [
+                    "n",
+                    80.56323,
+                    80.66323,
+                    0.427
+                  ],
+                  [
+                    "g",
+                    80.66323,
+                    80.68323,
+                    0.002
+                  ],
+                  [
+                    "o",
+                    80.68323,
+                    80.82323,
+                    0.521
+                  ],
+                  [
+                    "o",
+                    80.84323,
+                    80.86323,
+                    0.219
+                  ],
+                  [
+                    "k",
+                    80.86323,
+                    81.02323,
+                    0.796
+                  ],
+                  [
+                    "a",
+                    81.02323,
+                    81.12323,
+                    0.801
+                  ],
+                  [
+                    "j",
+                    81.12323,
+                    81.24323,
+                    0.807
+                  ],
+                  [
+                    "i",
+                    81.24323,
+                    81.38323,
+                    0.833
+                  ]
+                ]
+              },
+              {
+                "source": "game",
+                "sourceMinusGame": 0,
+                "gameWindow": [
+                  71.56939299999999,
+                  83.820358
+                ],
+                "phraseRange": [
+                  80.40189,
+                  83.42189
+                ],
+                "firstThreePosteriorMean": 0.378,
+                "previousLastPhones": [
+                  [
+                    "k",
+                    79.28189,
+                    79.38189,
+                    0.595
+                  ],
+                  [
+                    "i",
+                    79.38189,
+                    79.50189,
+                    0.527
+                  ],
+                  [
+                    "t",
+                    79.50189,
+                    79.64189,
+                    0.601
+                  ],
+                  [
+                    "t",
+                    79.66189,
+                    79.68189,
+                    0.343
+                  ],
+                  [
+                    "e",
+                    79.68189,
+                    79.80189,
+                    0.502
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "r",
+                    80.40189,
+                    80.42189,
+                    0.276
+                  ],
+                  [
+                    "i",
+                    80.48189,
+                    80.54189,
+                    0.384
+                  ],
+                  [
+                    "n",
+                    80.54189,
+                    80.64189,
+                    0.473
+                  ],
+                  [
+                    "g",
+                    80.64189,
+                    80.66189,
+                    0.016
+                  ],
+                  [
+                    "o",
+                    80.66189,
+                    80.82189,
+                    0.482
+                  ],
+                  [
+                    "o",
+                    80.84189,
+                    80.86189,
+                    0.122
+                  ],
+                  [
+                    "k",
+                    80.86189,
+                    81.00189,
+                    0.587
+                  ],
+                  [
+                    "a",
+                    81.00189,
+                    81.10189,
+                    0.639
+                  ],
+                  [
+                    "j",
+                    81.10189,
+                    81.24189,
+                    0.674
+                  ],
+                  [
+                    "i",
+                    81.24189,
+                    81.38189,
+                    0.691
+                  ]
+                ]
+              },
+              {
+                "source": "release",
+                "sourceMinusGame": 90.830313,
+                "gameWindow": [
+                  75.470734,
+                  88.197396
+                ],
+                "phraseRange": [
+                  80.40323,
+                  83.42323
+                ],
+                "firstThreePosteriorMean": 0.45,
+                "previousLastPhones": [
+                  [
+                    "k",
+                    79.28323,
+                    79.40323,
+                    0.869
+                  ],
+                  [
+                    "i",
+                    79.40323,
+                    79.48323,
+                    0.518
+                  ],
+                  [
+                    "t",
+                    79.48323,
+                    79.72323,
+                    0.905
+                  ],
+                  [
+                    "t",
+                    79.74323,
+                    79.76323,
+                    0.355
+                  ],
+                  [
+                    "e",
+                    79.76323,
+                    79.94323,
+                    0.727
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "r",
+                    80.40323,
+                    80.46323,
+                    0.299
+                  ],
+                  [
+                    "i",
+                    80.46323,
+                    80.54323,
+                    0.646
+                  ],
+                  [
+                    "n",
+                    80.54323,
+                    80.64323,
+                    0.404
+                  ],
+                  [
+                    "g",
+                    80.64323,
+                    80.66323,
+                    0.001
+                  ],
+                  [
+                    "o",
+                    80.66323,
+                    80.82323,
+                    0.745
+                  ],
+                  [
+                    "o",
+                    80.84323,
+                    80.86323,
+                    0.128
+                  ],
+                  [
+                    "k",
+                    80.86323,
+                    81.00323,
+                    0.846
+                  ],
+                  [
+                    "a",
+                    81.00323,
+                    81.12323,
+                    0.892
+                  ],
+                  [
+                    "j",
+                    81.12323,
+                    81.26323,
+                    0.85
+                  ],
+                  [
+                    "i",
+                    81.26323,
+                    81.38323,
+                    0.88
+                  ]
+                ]
+              },
+              {
+                "source": "release",
+                "sourceMinusGame": 90.830313,
+                "gameWindow": [
+                  72.05,
+                  83.820358
+                ],
+                "phraseRange": [
+                  80.4225,
+                  83.4225
+                ],
+                "firstThreePosteriorMean": 0.386,
+                "previousLastPhones": [
+                  [
+                    "k",
+                    79.2825,
+                    79.3825,
+                    0.738
+                  ],
+                  [
+                    "i",
+                    79.3825,
+                    79.4825,
+                    0.493
+                  ],
+                  [
+                    "t",
+                    79.4825,
+                    79.7025,
+                    0.827
+                  ],
+                  [
+                    "t",
+                    79.7225,
+                    79.7425,
+                    0.306
+                  ],
+                  [
+                    "e",
+                    79.7425,
+                    79.8825,
+                    0.631
+                  ]
+                ],
+                "leadingPhones": [
+                  [
+                    "r",
+                    80.4225,
+                    80.4425,
+                    0.266
+                  ],
+                  [
+                    "i",
+                    80.4625,
+                    80.5425,
+                    0.457
+                  ],
+                  [
+                    "n",
+                    80.5425,
+                    80.6825,
+                    0.436
+                  ],
+                  [
+                    "g",
+                    80.6825,
+                    80.7025,
+                    0.002
+                  ],
+                  [
+                    "o",
+                    80.7025,
+                    80.8025,
+                    0.55
+                  ],
+                  [
+                    "o",
+                    80.8225,
+                    80.8425,
+                    0.202
+                  ],
+                  [
+                    "k",
+                    80.8425,
+                    81.0025,
+                    0.636
+                  ],
+                  [
+                    "a",
+                    81.0025,
+                    81.1025,
+                    0.708
+                  ],
+                  [
+                    "j",
+                    81.1025,
+                    81.2425,
+                    0.753
+                  ],
+                  [
+                    "i",
+                    81.2425,
+                    81.3825,
+                    0.767
+                  ]
+                ]
+              }
+            ],
+            "decision": "79.855 秒处于前句「ズキズキズキって」末段；实装和正式发行在后剪段同音素确定「林」约 80.402–80.403，现首字 80.389，不前移。"
+          }
+        ],
+        "inlineReview": "逐行比对当前播放的 UTF-16 区间，没有漏掉需要唱出的行内文字。",
+        "decision": "保留当前轴。"
+      }
+    }
+  ]
+}

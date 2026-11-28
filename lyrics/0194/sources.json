@@ -111,8 +111,6 @@
       "playbackRows": [
         0,
         8,
-        18,
-        19,
         20,
         21,
         22,
@@ -120,7 +118,6 @@
         24,
         25,
         26,
-        27,
         28,
         29,
         30,
@@ -131,8 +128,8 @@
         35,
         36
       ],
-      "wordUnits": 228,
-      "note": "DECO*27 正式原版为游戏内初音ミク声源。通过 16 个早段原有唱词的首单元与五处波形相位核对发行视频的前置时钟；原生时点按各段映射。末尾前四个「愛や厭」按原生实际出现逐个添加，QRC 未记录的尾段循环和叠唱保留原显示时间。",
+      "wordUnits": 188,
+      "note": "DECO*27 正式原版为游戏内初音ミク声源。通过 16 个早段原有唱词的首单元与五处波形相位核对发行视频的前置时钟；原生时点按各段映射。末尾前四个「愛や厭」按原生实际出现逐个添加，QRC 未记录的尾段循环和叠唱保留原显示时间。 第 18、19、27 行已换用默认团体同唱，见后续记录。",
       "evidence": "reports/word-timing-search-2026-11-27-native-recording-edits.json"
     },
     {
@@ -168,6 +165,58 @@
       "wordUnits": 1,
       "note": "实装同唱分色卡拉的第一个「ぁ」音组对应现行 ah~。只补剪辑前保留的该源组。第二声和片尾拟声不使用前一组时刻。",
       "alignmentEvidence": "reports/word-timing-search-2026-11-28-native-0194-ah-adlibs.json"
+    },
+    {
+      "usage": "逐句与逐字时间（默认团体演唱原生 QRC）",
+      "provider": "QQ音乐",
+      "recordId": "459855192",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0026ypHl0ocf3q",
+      "sourceFormat": "QRC",
+      "gameVocalId": 448,
+      "referenceAssetbundle": "se_0194_01",
+      "sharedPlaybackVocalId": 448,
+      "playbackRows": [
+        18,
+        19,
+        27
+      ],
+      "recordingMaps": [
+        {
+          "sourceRows": [
+            19,
+            20,
+            21
+          ],
+          "sourceMinusGameSeconds": -0.2825
+        },
+        {
+          "sourceRows": [
+            51
+          ],
+          "sourceMinusGameSeconds": 84.81
+        }
+      ],
+      "evidence": "reports/word-timing-search-2026-11-28-0194-context-delay-review.json",
+      "note": "用同组官方专辑波形确认两个局部相位。第三段独立两声「だから」中的长句使用发行的第二个唱次。此前同位置的初音原唱 QRC 保留历史依据。",
+      "wordUnits": 40
+    },
+    {
+      "usage": "历史逐字时间轴（已换用默认团体原生 QRC）",
+      "provider": "QQ音乐",
+      "recordId": "108344841",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000qiToY03CMRk",
+      "sourceFormat": "QRC",
+      "gameVocalId": 447,
+      "sharedPlaybackVocalId": 448,
+      "playbackRows": [
+        18,
+        19,
+        27
+      ],
+      "wordUnits": 40,
+      "note": "此前与共用轴对应的三行已换用默认团体同唱的原生时间。",
+      "evidence": "reports/word-timing-search-2026-11-27-native-recording-edits.json",
+      "supersededBy": "reports/word-timing-search-2026-11-28-0194-context-delay-review.json"
     }
   ]
 }

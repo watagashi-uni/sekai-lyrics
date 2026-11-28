@@ -1,0 +1,2420 @@
+{
+  "date": "2026-11-28",
+  "scope": "パメラ的实装逐字起声复核",
+  "songs": [
+    {
+      "musicId": 653,
+      "title": "パメラ",
+      "wordTimingSearch": true,
+      "adoptedWordLines": 4,
+      "adoptedWordUnits": 4,
+      "delayReviewStatus": "clock_corrected",
+      "providers": {
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "パメラ",
+              "requestUrl": "https://kara.moe/api/karas/search?filter=%E3%83%91%E3%83%A1%E3%83%A9&size=50",
+              "status": "ok_empty",
+              "resultCount": 0,
+              "queryResponseSha256": "f34bfc265968f7766d293b52ee6d1b9b04108611ec7e63cc9e68264504d26783"
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": []
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "パメラ piapro バルーン inst 公式配布",
+              "status": "ok",
+              "candidateIds": [
+                "CS96"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "CS96",
+              "title": "パメラ",
+              "artists": [
+                "バルーン",
+                "flower"
+              ],
+              "source_url": "https://piapro.jp/t/CS96",
+              "format": "author instrumental MP3",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "reason": "实际取得作者公开播放伴奏，用同相扣除 720 至 2,000 Hz 一带的伴奏，结合整段残差和上下文确定四次独立起声。",
+              "decision": "vocal_clock_isolation",
+              "evidence": "reports/word-timing-search-2026-11-28-0653-context-delay-review.json",
+              "sha256": "4634a4c041f15892ec2bfa664b7470a088805dba1c95d1a12de5a508f88b5267",
+              "mediaUrl": "https://cdn.piapro.jp/mp3_a/pu/pu5j5363hlnce6d2_20211015004838_audition.mp3"
+            }
+          ],
+          "reviewedSavedRecords": []
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "パメラ バルーン flower 公式 プロセカ カラオケ パメラ ah 眩暈",
+              "status": "ok",
+              "candidateIds": [
+                "-DvNu0Y-81g",
+                "z068JJKf9XQ"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "z068JJKf9XQ",
+              "title": "パメラ",
+              "artists": [
+                "バルーン",
+                "flower"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=z068JJKf9XQ",
+              "format": "publisher audio",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "reason": "同一花声正式发行；48 秒等前段相位和游戏展开，原生 QRC 正文用此时钟。",
+              "decision": "recording_crosscheck",
+              "evidence": "reports/word-timing-search-2026-11-28-0653-context-delay-review.json",
+              "sha256": "ff00db5e287941d137730d40882c420511c297d1b56d7c6e8a1e57ea5fb865c1"
+            }
+          ],
+          "reviewedSavedRecords": [
+            {
+              "id": "-DvNu0Y-81g",
+              "title": "パメラ",
+              "artists": [
+                "バルーン",
+                "flower"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=-DvNu0Y-81g",
+              "format": "publisher video description",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "reason": "作者视频说明的文字省略四个 ah；同一正式发行声轨和官方伴奏已经实测。",
+              "decision": "text_index_only",
+              "evidence": "reports/word-timing-search-2026-11-28-0653-context-delay-review.json"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "331904572",
+              "title": "パメラ",
+              "artists": [
+                "バルーン",
+                "flower"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0047BFq72S3J2G",
+              "format": "QRC",
+              "status": "ok",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "sha256": "9dd1782635e14f2b334545f0b999f2d6d94b4bb15eede03a51a0309bd48c2ed4",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0653/evidence/round3-candidate/source.native-words.json",
+              "decision": "adopted_additional_units",
+              "reason": "本曲实装为正式 flower 原唱。采用同一花声正式专辑与实装的固定波形相位，旧词点为开头锚。后段 QRC 按实际唱次取 raw 37–45。现有四处 ah 保留原文字和已有显示时间，因 QQ 正文没有独立的 ah 单元而不赋时。",
+              "additionalCandidateLexicalUnits": 248
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackAfterSha256": "91d21bc0beec7776d5b915699d5fa9e72b0ea6c4ac9ac996b90dfcf0c85f0b2e",
+        "gameVocalId": 1210,
+        "gameAssetbundle": "vs_0653_01",
+        "delayReviewStatus": "clock_corrected",
+        "rowIndexOrigin": 0,
+        "playbackBeforeSha256": "2ccf76533106bd1e2ea53c0fbd4a5b34a4ff3ac9a7deff811666e97ca921386e",
+        "adopted": [
+          {
+            "row": 0,
+            "beforeCueStart": 36.6,
+            "beforeDisplayStart": 35.78,
+            "afterCueStart": 35.773,
+            "addedWord": {
+              "from": 0,
+              "to": 2,
+              "start": 35.773,
+              "end": 36.312
+            }
+          },
+          {
+            "row": 1,
+            "beforeCueStart": 42.682,
+            "beforeDisplayStart": 42.15,
+            "afterCueStart": 42.283,
+            "addedWord": {
+              "from": 0,
+              "to": 2,
+              "start": 42.283,
+              "end": 42.794
+            }
+          },
+          {
+            "row": 3,
+            "beforeCueStart": 55.1,
+            "beforeDisplayStart": 55.1,
+            "afterCueStart": 55.315,
+            "addedWord": {
+              "from": 0,
+              "to": 2,
+              "start": 55.315,
+              "end": 55.755
+            }
+          },
+          {
+            "row": 5,
+            "beforeCueStart": 61.84,
+            "beforeDisplayStart": 61.61,
+            "afterCueStart": 61.702,
+            "addedWord": {
+              "from": 0,
+              "to": 2,
+              "start": 61.702,
+              "end": 62.102
+            }
+          }
+        ],
+        "scope": "两处缺开头 ah 的旧逐字峰同其他两次 ah 一起复核，另复核 r9 的首词。",
+        "method": "先按发行和实装同相确认唱次，然后在各份录音分别扣除作者伴奏，比较独立持续声的时域及分频段包络并检查邻接词起声。渲染按整个短气口计 1 个单元，不把 a 与 h 拆开。",
+        "rows": [
+          {
+            "row": 0,
+            "currentLineStart": 35.773,
+            "currentFirstUnit": 35.773,
+            "historicOnset": null,
+            "probes": [
+              {
+                "source": "game",
+                "context": "connected",
+                "window": [
+                  35.46,
+                  45.187000000000005
+                ],
+                "windowTargetRow": 0,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    35.7725,
+                    36.3525,
+                    0.682
+                  ],
+                  [
+                    "h",
+                    36.3525,
+                    36.3725,
+                    0.0
+                  ],
+                  [
+                    "n",
+                    36.3725,
+                    36.4525,
+                    0.6
+                  ],
+                  [
+                    "a",
+                    36.4525,
+                    36.5725,
+                    0.631
+                  ],
+                  [
+                    "g",
+                    36.5725,
+                    36.5925,
+                    0.104
+                  ],
+                  [
+                    "a",
+                    36.5925,
+                    36.7125,
+                    0.641
+                  ],
+                  [
+                    "i",
+                    36.7125,
+                    36.7325,
+                    0.002
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 1,
+                    "t0": 42.2925,
+                    "t1": 44.9925
+                  }
+                ],
+                "fitScore": -0.6831
+              },
+              {
+                "source": "game",
+                "context": "targeted",
+                "window": [
+                  35.46,
+                  41.963
+                ],
+                "windowTargetRow": 0,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    35.7725,
+                    36.3525,
+                    0.778
+                  ],
+                  [
+                    "h",
+                    36.3525,
+                    36.3725,
+                    0.0
+                  ],
+                  [
+                    "n",
+                    36.3725,
+                    36.4525,
+                    0.671
+                  ],
+                  [
+                    "a",
+                    36.4525,
+                    36.5725,
+                    0.656
+                  ],
+                  [
+                    "g",
+                    36.5725,
+                    36.5925,
+                    0.178
+                  ],
+                  [
+                    "a",
+                    36.5925,
+                    36.7125,
+                    0.662
+                  ],
+                  [
+                    "i",
+                    36.7125,
+                    36.7325,
+                    0.001
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.7337
+              },
+              {
+                "source": "release",
+                "context": "connected",
+                "window": [
+                  35.46,
+                  45.187000000000005
+                ],
+                "windowTargetRow": 0,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    35.7725,
+                    36.3525,
+                    0.696
+                  ],
+                  [
+                    "h",
+                    36.3525,
+                    36.3725,
+                    0.0
+                  ],
+                  [
+                    "n",
+                    36.3725,
+                    36.4325,
+                    0.554
+                  ],
+                  [
+                    "a",
+                    36.4325,
+                    36.5725,
+                    0.593
+                  ],
+                  [
+                    "g",
+                    36.5725,
+                    36.5925,
+                    0.097
+                  ],
+                  [
+                    "a",
+                    36.5925,
+                    36.7125,
+                    0.63
+                  ],
+                  [
+                    "i",
+                    36.7125,
+                    36.7325,
+                    0.002
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 1,
+                    "t0": 42.2925,
+                    "t1": 45.0125
+                  }
+                ],
+                "fitScore": -0.681
+              },
+              {
+                "source": "release",
+                "context": "targeted",
+                "window": [
+                  35.46,
+                  41.963
+                ],
+                "windowTargetRow": 0,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    35.7725,
+                    36.3725,
+                    0.812
+                  ],
+                  [
+                    "h",
+                    36.3725,
+                    36.3925,
+                    0.0
+                  ],
+                  [
+                    "n",
+                    36.3925,
+                    36.4525,
+                    0.694
+                  ],
+                  [
+                    "a",
+                    36.4525,
+                    36.5725,
+                    0.678
+                  ],
+                  [
+                    "g",
+                    36.5725,
+                    36.5925,
+                    0.08
+                  ],
+                  [
+                    "a",
+                    36.5925,
+                    36.7125,
+                    0.713
+                  ],
+                  [
+                    "i",
+                    36.7125,
+                    36.7325,
+                    0.001
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.7283
+              }
+            ],
+            "assessment": "句前 35.77 秒左右独立持续声，36.305 秒前仍有共振，约 36.335 秒跌入低点；36.365 秒接原生「長」。"
+          },
+          {
+            "row": 1,
+            "currentLineStart": 42.283,
+            "currentFirstUnit": 42.283,
+            "historicOnset": null,
+            "probes": [
+              {
+                "source": "game",
+                "context": "connected",
+                "window": [
+                  35.65,
+                  48.372
+                ],
+                "windowTargetRow": 1,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    42.2825,
+                    42.8625,
+                    0.834
+                  ],
+                  [
+                    "h",
+                    42.8625,
+                    42.8825,
+                    0.133
+                  ],
+                  [
+                    "c",
+                    42.8825,
+                    42.9025,
+                    0.414
+                  ],
+                  [
+                    "h",
+                    42.9025,
+                    42.9625,
+                    0.606
+                  ],
+                  [
+                    "i",
+                    42.9625,
+                    43.0425,
+                    0.634
+                  ],
+                  [
+                    "k",
+                    43.0425,
+                    43.1425,
+                    0.755
+                  ],
+                  [
+                    "a",
+                    43.1425,
+                    43.2625,
+                    0.786
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 0,
+                    "t0": 35.7625,
+                    "t1": 41.8825
+                  },
+                  {
+                    "row": 2,
+                    "t0": 45.2825,
+                    "t1": 48.2425
+                  }
+                ],
+                "fitScore": -0.7038
+              },
+              {
+                "source": "game",
+                "context": "targeted",
+                "window": [
+                  41.83,
+                  45.237
+                ],
+                "windowTargetRow": 1,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    42.2625,
+                    42.8425,
+                    0.844
+                  ],
+                  [
+                    "h",
+                    42.8425,
+                    42.8625,
+                    0.242
+                  ],
+                  [
+                    "c",
+                    42.8625,
+                    42.8825,
+                    0.4
+                  ],
+                  [
+                    "h",
+                    42.8825,
+                    42.9425,
+                    0.575
+                  ],
+                  [
+                    "i",
+                    42.9425,
+                    43.0225,
+                    0.541
+                  ],
+                  [
+                    "k",
+                    43.0225,
+                    43.1225,
+                    0.668
+                  ],
+                  [
+                    "a",
+                    43.1225,
+                    43.2225,
+                    0.696
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.6665
+              },
+              {
+                "source": "release",
+                "context": "connected",
+                "window": [
+                  35.65,
+                  48.372
+                ],
+                "windowTargetRow": 1,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    42.2825,
+                    42.8625,
+                    0.866
+                  ],
+                  [
+                    "h",
+                    42.8625,
+                    42.8825,
+                    0.162
+                  ],
+                  [
+                    "c",
+                    42.8825,
+                    42.9225,
+                    0.55
+                  ],
+                  [
+                    "h",
+                    42.9225,
+                    42.9625,
+                    0.69
+                  ],
+                  [
+                    "i",
+                    42.9625,
+                    43.0425,
+                    0.639
+                  ],
+                  [
+                    "k",
+                    43.0425,
+                    43.1625,
+                    0.812
+                  ],
+                  [
+                    "a",
+                    43.1625,
+                    43.2625,
+                    0.831
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 0,
+                    "t0": 35.7625,
+                    "t1": 41.9025
+                  },
+                  {
+                    "row": 2,
+                    "t0": 45.2825,
+                    "t1": 48.2825
+                  }
+                ],
+                "fitScore": -0.6604
+              },
+              {
+                "source": "release",
+                "context": "targeted",
+                "window": [
+                  41.83,
+                  45.237
+                ],
+                "windowTargetRow": 1,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    42.3025,
+                    42.8425,
+                    0.756
+                  ],
+                  [
+                    "h",
+                    42.8425,
+                    42.8625,
+                    0.322
+                  ],
+                  [
+                    "c",
+                    42.8625,
+                    42.8825,
+                    0.375
+                  ],
+                  [
+                    "h",
+                    42.8825,
+                    42.9225,
+                    0.465
+                  ],
+                  [
+                    "i",
+                    42.9225,
+                    43.0225,
+                    0.448
+                  ],
+                  [
+                    "k",
+                    43.0225,
+                    43.1225,
+                    0.442
+                  ],
+                  [
+                    "a",
+                    43.1225,
+                    43.2225,
+                    0.599
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.7292
+              }
+            ],
+            "assessment": "42.28–42.38 秒是上下文检测的强元音区，发声残差在 42.7 秒逐渐衰减，到42.82 秒很弱；现有「近」单元随后开始。"
+          },
+          {
+            "row": 3,
+            "currentLineStart": 55.315,
+            "currentFirstUnit": 55.315,
+            "historicOnset": {
+              "row": 3,
+              "currentStart": 55.863,
+              "modelOnset": 55.1,
+              "displayMinusOnset": 0.763,
+              "modelConfidence": 0.89557,
+              "jobId": "0653-1210-vocaloid"
+            },
+            "probes": [
+              {
+                "source": "game",
+                "context": "connected",
+                "window": [
+                  54.78,
+                  61.43
+                ],
+                "windowTargetRow": 3,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    55.2925,
+                    55.7725,
+                    0.646
+                  ],
+                  [
+                    "h",
+                    55.7725,
+                    55.7925,
+                    0.002
+                  ],
+                  [
+                    "m",
+                    55.7925,
+                    55.8725,
+                    0.334
+                  ],
+                  [
+                    "e",
+                    55.8725,
+                    55.9925,
+                    0.453
+                  ],
+                  [
+                    "m",
+                    55.9925,
+                    56.0725,
+                    0.463
+                  ],
+                  [
+                    "a",
+                    56.0725,
+                    56.1125,
+                    0.365
+                  ],
+                  [
+                    "i",
+                    56.1125,
+                    56.2325,
+                    0.336
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 4,
+                    "t0": 56.5925,
+                    "t1": 61.2925
+                  }
+                ],
+                "fitScore": -0.8474
+              },
+              {
+                "source": "game",
+                "context": "targeted",
+                "window": [
+                  54.78,
+                  56.819
+                ],
+                "windowTargetRow": 3,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    55.3525,
+                    55.7725,
+                    0.294
+                  ],
+                  [
+                    "h",
+                    55.7725,
+                    55.7925,
+                    0.002
+                  ],
+                  [
+                    "m",
+                    55.7925,
+                    55.9125,
+                    0.283
+                  ],
+                  [
+                    "e",
+                    55.9125,
+                    56.0125,
+                    0.352
+                  ],
+                  [
+                    "m",
+                    56.0125,
+                    56.1125,
+                    0.344
+                  ],
+                  [
+                    "a",
+                    56.1125,
+                    56.1925,
+                    0.293
+                  ],
+                  [
+                    "i",
+                    56.1925,
+                    56.2925,
+                    0.255
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -1.2992
+              },
+              {
+                "source": "release",
+                "context": "connected",
+                "window": [
+                  54.78,
+                  61.43
+                ],
+                "windowTargetRow": 3,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    55.3125,
+                    55.7725,
+                    0.621
+                  ],
+                  [
+                    "h",
+                    55.7725,
+                    55.7925,
+                    0.002
+                  ],
+                  [
+                    "m",
+                    55.7925,
+                    55.8725,
+                    0.407
+                  ],
+                  [
+                    "e",
+                    55.8725,
+                    55.9725,
+                    0.447
+                  ],
+                  [
+                    "m",
+                    55.9725,
+                    56.0725,
+                    0.525
+                  ],
+                  [
+                    "a",
+                    56.0725,
+                    56.1125,
+                    0.399
+                  ],
+                  [
+                    "i",
+                    56.1125,
+                    56.2125,
+                    0.388
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 4,
+                    "t0": 56.6125,
+                    "t1": 61.3125
+                  }
+                ],
+                "fitScore": -0.821
+              },
+              {
+                "source": "release",
+                "context": "targeted",
+                "window": [
+                  54.78,
+                  56.819
+                ],
+                "windowTargetRow": 3,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    55.3525,
+                    55.7725,
+                    0.304
+                  ],
+                  [
+                    "h",
+                    55.7725,
+                    55.7925,
+                    0.002
+                  ],
+                  [
+                    "m",
+                    55.7925,
+                    55.9125,
+                    0.286
+                  ],
+                  [
+                    "e",
+                    55.9125,
+                    55.9925,
+                    0.315
+                  ],
+                  [
+                    "m",
+                    55.9925,
+                    56.1125,
+                    0.291
+                  ],
+                  [
+                    "a",
+                    56.1125,
+                    56.1925,
+                    0.28
+                  ],
+                  [
+                    "i",
+                    56.1925,
+                    56.2925,
+                    0.204
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -1.3693
+              }
+            ],
+            "assessment": "55.10 秒历史值只是行预置，残差和两份录音 CTC 稳定支持其后的独立持续声，选 55.315–55.755。现有「眩暈」首字保留 55.863 秒。"
+          },
+          {
+            "row": 5,
+            "currentLineStart": 61.702,
+            "currentFirstUnit": 61.702,
+            "historicOnset": {
+              "row": 5,
+              "currentStart": 62.383,
+              "modelOnset": 61.84,
+              "displayMinusOnset": 0.543,
+              "modelConfidence": 0.888,
+              "jobId": "0653-1210-vocaloid"
+            },
+            "probes": [
+              {
+                "source": "game",
+                "context": "connected",
+                "window": [
+                  56.509,
+                  69.048
+                ],
+                "windowTargetRow": 5,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    61.7015,
+                    62.1215,
+                    0.575
+                  ],
+                  [
+                    "h",
+                    62.1215,
+                    62.1615,
+                    0.318
+                  ],
+                  [
+                    "m",
+                    62.2815,
+                    62.4015,
+                    0.718
+                  ],
+                  [
+                    "a",
+                    62.4015,
+                    62.5415,
+                    0.603
+                  ],
+                  [
+                    "b",
+                    62.5415,
+                    62.5615,
+                    0.014
+                  ],
+                  [
+                    "a",
+                    62.5615,
+                    62.7015,
+                    0.622
+                  ],
+                  [
+                    "t",
+                    62.7015,
+                    62.7615,
+                    0.457
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 4,
+                    "t0": 56.5215,
+                    "t1": 61.2815
+                  },
+                  {
+                    "row": 6,
+                    "t0": 68.0815,
+                    "t1": 69.0415
+                  }
+                ],
+                "fitScore": -0.8475
+              },
+              {
+                "source": "game",
+                "context": "targeted",
+                "window": [
+                  61.29,
+                  67.421
+                ],
+                "windowTargetRow": 5,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "a",
+                    61.6825,
+                    62.1425,
+                    0.554
+                  ],
+                  [
+                    "h",
+                    62.1425,
+                    62.1625,
+                    0.077
+                  ],
+                  [
+                    "m",
+                    62.2825,
+                    62.4025,
+                    0.527
+                  ],
+                  [
+                    "a",
+                    62.4025,
+                    62.5425,
+                    0.447
+                  ],
+                  [
+                    "b",
+                    62.5425,
+                    62.5625,
+                    0.004
+                  ],
+                  [
+                    "a",
+                    62.5625,
+                    62.7225,
+                    0.419
+                  ],
+                  [
+                    "t",
+                    62.7225,
+                    62.7625,
+                    0.347
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.9404
+              },
+              {
+                "source": "release",
+                "context": "connected",
+                "window": [
+                  56.509,
+                  69.048
+                ],
+                "windowTargetRow": 5,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    61.7015,
+                    62.1015,
+                    0.577
+                  ],
+                  [
+                    "h",
+                    62.1015,
+                    62.1615,
+                    0.405
+                  ],
+                  [
+                    "m",
+                    62.2815,
+                    62.3615,
+                    0.692
+                  ],
+                  [
+                    "a",
+                    62.3615,
+                    62.3815,
+                    0.286
+                  ],
+                  [
+                    "b",
+                    62.3815,
+                    62.4015,
+                    0.031
+                  ],
+                  [
+                    "a",
+                    62.4015,
+                    62.5015,
+                    0.633
+                  ],
+                  [
+                    "t",
+                    62.5015,
+                    62.5815,
+                    0.438
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 4,
+                    "t0": 56.5415,
+                    "t1": 61.2815
+                  },
+                  {
+                    "row": 6,
+                    "t0": 68.1015,
+                    "t1": 69.0415
+                  }
+                ],
+                "fitScore": -0.8322
+              },
+              {
+                "source": "release",
+                "context": "targeted",
+                "window": [
+                  61.29,
+                  67.421
+                ],
+                "windowTargetRow": 5,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "a",
+                    61.7425,
+                    62.1225,
+                    0.363
+                  ],
+                  [
+                    "h",
+                    62.1225,
+                    62.1425,
+                    0.029
+                  ],
+                  [
+                    "m",
+                    62.2625,
+                    62.4025,
+                    0.363
+                  ],
+                  [
+                    "a",
+                    62.4025,
+                    62.5425,
+                    0.297
+                  ],
+                  [
+                    "b",
+                    62.5425,
+                    62.5625,
+                    0.004
+                  ],
+                  [
+                    "a",
+                    62.5625,
+                    62.7025,
+                    0.261
+                  ],
+                  [
+                    "t",
+                    62.7025,
+                    62.7625,
+                    0.328
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -1.0175
+              }
+            ],
+            "assessment": "61.7 秒开始有独立拖音，62.10 秒左右衰落，随后「瞬」口型可独立识别。旧 61.84 秒的尖峰属于缺失的 ah。"
+          },
+          {
+            "row": 9,
+            "currentLineStart": 71.64,
+            "currentFirstUnit": 71.693,
+            "historicOnset": {
+              "row": 9,
+              "currentStart": 71.693,
+              "modelOnset": 71.061,
+              "displayMinusOnset": 0.632,
+              "modelConfidence": 0.86629,
+              "jobId": "0653-1210-vocaloid"
+            },
+            "probes": [
+              {
+                "source": "game",
+                "context": "connected",
+                "window": [
+                  69.42800000000001,
+                  76.529
+                ],
+                "windowTargetRow": 9,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "k",
+                    71.6405,
+                    71.7005,
+                    0.389
+                  ],
+                  [
+                    "u",
+                    71.7005,
+                    71.8205,
+                    0.689
+                  ],
+                  [
+                    "m",
+                    71.8205,
+                    71.9005,
+                    0.666
+                  ],
+                  [
+                    "o",
+                    71.9005,
+                    72.0205,
+                    0.624
+                  ],
+                  [
+                    "g",
+                    72.0205,
+                    72.1005,
+                    0.552
+                  ],
+                  [
+                    "a",
+                    72.1005,
+                    72.2205,
+                    0.741
+                  ],
+                  [
+                    "k",
+                    72.2205,
+                    72.3405,
+                    0.79
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 8,
+                    "t0": 69.4405,
+                    "t1": 71.4205
+                  },
+                  {
+                    "row": 10,
+                    "t0": 74.8605,
+                    "t1": 76.3005
+                  }
+                ],
+                "fitScore": -1.0449
+              },
+              {
+                "source": "game",
+                "context": "targeted",
+                "window": [
+                  71.32000000000001,
+                  74.792
+                ],
+                "windowTargetRow": 9,
+                "sourceMinusGame": 0,
+                "phoneFit": [
+                  [
+                    "k",
+                    71.3325,
+                    71.3525,
+                    0.026
+                  ],
+                  [
+                    "u",
+                    71.6325,
+                    71.8125,
+                    0.572
+                  ],
+                  [
+                    "m",
+                    71.8125,
+                    71.8925,
+                    0.527
+                  ],
+                  [
+                    "o",
+                    71.8925,
+                    72.0125,
+                    0.504
+                  ],
+                  [
+                    "g",
+                    72.0125,
+                    72.0725,
+                    0.387
+                  ],
+                  [
+                    "a",
+                    72.0725,
+                    72.2125,
+                    0.683
+                  ],
+                  [
+                    "k",
+                    72.2125,
+                    72.3125,
+                    0.663
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.8964
+              },
+              {
+                "source": "release",
+                "context": "connected",
+                "window": [
+                  69.42800000000001,
+                  76.529
+                ],
+                "windowTargetRow": 9,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "k",
+                    71.6405,
+                    71.7005,
+                    0.277
+                  ],
+                  [
+                    "u",
+                    71.7005,
+                    71.8205,
+                    0.642
+                  ],
+                  [
+                    "m",
+                    71.8205,
+                    71.9005,
+                    0.644
+                  ],
+                  [
+                    "o",
+                    71.9005,
+                    72.0005,
+                    0.603
+                  ],
+                  [
+                    "g",
+                    72.0005,
+                    72.1005,
+                    0.598
+                  ],
+                  [
+                    "a",
+                    72.1005,
+                    72.2005,
+                    0.694
+                  ],
+                  [
+                    "k",
+                    72.2005,
+                    72.3405,
+                    0.768
+                  ]
+                ],
+                "neighborBoundaries": [
+                  {
+                    "row": 8,
+                    "t0": 69.4405,
+                    "t1": 71.3805
+                  },
+                  {
+                    "row": 10,
+                    "t0": 74.8405,
+                    "t1": 76.2805
+                  }
+                ],
+                "fitScore": -1.0589
+              },
+              {
+                "source": "release",
+                "context": "targeted",
+                "window": [
+                  71.32000000000001,
+                  74.792
+                ],
+                "windowTargetRow": 9,
+                "sourceMinusGame": -8.760938,
+                "phoneFit": [
+                  [
+                    "k",
+                    71.3325,
+                    71.3525,
+                    0.028
+                  ],
+                  [
+                    "u",
+                    71.6325,
+                    71.8125,
+                    0.606
+                  ],
+                  [
+                    "m",
+                    71.8125,
+                    71.9125,
+                    0.58
+                  ],
+                  [
+                    "o",
+                    71.9125,
+                    72.0125,
+                    0.534
+                  ],
+                  [
+                    "g",
+                    72.0125,
+                    72.0925,
+                    0.427
+                  ],
+                  [
+                    "a",
+                    72.0925,
+                    72.2125,
+                    0.699
+                  ],
+                  [
+                    "k",
+                    72.2125,
+                    72.3125,
+                    0.654
+                  ]
+                ],
+                "neighborBoundaries": [],
+                "fitScore": -0.9053
+              }
+            ],
+            "assessment": "连同相邻歌词解出「雲」从 71.6405 秒进入、71.7005 秒附近出元音。当前原生轴 71.693 秒；71.061 秒仍是前句。"
+          }
+        ],
+        "verifiedWaveformBands": [
+          {
+            "g0": 9.0,
+            "g1": 94.0,
+            "s-g": -8.760938,
+            "median": 0.928508,
+            "count": 83
+          },
+          {
+            "g0": 92.0,
+            "g1": 101.0,
+            "s-g": 43.130938,
+            "median": 0.899207,
+            "count": 7
+          },
+          {
+            "g0": 99.0,
+            "g1": 138.0,
+            "s-g": 56.10375,
+            "median": 0.968733,
+            "count": 37
+          }
+        ],
+        "instrumentalPhase": {
+          "game": {
+            "instrumentalMinusTarget": -8.173905999999999,
+            "instrumentalSha256": "4634a4c041f15892ec2bfa664b7470a088805dba1c95d1a12de5a508f88b5267",
+            "targetSha256": "149905b32d61e5983550a78b36516c711735c4dc49627d759f6a5173be834440",
+            "evidence": [
+              {
+                "targetStart": 33.0,
+                "sourceMinusTarget": -8.17375,
+                "correlation": 0.754668,
+                "alternativeCorrelation": 0.606357
+              },
+              {
+                "targetStart": 35.0,
+                "sourceMinusTarget": -8.173437,
+                "correlation": 0.656382,
+                "alternativeCorrelation": 0.541037
+              },
+              {
+                "targetStart": 40.0,
+                "sourceMinusTarget": -8.173437,
+                "correlation": 0.704847,
+                "alternativeCorrelation": 0.541028
+              },
+              {
+                "targetStart": 43.0,
+                "sourceMinusTarget": -8.173437,
+                "correlation": 0.691277,
+                "alternativeCorrelation": 0.592343
+              },
+              {
+                "targetStart": 53.0,
+                "sourceMinusTarget": -8.174062,
+                "correlation": 0.744128,
+                "alternativeCorrelation": 0.606417
+              },
+              {
+                "targetStart": 55.0,
+                "sourceMinusTarget": -8.174062,
+                "correlation": 0.689909,
+                "alternativeCorrelation": 0.572509
+              },
+              {
+                "targetStart": 60.0,
+                "sourceMinusTarget": -8.174062,
+                "correlation": 0.710362,
+                "alternativeCorrelation": 0.534642
+              },
+              {
+                "targetStart": 62.0,
+                "sourceMinusTarget": -8.174062,
+                "correlation": 0.715349,
+                "alternativeCorrelation": 0.600574
+              }
+            ],
+            "residualSha256": "a3941d446e528f8c80292e982162b55004462c4664880af9d528169fb710be26"
+          },
+          "release": {
+            "instrumentalMinusTarget": 0.5873435,
+            "instrumentalSha256": "4634a4c041f15892ec2bfa664b7470a088805dba1c95d1a12de5a508f88b5267",
+            "targetSha256": "ff00db5e287941d137730d40882c420511c297d1b56d7c6e8a1e57ea5fb865c1",
+            "evidence": [
+              {
+                "targetStart": 25.0,
+                "sourceMinusTarget": 0.5875,
+                "correlation": 0.686058,
+                "alternativeCorrelation": 0.553823
+              },
+              {
+                "targetStart": 27.0,
+                "sourceMinusTarget": 0.587812,
+                "correlation": 0.643188,
+                "alternativeCorrelation": 0.492557
+              },
+              {
+                "targetStart": 31.0,
+                "sourceMinusTarget": 0.587812,
+                "correlation": 0.686761,
+                "alternativeCorrelation": 0.524824
+              },
+              {
+                "targetStart": 35.0,
+                "sourceMinusTarget": 0.5875,
+                "correlation": 0.669335,
+                "alternativeCorrelation": 0.591677
+              },
+              {
+                "targetStart": 45.0,
+                "sourceMinusTarget": 0.586875,
+                "correlation": 0.662441,
+                "alternativeCorrelation": 0.612353
+              },
+              {
+                "targetStart": 46.0,
+                "sourceMinusTarget": 0.587187,
+                "correlation": 0.664571,
+                "alternativeCorrelation": 0.577986
+              },
+              {
+                "targetStart": 52.0,
+                "sourceMinusTarget": 0.587187,
+                "correlation": 0.686711,
+                "alternativeCorrelation": 0.593739
+              },
+              {
+                "targetStart": 54.0,
+                "sourceMinusTarget": 0.586875,
+                "correlation": 0.696968,
+                "alternativeCorrelation": 0.514608
+              }
+            ],
+            "residualSha256": "9a0a2889d1cbdc21a7fe39e355868d02e31eaf05680e3ecd73acb0631425ad98"
+          }
+        },
+        "residualEvidence": [
+          {
+            "row": 0,
+            "reference": "game",
+            "window": [
+              35.49,
+              37.495000000000005
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                35.7825,
+                35.8025,
+                0.016
+              ],
+              [
+                "n",
+                35.8025,
+                36.4625,
+                0.498
+              ],
+              [
+                "a",
+                36.4625,
+                36.5825,
+                0.21
+              ],
+              [
+                "g",
+                36.5825,
+                36.6025,
+                0.011
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                35.735,
+                0.15915,
+                0.07524,
+                0.10169
+              ],
+              [
+                35.75,
+                0.18111,
+                0.12633,
+                0.14619
+              ],
+              [
+                35.765,
+                0.1643,
+                0.14423,
+                0.17579
+              ],
+              [
+                35.78,
+                0.1416,
+                0.18003,
+                0.18444
+              ],
+              [
+                35.795,
+                0.09924,
+                0.1835,
+                0.17642
+              ],
+              [
+                35.81,
+                0.09978,
+                0.2082,
+                0.16995
+              ],
+              [
+                36.275,
+                0.04492,
+                0.20638,
+                0.1535
+              ],
+              [
+                36.29,
+                0.05101,
+                0.16179,
+                0.12208
+              ],
+              [
+                36.305,
+                0.05029,
+                0.09827,
+                0.07037
+              ],
+              [
+                36.32,
+                0.04443,
+                0.03913,
+                0.03358
+              ],
+              [
+                36.335,
+                0.0493,
+                0.01504,
+                0.03063
+              ],
+              [
+                36.35,
+                0.07351,
+                0.02154,
+                0.04229
+              ]
+            ]
+          },
+          {
+            "row": 1,
+            "reference": "game",
+            "window": [
+              41.9925,
+              44.046
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                42.365,
+                42.845,
+                0.742
+              ],
+              [
+                "c",
+                42.845,
+                42.905,
+                0.531
+              ],
+              [
+                "h",
+                42.905,
+                42.965,
+                0.491
+              ],
+              [
+                "i",
+                42.965,
+                43.045,
+                0.429
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                42.2525,
+                0.11267,
+                0.26808,
+                0.16553
+              ],
+              [
+                42.2675,
+                0.08425,
+                0.21701,
+                0.17276
+              ],
+              [
+                42.2825,
+                0.07501,
+                0.16559,
+                0.12694
+              ],
+              [
+                42.2975,
+                0.06596,
+                0.16508,
+                0.12017
+              ],
+              [
+                42.3125,
+                0.05488,
+                0.18672,
+                0.14119
+              ],
+              [
+                42.7625,
+                0.039,
+                0.04566,
+                0.01589
+              ],
+              [
+                42.7775,
+                0.00851,
+                0.00788,
+                0.00517
+              ],
+              [
+                42.7925,
+                0.00439,
+                0.0055,
+                0.00349
+              ],
+              [
+                42.8075,
+                0.00274,
+                0.00425,
+                0.00322
+              ],
+              [
+                42.8225,
+                0.00227,
+                0.00318,
+                0.00381
+              ]
+            ]
+          },
+          {
+            "row": 3,
+            "reference": "game",
+            "window": [
+              55.0225,
+              56.993
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                55.355,
+                55.675,
+                0.108
+              ],
+              [
+                "m",
+                55.675,
+                55.875,
+                0.416
+              ],
+              [
+                "e",
+                55.875,
+                55.995,
+                0.476
+              ],
+              [
+                "m",
+                55.995,
+                56.135,
+                0.49
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                55.2825,
+                0.09907,
+                0.24435,
+                0.19379
+              ],
+              [
+                55.2975,
+                0.07826,
+                0.23514,
+                0.1937
+              ],
+              [
+                55.3125,
+                0.05266,
+                0.22528,
+                0.19934
+              ],
+              [
+                55.3275,
+                0.05098,
+                0.22605,
+                0.18308
+              ],
+              [
+                55.3425,
+                0.05829,
+                0.22831,
+                0.17598
+              ],
+              [
+                55.7175,
+                0.04365,
+                0.20125,
+                0.07264
+              ],
+              [
+                55.7325,
+                0.03812,
+                0.20498,
+                0.07067
+              ],
+              [
+                55.7475,
+                0.04233,
+                0.19165,
+                0.075
+              ],
+              [
+                55.7625,
+                0.04416,
+                0.17523,
+                0.08336
+              ],
+              [
+                55.7775,
+                0.05066,
+                0.13522,
+                0.08475
+              ],
+              [
+                55.7925,
+                0.05695,
+                0.10349,
+                0.07116
+              ]
+            ]
+          },
+          {
+            "row": 5,
+            "reference": "game",
+            "window": [
+              61.410000000000004,
+              63.513000000000005
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                61.7625,
+                61.7825,
+                0.13
+              ],
+              [
+                "m",
+                61.7825,
+                62.4025,
+                0.609
+              ],
+              [
+                "a",
+                62.4025,
+                62.4425,
+                0.296
+              ],
+              [
+                "b",
+                62.4425,
+                62.4625,
+                0.001
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                61.67,
+                0.15823,
+                0.12603,
+                0.0729
+              ],
+              [
+                61.685,
+                0.12306,
+                0.21325,
+                0.08146
+              ],
+              [
+                61.7,
+                0.17911,
+                0.28154,
+                0.1561
+              ],
+              [
+                61.715,
+                0.17571,
+                0.28546,
+                0.19126
+              ],
+              [
+                61.73,
+                0.10899,
+                0.2177,
+                0.18355
+              ],
+              [
+                62.075,
+                0.05708,
+                0.26407,
+                0.2274
+              ],
+              [
+                62.09,
+                0.06162,
+                0.2515,
+                0.2131
+              ],
+              [
+                62.105,
+                0.1512,
+                0.24309,
+                0.19102
+              ],
+              [
+                62.12,
+                0.15437,
+                0.20983,
+                0.15333
+              ],
+              [
+                62.135,
+                0.10675,
+                0.16558,
+                0.11351
+              ]
+            ]
+          },
+          {
+            "row": 0,
+            "reference": "release",
+            "window": [
+              35.49,
+              37.495000000000005
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                35.7825,
+                35.8025,
+                0.012
+              ],
+              [
+                "n",
+                35.8025,
+                36.3825,
+                0.437
+              ],
+              [
+                "a",
+                36.3825,
+                36.5625,
+                0.321
+              ],
+              [
+                "g",
+                36.5625,
+                36.5825,
+                0.022
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                35.735,
+                0.17888,
+                0.05756,
+                0.08092
+              ],
+              [
+                35.75,
+                0.18718,
+                0.12154,
+                0.10825
+              ],
+              [
+                35.765,
+                0.16603,
+                0.1541,
+                0.14821
+              ],
+              [
+                35.78,
+                0.13244,
+                0.19411,
+                0.15594
+              ],
+              [
+                35.795,
+                0.11544,
+                0.20673,
+                0.16557
+              ],
+              [
+                35.81,
+                0.11252,
+                0.23361,
+                0.16028
+              ],
+              [
+                36.275,
+                0.05061,
+                0.24573,
+                0.18315
+              ],
+              [
+                36.29,
+                0.05718,
+                0.19022,
+                0.14326
+              ],
+              [
+                36.305,
+                0.057,
+                0.11066,
+                0.07867
+              ],
+              [
+                36.32,
+                0.0507,
+                0.04337,
+                0.0317
+              ],
+              [
+                36.335,
+                0.05772,
+                0.01625,
+                0.02933
+              ],
+              [
+                36.35,
+                0.08581,
+                0.02503,
+                0.04319
+              ]
+            ]
+          },
+          {
+            "row": 1,
+            "reference": "release",
+            "window": [
+              41.9925,
+              44.046
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                42.385,
+                42.845,
+                0.597
+              ],
+              [
+                "c",
+                42.845,
+                42.885,
+                0.266
+              ],
+              [
+                "h",
+                42.885,
+                42.925,
+                0.292
+              ],
+              [
+                "i",
+                42.925,
+                43.045,
+                0.39
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                42.2525,
+                0.13232,
+                0.33161,
+                0.2285
+              ],
+              [
+                42.2675,
+                0.08724,
+                0.27278,
+                0.24448
+              ],
+              [
+                42.2825,
+                0.08197,
+                0.21333,
+                0.19288
+              ],
+              [
+                42.2975,
+                0.07578,
+                0.20839,
+                0.17563
+              ],
+              [
+                42.3125,
+                0.06186,
+                0.23457,
+                0.19824
+              ],
+              [
+                42.7625,
+                0.04516,
+                0.05293,
+                0.01889
+              ],
+              [
+                42.7775,
+                0.01005,
+                0.00922,
+                0.00615
+              ],
+              [
+                42.7925,
+                0.00546,
+                0.00643,
+                0.00404
+              ],
+              [
+                42.8075,
+                0.00383,
+                0.00495,
+                0.00377
+              ],
+              [
+                42.8225,
+                0.00287,
+                0.00386,
+                0.00523
+              ]
+            ]
+          },
+          {
+            "row": 3,
+            "reference": "release",
+            "window": [
+              55.0225,
+              56.993
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                55.315,
+                55.735,
+                0.359
+              ],
+              [
+                "m",
+                55.735,
+                55.875,
+                0.298
+              ],
+              [
+                "e",
+                55.875,
+                55.975,
+                0.322
+              ],
+              [
+                "m",
+                55.975,
+                56.095,
+                0.32
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                55.2825,
+                0.12447,
+                0.28012,
+                0.20022
+              ],
+              [
+                55.2975,
+                0.10688,
+                0.26268,
+                0.20232
+              ],
+              [
+                55.3125,
+                0.09336,
+                0.24596,
+                0.20049
+              ],
+              [
+                55.3275,
+                0.08716,
+                0.24803,
+                0.18253
+              ],
+              [
+                55.3425,
+                0.09807,
+                0.27042,
+                0.19757
+              ],
+              [
+                55.7175,
+                0.06221,
+                0.2371,
+                0.07553
+              ],
+              [
+                55.7325,
+                0.04976,
+                0.24076,
+                0.0749
+              ],
+              [
+                55.7475,
+                0.0504,
+                0.21989,
+                0.08046
+              ],
+              [
+                55.7625,
+                0.05354,
+                0.19588,
+                0.09165
+              ],
+              [
+                55.7775,
+                0.06031,
+                0.15481,
+                0.09009
+              ],
+              [
+                55.7925,
+                0.06524,
+                0.11626,
+                0.0731
+              ]
+            ]
+          },
+          {
+            "row": 5,
+            "reference": "release",
+            "window": [
+              61.410000000000004,
+              63.513000000000005
+            ],
+            "firstPhoneFits": [
+              [
+                "a",
+                61.7225,
+                62.1825,
+                0.458
+              ],
+              [
+                "m",
+                62.3025,
+                62.4025,
+                0.529
+              ],
+              [
+                "a",
+                62.4025,
+                62.5425,
+                0.463
+              ],
+              [
+                "b",
+                62.5425,
+                62.5625,
+                0.002
+              ]
+            ],
+            "residualBandRmsAroundEdges": [
+              [
+                61.67,
+                0.20285,
+                0.14287,
+                0.12293
+              ],
+              [
+                61.685,
+                0.16583,
+                0.24497,
+                0.12498
+              ],
+              [
+                61.7,
+                0.2836,
+                0.31085,
+                0.18721
+              ],
+              [
+                61.715,
+                0.27812,
+                0.3138,
+                0.21989
+              ],
+              [
+                61.73,
+                0.17423,
+                0.24033,
+                0.21003
+              ],
+              [
+                62.075,
+                0.07565,
+                0.31426,
+                0.2875
+              ],
+              [
+                62.09,
+                0.07959,
+                0.29246,
+                0.26187
+              ],
+              [
+                62.105,
+                0.24443,
+                0.27436,
+                0.22545
+              ],
+              [
+                62.12,
+                0.24906,
+                0.23329,
+                0.16906
+              ],
+              [
+                62.135,
+                0.16553,
+                0.18484,
+                0.12282
+              ]
+            ]
+          }
+        ],
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0653-retained-qq.json",
+          "reports/word-timing-search-2026-11-27-native-0653-0692-archive-prep.json"
+        ],
+        "decision": "采用四个实唱气口的独立区间，旧词点贴近主唱正文并保留。r9 尖峰排除。",
+        "gameAudioSha256": "149905b32d61e5983550a78b36516c711735c4dc49627d759f6a5173be834440",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0653_01/vs_0653_01.mp3"
+      }
+    }
+  ]
+}
