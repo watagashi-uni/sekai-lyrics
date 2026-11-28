@@ -1,0 +1,773 @@
+{
+  "date": "2026-11-28",
+  "scope": "只复核ジェヘナ第 23 行的短说唱采样，核对其实际位置、原始文字和可保存的原生词点。",
+  "songs": [
+    {
+      "musicId": 272,
+      "title": "ジェヘナ",
+      "wordTimingSearch": true,
+      "adoptedWordLines": 0,
+      "adoptedWordUnits": 0,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "Gehenna wotaku rap karaoke lyric timing English sample",
+              "candidateIds": [
+                "uDsRnoNMfpY",
+                "tfetmZjz2mA",
+                "c7yk3OA-MNM"
+              ],
+              "status": "ok"
+            },
+            {
+              "query": "Hydro (Rap Mix) Hasenchat lyrics LRC TTML karaoke",
+              "candidateIds": [
+                "JazjCGabr18"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "uDsRnoNMfpY",
+              "title": "Karaoke♬ Gehenna ft. Hatsune Miku - wotaku 【No Guide Melody】",
+              "artists": [
+                "wotaku",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=uDsRnoNMfpY",
+              "format": "karaoke video with burned-in lyric fill",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "target_rap_omitted",
+              "reason": "本次实际逐帧查看 184–193 秒；前后日语罗马字有逐步变色，两行之间未出现英语。短窗候选相位不稳定。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json",
+              "sha256": "bb6dd364296cc43523bfa21b68b275f2a88460f46b17a63a73a0d0b677c3e419"
+            },
+            {
+              "id": "tfetmZjz2mA",
+              "title": "ジェヘナ / 25時、ナイトコードで。 × 初音ミク",
+              "artists": [
+                "25時、ナイトコードで。",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=tfetmZjz2mA",
+              "format": "official 2DMV audio",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "same_playable_mix",
+              "reason": "校对英语位置邻接的同一实装录音波形，可确认录音范围但没有本短句的文字词界。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json",
+              "sha256": "fab7924cc9b8d965b52ea276ed4da5bbd0e4c569621ca131f7172653e2d88944"
+            }
+          ],
+          "reviewedSavedRecords": [
+            {
+              "id": "JazjCGabr18",
+              "title": "Hydro (Rap Mix)",
+              "artists": [
+                "Hasenchat Music"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=JazjCGabr18",
+              "format": "label recording audio",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "different_mix_no_aligned_rap",
+              "reason": "厂牌录音在先前被提为采样来源。重新对齐这个实装短句，两个频带的最高峰落在不同位置。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json",
+              "sha256": "cb921961429323f429bb76fe9eb132114082a2b4f34bf733c3a98a0ab83a5a9f"
+            },
+            {
+              "id": "c7yk3OA-MNM",
+              "title": "【ニコカラ】ジェヘナ / wotaku feat. 初音ミク",
+              "artists": [
+                "wotaku",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=c7yk3OA-MNM",
+              "format": "karaoke instrumental reference",
+              "pulled": false,
+              "hasLyricWordUnits": null,
+              "decision": "historical_different_mix",
+              "reason": "同一已记录的伴奏候选。此批优先核另一个未查卡拉。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json"
+            }
+          ]
+        },
+        "ust": {
+          "queries": [
+            {
+              "query": "ジェヘナ wotaku UST sm40976759 RUKA 茄子",
+              "candidateIds": [
+                "sm40976759",
+                "rukanasu_ust/4"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "rukanasu_ust/4",
+              "title": "ジェヘナ_ust.zip",
+              "artists": [
+                "RUKA（茄子）"
+              ],
+              "source_url": "https://ux.getuploader.com/rukanasu_ust/download/4",
+              "format": "ZIP / four UST note tracks",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "decision": "timed_japanese_guide_omits_rap",
+              "reason": "实际取得并解析四声部的 Lyric 事件。每轨拉丁标签只有休止 R；目标说唱没有独立音符歌词。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json",
+              "readTracks": [
+                {
+                  "track": "harm1.ust",
+                  "sha256": "e557b1c942678ff6fdaac78938d6166da9b3c64b10201c82a035ae1ebeeb4517",
+                  "labels": 832,
+                  "asciiLabels": [
+                    "R"
+                  ]
+                },
+                {
+                  "track": "harm2.ust",
+                  "sha256": "35b4cdef03ad6994541a821e97e2f4811726d0dfb717f415b0686a34826e6e11",
+                  "labels": 803,
+                  "asciiLabels": [
+                    "R"
+                  ]
+                },
+                {
+                  "track": "main.ust",
+                  "sha256": "51748e5c906128b2c71a9cb6a3ab1f6351b024dbdae2ac41a305ce0df8a57899",
+                  "labels": 832,
+                  "asciiLabels": [
+                    "R"
+                  ]
+                },
+                {
+                  "track": "octave.ust",
+                  "sha256": "12a28f3da7d757f255f03b75e9db85518ecb2399c23008936553e1dcb087eb05",
+                  "labels": 832,
+                  "asciiLabels": [
+                    "R"
+                  ]
+                }
+              ],
+              "releaseUrl": "https://www.nicovideo.jp/watch/sm40976759",
+              "sha256": "7878fb752f1d5ce58e413f685af7f96720e06229c97b45a34017feca747392ed"
+            }
+          ],
+          "reviewedSavedRecords": []
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "作者ジェヘナ日语原词 Piapro N0_c",
+              "candidateIds": [
+                "N0_c"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "N0_c",
+              "title": "ジェヘナ",
+              "artists": [
+                "wotaku"
+              ],
+              "source_url": "https://piapro.jp/t/N0_c",
+              "format": "author plain lyrics HTML",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "author_text_omits_target",
+              "reason": "作者原文在相关日语句之间没有英语，原文无字词时间。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json",
+              "sha256": "e139ca5c25d131b0102b04c33059b1b8f4d99d6fd53fced6615ec7e9d218c71c"
+            }
+          ],
+          "reviewedSavedRecords": []
+        },
+        "karaoke_mugen": {
+          "queries": [
+            {
+              "query": "ジェヘナ",
+              "requestUrl": "https://kara.moe/api/karas/search?filter=%E3%82%B8%E3%82%A7%E3%83%98%E3%83%8A&size=50",
+              "status": "empty",
+              "resultCount": 0,
+              "responseSha256": "f34bfc265968f7766d293b52ee6d1b9b04108611ec7e63cc9e68264504d26783"
+            },
+            {
+              "query": "Gehenna",
+              "requestUrl": "https://kara.moe/api/karas/search?filter=Gehenna&size=50",
+              "status": "empty",
+              "resultCount": 0,
+              "responseSha256": "f34bfc265968f7766d293b52ee6d1b9b04108611ec7e63cc9e68264504d26783"
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": []
+        },
+        "web": {
+          "queries": [
+            {
+              "query": "\"we don’t waste time\" \"hit it with the rhythm\" / \"gallon to the neck\" \"feeling like a boss\" rap lyrics sample acapella",
+              "candidateIds": [
+                "16u6rmj",
+                "Gehenna"
+              ],
+              "status": "ok"
+            },
+            {
+              "query": "F-777 In the Moment vocal Looperman / Hasenchat lyric phrases",
+              "candidateIds": [
+                "RoxSwz3Z3Dc"
+              ],
+              "status": "ok"
+            }
+          ],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "Gehenna",
+              "title": "Gehenna / Project SEKAI Wiki",
+              "artists": [
+                "wotaku",
+                "初音ミク"
+              ],
+              "source_url": "https://projectsekai.fandom.com/wiki/Gehenna",
+              "format": "fan transcript index",
+              "pulled": false,
+              "hasLyricWordUnits": false,
+              "decision": "text_contradictory_no_timing",
+              "reason": "该转写把英语延至下一发声附近；没有时点，无法据此认定剪口有哪些词。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json"
+            },
+            {
+              "id": "16u6rmj",
+              "title": "Gehenna rap lyrics?",
+              "artists": [
+                "Reddit r/Vocaloid"
+              ],
+              "source_url": "https://www.reddit.com/r/Vocaloid/comments/16u6rmj",
+              "format": "fan discussion",
+              "pulled": false,
+              "hasLyricWordUnits": false,
+              "decision": "unverified_transcription",
+              "reason": "主要讨论尾段听写，评论列出互相不同的若干读法。没有原生字幕时钟。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json"
+            }
+          ]
+        },
+        "liriqo": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "JazjCGabr18",
+              "title": "Hydro (Rap Mix)",
+              "artists": [
+                "Hasenchat Music"
+              ],
+              "source_url": "https://api.liriqo-alfarrizi.my.id/v1/lyrics?v=JazjCGabr18&full=1",
+              "format": "historical JSON provider metadata",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "no_word_timing",
+              "reason": "后来已保存 HTTP 200 响应，唯一记录标作 plain，回包未带独立逐字。旧 429 与该次实际结果分别保留。",
+              "evidence": "reports/word-timing-search-2026-11-28-0272-short-rap-source-followup.json",
+              "status": "ok",
+              "isrc": "USCGH1638726",
+              "sha256": "e8a899392b208ceb9826326441910863010374a92e2103714e177f8d9749204e"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackAfterSha256": "e4f1e0fd34b83c5429bf2a071763bf2c1477c0b2e48d4a0b3d56b68e48140157",
+        "gameVocalId": 676,
+        "gameAssetbundle": "se_0272_01",
+        "gameAudioSha256": "ab7f56fc14b47912e239120a0373d2d8e9f5ab2aab8acacacece11337e1502ee",
+        "rowIndexOrigin": 0,
+        "row": {
+          "index": 23,
+          "currentDisplayInterval": [
+            102.945,
+            104.085
+          ],
+          "wordUnits": 0,
+          "originalArchiveEvidence": {
+            "sourceType": "actual_game_repeated_rap_fragment",
+            "sha256": "52d8655ce551731541d80009dafe6233fe90635b4efbab07512b26c236c8a51d",
+            "timingGranularity": "line",
+            "recognizedTextIsPartial": true,
+            "shortTextHypothesis": [
+              "We don't waste time"
+            ]
+          }
+        },
+        "exactRecordingAudioWindowChecks": {
+          "official": {
+            "(180, 1050)": [
+              {
+                "game": [
+                  100.45,
+                  101.95
+                ],
+                "bestSource": 187.090833,
+                "ncc": 0.955794,
+                "otherPeak": 0.16553
+              },
+              {
+                "game": [
+                  102.7,
+                  103.25
+                ],
+                "bestSource": 189.340833,
+                "ncc": 0.968644,
+                "otherPeak": 0.299024
+              },
+              {
+                "game": [
+                  103.15,
+                  103.7
+                ],
+                "bestSource": 189.790833,
+                "ncc": 0.960641,
+                "otherPeak": 0.409168
+              },
+              {
+                "game": [
+                  103.63,
+                  104.06
+                ],
+                "bestSource": 190.270833,
+                "ncc": 0.971309,
+                "otherPeak": 0.305382
+              },
+              {
+                "game": [
+                  103.93,
+                  104.27
+                ],
+                "bestSource": 190.570833,
+                "ncc": 0.972018,
+                "otherPeak": 0.297721
+              },
+              {
+                "game": [
+                  104.2,
+                  105.15
+                ],
+                "bestSource": 190.840833,
+                "ncc": 0.964333,
+                "otherPeak": 0.15574
+              },
+              {
+                "game": [
+                  104.885,
+                  105.585
+                ],
+                "bestSource": 191.525833,
+                "ncc": 0.963766,
+                "otherPeak": 0.223034
+              }
+            ],
+            "(850, 2650)": [
+              {
+                "game": [
+                  100.45,
+                  101.95
+                ],
+                "bestSource": 187.090833,
+                "ncc": 0.817432,
+                "otherPeak": 0.118097
+              },
+              {
+                "game": [
+                  102.7,
+                  103.25
+                ],
+                "bestSource": 189.340833,
+                "ncc": 0.803766,
+                "otherPeak": 0.222071
+              },
+              {
+                "game": [
+                  103.15,
+                  103.7
+                ],
+                "bestSource": 189.786833,
+                "ncc": 0.839554,
+                "otherPeak": 0.330013
+              },
+              {
+                "game": [
+                  103.63,
+                  104.06
+                ],
+                "bestSource": 190.270833,
+                "ncc": 0.773587,
+                "otherPeak": 0.2662
+              },
+              {
+                "game": [
+                  103.93,
+                  104.27
+                ],
+                "bestSource": 190.570833,
+                "ncc": 0.743337,
+                "otherPeak": 0.181718
+              },
+              {
+                "game": [
+                  104.2,
+                  105.15
+                ],
+                "bestSource": 190.840833,
+                "ncc": 0.775249,
+                "otherPeak": 0.133129
+              },
+              {
+                "game": [
+                  104.885,
+                  105.585
+                ],
+                "bestSource": 191.525833,
+                "ncc": 0.809488,
+                "otherPeak": 0.133316
+              }
+            ]
+          },
+          "karaoke": {
+            "(180, 1050)": [
+              {
+                "game": [
+                  100.45,
+                  101.95
+                ],
+                "bestSource": 187.059333,
+                "ncc": 0.2106,
+                "otherPeak": 0.207763
+              },
+              {
+                "game": [
+                  102.7,
+                  103.25
+                ],
+                "bestSource": 187.6735,
+                "ncc": 0.317537,
+                "otherPeak": 0.304718
+              },
+              {
+                "game": [
+                  103.15,
+                  103.7
+                ],
+                "bestSource": 187.884667,
+                "ncc": 0.392941,
+                "otherPeak": 0.371543
+              },
+              {
+                "game": [
+                  103.63,
+                  104.06
+                ],
+                "bestSource": 187.978167,
+                "ncc": 0.359625,
+                "otherPeak": 0.345564
+              },
+              {
+                "game": [
+                  103.93,
+                  104.27
+                ],
+                "bestSource": 187.6535,
+                "ncc": 0.319314,
+                "otherPeak": 0.30266
+              },
+              {
+                "game": [
+                  104.2,
+                  105.15
+                ],
+                "bestSource": 188.939,
+                "ncc": 0.240344,
+                "otherPeak": 0.19149
+              },
+              {
+                "game": [
+                  104.885,
+                  105.585
+                ],
+                "bestSource": 189.619667,
+                "ncc": 0.155069,
+                "otherPeak": 0.146249
+              }
+            ],
+            "(850, 2650)": [
+              {
+                "game": [
+                  100.45,
+                  101.95
+                ],
+                "bestSource": 185.180667,
+                "ncc": 0.217849,
+                "otherPeak": 0.109312
+              },
+              {
+                "game": [
+                  102.7,
+                  103.25
+                ],
+                "bestSource": 178.358167,
+                "ncc": 0.322371,
+                "otherPeak": 0.247223
+              },
+              {
+                "game": [
+                  103.15,
+                  103.7
+                ],
+                "bestSource": 177.101,
+                "ncc": 0.305675,
+                "otherPeak": 0.294127
+              },
+              {
+                "game": [
+                  103.63,
+                  104.06
+                ],
+                "bestSource": 188.360667,
+                "ncc": 0.304139,
+                "otherPeak": 0.181495
+              },
+              {
+                "game": [
+                  103.93,
+                  104.27
+                ],
+                "bestSource": 188.660667,
+                "ncc": 0.382233,
+                "otherPeak": 0.193134
+              },
+              {
+                "game": [
+                  104.2,
+                  105.15
+                ],
+                "bestSource": 180.365667,
+                "ncc": 0.162837,
+                "otherPeak": 0.129046
+              },
+              {
+                "game": [
+                  104.885,
+                  105.585
+                ],
+                "bestSource": 180.647667,
+                "ncc": 0.185626,
+                "otherPeak": 0.181362
+              }
+            ]
+          },
+          "label": {
+            "(180, 1050)": [
+              {
+                "game": [
+                  100.45,
+                  101.95
+                ],
+                "bestSource": 287.5895,
+                "ncc": 0.125149,
+                "otherPeak": 0.119683
+              },
+              {
+                "game": [
+                  102.7,
+                  103.25
+                ],
+                "bestSource": 274.2325,
+                "ncc": 0.189427,
+                "otherPeak": 0.187567
+              },
+              {
+                "game": [
+                  103.15,
+                  103.7
+                ],
+                "bestSource": 21.137833,
+                "ncc": 0.214145,
+                "otherPeak": 0.213752
+              },
+              {
+                "game": [
+                  103.63,
+                  104.06
+                ],
+                "bestSource": 308.087333,
+                "ncc": 0.261346,
+                "otherPeak": 0.259847
+              },
+              {
+                "game": [
+                  103.93,
+                  104.27
+                ],
+                "bestSource": 287.7565,
+                "ncc": 0.384797,
+                "otherPeak": 0.324085
+              },
+              {
+                "game": [
+                  104.2,
+                  105.15
+                ],
+                "bestSource": 205.303167,
+                "ncc": 0.171405,
+                "otherPeak": 0.155936
+              },
+              {
+                "game": [
+                  104.885,
+                  105.585
+                ],
+                "bestSource": 115.471,
+                "ncc": 0.162523,
+                "otherPeak": 0.15931
+              }
+            ],
+            "(850, 2650)": [
+              {
+                "game": [
+                  100.45,
+                  101.95
+                ],
+                "bestSource": 306.740333,
+                "ncc": 0.140369,
+                "otherPeak": 0.131181
+              },
+              {
+                "game": [
+                  102.7,
+                  103.25
+                ],
+                "bestSource": 13.966,
+                "ncc": 0.206929,
+                "otherPeak": 0.198961
+              },
+              {
+                "game": [
+                  103.15,
+                  103.7
+                ],
+                "bestSource": 175.373167,
+                "ncc": 0.176546,
+                "otherPeak": 0.176401
+              },
+              {
+                "game": [
+                  103.63,
+                  104.06
+                ],
+                "bestSource": 314.948,
+                "ncc": 0.146445,
+                "otherPeak": 0.144192
+              },
+              {
+                "game": [
+                  103.93,
+                  104.27
+                ],
+                "bestSource": 197.78,
+                "ncc": 0.159259,
+                "otherPeak": 0.158116
+              },
+              {
+                "game": [
+                  104.2,
+                  105.15
+                ],
+                "bestSource": 191.671,
+                "ncc": 0.111523,
+                "otherPeak": 0.103003
+              },
+              {
+                "game": [
+                  104.885,
+                  105.585
+                ],
+                "bestSource": 303.496333,
+                "ncc": 0.170231,
+                "otherPeak": 0.159103
+              }
+            ]
+          }
+        },
+        "karaokeFrameReview": {
+          "frameIntervalSeconds": 0.5,
+          "reviewedWindow": [
+            184,
+            193
+          ],
+          "inspectionSha256": "0f5a3800e4bb599a9318fddbcba153d0fef5c37da890b2952b80c74718a71d99",
+          "observed": "相关日语句间未绘制英语目标。它的画面词点仅可读到前后日语。"
+        },
+        "originalSeparationReview": [
+          {
+            "input": "shared-vocal",
+            "mode": "first",
+            "window": [
+              102.5,
+              104.55
+            ],
+            "forcedMatchSimilarity": 0.069
+          },
+          {
+            "input": "shared-vocal",
+            "mode": "first-short",
+            "window": [
+              102.82,
+              104.52
+            ],
+            "forcedMatchSimilarity": 0.125
+          },
+          {
+            "input": "repeat-vocal",
+            "mode": "first",
+            "window": [
+              102.5,
+              104.55
+            ],
+            "forcedMatchSimilarity": 0.25
+          },
+          {
+            "input": "repeat-vocal",
+            "mode": "first-short",
+            "window": [
+              102.82,
+              104.52
+            ],
+            "forcedMatchSimilarity": 0.258
+          }
+        ],
+        "repeatProjectionCheck": {
+          "midFrequencyDelaySeconds": 46.875,
+          "verifiedOutroUnitStart": 150.815,
+          "projectedStart": 103.94,
+          "projectedEnd": 104.625,
+          "currentLineEnd": 104.085,
+          "decision": "该投影只作为反证。该时差正好等于 BPM 128 的 100 拍，伴奏本身也可能形成相关峰。其他频带未给出一致相位。即使假定可迁移，这一已验证的片尾词组也跨现有短提示末端。"
+        },
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-28-0272-english-physical-timing.json",
+          "reports/word-timing-search-2026-11-28-0272-context-delay-review.json",
+          "reports/word-timing-search-2026-11-27-native-0272-0784-sample-and-outro.json",
+          "reports/word-timing-search-2026-11-27-native-0272-f777-sample-leads.json"
+        ],
+        "disposition": "确认为混音里的短叠层提示。旧档给出另一种部分听写，现有转写、后一句入口及可读卡拉均不足以确认整个英语文本及其独立词界。实装与同唱 2DMV 在现有 104.085 秒末端前后仍保持同一相位，说明这一时值是当前短句的显示边界。保留现行正文、破折号和逐句提示。"
+      }
+    }
+  ]
+}

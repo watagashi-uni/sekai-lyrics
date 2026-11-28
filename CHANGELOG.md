@@ -4,6 +4,9 @@
 
 ## 2026-11-28
 
+- 全库排查误入歌词行的曲名、作者、歌手与转载署名。从 27 首的播放数据撤下 29 条曲目信息，另清理 43 首的独立 LRC。Excel 同步标示 11 首为部分行，共 27 行保留逐句显示。[《39》原档核对](reports/word-timing-search-2026-11-28-0331-credit-fragment.json) · [播放清理](reports/word-timing-search-2026-11-28-playback-credit-residue.json) · [独立 LRC 清理](reports/word-timing-search-2026-11-28-standalone-lrc-metadata-review.json)
+- 《ストラタでまちあわせ》撤下误放在前奏的重复句，把首句校到 34.463 秒。《嬢王》补上「不遇」和「跳梁跋扈」的注音。[首句核对](reports/word-timing-search-2026-11-28-0738-intro-cue.json) · [注音核对](reports/word-timing-search-2026-11-28-0465-reading.json)
+- 复核 15 首部分逐字曲目。《生命性シンドロウム》和《彗惺》有六行实际主唱，《ジェヘナ》另有一行英语说唱采样。此次补查未取得这些位置可采用的同录音词界。[逐句保留分类](reports/word-timing-search-2026-11-28-sung-residual-classification.json)
 - 按当前播放文件重建 Excel。725 首中有 598 首每行都有逐字、15 首为部分行、112 首仅逐句；在歌曲清单注明部分行保留逐句的数量和依据。[Excel 覆盖清单](reports/lyrics-coverage.xlsx)
 - 复核 22 首的实装局部延迟候选。《パメラ》补回四处 ah，《トリコロージュ》补回「の」。《ぼかろころしあむ》的「微四倍」提前约 0.49 秒，并校准《カナデトモスソラ》《ノンブレス・オブリージュ》《妄想感傷代償連盟》和《あちこちデートさん》中确认错位的词界。[延迟复核](reports/lyric-delay-screen-2026-11-28.json) · [仍用逐句显示的行及依据](reports/word-timing-search-2026-11-28-current-line-only-review.json)
 - 《ULTRA C》用镜音リン、レン同录音卡拉的逐字扫色补回 Ha 和 Ah，按实装校准接下来的两行。[核验记录](reports/word-timing-search-2026-11-28-0471-local-audio-review.json)
