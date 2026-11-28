@@ -531,6 +531,73 @@
       ],
       "note": "四处作者歌词视频的原生首词图文开始与同唱音轨相符。既有 QQ 词块结束时间和后续词仍沿用原生归档时刻。",
       "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-direct-delays.json"
+    },
+    {
+      "usage": "逐字时间轴（同剪辑字幕首词校准）",
+      "provider": "同演唱游戏歌词视频",
+      "recordId": "zYDTwufqN_E",
+      "url": "https://www.youtube.com/watch?v=zYDTwufqN_E",
+      "format": "lyric video frame PTS",
+      "license": null,
+      "vocalId": 324,
+      "assetbundle": "vs_0153_01",
+      "rows": [
+        9,
+        36,
+        43
+      ],
+      "note": "用各唱次前后的独立词句确定同剪辑字幕，逐帧映射到游戏时钟。其余已保存词尾保留。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json"
+    },
+    {
+      "usage": "逐句和逐字时间轴（作者字幕首词校准）",
+      "provider": "Anamanaguchi 正式歌词视频",
+      "recordId": "NocXEwsJGOQ",
+      "url": "https://www.youtube.com/watch?v=NocXEwsJGOQ",
+      "format": "lyric video frame PTS",
+      "license": null,
+      "vocalId": 324,
+      "assetbundle": "vs_0153_01",
+      "rows": [
+        33
+      ],
+      "note": "作者歌词视频的句首帧与同剪辑字幕、同录音人声独立对应。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json"
+    },
+    {
+      "usage": "逐字时间轴（副歌入口局部校准）",
+      "provider": "QQ音乐／实装与同演唱人声对照",
+      "recordId": "105648034",
+      "url": "https://y.qq.com/n/ryqq/songDetail/004Knor205SbZb",
+      "format": "qrc",
+      "license": null,
+      "vocalId": 324,
+      "assetbundle": "vs_0153_01",
+      "rows": [
+        24
+      ],
+      "note": "同次副歌的人声音包头与歌词对齐支持提前开始的两个原生词块，第二个 Miku 等后续位置不动。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json"
+    },
+    {
+      "usage": "逐字时间轴（遗漏短词补齐）",
+      "provider": "LRCLIB／同录音人声对照",
+      "recordId": "5363539",
+      "url": "https://lrclib.net/api/get/5363539",
+      "format": "Lyricsfile YAML",
+      "license": null,
+      "vocalId": 324,
+      "assetbundle": "vs_0153_01",
+      "rows": [
+        16,
+        33
+      ],
+      "note": "原生行 8 的两词映入 G69.264 剪口以后的回放，词尾沿用后续 Miku 的同剪辑字幕起点。原生行 38 含独立 in，配合同录音人声区分 from、in 和 the。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json",
+      "coveredTextByRow": {
+        "16": "I'm thinking",
+        "33": "in"
+      }
     }
   ]
 }
