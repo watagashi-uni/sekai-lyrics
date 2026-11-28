@@ -4,6 +4,8 @@
 
 ## 2026-11-28
 
+- 复核 22 首的实装局部延迟候选。《パメラ》补回四处 ah，《トリコロージュ》补回「の」。《ぼかろころしあむ》的「微四倍」提前约 0.49 秒，并校准《カナデトモスソラ》《ノンブレス・オブリージュ》《妄想感傷代償連盟》和《あちこちデートさん》中确认错位的词界。[延迟复核](reports/lyric-delay-screen-2026-11-28.json) · [仍用逐句显示的行及依据](reports/word-timing-search-2026-11-28-current-line-only-review.json)
+- 《ULTRA C》用镜音リン、レン同录音卡拉的逐字扫色补回 Ha 和 Ah，按实装校准接下来的两行。[核验记录](reports/word-timing-search-2026-11-28-0471-local-audio-review.json)
 - 按上下句复核实装延迟。《CR詠ZY》一处句首提前约 0.76 秒，《ドーナツホール 2024》校准 5 处，《モア！ジャンプ！モア！》《カレシのジュード》和《㋰責任集合体》也调整了能确认的首音。[延迟复核](reports/lyric-delay-screen-2026-11-28.json)
 - 《脳漿炸裂ガール》补回四处呼声和两遍应答。《踊れオーケストラ》补入「楽しい」前的两个「た」。《サイバーパンクデッドボーイ》补入 16 个逐字单元，「意味わかんねぇ」从正确唱次的首字开始高亮。[脳漿炸裂ガール](reports/word-timing-search-2026-11-28-0229-inline-vocal-cues.json) · [踊れオーケストラ](reports/word-timing-search-2026-11-28-0240-native-lead-syllables-delay.json) · [サイバーパンクデッドボーイ](reports/word-timing-search-2026-11-28-0452-context-delay-review.json)
 - 《ゴーストルール》用同录音原唱卡拉字幕补回四次 Hey 和五次「セイ」，并校准这些呼声前后的正文。[逐次唱段复核](reports/word-timing-search-2026-11-28-0199-raw-hey-say.json)

@@ -1,0 +1,788 @@
+{
+  "date": "2026-11-28",
+  "scope": "バグ 局部延迟实装与同录音上下文复核。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 248,
+      "title": "バグ",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "no_delay_confirmed",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "413634266",
+              "title": "バグ",
+              "artists": [
+                "25時、ナイトコードで。",
+                "鏡音レン"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000PEYqq3I2EP3",
+              "pulled": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "sha256": "0a96cff0728ba0b5c0a50c38a64af84d5e1253aa96547dd0b30cd426934c5585",
+              "decision": "existing_native_units_retained",
+              "reason": "原生单位次序和主要元音匹配。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-retained-lines.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "zhD47cx10ts",
+              "title": "バグ",
+              "artists": [
+                "25時、ナイトコードで。",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=zhD47cx10ts",
+              "pulled": true,
+              "format": "Opus",
+              "hasLyricWordUnits": false,
+              "sha256": "18bef4f1dd22bbda7d8fd5dcd58341cd88ccfbf8306ae1af0414b46a57f30008",
+              "decision": "same_game_recording_audio_control",
+              "reason": "同唱发行为剪辑第一、第三段的词头控制。",
+              "evidence": "reports/word-timing-search-2026-11-27-native-retained-lines.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "606fc0d6f55abc8be1c4796ab8d20c258860db8a92ba379ed02e078f8bb478e8",
+        "playbackAfterSha256": "606fc0d6f55abc8be1c4796ab8d20c258860db8a92ba379ed02e078f8bb478e8",
+        "vocalId": 620,
+        "assetbundle": "se_0248_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0248_01/se_0248_01.mp3",
+        "gameAudioSha256": "453544dcef15831fc260bd940a9b9dc904fc134c2dba79eabee625e38d776594",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-retained-lines.json"
+        ],
+        "contextReviewedRows": [
+          {
+            "row": 10,
+            "systemCandidate": {
+              "row": 10,
+              "currentStart": 47.951,
+              "modelOnset": 47.5,
+              "displayMinusOnset": 0.451,
+              "modelConfidence": 0.86727,
+              "jobId": "0248-620-sekai"
+            },
+            "decision": "实装和同唱发行的 mou 首音均约 G48.02，既有 G47.951 已略早。旧候选 G47.5 是上一句 tagu。",
+            "contextControls": [
+              {
+                "source": "game",
+                "gameWindow": [
+                  42.549,
+                  54.868
+                ],
+                "termChecks": [
+                  {
+                    "term": "mou",
+                    "span": [
+                      48.022,
+                      48.242
+                    ],
+                    "firstPhonemeConfidence": 0.628,
+                    "phonemes": [
+                      [
+                        "m",
+                        48.022,
+                        48.121,
+                        0.628
+                      ],
+                      [
+                        "o",
+                        48.121,
+                        48.202,
+                        0.56
+                      ],
+                      [
+                        "u",
+                        48.202,
+                        48.242,
+                        0.364
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "ha",
+                    "span": [
+                      48.342,
+                      48.562
+                    ],
+                    "firstPhonemeConfidence": 0.707,
+                    "phonemes": [
+                      [
+                        "h",
+                        48.342,
+                        48.462,
+                        0.707
+                      ],
+                      [
+                        "a",
+                        48.462,
+                        48.562,
+                        0.639
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "hagu",
+                    "span": [
+                      50.102,
+                      50.541
+                    ],
+                    "firstPhonemeConfidence": 0.766,
+                    "phonemes": [
+                      [
+                        "h",
+                        50.102,
+                        50.202,
+                        0.766
+                      ],
+                      [
+                        "a",
+                        50.202,
+                        50.261,
+                        0.59
+                      ],
+                      [
+                        "g",
+                        50.261,
+                        50.422,
+                        0.814
+                      ],
+                      [
+                        "u",
+                        50.422,
+                        50.541,
+                        0.736
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "source": "album",
+                "gameWindow": [
+                  42.549,
+                  54.868
+                ],
+                "termChecks": [
+                  {
+                    "term": "mou",
+                    "span": [
+                      48.022,
+                      48.242
+                    ],
+                    "firstPhonemeConfidence": 0.669,
+                    "phonemes": [
+                      [
+                        "m",
+                        48.022,
+                        48.121,
+                        0.669
+                      ],
+                      [
+                        "o",
+                        48.121,
+                        48.221,
+                        0.527
+                      ],
+                      [
+                        "u",
+                        48.221,
+                        48.242,
+                        0.349
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "ha",
+                    "span": [
+                      48.342,
+                      48.562
+                    ],
+                    "firstPhonemeConfidence": 0.704,
+                    "phonemes": [
+                      [
+                        "h",
+                        48.342,
+                        48.462,
+                        0.704
+                      ],
+                      [
+                        "a",
+                        48.462,
+                        48.562,
+                        0.615
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "hagu",
+                    "span": [
+                      50.102,
+                      50.562
+                    ],
+                    "firstPhonemeConfidence": 0.754,
+                    "phonemes": [
+                      [
+                        "h",
+                        50.102,
+                        50.202,
+                        0.754
+                      ],
+                      [
+                        "a",
+                        50.202,
+                        50.261,
+                        0.564
+                      ],
+                      [
+                        "g",
+                        50.261,
+                        50.401,
+                        0.793
+                      ],
+                      [
+                        "u",
+                        50.401,
+                        50.562,
+                        0.699
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "row": 36,
+            "systemCandidate": {
+              "row": 36,
+              "currentStart": 112.655,
+              "modelOnset": 111.921,
+              "displayMinusOnset": 0.734,
+              "modelConfidence": 0.84467,
+              "jobId": "0248-620-sekai"
+            },
+            "decision": "旧 G111.921 落在上一句 guruguru。maa 的 m 约 G112.53–112.55，主要元音两路均为 G112.627，接近现行 G112.655；下一词 zettai 约 G112.847。",
+            "contextControls": [
+              {
+                "source": "game",
+                "gameWindow": [
+                  107.295,
+                  118.119
+                ],
+                "termChecks": [
+                  {
+                    "term": "maa",
+                    "span": [
+                      112.528,
+                      112.767
+                    ],
+                    "firstPhonemeConfidence": 0.696,
+                    "phonemes": [
+                      [
+                        "m",
+                        112.528,
+                        112.627,
+                        0.696
+                      ],
+                      [
+                        "a",
+                        112.627,
+                        112.707,
+                        0.832
+                      ],
+                      [
+                        "a",
+                        112.728,
+                        112.767,
+                        0.613
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "zettai",
+                    "span": [
+                      112.847,
+                      113.308
+                    ],
+                    "firstPhonemeConfidence": 0.737,
+                    "phonemes": [
+                      [
+                        "z",
+                        112.847,
+                        112.968,
+                        0.737
+                      ],
+                      [
+                        "e",
+                        112.968,
+                        113.067,
+                        0.695
+                      ],
+                      [
+                        "t",
+                        113.067,
+                        113.127,
+                        0.728
+                      ],
+                      [
+                        "t",
+                        113.147,
+                        113.207,
+                        0.772
+                      ],
+                      [
+                        "a",
+                        113.207,
+                        113.267,
+                        0.526
+                      ],
+                      [
+                        "i",
+                        113.267,
+                        113.308,
+                        0.516
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "mettara",
+                    "span": [
+                      114.487,
+                      115.088
+                    ],
+                    "firstPhonemeConfidence": 0.729,
+                    "phonemes": [
+                      [
+                        "m",
+                        114.487,
+                        114.547,
+                        0.729
+                      ],
+                      [
+                        "e",
+                        114.547,
+                        114.627,
+                        0.701
+                      ],
+                      [
+                        "t",
+                        114.627,
+                        114.647,
+                        0.56
+                      ],
+                      [
+                        "t",
+                        114.668,
+                        114.728,
+                        0.819
+                      ],
+                      [
+                        "a",
+                        114.728,
+                        114.808,
+                        0.726
+                      ],
+                      [
+                        "r",
+                        114.808,
+                        114.948,
+                        0.847
+                      ],
+                      [
+                        "a",
+                        114.948,
+                        115.088,
+                        0.695
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "source": "album",
+                "gameWindow": [
+                  107.295,
+                  118.119
+                ],
+                "termChecks": [
+                  {
+                    "term": "maa",
+                    "span": [
+                      112.547,
+                      112.767
+                    ],
+                    "firstPhonemeConfidence": 0.668,
+                    "phonemes": [
+                      [
+                        "m",
+                        112.547,
+                        112.627,
+                        0.668
+                      ],
+                      [
+                        "a",
+                        112.627,
+                        112.707,
+                        0.805
+                      ],
+                      [
+                        "a",
+                        112.728,
+                        112.767,
+                        0.562
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "zettai",
+                    "span": [
+                      112.847,
+                      113.287
+                    ],
+                    "firstPhonemeConfidence": 0.705,
+                    "phonemes": [
+                      [
+                        "z",
+                        112.847,
+                        112.968,
+                        0.705
+                      ],
+                      [
+                        "e",
+                        112.968,
+                        113.067,
+                        0.684
+                      ],
+                      [
+                        "t",
+                        113.067,
+                        113.127,
+                        0.774
+                      ],
+                      [
+                        "t",
+                        113.147,
+                        113.207,
+                        0.756
+                      ],
+                      [
+                        "a",
+                        113.207,
+                        113.248,
+                        0.507
+                      ],
+                      [
+                        "i",
+                        113.248,
+                        113.287,
+                        0.517
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "mettara",
+                    "span": [
+                      114.468,
+                      115.088
+                    ],
+                    "firstPhonemeConfidence": 0.733,
+                    "phonemes": [
+                      [
+                        "m",
+                        114.468,
+                        114.547,
+                        0.733
+                      ],
+                      [
+                        "e",
+                        114.547,
+                        114.627,
+                        0.695
+                      ],
+                      [
+                        "t",
+                        114.627,
+                        114.647,
+                        0.591
+                      ],
+                      [
+                        "t",
+                        114.668,
+                        114.728,
+                        0.762
+                      ],
+                      [
+                        "a",
+                        114.728,
+                        114.787,
+                        0.7
+                      ],
+                      [
+                        "r",
+                        114.787,
+                        114.968,
+                        0.829
+                      ],
+                      [
+                        "a",
+                        114.968,
+                        115.088,
+                        0.686
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "row": 40,
+            "systemCandidate": {
+              "row": 40,
+              "currentStart": 122.956,
+              "modelOnset": 122.265,
+              "displayMinusOnset": 0.691,
+              "modelConfidence": 0.86336,
+              "jobId": "0248-620-sekai"
+            },
+            "decision": "旧 G122.265 仍是前句 iya。s 约 G122.83–122.85，主要元音约 G122.95–122.97，匹配现行 G122.956；后续 ba 约 G123.186。",
+            "contextControls": [
+              {
+                "source": "game",
+                "gameWindow": [
+                  117.354,
+                  128.494
+                ],
+                "termChecks": [
+                  {
+                    "term": "saa",
+                    "span": [
+                      122.847,
+                      123.106
+                    ],
+                    "firstPhonemeConfidence": 0.809,
+                    "phonemes": [
+                      [
+                        "s",
+                        122.847,
+                        122.966,
+                        0.809
+                      ],
+                      [
+                        "a",
+                        122.966,
+                        123.067,
+                        0.598
+                      ],
+                      [
+                        "a",
+                        123.087,
+                        123.106,
+                        0.308
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "ba",
+                    "span": [
+                      123.186,
+                      123.367
+                    ],
+                    "firstPhonemeConfidence": 0.877,
+                    "phonemes": [
+                      [
+                        "b",
+                        123.186,
+                        123.306,
+                        0.877
+                      ],
+                      [
+                        "a",
+                        123.306,
+                        123.367,
+                        0.083
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "bagu",
+                    "span": [
+                      124.947,
+                      125.367
+                    ],
+                    "firstPhonemeConfidence": 0.916,
+                    "phonemes": [
+                      [
+                        "b",
+                        124.947,
+                        125.026,
+                        0.916
+                      ],
+                      [
+                        "a",
+                        125.026,
+                        125.106,
+                        0.382
+                      ],
+                      [
+                        "g",
+                        125.106,
+                        125.347,
+                        0.948
+                      ],
+                      [
+                        "u",
+                        125.347,
+                        125.367,
+                        0.016
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "source": "album",
+                "gameWindow": [
+                  117.354,
+                  128.494
+                ],
+                "termChecks": [
+                  {
+                    "term": "saa",
+                    "span": [
+                      122.826,
+                      123.087
+                    ],
+                    "firstPhonemeConfidence": 0.763,
+                    "phonemes": [
+                      [
+                        "s",
+                        122.826,
+                        122.947,
+                        0.763
+                      ],
+                      [
+                        "a",
+                        122.947,
+                        123.046,
+                        0.627
+                      ],
+                      [
+                        "a",
+                        123.067,
+                        123.087,
+                        0.451
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "ba",
+                    "span": [
+                      123.186,
+                      123.367
+                    ],
+                    "firstPhonemeConfidence": 0.815,
+                    "phonemes": [
+                      [
+                        "b",
+                        123.186,
+                        123.306,
+                        0.815
+                      ],
+                      [
+                        "a",
+                        123.306,
+                        123.367,
+                        0.259
+                      ]
+                    ]
+                  },
+                  {
+                    "term": "bagu",
+                    "span": [
+                      124.947,
+                      125.367
+                    ],
+                    "firstPhonemeConfidence": 0.748,
+                    "phonemes": [
+                      [
+                        "b",
+                        124.947,
+                        125.046,
+                        0.748
+                      ],
+                      [
+                        "a",
+                        125.046,
+                        125.106,
+                        0.265
+                      ],
+                      [
+                        "g",
+                        125.106,
+                        125.347,
+                        0.954
+                      ],
+                      [
+                        "u",
+                        125.347,
+                        125.367,
+                        0.017
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "sameGameRecordingSegments": [
+          {
+            "target_start": 9.0,
+            "target_end": 82.0,
+            "source_start": 0.5518750000000008,
+            "source_end": 73.551875,
+            "source_minus_target": -8.448125,
+            "matched_windows": 71,
+            "median_score": 0.949509,
+            "min_peak_margin": 0.15731099999999998
+          },
+          {
+            "target_start": 80.0,
+            "target_end": 96.0,
+            "source_start": 76.71375,
+            "source_end": 92.71375,
+            "source_minus_target": -3.28625,
+            "matched_windows": 14,
+            "median_score": 0.9626064999999999,
+            "min_peak_margin": 0.10043199999999997
+          },
+          {
+            "target_start": 95.0,
+            "target_end": 135.0,
+            "source_start": 117.520781,
+            "source_end": 157.520781,
+            "source_minus_target": 22.520781,
+            "matched_windows": 38,
+            "median_score": 0.940579,
+            "min_peak_margin": 0.288893
+          }
+        ],
+        "decision": "三处旧筛查均把前句延长音误作下一句；引导辅音与元音的时间差已单列。保留当前 QRC。"
+      }
+    }
+  ]
+}
