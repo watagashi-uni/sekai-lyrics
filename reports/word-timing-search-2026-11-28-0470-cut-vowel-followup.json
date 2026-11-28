@@ -1,0 +1,535 @@
+{
+  "date": "2026-11-28",
+  "scope": "ハジメテノオト实装 105.624 秒剪接后的短残余复核",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 470,
+      "title": "ハジメテノオト",
+      "delayReviewStatus": "local_correction_followup",
+      "wordTimingSearch": false,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "malo ハジメテノオト instrumental off vocal KARENT",
+              "status": "ok",
+              "candidateIds": [
+                "MNF0GFlAuXo"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "MNF0GFlAuXo",
+              "title": "ハジメテノオト (Instrumental)",
+              "artists": [
+                "malo"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=MNF0GFlAuXo",
+              "pulled": true,
+              "status": "ok",
+              "format": "WebM (Opus) 发行伴奏",
+              "hasLyricWordUnits": false,
+              "sha256": "29f0edbaae078fb7230fb60203d03cad86d7292d3508435fcf4e1ccc3dcc1227",
+              "decision": "reviewed_recording_reference_inconclusive_at_cut",
+              "reason": "与实装相位能够拟合，伴奏残余过多，无法凭独立相消区分 89 ms 的「ま」尾和下一句首母音。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "1156910",
+              "title": "ハジメテノオト (初始之音)",
+              "artists": [
+                "malo",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000au5nf4DxFoQ",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/1156910/source.words.json",
+              "sha256": "67adc431509948be419d10d21de6452e7e6d4abd1b1feed63584a544691c98a9",
+              "decision": "retained_native_clipped_unit_pending_distinct_vocal_proof",
+              "reason": "剪接后确实切入该唱次，原生 QRC 第 46 行的末音在边界后仍有 89 ms 词界。未获足够声学证据确认或删除单独的「ま」音。"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "playbackAfterSha256": "3d1b0dc0c8cee04979afe8f045db27772716860a7b548afd9c42d80bff978340",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-28-0470-recorded-vocal-lag.json"
+        ],
+        "playableVocalId": 1008,
+        "assetbundle": "vs_0470_01",
+        "sameRecordingGameMinusReferenceSeconds": {
+          "albumBeforeCut": -10.779063,
+          "albumAfterCut": -164.379063,
+          "nicoAfterCut": -171.650625
+        },
+        "playbackRow": 15,
+        "display": "ま",
+        "gameDisplayBounds": [
+          105.624,
+          105.993
+        ],
+        "retainedGameWordBounds": [
+          105.624,
+          105.712964
+        ],
+        "nativeQrc": {
+          "recordId": "1156910",
+          "row": 46,
+          "originalMilliseconds": [
+            271455,
+            271715
+          ]
+        },
+        "audioSha256": {
+          "gameSha256": "e7566e535f7d37de77d0e3896f794646889f130b92627f377489f73ec35eed8b",
+          "instrumentalSha256": "29f0edbaae078fb7230fb60203d03cad86d7292d3508435fcf4e1ccc3dcc1227",
+          "vocalAlbumSha256": "c456755425bfe18bf013d86f0625a25d6f9a3596734eb345e3c331edb27d530d"
+        },
+        "instrumentalFit": {
+          "rmsWindowSeconds": 0.022,
+          "residualObservationFields": [
+            "gameSeconds",
+            "gameRms",
+            "sourceRms",
+            "correlation"
+          ],
+          "perBand": {
+            "(260, 1500)": [
+              {
+                "channel": 0,
+                "preCut": {
+                  "instrumentalMinusGameSeconds": 10.872,
+                  "instrumentalCorrelation": 0.6499284011234217,
+                  "gainGame": 0.9074906572464533,
+                  "gainReference": 0.8788790212759886
+                },
+                "postCut": {
+                  "instrumentalMinusGameSeconds": 164.47200000000004,
+                  "instrumentalCorrelation": 0.6567164143467066,
+                  "gainGame": 0.9001747432006432,
+                  "gainReference": 0.869352827955445,
+                  "residualObservationAtCut": [
+                    105.624,
+                    0.11934,
+                    0.139514,
+                    0.72118
+                  ]
+                }
+              },
+              {
+                "channel": 1,
+                "preCut": {
+                  "instrumentalMinusGameSeconds": 10.872,
+                  "instrumentalCorrelation": 0.5596853530417981,
+                  "gainGame": 0.8444487683830925,
+                  "gainReference": 0.8120227289985955
+                },
+                "postCut": {
+                  "instrumentalMinusGameSeconds": 164.47200000000004,
+                  "instrumentalCorrelation": 0.5814910708615904,
+                  "gainGame": 0.8477428448661755,
+                  "gainReference": 0.8201534980493914,
+                  "residualObservationAtCut": [
+                    105.624,
+                    0.105491,
+                    0.119939,
+                    0.76867
+                  ]
+                }
+              }
+            ],
+            "(1300, 3300)": [
+              {
+                "channel": 0,
+                "preCut": {
+                  "instrumentalMinusGameSeconds": 10.872,
+                  "instrumentalCorrelation": 0.7909506417032259,
+                  "gainGame": 0.8686866387362345,
+                  "gainReference": 0.8553416011866375
+                },
+                "postCut": {
+                  "instrumentalMinusGameSeconds": 164.47200000000004,
+                  "instrumentalCorrelation": 0.6283212247908299,
+                  "gainGame": 0.8818530932679366,
+                  "gainReference": 0.8634841131719557,
+                  "residualObservationAtCut": [
+                    105.624,
+                    0.160524,
+                    0.141801,
+                    0.38297
+                  ]
+                }
+              },
+              {
+                "channel": 1,
+                "preCut": {
+                  "instrumentalMinusGameSeconds": 10.872,
+                  "instrumentalCorrelation": 0.7951855609374903,
+                  "gainGame": 0.8745237964044782,
+                  "gainReference": 0.8661688451881371
+                },
+                "postCut": {
+                  "instrumentalMinusGameSeconds": 164.47200000000004,
+                  "instrumentalCorrelation": 0.6332636944666555,
+                  "gainGame": 0.893356126613379,
+                  "gainReference": 0.8879919152917308,
+                  "residualObservationAtCut": [
+                    105.624,
+                    0.152551,
+                    0.15109,
+                    0.39821
+                  ]
+                }
+              }
+            ],
+            "(3200, 6000)": [
+              {
+                "channel": 0,
+                "preCut": {
+                  "instrumentalMinusGameSeconds": 10.872,
+                  "instrumentalCorrelation": 0.5571556291466109,
+                  "gainGame": 0.7232019895274169,
+                  "gainReference": 0.7684354890757943
+                },
+                "postCut": {
+                  "instrumentalMinusGameSeconds": 164.47200000000004,
+                  "instrumentalCorrelation": 0.4011666936392587,
+                  "gainGame": 0.7820239463892246,
+                  "gainReference": 0.8218994449848004,
+                  "residualObservationAtCut": [
+                    105.624,
+                    0.065347,
+                    0.081932,
+                    -0.13122
+                  ]
+                }
+              },
+              {
+                "channel": 1,
+                "preCut": {
+                  "instrumentalMinusGameSeconds": 10.872,
+                  "instrumentalCorrelation": 0.549382591610349,
+                  "gainGame": 0.7213890933346746,
+                  "gainReference": 0.7733218960301678
+                },
+                "postCut": {
+                  "instrumentalMinusGameSeconds": 164.47200000000004,
+                  "instrumentalCorrelation": 0.3919301594423475,
+                  "gainGame": 0.7475125884640265,
+                  "gainReference": 0.7928618136712102,
+                  "residualObservationAtCut": [
+                    105.624,
+                    0.071742,
+                    0.093347,
+                    -0.17195
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "orderedContextPhoneFits": [
+          {
+            "reference": "gameMix",
+            "sequence": [
+              0
+            ],
+            "window": [
+              104.36,
+              107.95
+            ],
+            "forcedFit": -1.2661972795118832,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "|",
+                105.4925,
+                0.372
+              ],
+              [
+                "a",
+                105.5725,
+                0.421
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "a",
+                105.2125,
+                106.1525,
+                0.737
+              ]
+            ]
+          },
+          {
+            "reference": "gameMix",
+            "sequence": [
+              1
+            ],
+            "window": [
+              104.4,
+              107.95
+            ],
+            "forcedFit": -1.2629664277626296,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "|",
+                105.5125,
+                0.367
+              ],
+              [
+                "a",
+                105.5725,
+                0.494
+              ],
+              [
+                "s",
+                106.0925,
+                0.419
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "a",
+                105.2325,
+                106.1525,
+                0.737
+              ]
+            ]
+          },
+          {
+            "reference": "gameVocal",
+            "sequence": [
+              0
+            ],
+            "window": [
+              104.36,
+              107.95
+            ],
+            "forcedFit": -1.3035321075823054,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "h",
+                105.5525,
+                0.294
+              ],
+              [
+                "a",
+                105.6125,
+                0.392
+              ],
+              [
+                "s",
+                106.0725,
+                0.406
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "a",
+                105.5725,
+                106.1525,
+                0.661
+              ]
+            ]
+          },
+          {
+            "reference": "gameVocal",
+            "sequence": [
+              1
+            ],
+            "window": [
+              104.4,
+              107.95
+            ],
+            "forcedFit": -1.2874795880358099,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "h",
+                105.5125,
+                0.287
+              ],
+              [
+                "a",
+                105.6525,
+                0.415
+              ],
+              [
+                "s",
+                106.0725,
+                0.456
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "a",
+                105.2525,
+                106.1725,
+                0.714
+              ]
+            ]
+          },
+          {
+            "reference": "authorLate",
+            "sequence": [
+              4
+            ],
+            "window": [
+              104.9,
+              108.0
+            ],
+            "forcedFit": -1.3378834937300002,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "t",
+                105.6325,
+                0.174
+              ],
+              [
+                "a",
+                105.7525,
+                0.149
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "h",
+                105.6925,
+                105.7125,
+                0.037
+              ],
+              [
+                "a",
+                105.7125,
+                105.8725,
+                0.206
+              ]
+            ]
+          },
+          {
+            "reference": "authorLate",
+            "sequence": [
+              5
+            ],
+            "window": [
+              105.61,
+              108.4
+            ],
+            "forcedFit": -1.2142849281537447,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "a",
+                105.6225,
+                0.47
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "h",
+                105.6225,
+                105.6425,
+                0.112
+              ],
+              [
+                "a",
+                105.6425,
+                106.1425,
+                0.595
+              ]
+            ]
+          },
+          {
+            "reference": "releaseLate",
+            "sequence": [
+              4
+            ],
+            "window": [
+              104.9,
+              108.0
+            ],
+            "forcedFit": -1.3662638788099413,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "s",
+                105.5325,
+                0.211
+              ],
+              [
+                "a",
+                105.7525,
+                0.151
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "h",
+                105.7125,
+                105.7325,
+                0.037
+              ],
+              [
+                "a",
+                105.7325,
+                105.9325,
+                0.2
+              ],
+              [
+                "j",
+                105.9325,
+                105.9525,
+                0.002
+              ]
+            ]
+          },
+          {
+            "reference": "releaseLate",
+            "sequence": [
+              5
+            ],
+            "window": [
+              105.61,
+              108.4
+            ],
+            "forcedFit": -1.1542371350655454,
+            "greedyPhoneEmissionsAroundCut": [
+              [
+                "a",
+                105.6225,
+                0.603
+              ],
+              [
+                "s",
+                106.0825,
+                0.366
+              ]
+            ],
+            "forcedPhoneSamplesAroundCut": [
+              [
+                "h",
+                105.6225,
+                105.6425,
+                0.028
+              ],
+              [
+                "a",
+                105.6425,
+                106.1625,
+                0.687
+              ]
+            ]
+          }
+        ],
+        "decision": "实装剪入口为 105.624 秒。后段相位已证，伴奏相消有残留且强制包含与排除「ま」的探窗均以元音为主要证据，无法为剪口后独立的 /m/ 定位。保持归档所得的短原生轴，保留复核状态。"
+      }
+    }
+  ]
+}

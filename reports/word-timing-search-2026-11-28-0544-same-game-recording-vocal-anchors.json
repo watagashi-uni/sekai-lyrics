@@ -1,0 +1,6275 @@
+{
+  "date": "2026-11-28",
+  "scope": "妄想アスパルテーム 连续上下文人声校准",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 544,
+      "title": "妄想アスパルテーム",
+      "delayReviewStatus": "clock_corrected",
+      "wordTimingSearch": false,
+      "providers": {
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "_Z_2Q1xiCCk",
+              "title": "妄想アスパルテーム",
+              "artists": [
+                "MORE MORE JUMP！",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=_Z_2Q1xiCCk",
+              "pulled": true,
+              "status": "ok",
+              "format": "官方 2DMV 音频",
+              "hasLyricWordUnits": false,
+              "sha256": "f90368a76d3e7922237c75a87968cd9203fb3f7188a31f3f05508bee4d612271",
+              "decision": "reused_same_game_recording_as_direct_vocal_reference",
+              "reason": "以同阵容官方 2DMV 和默认实装录音逐段核对，校正可重复定位的 8 句及两处前句收尾。保留原生 QRC 词界分组，双语移用时按现有演唱和注音范围同步。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "397860075",
+              "title": "妄想アスパルテーム (妄想阿斯巴甜) (feat. picco,初音ミク)",
+              "artists": [
+                "Loveit Core",
+                "picco",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003GYDJN0coe0r",
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "status": "ok",
+              "fetchedFromArchive": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/397860075/source.words.json",
+              "rawSha256": "cebe289ccdf986bdb00eba24adfb6062ff7703e643016dc4dae74e24444312ca",
+              "decision": "adopted_existing_native_word_groups_after_local_vocal_retiming",
+              "reason": "以同阵容官方 2DMV 和默认实装录音逐段核对，校正可重复定位的 8 句及两处前句收尾。保留原生 QRC 词界分组，双语移用时按现有演唱和注音范围同步。"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "2b4f3d3b414f64b22ca3b7f90cdbd7c2662845c9d946eb5814c35f46b5389097",
+        "playbackAfterSha256": "a4ace9a1286df1c65778a7357c75626e01f9b7416f37e2d2c749ba1f6e5831f9",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-28-0544-local-vocal-delays.json",
+          "reports/word-timing-search-2026-11-27-mid-game-original-and-restored-qrc.json"
+        ],
+        "vocalId": 1525,
+        "assetbundle": "se_0544_01",
+        "checkedCurrentWordUnits": 439,
+        "sameRecordingWaveform": {
+          "sourceSha256": "f90368a76d3e7922237c75a87968cd9203fb3f7188a31f3f05508bee4d612271",
+          "gameSha256": "ffb19b0b6bb58ab862fe5ac5a0c08a34724d8776d9c88ef06ba038d20eb0a361",
+          "bands": [
+            {
+              "gameStart": 9.0,
+              "gameEnd": 128.0,
+              "windowCount": 117,
+              "offset": -8.857188,
+              "median": 0.977488
+            }
+          ]
+        },
+        "phaseMapping": "官方 2DMV 时钟 = 实装时钟 − 8.857188 秒。",
+        "decision": "比较同一实装阵容的发行与实装。取有相邻唱句夹定的窗口，边缘碰到上下句或边界的模型结果只作对照。第 33 行词中平均置信较弱，但前后句都在窗内时两个混音的首音与尾音均相符。第 47 行使用结尾独立原生 QRC 第 55 行，没有移用第 44 行的同词。",
+        "method": "以连续有序歌词和相邻控制句比较多个短窗，在对应游戏时钟保存模型首尾及证据。每个原生词轴在确认的两个边界间按原相对位置线性校准。紧邻前一句的尾音单独核验后收尾。保留原分组和文字。",
+        "retimedRows": [
+          {
+            "playbackRow": 23,
+            "legacyBilingualRow": 23,
+            "before": [
+              66.028889,
+              67.444074
+            ],
+            "after": [
+              66.028889,
+              67.12
+            ],
+            "oldVocalBounds": [
+              66.028889,
+              67.444074
+            ],
+            "newVocalBounds": [
+              66.028889,
+              67.12
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 31,
+                "sourceUnit": 0,
+                "sourceText": "独",
+                "nativeMilliseconds": [
+                  79787,
+                  80174
+                ],
+                "gameTime": [
+                  66.028889,
+                  66.41512
+                ]
+              },
+              {
+                "sourceRow": 31,
+                "sourceUnit": 1,
+                "sourceText": "占",
+                "nativeMilliseconds": [
+                  80174,
+                  80298
+                ],
+                "gameTime": [
+                  66.41512,
+                  66.538874
+                ]
+              },
+              {
+                "sourceRow": 31,
+                "sourceUnit": 2,
+                "sourceText": "さ",
+                "nativeMilliseconds": [
+                  80298,
+                  80443
+                ],
+                "gameTime": [
+                  66.538874,
+                  66.683586
+                ]
+              },
+              {
+                "sourceRow": 31,
+                "sourceUnit": 3,
+                "sourceText": "せ",
+                "nativeMilliseconds": [
+                  80443,
+                  80588
+                ],
+                "gameTime": [
+                  66.683586,
+                  66.828298
+                ]
+              },
+              {
+                "sourceRow": 31,
+                "sourceUnit": 4,
+                "sourceText": "て",
+                "nativeMilliseconds": [
+                  80588,
+                  80720
+                ],
+                "gameTime": [
+                  66.828298,
+                  66.960036
+                ]
+              },
+              {
+                "sourceRow": 31,
+                "sourceUnit": 5,
+                "sourceText": "よ",
+                "nativeMilliseconds": [
+                  80720,
+                  81205
+                ],
+                "gameTime": [
+                  66.960036,
+                  67.12
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 24,
+            "legacyBilingualRow": 24,
+            "before": [
+              67.444074,
+              68.84329
+            ],
+            "after": [
+              67.2,
+              68.43
+            ],
+            "oldVocalBounds": [
+              67.444074,
+              68.84329
+            ],
+            "newVocalBounds": [
+              67.2,
+              68.43
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 32,
+                "sourceUnit": 0,
+                "sourceText": "本",
+                "nativeMilliseconds": [
+                  81205,
+                  81351
+                ],
+                "gameTime": [
+                  67.2,
+                  67.328088
+                ]
+              },
+              {
+                "sourceRow": 32,
+                "sourceUnit": 1,
+                "sourceText": "命",
+                "nativeMilliseconds": [
+                  81351,
+                  81551
+                ],
+                "gameTime": [
+                  67.328088,
+                  67.503552
+                ]
+              },
+              {
+                "sourceRow": 32,
+                "sourceUnit": 2,
+                "sourceText": "な",
+                "nativeMilliseconds": [
+                  81551,
+                  81720
+                ],
+                "gameTime": [
+                  67.503552,
+                  67.651819
+                ]
+              },
+              {
+                "sourceRow": 32,
+                "sourceUnit": 3,
+                "sourceText": "ん",
+                "nativeMilliseconds": [
+                  81721,
+                  81890
+                ],
+                "gameTime": [
+                  67.652696,
+                  67.800963
+                ]
+              },
+              {
+                "sourceRow": 32,
+                "sourceUnit": 4,
+                "sourceText": "で",
+                "nativeMilliseconds": [
+                  81890,
+                  82053
+                ],
+                "gameTime": [
+                  67.800963,
+                  67.943966
+                ]
+              },
+              {
+                "sourceRow": 32,
+                "sourceUnit": 5,
+                "sourceText": "し",
+                "nativeMilliseconds": [
+                  82053,
+                  82330
+                ],
+                "gameTime": [
+                  67.943966,
+                  68.186983
+                ]
+              },
+              {
+                "sourceRow": 32,
+                "sourceUnit": 6,
+                "sourceText": "ょ",
+                "nativeMilliseconds": [
+                  82330,
+                  82607
+                ],
+                "gameTime": [
+                  68.186983,
+                  68.43
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 25,
+            "legacyBilingualRow": 25,
+            "before": [
+              68.84329,
+              71.684638
+            ],
+            "after": [
+              68.61,
+              71.21
+            ],
+            "oldVocalBounds": [
+              68.84329,
+              71.684638
+            ],
+            "newVocalBounds": [
+              68.61,
+              71.21
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 33,
+                "sourceUnit": 0,
+                "sourceText": "も",
+                "nativeMilliseconds": [
+                  82607,
+                  82702
+                ],
+                "gameTime": [
+                  68.61,
+                  68.696758
+                ]
+              },
+              {
+                "sourceRow": 33,
+                "sourceUnit": 1,
+                "sourceText": "っ",
+                "nativeMilliseconds": [
+                  82702,
+                  82797
+                ],
+                "gameTime": [
+                  68.696758,
+                  68.783516
+                ]
+              },
+              {
+                "sourceRow": 33,
+                "sourceUnit": 2,
+                "sourceText": "と",
+                "nativeMilliseconds": [
+                  82798,
+                  83119
+                ],
+                "gameTime": [
+                  68.784429,
+                  69.07758
+                ]
+              },
+              {
+                "sourceRow": 33,
+                "sourceUnit": 3,
+                "sourceText": "も",
+                "nativeMilliseconds": [
+                  83119,
+                  83198
+                ],
+                "gameTime": [
+                  69.07758,
+                  69.149726
+                ]
+              },
+              {
+                "sourceRow": 33,
+                "sourceUnit": 4,
+                "sourceText": "っ",
+                "nativeMilliseconds": [
+                  83199,
+                  83278
+                ],
+                "gameTime": [
+                  69.15064,
+                  69.222785
+                ]
+              },
+              {
+                "sourceRow": 33,
+                "sourceUnit": 5,
+                "sourceText": "と",
+                "nativeMilliseconds": [
+                  83278,
+                  83458
+                ],
+                "gameTime": [
+                  69.222785,
+                  69.387169
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 0,
+                "sourceText": "ガ",
+                "nativeMilliseconds": [
+                  83458,
+                  83621
+                ],
+                "gameTime": [
+                  69.387169,
+                  69.536027
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 1,
+                "sourceText": "チ",
+                "nativeMilliseconds": [
+                  83621,
+                  83766
+                ],
+                "gameTime": [
+                  69.536027,
+                  69.668447
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 2,
+                "sourceText": "で",
+                "nativeMilliseconds": [
+                  83766,
+                  83918
+                ],
+                "gameTime": [
+                  69.668447,
+                  69.80726
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 3,
+                "sourceText": "推",
+                "nativeMilliseconds": [
+                  83918,
+                  84071
+                ],
+                "gameTime": [
+                  69.80726,
+                  69.946987
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 4,
+                "sourceText": "し",
+                "nativeMilliseconds": [
+                  84071,
+                  84246
+                ],
+                "gameTime": [
+                  69.946987,
+                  70.106803
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 5,
+                "sourceText": "て",
+                "nativeMilliseconds": [
+                  84246,
+                  84397
+                ],
+                "gameTime": [
+                  70.106803,
+                  70.244703
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 6,
+                "sourceText": "く",
+                "nativeMilliseconds": [
+                  84397,
+                  84541
+                ],
+                "gameTime": [
+                  70.244703,
+                  70.37621
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 7,
+                "sourceText": "だ",
+                "nativeMilliseconds": [
+                  84541,
+                  84688
+                ],
+                "gameTime": [
+                  70.37621,
+                  70.510457
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 8,
+                "sourceText": "さ",
+                "nativeMilliseconds": [
+                  84688,
+                  84823
+                ],
+                "gameTime": [
+                  70.510457,
+                  70.633745
+                ]
+              },
+              {
+                "sourceRow": 34,
+                "sourceUnit": 9,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  84823,
+                  85454
+                ],
+                "gameTime": [
+                  70.633745,
+                  71.21
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 26,
+            "legacyBilingualRow": 26,
+            "before": [
+              71.684638,
+              74.093845
+            ],
+            "after": [
+              71.49,
+              73.91
+            ],
+            "oldVocalBounds": [
+              71.684638,
+              74.093845
+            ],
+            "newVocalBounds": [
+              71.49,
+              73.91
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 35,
+                "sourceUnit": 0,
+                "sourceText": "飲",
+                "nativeMilliseconds": [
+                  85454,
+                  85621
+                ],
+                "gameTime": [
+                  71.49,
+                  71.657415
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 1,
+                "sourceText": "み",
+                "nativeMilliseconds": [
+                  85621,
+                  85774
+                ],
+                "gameTime": [
+                  71.657415,
+                  71.810795
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 2,
+                "sourceText": "過",
+                "nativeMilliseconds": [
+                  85774,
+                  85951
+                ],
+                "gameTime": [
+                  71.810795,
+                  71.988235
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 3,
+                "sourceText": "ぎ",
+                "nativeMilliseconds": [
+                  85951,
+                  86103
+                ],
+                "gameTime": [
+                  71.988235,
+                  72.140613
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 4,
+                "sourceText": "注",
+                "nativeMilliseconds": [
+                  86103,
+                  86295
+                ],
+                "gameTime": [
+                  72.140613,
+                  72.33309
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 5,
+                "sourceText": "意",
+                "nativeMilliseconds": [
+                  86295,
+                  86796
+                ],
+                "gameTime": [
+                  72.33309,
+                  72.835335
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 7,
+                "sourceText": "オ",
+                "nativeMilliseconds": [
+                  86796,
+                  86884
+                ],
+                "gameTime": [
+                  72.835335,
+                  72.923555
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 8,
+                "sourceText": "ー",
+                "nativeMilliseconds": [
+                  86884,
+                  87060
+                ],
+                "gameTime": [
+                  72.923555,
+                  73.099991
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 9,
+                "sourceText": "バ",
+                "nativeMilliseconds": [
+                  87061,
+                  87309
+                ],
+                "gameTime": [
+                  73.100994,
+                  73.349611
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 10,
+                "sourceText": "ー",
+                "nativeMilliseconds": [
+                  87309,
+                  87557
+                ],
+                "gameTime": [
+                  73.349611,
+                  73.598228
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 11,
+                "sourceText": "ド",
+                "nativeMilliseconds": [
+                  87557,
+                  87632
+                ],
+                "gameTime": [
+                  73.598228,
+                  73.673414
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 12,
+                "sourceText": "ー",
+                "nativeMilliseconds": [
+                  87632,
+                  87707
+                ],
+                "gameTime": [
+                  73.673414,
+                  73.7486
+                ]
+              },
+              {
+                "sourceRow": 35,
+                "sourceUnit": 13,
+                "sourceText": "ズ",
+                "nativeMilliseconds": [
+                  87707,
+                  87868
+                ],
+                "gameTime": [
+                  73.7486,
+                  73.91
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 31,
+            "legacyBilingualRow": 31,
+            "before": [
+              82.506111,
+              84.150839
+            ],
+            "after": [
+              82.506111,
+              83.93
+            ],
+            "oldVocalBounds": [
+              82.506111,
+              84.150839
+            ],
+            "newVocalBounds": [
+              82.506111,
+              83.93
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 40,
+                "sourceUnit": 0,
+                "sourceText": "噛",
+                "nativeMilliseconds": [
+                  96297,
+                  96681
+                ],
+                "gameTime": [
+                  82.506111,
+                  82.889348
+                ]
+              },
+              {
+                "sourceRow": 40,
+                "sourceUnit": 1,
+                "sourceText": "み",
+                "nativeMilliseconds": [
+                  96681,
+                  96862
+                ],
+                "gameTime": [
+                  82.889348,
+                  83.069989
+                ]
+              },
+              {
+                "sourceRow": 40,
+                "sourceUnit": 2,
+                "sourceText": "つ",
+                "nativeMilliseconds": [
+                  96862,
+                  97025
+                ],
+                "gameTime": [
+                  83.069989,
+                  83.232665
+                ]
+              },
+              {
+                "sourceRow": 40,
+                "sourceUnit": 3,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  97025,
+                  97194
+                ],
+                "gameTime": [
+                  83.232665,
+                  83.40133
+                ]
+              },
+              {
+                "sourceRow": 40,
+                "sourceUnit": 4,
+                "sourceText": "た",
+                "nativeMilliseconds": [
+                  97194,
+                  97377
+                ],
+                "gameTime": [
+                  83.40133,
+                  83.583966
+                ]
+              },
+              {
+                "sourceRow": 40,
+                "sourceUnit": 5,
+                "sourceText": "衝",
+                "nativeMilliseconds": [
+                  97377,
+                  97561
+                ],
+                "gameTime": [
+                  83.583966,
+                  83.767601
+                ]
+              },
+              {
+                "sourceRow": 40,
+                "sourceUnit": 6,
+                "sourceText": "動",
+                "nativeMilliseconds": [
+                  97561,
+                  97945
+                ],
+                "gameTime": [
+                  83.767601,
+                  83.93
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 32,
+            "legacyBilingualRow": 32,
+            "before": [
+              84.150839,
+              85.598958
+            ],
+            "after": [
+              83.97,
+              85.36
+            ],
+            "oldVocalBounds": [
+              84.150839,
+              85.598958
+            ],
+            "newVocalBounds": [
+              83.97,
+              85.36
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 41,
+                "sourceUnit": 0,
+                "sourceText": "戻",
+                "nativeMilliseconds": [
+                  97945,
+                  98300
+                ],
+                "gameTime": [
+                  83.97,
+                  84.310076
+                ]
+              },
+              {
+                "sourceRow": 41,
+                "sourceUnit": 1,
+                "sourceText": "れ",
+                "nativeMilliseconds": [
+                  98300,
+                  98483
+                ],
+                "gameTime": [
+                  84.310076,
+                  84.485383
+                ]
+              },
+              {
+                "sourceRow": 41,
+                "sourceUnit": 2,
+                "sourceText": "な",
+                "nativeMilliseconds": [
+                  98483,
+                  98659
+                ],
+                "gameTime": [
+                  84.485383,
+                  84.653983
+                ]
+              },
+              {
+                "sourceRow": 41,
+                "sourceUnit": 3,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  98659,
+                  98843
+                ],
+                "gameTime": [
+                  84.653983,
+                  84.830248
+                ]
+              },
+              {
+                "sourceRow": 41,
+                "sourceUnit": 4,
+                "sourceText": "焦",
+                "nativeMilliseconds": [
+                  98843,
+                  99011
+                ],
+                "gameTime": [
+                  84.830248,
+                  84.991185
+                ]
+              },
+              {
+                "sourceRow": 41,
+                "sourceUnit": 5,
+                "sourceText": "燥",
+                "nativeMilliseconds": [
+                  99011,
+                  99396
+                ],
+                "gameTime": [
+                  84.991185,
+                  85.36
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 33,
+            "legacyBilingualRow": 33,
+            "before": [
+              85.598958,
+              86.773621
+            ],
+            "after": [
+              85.41,
+              86.25
+            ],
+            "oldVocalBounds": [
+              85.598958,
+              86.773621
+            ],
+            "newVocalBounds": [
+              85.41,
+              86.25
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 42,
+                "sourceUnit": 0,
+                "sourceText": "た",
+                "nativeMilliseconds": [
+                  99396,
+                  99557
+                ],
+                "gameTime": [
+                  85.41,
+                  85.524902
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 1,
+                "sourceText": "ま",
+                "nativeMilliseconds": [
+                  99557,
+                  99637
+                ],
+                "gameTime": [
+                  85.524902,
+                  85.581997
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 2,
+                "sourceText": "ん",
+                "nativeMilliseconds": [
+                  99637,
+                  99717
+                ],
+                "gameTime": [
+                  85.581997,
+                  85.639091
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 3,
+                "sourceText": "な",
+                "nativeMilliseconds": [
+                  99717,
+                  99829
+                ],
+                "gameTime": [
+                  85.639091,
+                  85.719023
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 4,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  99829,
+                  99949
+                ],
+                "gameTime": [
+                  85.719023,
+                  85.804664
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 6,
+                "sourceText": "ミ",
+                "nativeMilliseconds": [
+                  99949,
+                  100009
+                ],
+                "gameTime": [
+                  85.804664,
+                  85.847485
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 7,
+                "sourceText": "ッ",
+                "nativeMilliseconds": [
+                  100009,
+                  100069
+                ],
+                "gameTime": [
+                  85.847485,
+                  85.890306
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 8,
+                "sourceText": "ド",
+                "nativeMilliseconds": [
+                  100069,
+                  100189
+                ],
+                "gameTime": [
+                  85.890306,
+                  85.975948
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 9,
+                "sourceText": "ナ",
+                "nativeMilliseconds": [
+                  100189,
+                  100319
+                ],
+                "gameTime": [
+                  85.975948,
+                  86.068726
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 10,
+                "sourceText": "イ",
+                "nativeMilliseconds": [
+                  100319,
+                  100453
+                ],
+                "gameTime": [
+                  86.068726,
+                  86.164359
+                ]
+              },
+              {
+                "sourceRow": 42,
+                "sourceUnit": 11,
+                "sourceText": "ト",
+                "nativeMilliseconds": [
+                  100453,
+                  100573
+                ],
+                "gameTime": [
+                  86.164359,
+                  86.25
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 34,
+            "legacyBilingualRow": 34,
+            "before": [
+              86.773621,
+              88.550087
+            ],
+            "after": [
+              86.29,
+              88.01
+            ],
+            "oldVocalBounds": [
+              86.773621,
+              88.550087
+            ],
+            "newVocalBounds": [
+              86.29,
+              88.01
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 43,
+                "sourceUnit": 0,
+                "sourceText": "指",
+                "nativeMilliseconds": [
+                  100573,
+                  100657
+                ],
+                "gameTime": [
+                  86.29,
+                  86.371169
+                ]
+              },
+              {
+                "sourceRow": 43,
+                "sourceUnit": 1,
+                "sourceText": "が",
+                "nativeMilliseconds": [
+                  100657,
+                  100817
+                ],
+                "gameTime": [
+                  86.371169,
+                  86.525776
+                ]
+              },
+              {
+                "sourceRow": 43,
+                "sourceUnit": 2,
+                "sourceText": "絡",
+                "nativeMilliseconds": [
+                  100817,
+                  101323
+                ],
+                "gameTime": [
+                  86.525776,
+                  87.014719
+                ]
+              },
+              {
+                "sourceRow": 43,
+                "sourceUnit": 3,
+                "sourceText": "ま",
+                "nativeMilliseconds": [
+                  101323,
+                  101486
+                ],
+                "gameTime": [
+                  87.014719,
+                  87.172225
+                ]
+              },
+              {
+                "sourceRow": 43,
+                "sourceUnit": 4,
+                "sourceText": "っ",
+                "nativeMilliseconds": [
+                  101486,
+                  101649
+                ],
+                "gameTime": [
+                  87.172225,
+                  87.329731
+                ]
+              },
+              {
+                "sourceRow": 43,
+                "sourceUnit": 5,
+                "sourceText": "て",
+                "nativeMilliseconds": [
+                  101649,
+                  102353
+                ],
+                "gameTime": [
+                  87.329731,
+                  88.01
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 44,
+            "legacyBilingualRow": 44,
+            "before": [
+              102.528281,
+              105.182002
+            ],
+            "after": [
+              102.33,
+              105.0
+            ],
+            "oldVocalBounds": [
+              102.528281,
+              105.182002
+            ],
+            "newVocalBounds": [
+              102.33,
+              105.0
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 52,
+                "sourceUnit": 0,
+                "sourceText": "君",
+                "nativeMilliseconds": [
+                  116359,
+                  116673
+                ],
+                "gameTime": [
+                  102.33,
+                  102.645298
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 1,
+                "sourceText": "以",
+                "nativeMilliseconds": [
+                  116673,
+                  116841
+                ],
+                "gameTime": [
+                  102.645298,
+                  102.813994
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 2,
+                "sourceText": "外",
+                "nativeMilliseconds": [
+                  116841,
+                  117197
+                ],
+                "gameTime": [
+                  102.813994,
+                  103.171466
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 3,
+                "sourceText": "全",
+                "nativeMilliseconds": [
+                  117197,
+                  117498
+                ],
+                "gameTime": [
+                  103.171466,
+                  103.473711
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 4,
+                "sourceText": "部",
+                "nativeMilliseconds": [
+                  117498,
+                  117666
+                ],
+                "gameTime": [
+                  103.473711,
+                  103.642407
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 5,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  117666,
+                  118067
+                ],
+                "gameTime": [
+                  103.642407,
+                  104.045066
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 6,
+                "sourceText": "ら",
+                "nativeMilliseconds": [
+                  118067,
+                  118233
+                ],
+                "gameTime": [
+                  104.045066,
+                  104.211752
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 7,
+                "sourceText": "な",
+                "nativeMilliseconds": [
+                  118233,
+                  118378
+                ],
+                "gameTime": [
+                  104.211752,
+                  104.357352
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 8,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  118378,
+                  118618
+                ],
+                "gameTime": [
+                  104.357352,
+                  104.598345
+                ]
+              },
+              {
+                "sourceRow": 52,
+                "sourceUnit": 9,
+                "sourceText": "わ",
+                "nativeMilliseconds": [
+                  118618,
+                  119018
+                ],
+                "gameTime": [
+                  104.598345,
+                  105.0
+                ]
+              }
+            ]
+          },
+          {
+            "playbackRow": 47,
+            "legacyBilingualRow": 47,
+            "before": [
+              116.7,
+              119.075
+            ],
+            "after": [
+              116.45,
+              119.2
+            ],
+            "oldVocalBounds": [
+              116.7,
+              119.075
+            ],
+            "newVocalBounds": [
+              116.45,
+              119.2
+            ],
+            "nativeUnits": [
+              {
+                "sourceRow": 55,
+                "sourceUnit": 0,
+                "sourceText": "君",
+                "nativeMilliseconds": [
+                  130625,
+                  130908
+                ],
+                "gameTime": [
+                  116.45,
+                  116.777684
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 1,
+                "sourceText": "以",
+                "nativeMilliseconds": [
+                  130908,
+                  131168
+                ],
+                "gameTime": [
+                  116.777684,
+                  117.078737
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 2,
+                "sourceText": "外",
+                "nativeMilliseconds": [
+                  131168,
+                  131440
+                ],
+                "gameTime": [
+                  117.078737,
+                  117.393684
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 3,
+                "sourceText": "全",
+                "nativeMilliseconds": [
+                  131440,
+                  131673
+                ],
+                "gameTime": [
+                  117.393684,
+                  117.663474
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 4,
+                "sourceText": "部",
+                "nativeMilliseconds": [
+                  131673,
+                  131832
+                ],
+                "gameTime": [
+                  117.663474,
+                  117.847579
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 5,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  131832,
+                  132178
+                ],
+                "gameTime": [
+                  117.847579,
+                  118.248211
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 6,
+                "sourceText": "ら",
+                "nativeMilliseconds": [
+                  132178,
+                  132329
+                ],
+                "gameTime": [
+                  118.248211,
+                  118.423053
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 7,
+                "sourceText": "な",
+                "nativeMilliseconds": [
+                  132329,
+                  132472
+                ],
+                "gameTime": [
+                  118.423053,
+                  118.588632
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 8,
+                "sourceText": "い",
+                "nativeMilliseconds": [
+                  132472,
+                  132680
+                ],
+                "gameTime": [
+                  118.588632,
+                  118.829474
+                ]
+              },
+              {
+                "sourceRow": 55,
+                "sourceUnit": 9,
+                "sourceText": "わ",
+                "nativeMilliseconds": [
+                  132680,
+                  133000
+                ],
+                "gameTime": [
+                  118.829474,
+                  119.2
+                ]
+              }
+            ]
+          }
+        ],
+        "vocalMeasurements": [
+          {
+            "source": "gameMix",
+            "targetRows": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.808563,
+                  67.428563
+                ],
+                "firstMean": 0.37799999999999995,
+                "unitMean": 0.5827333333333333,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.808563,
+                    65.828563,
+                    0.001
+                  ],
+                  [
+                    "o",
+                    65.828563,
+                    65.908563,
+                    0.544
+                  ],
+                  [
+                    "k",
+                    65.908563,
+                    65.948563,
+                    0.589
+                  ],
+                  [
+                    "u",
+                    65.948563,
+                    65.988563,
+                    0.525
+                  ],
+                  [
+                    "s",
+                    65.988563,
+                    66.008563,
+                    0.056
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.588563,
+                    66.668563,
+                    0.636
+                  ],
+                  [
+                    "y",
+                    66.668563,
+                    66.968563,
+                    0.797
+                  ],
+                  [
+                    "o",
+                    67.228563,
+                    67.428563,
+                    0.655
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.808563,
+                  67.428563
+                ],
+                "firstMean": 0.37799999999999995,
+                "unitMean": 0.5827333333333333,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.808563,
+                    65.828563,
+                    0.001
+                  ],
+                  [
+                    "o",
+                    65.828563,
+                    65.908563,
+                    0.544
+                  ],
+                  [
+                    "k",
+                    65.908563,
+                    65.948563,
+                    0.589
+                  ],
+                  [
+                    "u",
+                    65.948563,
+                    65.988563,
+                    0.525
+                  ],
+                  [
+                    "s",
+                    65.988563,
+                    66.008563,
+                    0.056
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.588563,
+                    66.648563,
+                    0.636
+                  ],
+                  [
+                    "y",
+                    66.688563,
+                    66.968563,
+                    0.797
+                  ],
+                  [
+                    "o",
+                    67.228563,
+                    67.428563,
+                    0.655
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              22,
+              23,
+              24,
+              25
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.817563,
+                  67.057563
+                ],
+                "firstMean": 0.22766666666666668,
+                "unitMean": 0.5860666666666667,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.817563,
+                    65.837563,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    65.837563,
+                    65.857563,
+                    0.035
+                  ],
+                  [
+                    "k",
+                    65.857563,
+                    65.957563,
+                    0.648
+                  ],
+                  [
+                    "u",
+                    65.957563,
+                    65.997563,
+                    0.55
+                  ],
+                  [
+                    "s",
+                    65.997563,
+                    66.017563,
+                    0.183
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.577563,
+                    66.677563,
+                    0.673
+                  ],
+                  [
+                    "y",
+                    66.677563,
+                    66.897563,
+                    0.867
+                  ],
+                  [
+                    "o",
+                    66.897563,
+                    67.057563,
+                    0.738
+                  ]
+                ]
+              },
+              {
+                "row": 24,
+                "range": [
+                  67.197563,
+                  68.437563
+                ],
+                "firstMean": 0.587,
+                "unitMean": 0.660142857142857,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.197563,
+                    67.277563,
+                    0.7
+                  ],
+                  [
+                    "o",
+                    67.277563,
+                    67.357563,
+                    0.758
+                  ],
+                  [
+                    "n",
+                    67.357563,
+                    67.377563,
+                    0.303
+                  ],
+                  [
+                    "m",
+                    67.377563,
+                    67.457563,
+                    0.657
+                  ],
+                  [
+                    "e",
+                    67.457563,
+                    67.497563,
+                    0.572
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.097563,
+                    68.217563,
+                    0.824
+                  ],
+                  [
+                    "h",
+                    68.217563,
+                    68.297563,
+                    0.531
+                  ],
+                  [
+                    "o",
+                    68.297563,
+                    68.437563,
+                    0.434
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.597563,
+                  71.857563
+                ],
+                "firstMean": 0.701,
+                "unitMean": 0.6735666666666665,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.597563,
+                    68.677563,
+                    0.644
+                  ],
+                  [
+                    "o",
+                    68.677563,
+                    68.737563,
+                    0.712
+                  ],
+                  [
+                    "t",
+                    68.737563,
+                    68.777563,
+                    0.747
+                  ],
+                  [
+                    "t",
+                    68.797563,
+                    68.857563,
+                    0.847
+                  ],
+                  [
+                    "o",
+                    68.857563,
+                    68.937563,
+                    0.681
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.737563,
+                    70.897563,
+                    0.813
+                  ],
+                  [
+                    "a",
+                    70.897563,
+                    71.137563,
+                    0.724
+                  ],
+                  [
+                    "i",
+                    71.617563,
+                    71.857563,
+                    0.583
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              22,
+              23,
+              24,
+              25
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.817563,
+                  67.057563
+                ],
+                "firstMean": 0.22766666666666668,
+                "unitMean": 0.5860666666666667,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.817563,
+                    65.837563,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    65.837563,
+                    65.857563,
+                    0.035
+                  ],
+                  [
+                    "k",
+                    65.857563,
+                    65.957563,
+                    0.648
+                  ],
+                  [
+                    "u",
+                    65.957563,
+                    65.997563,
+                    0.55
+                  ],
+                  [
+                    "s",
+                    65.997563,
+                    66.017563,
+                    0.183
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.577563,
+                    66.637563,
+                    0.673
+                  ],
+                  [
+                    "y",
+                    66.697563,
+                    66.897563,
+                    0.867
+                  ],
+                  [
+                    "o",
+                    66.897563,
+                    67.057563,
+                    0.738
+                  ]
+                ]
+              },
+              {
+                "row": 24,
+                "range": [
+                  67.197563,
+                  68.417563
+                ],
+                "firstMean": 0.587,
+                "unitMean": 0.660142857142857,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.197563,
+                    67.277563,
+                    0.7
+                  ],
+                  [
+                    "o",
+                    67.277563,
+                    67.357563,
+                    0.758
+                  ],
+                  [
+                    "n",
+                    67.357563,
+                    67.377563,
+                    0.303
+                  ],
+                  [
+                    "m",
+                    67.377563,
+                    67.457563,
+                    0.657
+                  ],
+                  [
+                    "e",
+                    67.457563,
+                    67.497563,
+                    0.572
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.097563,
+                    68.217563,
+                    0.824
+                  ],
+                  [
+                    "h",
+                    68.217563,
+                    68.297563,
+                    0.531
+                  ],
+                  [
+                    "o",
+                    68.297563,
+                    68.417563,
+                    0.434
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.597563,
+                  71.857563
+                ],
+                "firstMean": 0.701,
+                "unitMean": 0.6735666666666665,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.597563,
+                    68.677563,
+                    0.644
+                  ],
+                  [
+                    "o",
+                    68.677563,
+                    68.737563,
+                    0.712
+                  ],
+                  [
+                    "t",
+                    68.737563,
+                    68.777563,
+                    0.747
+                  ],
+                  [
+                    "t",
+                    68.797563,
+                    68.857563,
+                    0.847
+                  ],
+                  [
+                    "o",
+                    68.857563,
+                    68.917563,
+                    0.681
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.737563,
+                    70.897563,
+                    0.813
+                  ],
+                  [
+                    "a",
+                    70.897563,
+                    71.137563,
+                    0.724
+                  ],
+                  [
+                    "i",
+                    71.617563,
+                    71.857563,
+                    0.583
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              24,
+              25,
+              26,
+              27
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 24,
+                "range": [
+                  67.206574,
+                  68.426574
+                ],
+                "firstMean": 0.312,
+                "unitMean": 0.5122142857142858,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.206574,
+                    67.266574,
+                    0.269
+                  ],
+                  [
+                    "o",
+                    67.266574,
+                    67.386574,
+                    0.586
+                  ],
+                  [
+                    "n",
+                    67.386574,
+                    67.406574,
+                    0.081
+                  ],
+                  [
+                    "m",
+                    67.406574,
+                    67.426574,
+                    0.237
+                  ],
+                  [
+                    "e",
+                    67.426574,
+                    67.506574,
+                    0.535
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.086574,
+                    68.186574,
+                    0.738
+                  ],
+                  [
+                    "h",
+                    68.186574,
+                    68.286574,
+                    0.604
+                  ],
+                  [
+                    "o",
+                    68.286574,
+                    68.426574,
+                    0.492
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.606574,
+                  71.206574
+                ],
+                "firstMean": 0.7026666666666667,
+                "unitMean": 0.6095,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.606574,
+                    68.686574,
+                    0.695
+                  ],
+                  [
+                    "o",
+                    68.686574,
+                    68.746574,
+                    0.675
+                  ],
+                  [
+                    "t",
+                    68.746574,
+                    68.806574,
+                    0.738
+                  ],
+                  [
+                    "t",
+                    68.826574,
+                    68.866574,
+                    0.735
+                  ],
+                  [
+                    "o",
+                    68.866574,
+                    68.946574,
+                    0.688
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.746574,
+                    70.886574,
+                    0.851
+                  ],
+                  [
+                    "a",
+                    70.886574,
+                    71.026574,
+                    0.769
+                  ],
+                  [
+                    "i",
+                    71.026574,
+                    71.206574,
+                    0.713
+                  ]
+                ]
+              },
+              {
+                "row": 26,
+                "range": [
+                  71.486574,
+                  73.906574
+                ],
+                "firstMean": 0.5006666666666667,
+                "unitMean": 0.43752173913043474,
+                "firstPhones": [
+                  [
+                    "n",
+                    71.486574,
+                    71.506574,
+                    0.095
+                  ],
+                  [
+                    "o",
+                    71.506574,
+                    71.646574,
+                    0.764
+                  ],
+                  [
+                    "m",
+                    71.646574,
+                    71.726574,
+                    0.643
+                  ],
+                  [
+                    "i",
+                    71.726574,
+                    71.806574,
+                    0.67
+                  ],
+                  [
+                    "s",
+                    71.806574,
+                    71.906574,
+                    0.703
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "o",
+                    73.846574,
+                    73.866574,
+                    0.08
+                  ],
+                  [
+                    "z",
+                    73.866574,
+                    73.886574,
+                    0.001
+                  ],
+                  [
+                    "u",
+                    73.886574,
+                    73.906574,
+                    0.04
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              24,
+              25,
+              26,
+              27
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 24,
+                "range": [
+                  67.206574,
+                  68.426574
+                ],
+                "firstMean": 0.312,
+                "unitMean": 0.5122142857142858,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.206574,
+                    67.266574,
+                    0.269
+                  ],
+                  [
+                    "o",
+                    67.266574,
+                    67.386574,
+                    0.586
+                  ],
+                  [
+                    "n",
+                    67.386574,
+                    67.406574,
+                    0.081
+                  ],
+                  [
+                    "m",
+                    67.406574,
+                    67.426574,
+                    0.237
+                  ],
+                  [
+                    "e",
+                    67.426574,
+                    67.506574,
+                    0.535
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.086574,
+                    68.186574,
+                    0.738
+                  ],
+                  [
+                    "h",
+                    68.186574,
+                    68.286574,
+                    0.604
+                  ],
+                  [
+                    "o",
+                    68.286574,
+                    68.426574,
+                    0.492
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.606574,
+                  71.146574
+                ],
+                "firstMean": 0.7026666666666667,
+                "unitMean": 0.6095,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.606574,
+                    68.686574,
+                    0.695
+                  ],
+                  [
+                    "o",
+                    68.686574,
+                    68.746574,
+                    0.675
+                  ],
+                  [
+                    "t",
+                    68.746574,
+                    68.806574,
+                    0.738
+                  ],
+                  [
+                    "t",
+                    68.826574,
+                    68.866574,
+                    0.735
+                  ],
+                  [
+                    "o",
+                    68.866574,
+                    68.926574,
+                    0.688
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.746574,
+                    70.886574,
+                    0.851
+                  ],
+                  [
+                    "a",
+                    70.886574,
+                    71.026574,
+                    0.769
+                  ],
+                  [
+                    "i",
+                    71.026574,
+                    71.146574,
+                    0.713
+                  ]
+                ]
+              },
+              {
+                "row": 26,
+                "range": [
+                  71.486574,
+                  73.906574
+                ],
+                "firstMean": 0.5006666666666667,
+                "unitMean": 0.43752173913043474,
+                "firstPhones": [
+                  [
+                    "n",
+                    71.486574,
+                    71.506574,
+                    0.095
+                  ],
+                  [
+                    "o",
+                    71.506574,
+                    71.646574,
+                    0.764
+                  ],
+                  [
+                    "m",
+                    71.646574,
+                    71.726574,
+                    0.643
+                  ],
+                  [
+                    "i",
+                    71.726574,
+                    71.806574,
+                    0.67
+                  ],
+                  [
+                    "s",
+                    71.806574,
+                    71.906574,
+                    0.703
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "o",
+                    73.846574,
+                    73.866574,
+                    0.08
+                  ],
+                  [
+                    "z",
+                    73.866574,
+                    73.886574,
+                    0.001
+                  ],
+                  [
+                    "u",
+                    73.886574,
+                    73.906574,
+                    0.04
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.411358,
+                  83.931358
+                ],
+                "firstMean": 0.84,
+                "unitMean": 0.6938823529411765,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.411358,
+                    82.571358,
+                    0.878
+                  ],
+                  [
+                    "a",
+                    82.571358,
+                    82.751358,
+                    0.868
+                  ],
+                  [
+                    "m",
+                    82.751358,
+                    82.851358,
+                    0.774
+                  ],
+                  [
+                    "i",
+                    82.851358,
+                    82.931358,
+                    0.721
+                  ],
+                  [
+                    "t",
+                    82.931358,
+                    82.991358,
+                    0.704
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.651358,
+                    83.731358,
+                    0.804
+                  ],
+                  [
+                    "o",
+                    83.731358,
+                    83.831358,
+                    0.686
+                  ],
+                  [
+                    "u",
+                    83.831358,
+                    83.931358,
+                    0.606
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.931358,
+                  85.891358
+                ],
+                "firstMean": 0.7560000000000001,
+                "unitMean": 0.569625,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.931358,
+                    84.071358,
+                    0.696
+                  ],
+                  [
+                    "o",
+                    84.071358,
+                    84.171358,
+                    0.807
+                  ],
+                  [
+                    "d",
+                    84.171358,
+                    84.251358,
+                    0.765
+                  ],
+                  [
+                    "o",
+                    84.251358,
+                    84.351358,
+                    0.783
+                  ],
+                  [
+                    "r",
+                    84.351358,
+                    84.431358,
+                    0.799
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.471358,
+                    85.491358,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    85.611358,
+                    85.871358,
+                    0.008
+                  ],
+                  [
+                    "u",
+                    85.871358,
+                    85.891358,
+                    0.003
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.411358,
+                  83.911358
+                ],
+                "firstMean": 0.84,
+                "unitMean": 0.6938823529411765,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.411358,
+                    82.571358,
+                    0.878
+                  ],
+                  [
+                    "a",
+                    82.571358,
+                    82.751358,
+                    0.868
+                  ],
+                  [
+                    "m",
+                    82.751358,
+                    82.851358,
+                    0.774
+                  ],
+                  [
+                    "i",
+                    82.851358,
+                    82.931358,
+                    0.721
+                  ],
+                  [
+                    "t",
+                    82.931358,
+                    82.991358,
+                    0.704
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.651358,
+                    83.731358,
+                    0.804
+                  ],
+                  [
+                    "o",
+                    83.731358,
+                    83.831358,
+                    0.686
+                  ],
+                  [
+                    "u",
+                    83.831358,
+                    83.911358,
+                    0.606
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.991358,
+                  85.891358
+                ],
+                "firstMean": 0.7560000000000001,
+                "unitMean": 0.569625,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.991358,
+                    84.071358,
+                    0.696
+                  ],
+                  [
+                    "o",
+                    84.071358,
+                    84.171358,
+                    0.807
+                  ],
+                  [
+                    "d",
+                    84.171358,
+                    84.251358,
+                    0.765
+                  ],
+                  [
+                    "o",
+                    84.251358,
+                    84.351358,
+                    0.783
+                  ],
+                  [
+                    "r",
+                    84.351358,
+                    84.431358,
+                    0.799
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.471358,
+                    85.491358,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    85.611358,
+                    85.871358,
+                    0.008
+                  ],
+                  [
+                    "u",
+                    85.871358,
+                    85.891358,
+                    0.003
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              31,
+              32,
+              33,
+              34
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.408611,
+                  83.928611
+                ],
+                "firstMean": 0.8736666666666667,
+                "unitMean": 0.7267058823529411,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.408611,
+                    82.588611,
+                    0.88
+                  ],
+                  [
+                    "a",
+                    82.588611,
+                    82.768611,
+                    0.905
+                  ],
+                  [
+                    "m",
+                    82.768611,
+                    82.848611,
+                    0.836
+                  ],
+                  [
+                    "i",
+                    82.848611,
+                    82.928611,
+                    0.784
+                  ],
+                  [
+                    "t",
+                    82.928611,
+                    83.008611,
+                    0.713
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.648611,
+                    83.748611,
+                    0.863
+                  ],
+                  [
+                    "o",
+                    83.748611,
+                    83.828611,
+                    0.673
+                  ],
+                  [
+                    "u",
+                    83.828611,
+                    83.928611,
+                    0.601
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.948611,
+                  85.408611
+                ],
+                "firstMean": 0.828,
+                "unitMean": 0.684375,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.948611,
+                    84.068611,
+                    0.821
+                  ],
+                  [
+                    "o",
+                    84.068611,
+                    84.168611,
+                    0.825
+                  ],
+                  [
+                    "d",
+                    84.168611,
+                    84.268611,
+                    0.838
+                  ],
+                  [
+                    "o",
+                    84.268611,
+                    84.348611,
+                    0.848
+                  ],
+                  [
+                    "r",
+                    84.348611,
+                    84.428611,
+                    0.868
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.048611,
+                    85.168611,
+                    0.739
+                  ],
+                  [
+                    "o",
+                    85.168611,
+                    85.268611,
+                    0.636
+                  ],
+                  [
+                    "u",
+                    85.268611,
+                    85.408611,
+                    0.558
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.408611,
+                  86.268611
+                ],
+                "firstMean": 0.6546666666666666,
+                "unitMean": 0.3862777777777777,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.408611,
+                    85.488611,
+                    0.53
+                  ],
+                  [
+                    "a",
+                    85.488611,
+                    85.588611,
+                    0.684
+                  ],
+                  [
+                    "m",
+                    85.588611,
+                    85.668611,
+                    0.75
+                  ],
+                  [
+                    "a",
+                    85.668611,
+                    85.748611,
+                    0.663
+                  ],
+                  [
+                    "n",
+                    85.748611,
+                    85.768611,
+                    0.379
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.208611,
+                    86.228611,
+                    0.023
+                  ],
+                  [
+                    "t",
+                    86.228611,
+                    86.248611,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.248611,
+                    86.268611,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.268611,
+                  88.848611
+                ],
+                "firstMean": 0.8273333333333334,
+                "unitMean": 0.8305333333333332,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.268611,
+                    86.388611,
+                    0.874
+                  ],
+                  [
+                    "u",
+                    86.388611,
+                    86.468611,
+                    0.843
+                  ],
+                  [
+                    "b",
+                    86.468611,
+                    86.528611,
+                    0.765
+                  ],
+                  [
+                    "i",
+                    86.528611,
+                    86.608611,
+                    0.706
+                  ],
+                  [
+                    "g",
+                    86.608611,
+                    86.708611,
+                    0.733
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.568611,
+                    87.948611,
+                    0.968
+                  ],
+                  [
+                    "t",
+                    88.228611,
+                    88.368611,
+                    0.851
+                  ],
+                  [
+                    "e",
+                    88.568611,
+                    88.848611,
+                    0.782
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              31,
+              32,
+              33,
+              34
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.408611,
+                  83.908611
+                ],
+                "firstMean": 0.8736666666666667,
+                "unitMean": 0.7267058823529411,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.408611,
+                    82.588611,
+                    0.88
+                  ],
+                  [
+                    "a",
+                    82.588611,
+                    82.768611,
+                    0.905
+                  ],
+                  [
+                    "m",
+                    82.768611,
+                    82.848611,
+                    0.836
+                  ],
+                  [
+                    "i",
+                    82.848611,
+                    82.928611,
+                    0.784
+                  ],
+                  [
+                    "t",
+                    82.928611,
+                    83.008611,
+                    0.713
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.648611,
+                    83.748611,
+                    0.863
+                  ],
+                  [
+                    "o",
+                    83.748611,
+                    83.828611,
+                    0.673
+                  ],
+                  [
+                    "u",
+                    83.828611,
+                    83.908611,
+                    0.601
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.968611,
+                  85.348611
+                ],
+                "firstMean": 0.828,
+                "unitMean": 0.684375,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.968611,
+                    84.068611,
+                    0.821
+                  ],
+                  [
+                    "o",
+                    84.068611,
+                    84.168611,
+                    0.825
+                  ],
+                  [
+                    "d",
+                    84.168611,
+                    84.268611,
+                    0.838
+                  ],
+                  [
+                    "o",
+                    84.268611,
+                    84.348611,
+                    0.848
+                  ],
+                  [
+                    "r",
+                    84.348611,
+                    84.428611,
+                    0.868
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.048611,
+                    85.168611,
+                    0.739
+                  ],
+                  [
+                    "o",
+                    85.168611,
+                    85.268611,
+                    0.636
+                  ],
+                  [
+                    "u",
+                    85.268611,
+                    85.348611,
+                    0.558
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.408611,
+                  86.248611
+                ],
+                "firstMean": 0.6546666666666666,
+                "unitMean": 0.3893888888888889,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.408611,
+                    85.488611,
+                    0.53
+                  ],
+                  [
+                    "a",
+                    85.488611,
+                    85.588611,
+                    0.684
+                  ],
+                  [
+                    "m",
+                    85.588611,
+                    85.668611,
+                    0.75
+                  ],
+                  [
+                    "a",
+                    85.668611,
+                    85.748611,
+                    0.663
+                  ],
+                  [
+                    "n",
+                    85.748611,
+                    85.768611,
+                    0.379
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.188611,
+                    86.208611,
+                    0.007
+                  ],
+                  [
+                    "t",
+                    86.208611,
+                    86.228611,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.228611,
+                    86.248611,
+                    0.001
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.288611,
+                  88.848611
+                ],
+                "firstMean": 0.8273333333333334,
+                "unitMean": 0.8305333333333332,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.288611,
+                    86.388611,
+                    0.874
+                  ],
+                  [
+                    "u",
+                    86.388611,
+                    86.468611,
+                    0.843
+                  ],
+                  [
+                    "b",
+                    86.468611,
+                    86.528611,
+                    0.765
+                  ],
+                  [
+                    "i",
+                    86.528611,
+                    86.588611,
+                    0.706
+                  ],
+                  [
+                    "g",
+                    86.648611,
+                    86.708611,
+                    0.733
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.568611,
+                    87.948611,
+                    0.968
+                  ],
+                  [
+                    "t",
+                    88.228611,
+                    88.368611,
+                    0.851
+                  ],
+                  [
+                    "e",
+                    88.568611,
+                    88.848611,
+                    0.782
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              32,
+              33,
+              34,
+              35
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 32,
+                "range": [
+                  83.613339,
+                  85.393339
+                ],
+                "firstMean": 0.2436666666666667,
+                "unitMean": 0.5021875,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.613339,
+                    83.633339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    83.633339,
+                    83.653339,
+                    0.174
+                  ],
+                  [
+                    "d",
+                    83.653339,
+                    83.753339,
+                    0.557
+                  ],
+                  [
+                    "o",
+                    83.753339,
+                    84.353339,
+                    0.781
+                  ],
+                  [
+                    "r",
+                    84.353339,
+                    84.433339,
+                    0.718
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.033339,
+                    85.153339,
+                    0.691
+                  ],
+                  [
+                    "o",
+                    85.153339,
+                    85.233339,
+                    0.599
+                  ],
+                  [
+                    "u",
+                    85.233339,
+                    85.393339,
+                    0.603
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.393339,
+                  86.273339
+                ],
+                "firstMean": 0.543,
+                "unitMean": 0.3421666666666667,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.393339,
+                    85.473339,
+                    0.34
+                  ],
+                  [
+                    "a",
+                    85.473339,
+                    85.573339,
+                    0.636
+                  ],
+                  [
+                    "m",
+                    85.573339,
+                    85.653339,
+                    0.653
+                  ],
+                  [
+                    "a",
+                    85.653339,
+                    85.713339,
+                    0.592
+                  ],
+                  [
+                    "n",
+                    85.713339,
+                    85.753339,
+                    0.379
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.213339,
+                    86.233339,
+                    0.055
+                  ],
+                  [
+                    "t",
+                    86.233339,
+                    86.253339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.253339,
+                    86.273339,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.273339,
+                  88.013339
+                ],
+                "firstMean": 0.7666666666666666,
+                "unitMean": 0.8022666666666666,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.273339,
+                    86.373339,
+                    0.799
+                  ],
+                  [
+                    "u",
+                    86.373339,
+                    86.473339,
+                    0.815
+                  ],
+                  [
+                    "b",
+                    86.473339,
+                    86.513339,
+                    0.686
+                  ],
+                  [
+                    "i",
+                    86.513339,
+                    86.593339,
+                    0.628
+                  ],
+                  [
+                    "g",
+                    86.593339,
+                    86.693339,
+                    0.653
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.593339,
+                    87.713339,
+                    0.899
+                  ],
+                  [
+                    "t",
+                    87.733339,
+                    87.873339,
+                    0.945
+                  ],
+                  [
+                    "e",
+                    87.873339,
+                    88.013339,
+                    0.863
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              32,
+              33,
+              34,
+              35
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 32,
+                "range": [
+                  83.613339,
+                  85.333339
+                ],
+                "firstMean": 0.2436666666666667,
+                "unitMean": 0.5021875,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.613339,
+                    83.633339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    83.633339,
+                    83.653339,
+                    0.174
+                  ],
+                  [
+                    "d",
+                    83.653339,
+                    83.753339,
+                    0.557
+                  ],
+                  [
+                    "o",
+                    83.753339,
+                    84.353339,
+                    0.781
+                  ],
+                  [
+                    "r",
+                    84.353339,
+                    84.433339,
+                    0.718
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.033339,
+                    85.153339,
+                    0.691
+                  ],
+                  [
+                    "o",
+                    85.153339,
+                    85.233339,
+                    0.599
+                  ],
+                  [
+                    "u",
+                    85.233339,
+                    85.333339,
+                    0.603
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.413339,
+                  86.253339
+                ],
+                "firstMean": 0.543,
+                "unitMean": 0.3438333333333334,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.413339,
+                    85.473339,
+                    0.34
+                  ],
+                  [
+                    "a",
+                    85.473339,
+                    85.573339,
+                    0.636
+                  ],
+                  [
+                    "m",
+                    85.573339,
+                    85.653339,
+                    0.653
+                  ],
+                  [
+                    "a",
+                    85.653339,
+                    85.713339,
+                    0.592
+                  ],
+                  [
+                    "n",
+                    85.713339,
+                    85.753339,
+                    0.379
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.193339,
+                    86.213339,
+                    0.027
+                  ],
+                  [
+                    "t",
+                    86.213339,
+                    86.233339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.233339,
+                    86.253339,
+                    0.001
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.293339,
+                  87.973339
+                ],
+                "firstMean": 0.7666666666666666,
+                "unitMean": 0.8022666666666666,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.293339,
+                    86.373339,
+                    0.799
+                  ],
+                  [
+                    "u",
+                    86.373339,
+                    86.473339,
+                    0.815
+                  ],
+                  [
+                    "b",
+                    86.473339,
+                    86.513339,
+                    0.686
+                  ],
+                  [
+                    "i",
+                    86.513339,
+                    86.573339,
+                    0.628
+                  ],
+                  [
+                    "g",
+                    86.633339,
+                    86.693339,
+                    0.653
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.593339,
+                    87.713339,
+                    0.899
+                  ],
+                  [
+                    "t",
+                    87.733339,
+                    87.873339,
+                    0.945
+                  ],
+                  [
+                    "e",
+                    87.873339,
+                    87.973339,
+                    0.863
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              43,
+              44,
+              45
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 44,
+                "range": [
+                  102.334792,
+                  104.994792
+                ],
+                "firstMean": 0.7523333333333334,
+                "unitMean": 0.7237142857142858,
+                "firstPhones": [
+                  [
+                    "k",
+                    102.334792,
+                    102.414792,
+                    0.744
+                  ],
+                  [
+                    "i",
+                    102.414792,
+                    102.514792,
+                    0.743
+                  ],
+                  [
+                    "m",
+                    102.514792,
+                    102.654792,
+                    0.77
+                  ],
+                  [
+                    "i",
+                    102.654792,
+                    102.834792,
+                    0.734
+                  ],
+                  [
+                    "i",
+                    102.854792,
+                    102.874792,
+                    0.191
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    104.474792,
+                    104.594792,
+                    0.703
+                  ],
+                  [
+                    "w",
+                    104.594792,
+                    104.834792,
+                    0.878
+                  ],
+                  [
+                    "a",
+                    104.834792,
+                    104.994792,
+                    0.691
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              43,
+              44,
+              45
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 44,
+                "range": [
+                  102.334792,
+                  104.994792
+                ],
+                "firstMean": 0.7523333333333334,
+                "unitMean": 0.7237142857142858,
+                "firstPhones": [
+                  [
+                    "k",
+                    102.334792,
+                    102.414792,
+                    0.744
+                  ],
+                  [
+                    "i",
+                    102.414792,
+                    102.514792,
+                    0.743
+                  ],
+                  [
+                    "m",
+                    102.514792,
+                    102.654792,
+                    0.77
+                  ],
+                  [
+                    "i",
+                    102.654792,
+                    102.774792,
+                    0.734
+                  ],
+                  [
+                    "i",
+                    102.854792,
+                    102.874792,
+                    0.191
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    104.474792,
+                    104.574792,
+                    0.703
+                  ],
+                  [
+                    "w",
+                    104.654792,
+                    104.834792,
+                    0.878
+                  ],
+                  [
+                    "a",
+                    104.834792,
+                    104.994792,
+                    0.691
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              45,
+              46,
+              47
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 47,
+                "range": [
+                  116.4275,
+                  119.2075
+                ],
+                "firstMean": 0.7956666666666666,
+                "unitMean": 0.7277142857142858,
+                "firstPhones": [
+                  [
+                    "k",
+                    116.4275,
+                    116.5475,
+                    0.766
+                  ],
+                  [
+                    "i",
+                    116.5475,
+                    116.6475,
+                    0.748
+                  ],
+                  [
+                    "m",
+                    116.6475,
+                    116.7475,
+                    0.873
+                  ],
+                  [
+                    "i",
+                    116.7475,
+                    116.9075,
+                    0.834
+                  ],
+                  [
+                    "i",
+                    116.9275,
+                    116.9475,
+                    0.127
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    118.5675,
+                    118.7075,
+                    0.732
+                  ],
+                  [
+                    "w",
+                    118.7075,
+                    119.0275,
+                    0.861
+                  ],
+                  [
+                    "a",
+                    119.0275,
+                    119.2075,
+                    0.79
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "gameMix",
+            "targetRows": [
+              45,
+              46,
+              47
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 47,
+                "range": [
+                  116.4675,
+                  119.2075
+                ],
+                "firstMean": 0.7956666666666666,
+                "unitMean": 0.7246666666666667,
+                "firstPhones": [
+                  [
+                    "k",
+                    116.4675,
+                    116.5475,
+                    0.766
+                  ],
+                  [
+                    "i",
+                    116.5475,
+                    116.6475,
+                    0.748
+                  ],
+                  [
+                    "m",
+                    116.6475,
+                    116.7475,
+                    0.873
+                  ],
+                  [
+                    "i",
+                    116.7475,
+                    116.8875,
+                    0.834
+                  ],
+                  [
+                    "i",
+                    116.9475,
+                    116.9675,
+                    0.063
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    118.5675,
+                    118.6675,
+                    0.732
+                  ],
+                  [
+                    "w",
+                    118.7475,
+                    119.0275,
+                    0.861
+                  ],
+                  [
+                    "a",
+                    119.0275,
+                    119.2075,
+                    0.79
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.808563,
+                  67.428563
+                ],
+                "firstMean": 0.25066666666666665,
+                "unitMean": 0.571,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.808563,
+                    65.828563,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    65.828563,
+                    65.868563,
+                    0.155
+                  ],
+                  [
+                    "k",
+                    65.868563,
+                    65.948563,
+                    0.597
+                  ],
+                  [
+                    "u",
+                    65.948563,
+                    65.988563,
+                    0.529
+                  ],
+                  [
+                    "s",
+                    65.988563,
+                    66.008563,
+                    0.207
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.588563,
+                    66.668563,
+                    0.608
+                  ],
+                  [
+                    "y",
+                    66.668563,
+                    66.968563,
+                    0.779
+                  ],
+                  [
+                    "o",
+                    67.228563,
+                    67.428563,
+                    0.666
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.808563,
+                  67.428563
+                ],
+                "firstMean": 0.25066666666666665,
+                "unitMean": 0.571,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.808563,
+                    65.828563,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    65.828563,
+                    65.868563,
+                    0.155
+                  ],
+                  [
+                    "k",
+                    65.868563,
+                    65.948563,
+                    0.597
+                  ],
+                  [
+                    "u",
+                    65.948563,
+                    65.988563,
+                    0.529
+                  ],
+                  [
+                    "s",
+                    65.988563,
+                    66.008563,
+                    0.207
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.588563,
+                    66.628563,
+                    0.608
+                  ],
+                  [
+                    "y",
+                    66.688563,
+                    66.968563,
+                    0.779
+                  ],
+                  [
+                    "o",
+                    67.228563,
+                    67.428563,
+                    0.666
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              22,
+              23,
+              24,
+              25
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.817563,
+                  67.057563
+                ],
+                "firstMean": 0.23933333333333331,
+                "unitMean": 0.5796666666666667,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.817563,
+                    65.837563,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    65.837563,
+                    65.857563,
+                    0.018
+                  ],
+                  [
+                    "k",
+                    65.857563,
+                    65.957563,
+                    0.7
+                  ],
+                  [
+                    "u",
+                    65.957563,
+                    65.997563,
+                    0.604
+                  ],
+                  [
+                    "s",
+                    65.997563,
+                    66.017563,
+                    0.226
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.577563,
+                    66.677563,
+                    0.655
+                  ],
+                  [
+                    "y",
+                    66.677563,
+                    66.897563,
+                    0.881
+                  ],
+                  [
+                    "o",
+                    66.897563,
+                    67.057563,
+                    0.73
+                  ]
+                ]
+              },
+              {
+                "row": 24,
+                "range": [
+                  67.197563,
+                  68.437563
+                ],
+                "firstMean": 0.5873333333333334,
+                "unitMean": 0.6412857142857143,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.197563,
+                    67.277563,
+                    0.728
+                  ],
+                  [
+                    "o",
+                    67.277563,
+                    67.357563,
+                    0.764
+                  ],
+                  [
+                    "n",
+                    67.357563,
+                    67.377563,
+                    0.27
+                  ],
+                  [
+                    "m",
+                    67.377563,
+                    67.457563,
+                    0.689
+                  ],
+                  [
+                    "e",
+                    67.457563,
+                    67.497563,
+                    0.585
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.097563,
+                    68.237563,
+                    0.891
+                  ],
+                  [
+                    "h",
+                    68.237563,
+                    68.297563,
+                    0.464
+                  ],
+                  [
+                    "o",
+                    68.297563,
+                    68.437563,
+                    0.388
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.597563,
+                  71.897563
+                ],
+                "firstMean": 0.7193333333333333,
+                "unitMean": 0.6951666666666668,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.597563,
+                    68.677563,
+                    0.699
+                  ],
+                  [
+                    "o",
+                    68.677563,
+                    68.757563,
+                    0.73
+                  ],
+                  [
+                    "t",
+                    68.757563,
+                    68.777563,
+                    0.729
+                  ],
+                  [
+                    "t",
+                    68.797563,
+                    68.857563,
+                    0.86
+                  ],
+                  [
+                    "o",
+                    68.857563,
+                    68.937563,
+                    0.7
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.737563,
+                    70.897563,
+                    0.853
+                  ],
+                  [
+                    "a",
+                    70.897563,
+                    71.157563,
+                    0.773
+                  ],
+                  [
+                    "i",
+                    71.557563,
+                    71.897563,
+                    0.594
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              22,
+              23,
+              24,
+              25
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 23,
+                "range": [
+                  65.817563,
+                  66.997563
+                ],
+                "firstMean": 0.23933333333333331,
+                "unitMean": 0.5796666666666667,
+                "firstPhones": [
+                  [
+                    "d",
+                    65.817563,
+                    65.837563,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    65.837563,
+                    65.857563,
+                    0.018
+                  ],
+                  [
+                    "k",
+                    65.857563,
+                    65.957563,
+                    0.7
+                  ],
+                  [
+                    "u",
+                    65.957563,
+                    65.997563,
+                    0.604
+                  ],
+                  [
+                    "s",
+                    65.997563,
+                    66.017563,
+                    0.226
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "e",
+                    66.577563,
+                    66.637563,
+                    0.655
+                  ],
+                  [
+                    "y",
+                    66.697563,
+                    66.897563,
+                    0.881
+                  ],
+                  [
+                    "o",
+                    66.897563,
+                    66.997563,
+                    0.73
+                  ]
+                ]
+              },
+              {
+                "row": 24,
+                "range": [
+                  67.197563,
+                  68.417563
+                ],
+                "firstMean": 0.5873333333333334,
+                "unitMean": 0.6412857142857143,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.197563,
+                    67.277563,
+                    0.728
+                  ],
+                  [
+                    "o",
+                    67.277563,
+                    67.357563,
+                    0.764
+                  ],
+                  [
+                    "n",
+                    67.357563,
+                    67.377563,
+                    0.27
+                  ],
+                  [
+                    "m",
+                    67.377563,
+                    67.457563,
+                    0.689
+                  ],
+                  [
+                    "e",
+                    67.457563,
+                    67.497563,
+                    0.585
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.097563,
+                    68.237563,
+                    0.891
+                  ],
+                  [
+                    "h",
+                    68.237563,
+                    68.297563,
+                    0.464
+                  ],
+                  [
+                    "o",
+                    68.297563,
+                    68.417563,
+                    0.388
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.597563,
+                  71.897563
+                ],
+                "firstMean": 0.7193333333333333,
+                "unitMean": 0.6951666666666668,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.597563,
+                    68.677563,
+                    0.699
+                  ],
+                  [
+                    "o",
+                    68.677563,
+                    68.757563,
+                    0.73
+                  ],
+                  [
+                    "t",
+                    68.757563,
+                    68.777563,
+                    0.729
+                  ],
+                  [
+                    "t",
+                    68.797563,
+                    68.857563,
+                    0.86
+                  ],
+                  [
+                    "o",
+                    68.857563,
+                    68.917563,
+                    0.7
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.737563,
+                    70.897563,
+                    0.853
+                  ],
+                  [
+                    "a",
+                    70.897563,
+                    71.157563,
+                    0.773
+                  ],
+                  [
+                    "i",
+                    71.557563,
+                    71.897563,
+                    0.594
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              24,
+              25,
+              26,
+              27
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 24,
+                "range": [
+                  67.206574,
+                  68.426574
+                ],
+                "firstMean": 0.37833333333333335,
+                "unitMean": 0.5076428571428571,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.206574,
+                    67.286574,
+                    0.395
+                  ],
+                  [
+                    "o",
+                    67.286574,
+                    67.386574,
+                    0.592
+                  ],
+                  [
+                    "n",
+                    67.386574,
+                    67.406574,
+                    0.148
+                  ],
+                  [
+                    "m",
+                    67.406574,
+                    67.426574,
+                    0.241
+                  ],
+                  [
+                    "e",
+                    67.426574,
+                    67.506574,
+                    0.526
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.086574,
+                    68.206574,
+                    0.758
+                  ],
+                  [
+                    "h",
+                    68.206574,
+                    68.286574,
+                    0.491
+                  ],
+                  [
+                    "o",
+                    68.286574,
+                    68.426574,
+                    0.465
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.626574,
+                  71.206574
+                ],
+                "firstMean": 0.6256666666666667,
+                "unitMean": 0.5947666666666667,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.626574,
+                    68.706574,
+                    0.716
+                  ],
+                  [
+                    "o",
+                    68.706574,
+                    68.766574,
+                    0.627
+                  ],
+                  [
+                    "t",
+                    68.766574,
+                    68.786574,
+                    0.534
+                  ],
+                  [
+                    "t",
+                    68.806574,
+                    68.866574,
+                    0.754
+                  ],
+                  [
+                    "o",
+                    68.866574,
+                    68.966574,
+                    0.601
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.746574,
+                    70.906574,
+                    0.836
+                  ],
+                  [
+                    "a",
+                    70.906574,
+                    71.046574,
+                    0.718
+                  ],
+                  [
+                    "i",
+                    71.046574,
+                    71.206574,
+                    0.667
+                  ]
+                ]
+              },
+              {
+                "row": 26,
+                "range": [
+                  71.486574,
+                  73.906574
+                ],
+                "firstMean": 0.48900000000000005,
+                "unitMean": 0.4580869565217392,
+                "firstPhones": [
+                  [
+                    "n",
+                    71.486574,
+                    71.506574,
+                    0.069
+                  ],
+                  [
+                    "o",
+                    71.506574,
+                    71.646574,
+                    0.751
+                  ],
+                  [
+                    "m",
+                    71.646574,
+                    71.726574,
+                    0.647
+                  ],
+                  [
+                    "i",
+                    71.726574,
+                    71.806574,
+                    0.674
+                  ],
+                  [
+                    "s",
+                    71.806574,
+                    71.906574,
+                    0.718
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "o",
+                    73.846574,
+                    73.866574,
+                    0.154
+                  ],
+                  [
+                    "z",
+                    73.866574,
+                    73.886574,
+                    0.001
+                  ],
+                  [
+                    "u",
+                    73.886574,
+                    73.906574,
+                    0.057
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              24,
+              25,
+              26,
+              27
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 24,
+                "range": [
+                  67.206574,
+                  68.426574
+                ],
+                "firstMean": 0.37833333333333335,
+                "unitMean": 0.5076428571428571,
+                "firstPhones": [
+                  [
+                    "h",
+                    67.206574,
+                    67.286574,
+                    0.395
+                  ],
+                  [
+                    "o",
+                    67.286574,
+                    67.386574,
+                    0.592
+                  ],
+                  [
+                    "n",
+                    67.386574,
+                    67.406574,
+                    0.148
+                  ],
+                  [
+                    "m",
+                    67.406574,
+                    67.426574,
+                    0.241
+                  ],
+                  [
+                    "e",
+                    67.426574,
+                    67.506574,
+                    0.526
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    68.086574,
+                    68.206574,
+                    0.758
+                  ],
+                  [
+                    "h",
+                    68.206574,
+                    68.286574,
+                    0.491
+                  ],
+                  [
+                    "o",
+                    68.286574,
+                    68.426574,
+                    0.465
+                  ]
+                ]
+              },
+              {
+                "row": 25,
+                "range": [
+                  68.626574,
+                  71.206574
+                ],
+                "firstMean": 0.6256666666666667,
+                "unitMean": 0.5947666666666667,
+                "firstPhones": [
+                  [
+                    "m",
+                    68.626574,
+                    68.706574,
+                    0.716
+                  ],
+                  [
+                    "o",
+                    68.706574,
+                    68.766574,
+                    0.627
+                  ],
+                  [
+                    "t",
+                    68.766574,
+                    68.786574,
+                    0.534
+                  ],
+                  [
+                    "t",
+                    68.806574,
+                    68.866574,
+                    0.754
+                  ],
+                  [
+                    "o",
+                    68.866574,
+                    68.946574,
+                    0.601
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    70.746574,
+                    70.906574,
+                    0.836
+                  ],
+                  [
+                    "a",
+                    70.906574,
+                    71.046574,
+                    0.718
+                  ],
+                  [
+                    "i",
+                    71.046574,
+                    71.206574,
+                    0.667
+                  ]
+                ]
+              },
+              {
+                "row": 26,
+                "range": [
+                  71.486574,
+                  73.906574
+                ],
+                "firstMean": 0.48900000000000005,
+                "unitMean": 0.4580869565217392,
+                "firstPhones": [
+                  [
+                    "n",
+                    71.486574,
+                    71.506574,
+                    0.069
+                  ],
+                  [
+                    "o",
+                    71.506574,
+                    71.646574,
+                    0.751
+                  ],
+                  [
+                    "m",
+                    71.646574,
+                    71.726574,
+                    0.647
+                  ],
+                  [
+                    "i",
+                    71.726574,
+                    71.806574,
+                    0.674
+                  ],
+                  [
+                    "s",
+                    71.806574,
+                    71.906574,
+                    0.718
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "o",
+                    73.846574,
+                    73.866574,
+                    0.154
+                  ],
+                  [
+                    "z",
+                    73.866574,
+                    73.886574,
+                    0.001
+                  ],
+                  [
+                    "u",
+                    73.886574,
+                    73.906574,
+                    0.057
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.411358,
+                  83.931358
+                ],
+                "firstMean": 0.8273333333333334,
+                "unitMean": 0.6813529411764706,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.411358,
+                    82.571358,
+                    0.864
+                  ],
+                  [
+                    "a",
+                    82.571358,
+                    82.751358,
+                    0.854
+                  ],
+                  [
+                    "m",
+                    82.751358,
+                    82.851358,
+                    0.764
+                  ],
+                  [
+                    "i",
+                    82.851358,
+                    82.931358,
+                    0.727
+                  ],
+                  [
+                    "t",
+                    82.931358,
+                    82.991358,
+                    0.676
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.651358,
+                    83.731358,
+                    0.79
+                  ],
+                  [
+                    "o",
+                    83.731358,
+                    83.831358,
+                    0.657
+                  ],
+                  [
+                    "u",
+                    83.831358,
+                    83.931358,
+                    0.588
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.931358,
+                  85.891358
+                ],
+                "firstMean": 0.7536666666666667,
+                "unitMean": 0.5603125,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.931358,
+                    84.091358,
+                    0.706
+                  ],
+                  [
+                    "o",
+                    84.091358,
+                    84.171358,
+                    0.791
+                  ],
+                  [
+                    "d",
+                    84.171358,
+                    84.271358,
+                    0.764
+                  ],
+                  [
+                    "o",
+                    84.271358,
+                    84.351358,
+                    0.779
+                  ],
+                  [
+                    "r",
+                    84.351358,
+                    84.431358,
+                    0.793
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.451358,
+                    85.471358,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    85.611358,
+                    85.871358,
+                    0.015
+                  ],
+                  [
+                    "u",
+                    85.871358,
+                    85.891358,
+                    0.007
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.411358,
+                  83.911358
+                ],
+                "firstMean": 0.8273333333333334,
+                "unitMean": 0.6813529411764706,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.411358,
+                    82.571358,
+                    0.864
+                  ],
+                  [
+                    "a",
+                    82.571358,
+                    82.751358,
+                    0.854
+                  ],
+                  [
+                    "m",
+                    82.751358,
+                    82.851358,
+                    0.764
+                  ],
+                  [
+                    "i",
+                    82.851358,
+                    82.931358,
+                    0.727
+                  ],
+                  [
+                    "t",
+                    82.931358,
+                    82.991358,
+                    0.676
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.651358,
+                    83.731358,
+                    0.79
+                  ],
+                  [
+                    "o",
+                    83.731358,
+                    83.831358,
+                    0.657
+                  ],
+                  [
+                    "u",
+                    83.831358,
+                    83.911358,
+                    0.588
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.991358,
+                  85.891358
+                ],
+                "firstMean": 0.7536666666666667,
+                "unitMean": 0.5603125,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.991358,
+                    84.091358,
+                    0.706
+                  ],
+                  [
+                    "o",
+                    84.091358,
+                    84.171358,
+                    0.791
+                  ],
+                  [
+                    "d",
+                    84.171358,
+                    84.271358,
+                    0.764
+                  ],
+                  [
+                    "o",
+                    84.271358,
+                    84.351358,
+                    0.779
+                  ],
+                  [
+                    "r",
+                    84.351358,
+                    84.431358,
+                    0.793
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.451358,
+                    85.471358,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    85.611358,
+                    85.871358,
+                    0.015
+                  ],
+                  [
+                    "u",
+                    85.871358,
+                    85.891358,
+                    0.007
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              31,
+              32,
+              33,
+              34
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.408611,
+                  83.928611
+                ],
+                "firstMean": 0.9,
+                "unitMean": 0.7321176470588235,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.408611,
+                    82.588611,
+                    0.896
+                  ],
+                  [
+                    "a",
+                    82.588611,
+                    82.768611,
+                    0.932
+                  ],
+                  [
+                    "m",
+                    82.768611,
+                    82.848611,
+                    0.872
+                  ],
+                  [
+                    "i",
+                    82.848611,
+                    82.948611,
+                    0.774
+                  ],
+                  [
+                    "t",
+                    82.948611,
+                    83.008611,
+                    0.661
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.648611,
+                    83.748611,
+                    0.868
+                  ],
+                  [
+                    "o",
+                    83.748611,
+                    83.828611,
+                    0.676
+                  ],
+                  [
+                    "u",
+                    83.828611,
+                    83.928611,
+                    0.587
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.968611,
+                  85.408611
+                ],
+                "firstMean": 0.848,
+                "unitMean": 0.7198125,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.968611,
+                    84.088611,
+                    0.836
+                  ],
+                  [
+                    "o",
+                    84.088611,
+                    84.188611,
+                    0.844
+                  ],
+                  [
+                    "d",
+                    84.188611,
+                    84.268611,
+                    0.864
+                  ],
+                  [
+                    "o",
+                    84.268611,
+                    84.348611,
+                    0.829
+                  ],
+                  [
+                    "r",
+                    84.348611,
+                    84.448611,
+                    0.865
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.048611,
+                    85.168611,
+                    0.771
+                  ],
+                  [
+                    "o",
+                    85.168611,
+                    85.268611,
+                    0.664
+                  ],
+                  [
+                    "u",
+                    85.268611,
+                    85.408611,
+                    0.543
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.408611,
+                  86.268611
+                ],
+                "firstMean": 0.6676666666666667,
+                "unitMean": 0.3946666666666667,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.408611,
+                    85.488611,
+                    0.506
+                  ],
+                  [
+                    "a",
+                    85.488611,
+                    85.588611,
+                    0.712
+                  ],
+                  [
+                    "m",
+                    85.588611,
+                    85.668611,
+                    0.785
+                  ],
+                  [
+                    "a",
+                    85.668611,
+                    85.748611,
+                    0.708
+                  ],
+                  [
+                    "n",
+                    85.748611,
+                    85.768611,
+                    0.357
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.208611,
+                    86.228611,
+                    0.035
+                  ],
+                  [
+                    "t",
+                    86.228611,
+                    86.248611,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.248611,
+                    86.268611,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.268611,
+                  88.848611
+                ],
+                "firstMean": 0.8343333333333334,
+                "unitMean": 0.8205333333333333,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.268611,
+                    86.388611,
+                    0.876
+                  ],
+                  [
+                    "u",
+                    86.388611,
+                    86.468611,
+                    0.857
+                  ],
+                  [
+                    "b",
+                    86.468611,
+                    86.528611,
+                    0.77
+                  ],
+                  [
+                    "i",
+                    86.528611,
+                    86.628611,
+                    0.725
+                  ],
+                  [
+                    "g",
+                    86.628611,
+                    86.688611,
+                    0.422
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.568611,
+                    87.948611,
+                    0.97
+                  ],
+                  [
+                    "t",
+                    88.228611,
+                    88.468611,
+                    0.888
+                  ],
+                  [
+                    "e",
+                    88.468611,
+                    88.848611,
+                    0.789
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              31,
+              32,
+              33,
+              34
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 31,
+                "range": [
+                  82.408611,
+                  83.908611
+                ],
+                "firstMean": 0.9,
+                "unitMean": 0.7321176470588235,
+                "firstPhones": [
+                  [
+                    "k",
+                    82.408611,
+                    82.588611,
+                    0.896
+                  ],
+                  [
+                    "a",
+                    82.588611,
+                    82.768611,
+                    0.932
+                  ],
+                  [
+                    "m",
+                    82.768611,
+                    82.848611,
+                    0.872
+                  ],
+                  [
+                    "i",
+                    82.848611,
+                    82.948611,
+                    0.774
+                  ],
+                  [
+                    "t",
+                    82.948611,
+                    83.008611,
+                    0.661
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "d",
+                    83.648611,
+                    83.748611,
+                    0.868
+                  ],
+                  [
+                    "o",
+                    83.748611,
+                    83.828611,
+                    0.676
+                  ],
+                  [
+                    "u",
+                    83.828611,
+                    83.908611,
+                    0.587
+                  ]
+                ]
+              },
+              {
+                "row": 32,
+                "range": [
+                  83.968611,
+                  85.348611
+                ],
+                "firstMean": 0.848,
+                "unitMean": 0.7198125,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.968611,
+                    84.088611,
+                    0.836
+                  ],
+                  [
+                    "o",
+                    84.088611,
+                    84.188611,
+                    0.844
+                  ],
+                  [
+                    "d",
+                    84.188611,
+                    84.268611,
+                    0.864
+                  ],
+                  [
+                    "o",
+                    84.268611,
+                    84.348611,
+                    0.829
+                  ],
+                  [
+                    "r",
+                    84.348611,
+                    84.448611,
+                    0.865
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.048611,
+                    85.168611,
+                    0.771
+                  ],
+                  [
+                    "o",
+                    85.168611,
+                    85.268611,
+                    0.664
+                  ],
+                  [
+                    "u",
+                    85.268611,
+                    85.348611,
+                    0.543
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.408611,
+                  86.248611
+                ],
+                "firstMean": 0.6676666666666667,
+                "unitMean": 0.39922222222222226,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.408611,
+                    85.488611,
+                    0.506
+                  ],
+                  [
+                    "a",
+                    85.488611,
+                    85.588611,
+                    0.712
+                  ],
+                  [
+                    "m",
+                    85.588611,
+                    85.668611,
+                    0.785
+                  ],
+                  [
+                    "a",
+                    85.668611,
+                    85.748611,
+                    0.708
+                  ],
+                  [
+                    "n",
+                    85.748611,
+                    85.768611,
+                    0.357
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.188611,
+                    86.208611,
+                    0.009
+                  ],
+                  [
+                    "t",
+                    86.208611,
+                    86.228611,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.228611,
+                    86.248611,
+                    0.001
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.288611,
+                  88.848611
+                ],
+                "firstMean": 0.8343333333333334,
+                "unitMean": 0.8205333333333333,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.288611,
+                    86.388611,
+                    0.876
+                  ],
+                  [
+                    "u",
+                    86.388611,
+                    86.468611,
+                    0.857
+                  ],
+                  [
+                    "b",
+                    86.468611,
+                    86.528611,
+                    0.77
+                  ],
+                  [
+                    "i",
+                    86.528611,
+                    86.588611,
+                    0.725
+                  ],
+                  [
+                    "g",
+                    86.648611,
+                    86.688611,
+                    0.422
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.568611,
+                    87.948611,
+                    0.97
+                  ],
+                  [
+                    "t",
+                    88.228611,
+                    88.468611,
+                    0.888
+                  ],
+                  [
+                    "e",
+                    88.468611,
+                    88.848611,
+                    0.789
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              32,
+              33,
+              34,
+              35
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 32,
+                "range": [
+                  83.613339,
+                  85.393339
+                ],
+                "firstMean": 0.29666666666666663,
+                "unitMean": 0.5176875,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.613339,
+                    83.633339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    83.633339,
+                    83.653339,
+                    0.2
+                  ],
+                  [
+                    "d",
+                    83.653339,
+                    83.753339,
+                    0.69
+                  ],
+                  [
+                    "o",
+                    83.753339,
+                    84.353339,
+                    0.829
+                  ],
+                  [
+                    "r",
+                    84.353339,
+                    84.433339,
+                    0.779
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.033339,
+                    85.153339,
+                    0.706
+                  ],
+                  [
+                    "o",
+                    85.153339,
+                    85.233339,
+                    0.597
+                  ],
+                  [
+                    "u",
+                    85.233339,
+                    85.393339,
+                    0.602
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.393339,
+                  86.273339
+                ],
+                "firstMean": 0.5533333333333333,
+                "unitMean": 0.3401111111111111,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.393339,
+                    85.473339,
+                    0.349
+                  ],
+                  [
+                    "a",
+                    85.473339,
+                    85.573339,
+                    0.645
+                  ],
+                  [
+                    "m",
+                    85.573339,
+                    85.653339,
+                    0.666
+                  ],
+                  [
+                    "a",
+                    85.653339,
+                    85.733339,
+                    0.614
+                  ],
+                  [
+                    "n",
+                    85.733339,
+                    85.753339,
+                    0.317
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.213339,
+                    86.233339,
+                    0.067
+                  ],
+                  [
+                    "t",
+                    86.233339,
+                    86.253339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.253339,
+                    86.273339,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.273339,
+                  88.013339
+                ],
+                "firstMean": 0.7996666666666666,
+                "unitMean": 0.8266000000000001,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.273339,
+                    86.373339,
+                    0.837
+                  ],
+                  [
+                    "u",
+                    86.373339,
+                    86.473339,
+                    0.853
+                  ],
+                  [
+                    "b",
+                    86.473339,
+                    86.513339,
+                    0.709
+                  ],
+                  [
+                    "i",
+                    86.513339,
+                    86.593339,
+                    0.65
+                  ],
+                  [
+                    "g",
+                    86.593339,
+                    86.693339,
+                    0.695
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.593339,
+                    87.713339,
+                    0.918
+                  ],
+                  [
+                    "t",
+                    87.733339,
+                    87.873339,
+                    0.957
+                  ],
+                  [
+                    "e",
+                    87.873339,
+                    88.013339,
+                    0.881
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              32,
+              33,
+              34,
+              35
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 32,
+                "range": [
+                  83.613339,
+                  85.333339
+                ],
+                "firstMean": 0.29666666666666663,
+                "unitMean": 0.5176875,
+                "firstPhones": [
+                  [
+                    "m",
+                    83.613339,
+                    83.633339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    83.633339,
+                    83.653339,
+                    0.2
+                  ],
+                  [
+                    "d",
+                    83.653339,
+                    83.753339,
+                    0.69
+                  ],
+                  [
+                    "o",
+                    83.753339,
+                    84.353339,
+                    0.829
+                  ],
+                  [
+                    "r",
+                    84.353339,
+                    84.433339,
+                    0.779
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "s",
+                    85.033339,
+                    85.153339,
+                    0.706
+                  ],
+                  [
+                    "o",
+                    85.153339,
+                    85.233339,
+                    0.597
+                  ],
+                  [
+                    "u",
+                    85.233339,
+                    85.333339,
+                    0.602
+                  ]
+                ]
+              },
+              {
+                "row": 33,
+                "range": [
+                  85.413339,
+                  86.253339
+                ],
+                "firstMean": 0.5533333333333333,
+                "unitMean": 0.34355555555555556,
+                "firstPhones": [
+                  [
+                    "t",
+                    85.413339,
+                    85.473339,
+                    0.349
+                  ],
+                  [
+                    "a",
+                    85.473339,
+                    85.573339,
+                    0.645
+                  ],
+                  [
+                    "m",
+                    85.573339,
+                    85.653339,
+                    0.666
+                  ],
+                  [
+                    "a",
+                    85.653339,
+                    85.733339,
+                    0.614
+                  ],
+                  [
+                    "n",
+                    85.733339,
+                    85.753339,
+                    0.317
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    86.193339,
+                    86.213339,
+                    0.032
+                  ],
+                  [
+                    "t",
+                    86.213339,
+                    86.233339,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    86.233339,
+                    86.253339,
+                    0.001
+                  ]
+                ]
+              },
+              {
+                "row": 34,
+                "range": [
+                  86.293339,
+                  87.973339
+                ],
+                "firstMean": 0.7996666666666666,
+                "unitMean": 0.8266000000000001,
+                "firstPhones": [
+                  [
+                    "y",
+                    86.293339,
+                    86.373339,
+                    0.837
+                  ],
+                  [
+                    "u",
+                    86.373339,
+                    86.473339,
+                    0.853
+                  ],
+                  [
+                    "b",
+                    86.473339,
+                    86.513339,
+                    0.709
+                  ],
+                  [
+                    "i",
+                    86.513339,
+                    86.573339,
+                    0.65
+                  ],
+                  [
+                    "g",
+                    86.633339,
+                    86.693339,
+                    0.695
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "t",
+                    87.593339,
+                    87.713339,
+                    0.918
+                  ],
+                  [
+                    "t",
+                    87.733339,
+                    87.873339,
+                    0.957
+                  ],
+                  [
+                    "e",
+                    87.873339,
+                    87.973339,
+                    0.881
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              43,
+              44,
+              45
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 44,
+                "range": [
+                  102.314792,
+                  104.994792
+                ],
+                "firstMean": 0.674,
+                "unitMean": 0.6767142857142857,
+                "firstPhones": [
+                  [
+                    "k",
+                    102.314792,
+                    102.414792,
+                    0.676
+                  ],
+                  [
+                    "i",
+                    102.414792,
+                    102.514792,
+                    0.67
+                  ],
+                  [
+                    "m",
+                    102.514792,
+                    102.614792,
+                    0.676
+                  ],
+                  [
+                    "i",
+                    102.614792,
+                    102.834792,
+                    0.643
+                  ],
+                  [
+                    "i",
+                    102.854792,
+                    102.874792,
+                    0.288
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    104.474792,
+                    104.594792,
+                    0.678
+                  ],
+                  [
+                    "w",
+                    104.594792,
+                    104.834792,
+                    0.858
+                  ],
+                  [
+                    "a",
+                    104.834792,
+                    104.994792,
+                    0.671
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              43,
+              44,
+              45
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 44,
+                "range": [
+                  102.314792,
+                  104.994792
+                ],
+                "firstMean": 0.674,
+                "unitMean": 0.6767142857142857,
+                "firstPhones": [
+                  [
+                    "k",
+                    102.314792,
+                    102.414792,
+                    0.676
+                  ],
+                  [
+                    "i",
+                    102.414792,
+                    102.514792,
+                    0.67
+                  ],
+                  [
+                    "m",
+                    102.514792,
+                    102.614792,
+                    0.676
+                  ],
+                  [
+                    "i",
+                    102.614792,
+                    102.794792,
+                    0.643
+                  ],
+                  [
+                    "i",
+                    102.854792,
+                    102.874792,
+                    0.288
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    104.474792,
+                    104.554792,
+                    0.678
+                  ],
+                  [
+                    "w",
+                    104.634792,
+                    104.834792,
+                    0.858
+                  ],
+                  [
+                    "a",
+                    104.834792,
+                    104.994792,
+                    0.671
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              45,
+              46,
+              47
+            ],
+            "hasPhraseSeparator": false,
+            "measurements": [
+              {
+                "row": 47,
+                "range": [
+                  116.4275,
+                  119.2075
+                ],
+                "firstMean": 0.809,
+                "unitMean": 0.7127619047619047,
+                "firstPhones": [
+                  [
+                    "k",
+                    116.4275,
+                    116.5275,
+                    0.779
+                  ],
+                  [
+                    "i",
+                    116.5275,
+                    116.6275,
+                    0.773
+                  ],
+                  [
+                    "m",
+                    116.6275,
+                    116.7475,
+                    0.875
+                  ],
+                  [
+                    "i",
+                    116.7475,
+                    116.9075,
+                    0.806
+                  ],
+                  [
+                    "i",
+                    116.9275,
+                    116.9475,
+                    0.075
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    118.5675,
+                    118.7075,
+                    0.722
+                  ],
+                  [
+                    "w",
+                    118.7075,
+                    119.0075,
+                    0.881
+                  ],
+                  [
+                    "a",
+                    119.0075,
+                    119.2075,
+                    0.814
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "officialGameMV",
+            "targetRows": [
+              45,
+              46,
+              47
+            ],
+            "hasPhraseSeparator": true,
+            "measurements": [
+              {
+                "row": 47,
+                "range": [
+                  116.4675,
+                  119.2075
+                ],
+                "firstMean": 0.809,
+                "unitMean": 0.712095238095238,
+                "firstPhones": [
+                  [
+                    "k",
+                    116.4675,
+                    116.5275,
+                    0.779
+                  ],
+                  [
+                    "i",
+                    116.5275,
+                    116.6275,
+                    0.773
+                  ],
+                  [
+                    "m",
+                    116.6275,
+                    116.7475,
+                    0.875
+                  ],
+                  [
+                    "i",
+                    116.7475,
+                    116.8675,
+                    0.806
+                  ],
+                  [
+                    "i",
+                    116.9475,
+                    116.9675,
+                    0.037
+                  ]
+                ],
+                "lastPhones": [
+                  [
+                    "i",
+                    118.5675,
+                    118.6675,
+                    0.722
+                  ],
+                  [
+                    "w",
+                    118.7475,
+                    119.0075,
+                    0.881
+                  ],
+                  [
+                    "a",
+                    119.0075,
+                    119.2075,
+                    0.814
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
