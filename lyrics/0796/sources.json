@@ -76,16 +76,22 @@
       "note": "按镜音连专辑哈希检索，用 KRC 头部哈希拉到实际歌词参考音频。参考音频与作者 MV 波形比对得出 +0.085333 秒，再按游戏剪辑分段平移。只采用文字完全对应、音频一致且时间边界核对通过的歌词行。 第二轮对比原曲和游戏的分离人声及两处重复唱段，追加 19 行、199 个单元。首个跨剪切单元按实际游戏边界取交集，缺原生时间的少量显示文字保留。",
       "playbackRows": [
         0,
-        1,
         4,
         5,
         6,
         7,
+        14,
+        35
+      ],
+      "wordUnits": 69,
+      "evidence": "reports/evidence/0796-2026-11-21-krc-recheck.json",
+      "previousEvidence": "reports/evidence/0796-2026-11-21-krc-alignment.json",
+      "historicalPlaybackRows": [
+        1,
         8,
         9,
         10,
         13,
-        14,
         15,
         16,
         17,
@@ -102,12 +108,11 @@
         30,
         32,
         33,
-        34,
-        35
+        34
       ],
-      "wordUnits": 303,
-      "evidence": "reports/evidence/0796-2026-11-21-krc-recheck.json",
-      "previousEvidence": "reports/evidence/0796-2026-11-21-krc-alignment.json"
+      "supersedingEvidence": [
+        "reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json"
+      ]
     },
     {
       "usage": "逐字时间轴（同实装录音 KRC）",
@@ -118,15 +123,21 @@
       "gameVocalId": 1353,
       "sharedPlaybackVocalId": 1353,
       "playbackRows": [
-        2,
         18,
-        22,
         31,
         36
       ],
-      "wordUnits": 25,
-      "note": "沿用已经核对的同一原唱 KRC、各剪辑段波形和隔离人声检查，保留各句旧显示区间；仅为原生单元与保留唱段都吻合的字启用逐字。",
-      "evidence": "reports/word-timing-search-2026-11-27-native-0621-0693-0796-playable.json"
+      "wordUnits": 7,
+      "note": "沿用已经核对的同一原唱 KRC、各剪辑段波形和隔离人声检查，保留各句旧显示区间；仅为原生单元与保留唱段都吻合的字启用逐字。 第 18、31、36 行现以实装证据校正首字起点，后续字界保留本来源。",
+      "evidence": "reports/word-timing-search-2026-11-27-native-0621-0693-0796-playable.json",
+      "historicalPlaybackRows": [
+        2,
+        22
+      ],
+      "supersedingEvidence": [
+        "reports/word-timing-search-2026-11-28-0796-intraline-score-delay.json",
+        "reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json"
+      ]
     },
     {
       "usage": "逐字时间轴（同旋律原生声乐谱）",
@@ -160,6 +171,57 @@
       ],
       "evidence": "reports/word-timing-search-2026-11-28-0796-intraline-score-delay.json",
       "note": "同一实装录音与作者发行的分离人声分别拟合 Saffron 已公开谱的两个段落；对照音素与重拍，修正 KRC 逐渐滞后的正文并采用先前漏掉的原生音符。「なあ」仍按 KRC 的原单元合组。"
+    },
+    {
+      "usage": "逐句及逐字时间轴（延迟复核）",
+      "provider": "Saffron／サフロン UST",
+      "recordId": "1rqR_c1FlRFNnrH1CpCWuTjuprFIl_R2o",
+      "url": "https://drive.google.com/file/d/1rqR_c1FlRFNnrH1CpCWuTjuprFIl_R2o/view?usp=sharing",
+      "format": "UST",
+      "vocalId": 1353,
+      "assetbundle": "vs_0796_01",
+      "playbackRows": [
+        1,
+        8,
+        9,
+        10,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34
+      ],
+      "evidence": "reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json",
+      "note": "同一实装镜音レン音轨与作者发行录音分别拟合公开 UST 的当前唱次，以分段波形相位和音素对齐复核，再用逐音符边界重定时。"
+    },
+    {
+      "usage": "逐字时间轴（长音逐次起声）",
+      "provider": "作者发布原曲 MV ＋ 游戏实装音频",
+      "recordId": "sm34214810",
+      "url": "https://www.nicovideo.jp/watch/sm34214810",
+      "vocalId": 1353,
+      "assetbundle": "vs_0796_01",
+      "sourceFormat": "原曲及实装音频",
+      "playbackRows": [
+        18,
+        31,
+        36
+      ],
+      "evidence": "reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json",
+      "note": "根据实装与发行版的局部音频映射复核三处「ジ」起声。剪口两次唱声分别处理。"
     }
   ],
   "searchEvidence": "reports/word-timing-search-2026-11-21-0796-recheck.json",

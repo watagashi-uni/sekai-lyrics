@@ -4,6 +4,7 @@
 
 ## 2026-11-28
 
+- 《ジグソーパズル》按镜音レン实装音轨逐句复核。校正 25 行，其中 23 行的逐字起点提前 0.11–0.28 秒，并分别核对三次长音的起声。[延迟复核](reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json)
 - 全库排查误入歌词行的曲名、作者、歌手与转载署名。从 27 首的播放数据撤下 29 条曲目信息，另清理 43 首的独立 LRC。Excel 同步标示 11 首为部分行，共 27 行保留逐句显示。[《39》原档核对](reports/word-timing-search-2026-11-28-0331-credit-fragment.json) · [播放清理](reports/word-timing-search-2026-11-28-playback-credit-residue.json) · [独立 LRC 清理](reports/word-timing-search-2026-11-28-standalone-lrc-metadata-review.json)
 - 《ストラタでまちあわせ》撤下误放在前奏的重复句，把首句校到 34.463 秒。《嬢王》补上「不遇」和「跳梁跋扈」的注音。[首句核对](reports/word-timing-search-2026-11-28-0738-intro-cue.json) · [注音核对](reports/word-timing-search-2026-11-28-0465-reading.json)
 - 复核 15 首部分逐字曲目。《生命性シンドロウム》和《彗惺》有六行实际主唱，《ジェヘナ》另有一行英语说唱采样。此次补查未取得这些位置可采用的同录音词界。[逐句保留分类](reports/word-timing-search-2026-11-28-sung-residual-classification.json)
