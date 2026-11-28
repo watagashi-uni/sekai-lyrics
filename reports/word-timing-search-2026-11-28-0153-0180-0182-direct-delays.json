@@ -1,0 +1,3215 @@
+{
+  "date": "2026-11-28",
+  "scope": "复核三首歌曲的实装延迟、同唱原声、以及原生歌词边界。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 153,
+      "title": "Miku",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "local_correction_followup",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "105648034",
+              "title": "Miku",
+              "artists": [
+                "初音未来",
+                "Anamanaguchi"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004Knor205SbZb",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_recalibrated_native_units",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/105648034/source.words.json",
+              "rawSha256": "21ead8f5f8706818e7567f1ed706fd1ae265592446fa8c4aa735ad8510ddbfe3",
+              "reason": "目前原生歌词时间来源之一。此次应用明确的已证实局部相位，保留原生词块。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "Miku 官方歌词或同演唱完整发行",
+              "date": "2026-11-28",
+              "status": "ok",
+              "candidateIds": [
+                "NocXEwsJGOQ"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "NocXEwsJGOQ",
+              "title": "Miku",
+              "artists": [
+                "Anamanaguchi",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=NocXEwsJGOQ",
+              "format": "WebM/Opus；MP4 24 fps 原生唱词画面",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "matchesGameRecording": true,
+              "sha256": "be2a9b632ad7389dd401e6b2ccec5338d29ce5612025d66253c1bfd284394053",
+              "reason": "原生唱句首帧可对应到四个第一个词的开始，后续词保持 QQ 原生边界。",
+              "lyricVideoBytesSha256": "710ca8510365b59084c3bde879b706847279c3cc77a60cd8acb11bcc8c322964"
+            },
+            {
+              "id": "YhxX7fM-jfI",
+              "title": "Miku acapella",
+              "artists": [
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=YhxX7fM-jfI",
+              "format": "WebM/Opus",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "sha256": "d4dcb86210cac517984f616e6b103b6ee66f78c013682e9251edddc06ecef162",
+              "reason": "公开分离人声与实装按既有四段波形匹配，仅作词音旁证。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "local_correction_followup",
+        "vocalId": 324,
+        "assetbundle": "vs_0153_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0153_01/vs_0153_01.mp3",
+        "gameAudioSha256": "712dc12542f361a0201342be691d545891561142049a985906f8f4058979db9a",
+        "verifiedAudioBands": [
+          {
+            "start": 7.0,
+            "end": 59.0,
+            "n": 33,
+            "shift": 5.8775,
+            "r": 0.845694
+          },
+          {
+            "start": 78.0,
+            "end": 82.0,
+            "n": 2,
+            "shift": -24.1225,
+            "r": 0.493082
+          },
+          {
+            "start": 87.0,
+            "end": 100.0,
+            "n": 11,
+            "shift": 50.8775,
+            "r": 0.916081
+          },
+          {
+            "start": 118.0,
+            "end": 123.0,
+            "n": 3,
+            "shift": 58.3775,
+            "r": 0.979776
+          },
+          {
+            "start": 151.0,
+            "end": 162.0,
+            "n": 9,
+            "shift": 58.3775,
+            "r": 0.775854
+          }
+        ],
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-low-native-eighth-0153.json",
+          "reports/word-timing-search-2026-11-27-native-0072-0153-0207-vocal-parts.json"
+        ],
+        "priorScreenerCandidate": {
+          "metrics": {
+            "n": 38,
+            "medianLocalMinusUpstream": 0.148,
+            "mad": 0.087,
+            "shareOver150ms": 0.5,
+            "shareOver200ms": 0.3684,
+            "minimum": -0.1235,
+            "maximum": 0.7955
+          },
+          "flaggedRows": [
+            {
+              "localRow": 4,
+              "upstreamRow": 4,
+              "localMinusUpstream": 0.3085,
+              "localOnset": 25.179,
+              "upstreamMappedOnset": 24.8705
+            },
+            {
+              "localRow": 5,
+              "upstreamRow": 5,
+              "localMinusUpstream": 0.2355,
+              "localOnset": 28.635,
+              "upstreamMappedOnset": 28.3995
+            },
+            {
+              "localRow": 6,
+              "upstreamRow": 6,
+              "localMinusUpstream": 0.2075,
+              "localOnset": 32.387,
+              "upstreamMappedOnset": 32.1795
+            },
+            {
+              "localRow": 9,
+              "upstreamRow": 9,
+              "localMinusUpstream": 0.3405,
+              "localOnset": 43.24,
+              "upstreamMappedOnset": 42.8995
+            },
+            {
+              "localRow": 12,
+              "upstreamRow": 12,
+              "localMinusUpstream": 0.7955,
+              "localOnset": 55.176,
+              "upstreamMappedOnset": 54.3805
+            },
+            {
+              "localRow": 13,
+              "upstreamRow": 13,
+              "localMinusUpstream": 0.3285,
+              "localOnset": 58.808,
+              "upstreamMappedOnset": 58.4795
+            },
+            {
+              "localRow": 14,
+              "upstreamRow": 14,
+              "localMinusUpstream": 0.1755,
+              "localOnset": 62.456,
+              "upstreamMappedOnset": 62.2805
+            },
+            {
+              "localRow": 16,
+              "upstreamRow": 16,
+              "localMinusUpstream": 0.3195,
+              "localOnset": 69.32,
+              "upstreamMappedOnset": 69.0005
+            },
+            {
+              "localRow": 20,
+              "upstreamRow": 20,
+              "localMinusUpstream": 0.7835,
+              "localOnset": 85.124,
+              "upstreamMappedOnset": 84.3405
+            },
+            {
+              "localRow": 23,
+              "upstreamRow": 23,
+              "localMinusUpstream": 0.1915,
+              "localOnset": 96.172,
+              "upstreamMappedOnset": 95.9805
+            },
+            {
+              "localRow": 24,
+              "upstreamRow": 24,
+              "localMinusUpstream": 0.2135,
+              "localOnset": 99.444,
+              "upstreamMappedOnset": 99.2305
+            },
+            {
+              "localRow": 28,
+              "upstreamRow": 28,
+              "localMinusUpstream": 0.3545,
+              "localOnset": 122.615,
+              "upstreamMappedOnset": 122.2605
+            },
+            {
+              "localRow": 29,
+              "upstreamRow": 29,
+              "localMinusUpstream": 0.401944,
+              "localOnset": 123.882444,
+              "upstreamMappedOnset": 123.4805
+            },
+            {
+              "localRow": 33,
+              "upstreamRow": 33,
+              "localMinusUpstream": 0.192676,
+              "localOnset": 131.732176,
+              "upstreamMappedOnset": 131.5395
+            },
+            {
+              "localRow": 36,
+              "upstreamRow": 36,
+              "localMinusUpstream": 0.240119,
+              "localOnset": 137.439619,
+              "upstreamMappedOnset": 137.1995
+            },
+            {
+              "localRow": 37,
+              "upstreamRow": 37,
+              "localMinusUpstream": 0.385645,
+              "localOnset": 139.286145,
+              "upstreamMappedOnset": 138.9005
+            },
+            {
+              "localRow": 43,
+              "upstreamRow": 43,
+              "localMinusUpstream": 0.2345,
+              "localOnset": 150.434,
+              "upstreamMappedOnset": 150.1995
+            }
+          ]
+        },
+        "oldCutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0153/source-snapshot/cut-map.json",
+        "oldCutMapSha256": "e5685e7e72b1aed39bb3315d2964a465208595a8d420b2904d02af1f288eedc6",
+        "oldGameSplices": [
+          {
+            "target_time": 69.264,
+            "source_before": 61.184,
+            "source_after": 31.184,
+            "removed_source_seconds": -30.0
+          },
+          {
+            "target_time": 84.984,
+            "source_before": 46.904,
+            "source_after": 121.904,
+            "removed_source_seconds": 75.0
+          },
+          {
+            "target_time": 94.064,
+            "source_before": 130.984,
+            "source_after": 130.984,
+            "removed_source_seconds": 0.0
+          },
+          {
+            "target_time": 114.704,
+            "source_before": 151.624,
+            "source_after": 159.144,
+            "removed_source_seconds": 7.52
+          }
+        ],
+        "wordTimedRows": 44,
+        "wordUnits": 280,
+        "onsetComparisons": {
+          "acapella": {
+            "leadEstimateIsDiagnosticOnly": true,
+            "confidentSampleCount": 16,
+            "medianDisplayMinusVoice": 0.1235,
+            "observations": [
+              {
+                "row": 0,
+                "firstToken": "oo",
+                "currentNativeStart": 11.654,
+                "observedOnset": 11.6865,
+                "confidence": 0.039,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0325,
+                "comparisonWindow": [
+                  11.094,
+                  16.79
+                ]
+              },
+              {
+                "row": 1,
+                "firstToken": "oo",
+                "currentNativeStart": 15.667,
+                "observedOnset": 12.9065,
+                "confidence": 0.259,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 2.7605,
+                "comparisonWindow": [
+                  11.094,
+                  16.79
+                ]
+              },
+              {
+                "row": 2,
+                "firstToken": "oo",
+                "currentNativeStart": 19.36,
+                "observedOnset": 19.4325,
+                "confidence": 0.122,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0725,
+                "comparisonWindow": [
+                  18.8,
+                  24.261
+                ]
+              },
+              {
+                "row": 3,
+                "firstToken": "oo",
+                "currentNativeStart": 22.985,
+                "observedOnset": 19.9525,
+                "confidence": 0.122,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 3.0325,
+                "comparisonWindow": [
+                  18.8,
+                  24.261
+                ]
+              },
+              {
+                "row": 4,
+                "firstToken": "miku",
+                "currentNativeStart": 25.179,
+                "observedOnset": 24.8715,
+                "confidence": 0.886,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.3075,
+                "comparisonWindow": [
+                  24.619,
+                  32.335
+                ]
+              },
+              {
+                "row": 5,
+                "firstToken": "blue",
+                "currentNativeStart": 28.635,
+                "observedOnset": 28.6115,
+                "confidence": 0.861,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0235,
+                "comparisonWindow": [
+                  24.619,
+                  32.335
+                ]
+              },
+              {
+                "row": 6,
+                "firstToken": "open",
+                "currentNativeStart": 32.387,
+                "observedOnset": 32.4395,
+                "confidence": 0.873,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0525,
+                "comparisonWindow": [
+                  31.827,
+                  39.309
+                ]
+              },
+              {
+                "row": 7,
+                "firstToken": "hear",
+                "currentNativeStart": 36.179,
+                "observedOnset": 36.1395,
+                "confidence": 0.748,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0395,
+                "comparisonWindow": [
+                  31.827,
+                  39.309
+                ]
+              },
+              {
+                "row": 8,
+                "firstToken": "aim",
+                "currentNativeStart": 39.096,
+                "observedOnset": 38.7485,
+                "confidence": 0.265,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.3475,
+                "comparisonWindow": [
+                  38.535999999999994,
+                  46.781
+                ]
+              },
+              {
+                "row": 9,
+                "firstToken": "aim",
+                "currentNativeStart": 43.24,
+                "observedOnset": 42.9885,
+                "confidence": 0.347,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.2515,
+                "comparisonWindow": [
+                  38.535999999999994,
+                  46.781
+                ]
+              },
+              {
+                "row": 10,
+                "firstToken": "aim",
+                "currentNativeStart": 46.816,
+                "observedOnset": 46.2685,
+                "confidence": 0.383,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  46.256,
+                  54.789
+                ]
+              },
+              {
+                "row": 11,
+                "firstToken": "aim",
+                "currentNativeStart": 50.392,
+                "observedOnset": 50.3685,
+                "confidence": 0.157,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0235,
+                "comparisonWindow": [
+                  46.256,
+                  54.789
+                ]
+              },
+              {
+                "row": 12,
+                "firstToken": "aim",
+                "currentNativeStart": 55.176,
+                "observedOnset": 54.9485,
+                "confidence": 0.046,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.2275,
+                "comparisonWindow": [
+                  54.616,
+                  62.388
+                ]
+              },
+              {
+                "row": 13,
+                "firstToken": "all",
+                "currentNativeStart": 58.808,
+                "observedOnset": 58.6885,
+                "confidence": 0.693,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.1195,
+                "comparisonWindow": [
+                  54.616,
+                  62.388
+                ]
+              },
+              {
+                "row": 14,
+                "firstToken": "ail",
+                "currentNativeStart": 62.456,
+                "observedOnset": 61.9485,
+                "confidence": 0.023,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.5075,
+                "comparisonWindow": [
+                  61.896,
+                  68.64
+                ]
+              },
+              {
+                "row": 15,
+                "firstToken": "ail",
+                "currentNativeStart": 66.2,
+                "observedOnset": 66.1685,
+                "confidence": 0.115,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0315,
+                "comparisonWindow": [
+                  61.896,
+                  68.64
+                ]
+              },
+              {
+                "row": 16,
+                "firstToken": "aim",
+                "currentNativeStart": 70.01575,
+                "observedOnset": 69.46825,
+                "confidence": 0.017,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  69.45575,
+                  76.33575
+                ]
+              },
+              {
+                "row": 17,
+                "firstToken": "aim",
+                "currentNativeStart": 72.84875,
+                "observedOnset": 72.98825,
+                "confidence": 0.257,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.1395,
+                "comparisonWindow": [
+                  69.45575,
+                  76.33575
+                ]
+              },
+              {
+                "row": 18,
+                "firstToken": "aim",
+                "currentNativeStart": 76.59875,
+                "observedOnset": 76.05125,
+                "confidence": 0.009,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  76.03875,
+                  83.83575
+                ]
+              },
+              {
+                "row": 19,
+                "firstToken": "aim",
+                "currentNativeStart": 80.34875,
+                "observedOnset": 80.41125,
+                "confidence": 0.018,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0625,
+                "comparisonWindow": [
+                  76.03875,
+                  83.83575
+                ]
+              },
+              {
+                "row": 20,
+                "firstToken": "aim",
+                "currentNativeStart": 85.124,
+                "observedOnset": 84.9965,
+                "confidence": 0.153,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.1275,
+                "comparisonWindow": [
+                  84.984,
+                  92.456
+                ]
+              },
+              {
+                "row": 21,
+                "firstToken": "i",
+                "currentNativeStart": 88.764,
+                "observedOnset": 88.9565,
+                "confidence": 0.582,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.1925,
+                "comparisonWindow": [
+                  84.984,
+                  92.456
+                ]
+              },
+              {
+                "row": 22,
+                "firstToken": "ail",
+                "currentNativeStart": 92.516,
+                "observedOnset": 91.9685,
+                "confidence": 0.026,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  91.956,
+                  98.452
+                ]
+              },
+              {
+                "row": 23,
+                "firstToken": "ail",
+                "currentNativeStart": 96.172,
+                "observedOnset": 96.1685,
+                "confidence": 0.129,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0035,
+                "comparisonWindow": [
+                  91.956,
+                  98.452
+                ]
+              },
+              {
+                "row": 24,
+                "firstToken": "aim",
+                "currentNativeStart": 99.444,
+                "observedOnset": 99.2365,
+                "confidence": 0.046,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.2075,
+                "comparisonWindow": [
+                  98.884,
+                  106.673
+                ]
+              },
+              {
+                "row": 25,
+                "firstToken": "aim",
+                "currentNativeStart": 102.988,
+                "observedOnset": 102.9165,
+                "confidence": 0.112,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0715,
+                "comparisonWindow": [
+                  98.884,
+                  106.673
+                ]
+              },
+              {
+                "row": 26,
+                "firstToken": "aim",
+                "currentNativeStart": 106.684,
+                "observedOnset": 106.1365,
+                "confidence": 0.015,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  106.124,
+                  114.649
+                ]
+              },
+              {
+                "row": 27,
+                "firstToken": "aim",
+                "currentNativeStart": 110.492,
+                "observedOnset": 110.4165,
+                "confidence": 0.043,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0755,
+                "comparisonWindow": [
+                  106.124,
+                  114.649
+                ]
+              },
+              {
+                "row": 28,
+                "firstToken": "where",
+                "currentNativeStart": 122.615,
+                "observedOnset": 122.3475,
+                "confidence": 0.076,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.2675,
+                "comparisonWindow": [
+                  122.05499999999999,
+                  125.726148
+                ]
+              },
+              {
+                "row": 29,
+                "firstToken": "i",
+                "currentNativeStart": 123.882444,
+                "observedOnset": 123.6475,
+                "confidence": 0.272,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.234944,
+                "comparisonWindow": [
+                  122.05499999999999,
+                  125.726148
+                ]
+              },
+              {
+                "row": 30,
+                "firstToken": "ail",
+                "currentNativeStart": 126.032727,
+                "observedOnset": 125.905227,
+                "confidence": 0.367,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.1275,
+                "comparisonWindow": [
+                  125.47272699999999,
+                  129.453172
+                ]
+              },
+              {
+                "row": 31,
+                "firstToken": "and",
+                "currentNativeStart": 127.80731,
+                "observedOnset": 127.805227,
+                "confidence": 0.161,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.002083,
+                "comparisonWindow": [
+                  125.47272699999999,
+                  129.453172
+                ]
+              },
+              {
+                "row": 32,
+                "firstToken": "listen",
+                "currentNativeStart": 129.957593,
+                "observedOnset": 129.870093,
+                "confidence": 0.02,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0875,
+                "comparisonWindow": [
+                  129.397593,
+                  133.456975
+                ]
+              },
+              {
+                "row": 33,
+                "firstToken": "aim",
+                "currentNativeStart": 131.732176,
+                "observedOnset": 131.550093,
+                "confidence": 0.279,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.182083,
+                "comparisonWindow": [
+                  129.397593,
+                  133.456975
+                ]
+              },
+              {
+                "row": 34,
+                "firstToken": "if",
+                "currentNativeStart": 133.386855,
+                "observedOnset": 132.839355,
+                "confidence": 0.286,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  132.826855,
+                  137.33288
+                ]
+              },
+              {
+                "row": 35,
+                "firstToken": "aim",
+                "currentNativeStart": 135.265355,
+                "observedOnset": 135.179355,
+                "confidence": 0.131,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.086,
+                "comparisonWindow": [
+                  132.826855,
+                  137.33288
+                ]
+              },
+              {
+                "row": 36,
+                "firstToken": "so",
+                "currentNativeStart": 137.439619,
+                "observedOnset": 136.972119,
+                "confidence": 0.362,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.4675,
+                "comparisonWindow": [
+                  136.879619,
+                  140.969976
+                ]
+              },
+              {
+                "row": 37,
+                "firstToken": "and",
+                "currentNativeStart": 139.286145,
+                "observedOnset": 139.072119,
+                "confidence": 0.385,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.214026,
+                "comparisonWindow": [
+                  136.879619,
+                  140.969976
+                ]
+              },
+              {
+                "row": 38,
+                "firstToken": "i",
+                "currentNativeStart": 140.876874,
+                "observedOnset": 140.329374,
+                "confidence": 0.29,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  140.31687399999998,
+                  144.679014
+                ]
+              },
+              {
+                "row": 39,
+                "firstToken": "to",
+                "currentNativeStart": 142.747381,
+                "observedOnset": 142.789374,
+                "confidence": 0.344,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.041993,
+                "comparisonWindow": [
+                  140.31687399999998,
+                  144.679014
+                ]
+              },
+              {
+                "row": 40,
+                "firstToken": "aim",
+                "currentNativeStart": 144.633875,
+                "observedOnset": 144.086375,
+                "confidence": 0.001,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  144.073875,
+                  148.59288899999999
+                ]
+              },
+              {
+                "row": 41,
+                "firstToken": "like",
+                "currentNativeStart": 146.464413,
+                "observedOnset": 146.486375,
+                "confidence": 0.487,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.021962,
+                "comparisonWindow": [
+                  144.073875,
+                  148.59288899999999
+                ]
+              },
+              {
+                "row": 42,
+                "firstToken": "you",
+                "currentNativeStart": 148.377885,
+                "observedOnset": 147.830385,
+                "confidence": 0.002,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  147.817885,
+                  152.502
+                ]
+              },
+              {
+                "row": 43,
+                "firstToken": "walk",
+                "currentNativeStart": 150.434,
+                "observedOnset": 150.250385,
+                "confidence": 0.086,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.183615,
+                "comparisonWindow": [
+                  147.817885,
+                  152.502
+                ]
+              }
+            ]
+          }
+        },
+        "decisions": [
+          "同一录音的 QQ 逐字局部首词偏晚，作者歌词画面给出四个对应的原生首帧。其它词和已有词尾保留。",
+          "上游把第二遍相同短句的起点提前到游戏 G84.984 剪口以前，直接走下一段物理波形会错选重复唱次。",
+          "上一批已核的剪口小字幕及第二遍副歌用原生开打点单列，保留既有解释。其它有较大候选的单元叠唱或读词结果无法独立收敛。"
+        ],
+        "controlTransitionThatWasNotAdopted": {
+          "framesNearTransition": [
+            [
+              182.041667,
+              1490,
+              0.087
+            ],
+            [
+              182.083333,
+              1490,
+              0.087
+            ],
+            [
+              182.125,
+              1433,
+              0.087
+            ],
+            [
+              182.166667,
+              983,
+              0.98
+            ],
+            [
+              182.208333,
+              1029,
+              0.944
+            ],
+            [
+              182.25,
+              978,
+              0.993
+            ],
+            [
+              182.291667,
+              978,
+              0.993
+            ]
+          ],
+          "firstPersistentFramePts": 182.166667,
+          "phaseWindows": [
+            [
+              123.34,
+              58.413625,
+              0.4323
+            ],
+            [
+              123.72,
+              58.405,
+              0.2902
+            ],
+            [
+              124.07,
+              58.404375,
+              0.3624
+            ],
+            [
+              124.43,
+              58.413625,
+              0.3368
+            ]
+          ],
+          "recordedChannel": "NocXEwsJGOQ 24 fps lyric video"
+        },
+        "playbackBeforeSha256": "00db0737a4db6bde3119ca90e8d4f9f64aecb4a056155c5580996144987e1efa",
+        "playbackAfterSha256": "810e379e87409562628bd73e4ac85f9a26250a7c62daa724fc38520795ff3343",
+        "timingCorrections": [
+          {
+            "row": 4,
+            "initialUnit": "Miku",
+            "oldTiming": [
+              25.179,
+              25.41
+            ],
+            "newTiming": [
+              24.83625,
+              25.41
+            ],
+            "oldCueStart": 24.98,
+            "newCueStart": 24.836,
+            "captionSourcePts": 30.75,
+            "officialVideoSourceMinusGameSeconds": 5.91375,
+            "visualAndWaveEvidence": {
+              "officialMp4SHA256": "710ca8510365b59084c3bde879b706847279c3cc77a60cd8acb11bcc8c322964",
+              "gameSHA256": "712dc12542f361a0201342be691d545891561142049a985906f8f4058979db9a",
+              "frameRate": 24,
+              "frames": [
+                {
+                  "sourceTime": 30.5,
+                  "subtitlePixels": 0
+                },
+                {
+                  "sourceTime": 30.541667,
+                  "subtitlePixels": 0
+                },
+                {
+                  "sourceTime": 30.583333,
+                  "subtitlePixels": 0
+                },
+                {
+                  "sourceTime": 30.625,
+                  "subtitlePixels": 0
+                },
+                {
+                  "sourceTime": 30.666667,
+                  "subtitlePixels": 0
+                },
+                {
+                  "sourceTime": 30.708333,
+                  "subtitlePixels": 0
+                },
+                {
+                  "sourceTime": 30.75,
+                  "subtitlePixels": 183
+                },
+                {
+                  "sourceTime": 30.791667,
+                  "subtitlePixels": 184
+                },
+                {
+                  "sourceTime": 30.833333,
+                  "subtitlePixels": 184
+                },
+                {
+                  "sourceTime": 30.875,
+                  "subtitlePixels": 184
+                },
+                {
+                  "sourceTime": 30.916667,
+                  "subtitlePixels": 186
+                },
+                {
+                  "sourceTime": 30.958333,
+                  "subtitlePixels": 186
+                },
+                {
+                  "sourceTime": 31.0,
+                  "subtitlePixels": 186
+                },
+                {
+                  "sourceTime": 31.041667,
+                  "subtitlePixels": 185
+                },
+                {
+                  "sourceTime": 31.083333,
+                  "subtitlePixels": 185
+                }
+              ],
+              "voxWave": [
+                {
+                  "gameStart": 23.7,
+                  "phase": 5.91375,
+                  "r": 0.87311
+                },
+                {
+                  "gameStart": 24.42,
+                  "phase": 5.91375,
+                  "r": 0.8138
+                },
+                {
+                  "gameStart": 24.82,
+                  "phase": 5.91375,
+                  "r": 0.71194
+                },
+                {
+                  "gameStart": 25.22,
+                  "phase": 5.91375,
+                  "r": 0.73973
+                },
+                {
+                  "gameStart": 26.4,
+                  "phase": 5.913625,
+                  "r": 0.62479
+                }
+              ]
+            }
+          },
+          {
+            "row": 12,
+            "initialUnit": "I'm",
+            "oldTiming": [
+              55.176,
+              55.423
+            ],
+            "newTiming": [
+              54.896042,
+              55.423
+            ],
+            "oldCueStart": 55.07,
+            "newCueStart": 54.896,
+            "captionSourcePts": 60.791667,
+            "officialVideoSourceMinusGameSeconds": 5.895625,
+            "visualAndWaveEvidence": {
+              "framesNearTransition": [
+                [
+                  60.666667,
+                  0,
+                  0.0
+                ],
+                [
+                  60.708333,
+                  0,
+                  0.0
+                ],
+                [
+                  60.75,
+                  0,
+                  0.0
+                ],
+                [
+                  60.791667,
+                  834,
+                  1.0
+                ],
+                [
+                  60.833333,
+                  834,
+                  1.0
+                ],
+                [
+                  60.875,
+                  834,
+                  1.0
+                ],
+                [
+                  60.916667,
+                  834,
+                  1.0
+                ]
+              ],
+              "firstPersistentFramePts": 60.791667,
+              "phaseWindows": [
+                [
+                  54.37,
+                  5.895625,
+                  0.2938
+                ],
+                [
+                  54.75,
+                  5.89725,
+                  0.3733
+                ],
+                [
+                  55.1,
+                  5.894625,
+                  0.4659
+                ],
+                [
+                  55.46,
+                  5.8945,
+                  0.3831
+                ]
+              ],
+              "recordedChannel": "NocXEwsJGOQ 24 fps lyric video"
+            }
+          },
+          {
+            "row": 28,
+            "initialUnit": "Where",
+            "oldTiming": [
+              122.615,
+              122.846
+            ],
+            "newTiming": [
+              122.378042,
+              122.846
+            ],
+            "oldCueStart": 122.29,
+            "newCueStart": 122.29,
+            "captionSourcePts": 180.791667,
+            "officialVideoSourceMinusGameSeconds": 58.413625,
+            "visualAndWaveEvidence": {
+              "framesNearTransition": [
+                [
+                  180.666667,
+                  0,
+                  0.0
+                ],
+                [
+                  180.708333,
+                  12,
+                  0.0
+                ],
+                [
+                  180.75,
+                  105,
+                  0.0
+                ],
+                [
+                  180.791667,
+                  1408,
+                  0.914
+                ],
+                [
+                  180.833333,
+                  1411,
+                  0.914
+                ],
+                [
+                  180.875,
+                  1409,
+                  0.917
+                ],
+                [
+                  180.916667,
+                  1413,
+                  0.918
+                ]
+              ],
+              "firstPersistentFramePts": 180.791667,
+              "phaseWindows": [
+                [
+                  122.07,
+                  58.413625,
+                  0.5392
+                ],
+                [
+                  122.45,
+                  58.413625,
+                  0.3496
+                ],
+                [
+                  122.8,
+                  58.413625,
+                  0.437
+                ],
+                [
+                  123.16,
+                  58.413625,
+                  0.4571
+                ]
+              ],
+              "recordedChannel": "NocXEwsJGOQ 24 fps lyric video"
+            }
+          },
+          {
+            "row": 37,
+            "initialUnit": "And",
+            "oldTiming": [
+              139.286145,
+              139.492979
+            ],
+            "newTiming": [
+              138.919708,
+              139.492979
+            ],
+            "oldCueStart": 139.286,
+            "newCueStart": 138.92,
+            "captionSourcePts": 197.333333,
+            "officialVideoSourceMinusGameSeconds": 58.413625,
+            "visualAndWaveEvidence": {
+              "framesNearTransition": [
+                [
+                  197.208333,
+                  1382,
+                  0.129
+                ],
+                [
+                  197.25,
+                  1367,
+                  0.13
+                ],
+                [
+                  197.291667,
+                  1367,
+                  0.13
+                ],
+                [
+                  197.333333,
+                  1266,
+                  0.951
+                ],
+                [
+                  197.375,
+                  1267,
+                  0.952
+                ],
+                [
+                  197.416667,
+                  1285,
+                  0.964
+                ],
+                [
+                  197.458333,
+                  1295,
+                  0.979
+                ]
+              ],
+              "firstPersistentFramePts": 197.333333,
+              "phaseWindows": [
+                [
+                  138.62,
+                  58.40525,
+                  0.3719
+                ],
+                [
+                  139.0,
+                  58.413625,
+                  0.4477
+                ],
+                [
+                  139.35,
+                  58.405,
+                  0.2936
+                ],
+                [
+                  139.71,
+                  58.413625,
+                  0.2991
+                ]
+              ],
+              "recordedChannel": "NocXEwsJGOQ 24 fps lyric video"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 180,
+      "title": "ミライ",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "local_correction_followup",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "336171479",
+              "title": "ミライ",
+              "artists": [
+                "有機酸",
+                "初音ミク"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003JM3hC0jBj9D",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_recalibrated_native_units",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0180/evidence/round2-180/evidence/source.native.raw.json",
+              "rawSha256": "339f25582e76336d2924a4617a268efeae839f54093076a244d7a1fcc4eed592",
+              "reason": "目前原生歌词时间来源之一。此次应用明确的已证实局部相位，保留原生词块。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "ミライ 官方歌词或同演唱完整发行",
+              "date": "2026-11-28",
+              "status": "ok",
+              "candidateIds": [
+                "EpfKFSK1emM"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "EpfKFSK1emM",
+              "title": "ミライ",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=EpfKFSK1emM",
+              "format": "WebM/Opus",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "matchesGameRecording": true,
+              "sha256": "5e798d8745a0900c9900b37590c2cafd7f87ca964142fa94179a19e89b31a796",
+              "reason": "同演唱正式发行音轨与实装各段对齐。"
+            },
+            {
+              "id": "zTokBPAXHW4",
+              "title": "ミライ",
+              "artists": [
+                "有機酸",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=zTokBPAXHW4",
+              "format": "WebM/Opus",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "sha256": "d402bf43beb5585fd1a88941a4a3fcbeaa788e714a8ed7f10c074a8f198757d7",
+              "reason": "历史已下载的同演唱作者版本，与第二个实装录音交叉比对。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "local_correction_followup",
+        "vocalId": 462,
+        "assetbundle": "se_0180_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0180_01/se_0180_01.mp3",
+        "gameAudioSha256": "7ca76d48e6a7b61faba4be5375a8f7386c6a6ee85115e8519bec68dca7cb2ad9",
+        "verifiedAudioBands": [
+          {
+            "start": 9.0,
+            "end": 109.0,
+            "n": 98,
+            "shift": -8.258437,
+            "r": 0.963917
+          },
+          {
+            "start": 108.0,
+            "end": 165.0,
+            "n": 55,
+            "shift": 61.308437,
+            "r": 0.973894
+          }
+        ],
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-earlyfill-native-recording-edits.json"
+        ],
+        "priorScreenerCandidate": {
+          "metrics": {
+            "n": 25,
+            "medianLocalMinusUpstream": 0.160815,
+            "mad": 0.15894,
+            "shareOver150ms": 0.52,
+            "shareOver200ms": 0.44,
+            "minimum": -0.269854,
+            "maximum": 0.496993
+          },
+          "flaggedRows": [
+            {
+              "localRow": 2,
+              "upstreamRow": 2,
+              "localMinusUpstream": 0.466823,
+              "localOnset": 17.906323,
+              "upstreamMappedOnset": 17.4395
+            },
+            {
+              "localRow": 4,
+              "upstreamRow": 4,
+              "localMinusUpstream": 0.259343,
+              "localOnset": 41.758843,
+              "upstreamMappedOnset": 41.4995
+            },
+            {
+              "localRow": 5,
+              "upstreamRow": 5,
+              "localMinusUpstream": 0.338227,
+              "localOnset": 45.317727,
+              "upstreamMappedOnset": 44.9795
+            },
+            {
+              "localRow": 6,
+              "upstreamRow": 6,
+              "localMinusUpstream": 0.283796,
+              "localOnset": 48.763296,
+              "upstreamMappedOnset": 48.4795
+            },
+            {
+              "localRow": 7,
+              "upstreamRow": 7,
+              "localMinusUpstream": 0.360776,
+              "localOnset": 52.260276,
+              "upstreamMappedOnset": 51.8995
+            },
+            {
+              "localRow": 8,
+              "upstreamRow": 8,
+              "localMinusUpstream": 0.218984,
+              "localOnset": 55.658484,
+              "upstreamMappedOnset": 55.4395
+            },
+            {
+              "localRow": 11,
+              "upstreamRow": 11,
+              "localMinusUpstream": 0.258961,
+              "localOnset": 65.298461,
+              "upstreamMappedOnset": 65.0395
+            },
+            {
+              "localRow": 15,
+              "upstreamRow": 15,
+              "localMinusUpstream": 0.204625,
+              "localOnset": 79.124125,
+              "upstreamMappedOnset": 78.9195
+            },
+            {
+              "localRow": 17,
+              "upstreamRow": 17,
+              "localMinusUpstream": 0.496993,
+              "localOnset": 87.516493,
+              "upstreamMappedOnset": 87.0195
+            },
+            {
+              "localRow": 18,
+              "upstreamRow": 18,
+              "localMinusUpstream": 0.196143,
+              "localOnset": 93.415643,
+              "upstreamMappedOnset": 93.2195
+            },
+            {
+              "localRow": 23,
+              "upstreamRow": 23,
+              "localMinusUpstream": -0.269854,
+              "localOnset": 129.069646,
+              "upstreamMappedOnset": 129.3395
+            },
+            {
+              "localRow": 24,
+              "upstreamRow": 24,
+              "localMinusUpstream": 0.350183,
+              "localOnset": 135.329683,
+              "upstreamMappedOnset": 134.9795
+            },
+            {
+              "localRow": 26,
+              "upstreamRow": 26,
+              "localMinusUpstream": 0.211768,
+              "localOnset": 143.031268,
+              "upstreamMappedOnset": 142.8195
+            }
+          ]
+        },
+        "oldCutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0180/source-snapshot/cut-map.json",
+        "oldCutMapSha256": "e464ff0d49f7fb7c6af92059b000314b68a02d1bb1f28ef1aab9c2e9a8c76bd6",
+        "oldGameSplices": [
+          {
+            "target_time": 105.75025,
+            "source_before": 97.49175,
+            "source_after": 167.05875,
+            "removed_source_seconds": 69.56700000000001,
+            "search_range": [
+              102.0,
+              114.0
+            ]
+          }
+        ],
+        "wordTimedRows": 27,
+        "wordUnits": 244,
+        "onsetComparisons": {
+          "mix": {
+            "leadEstimateIsDiagnosticOnly": true,
+            "confidentSampleCount": 19,
+            "medianDisplayMinusVoice": 0.013069,
+            "observations": [
+              {
+                "row": 0,
+                "firstToken": "tada",
+                "currentNativeStart": 9.595929,
+                "observedOnset": 9.428429,
+                "confidence": 0.775,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.1675,
+                "comparisonWindow": [
+                  9.035929,
+                  24.636281
+                ]
+              },
+              {
+                "row": 1,
+                "firstToken": "omoi",
+                "currentNativeStart": 13.80261,
+                "observedOnset": 13.748429,
+                "confidence": 0.866,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.054181,
+                "comparisonWindow": [
+                  9.035929,
+                  24.636281
+                ]
+              },
+              {
+                "row": 2,
+                "firstToken": "sagashiteta",
+                "currentNativeStart": 17.906323,
+                "observedOnset": 17.868429,
+                "confidence": 0.716,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.037894,
+                "comparisonWindow": [
+                  9.035929,
+                  24.636281
+                ]
+              },
+              {
+                "row": 3,
+                "firstToken": "yume",
+                "currentNativeStart": 38.282347,
+                "observedOnset": 38.334847,
+                "confidence": 0.716,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0525,
+                "comparisonWindow": [
+                  37.722347,
+                  45.234822
+                ]
+              },
+              {
+                "row": 4,
+                "firstToken": "mimi",
+                "currentNativeStart": 41.758843,
+                "observedOnset": 41.814847,
+                "confidence": 0.758,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.056004,
+                "comparisonWindow": [
+                  37.722347,
+                  45.234822
+                ]
+              },
+              {
+                "row": 5,
+                "firstToken": "utsuri",
+                "currentNativeStart": 45.317727,
+                "observedOnset": 45.290227,
+                "confidence": 0.819,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0275,
+                "comparisonWindow": [
+                  44.757726999999996,
+                  51.550079
+                ]
+              },
+              {
+                "row": 6,
+                "firstToken": "omoi",
+                "currentNativeStart": 48.763296,
+                "observedOnset": 48.750227,
+                "confidence": 0.784,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.013069,
+                "comparisonWindow": [
+                  44.757726999999996,
+                  51.550079
+                ]
+              },
+              {
+                "row": 7,
+                "firstToken": "yubi",
+                "currentNativeStart": 52.260276,
+                "observedOnset": 51.712776,
+                "confidence": 0.033,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  51.700275999999995,
+                  59.161454
+                ]
+              },
+              {
+                "row": 8,
+                "firstToken": "sono",
+                "currentNativeStart": 55.658484,
+                "observedOnset": 55.692776,
+                "confidence": 0.734,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.034292,
+                "comparisonWindow": [
+                  51.700275999999995,
+                  59.161454
+                ]
+              },
+              {
+                "row": 9,
+                "firstToken": "ima",
+                "currentNativeStart": 59.044417,
+                "observedOnset": 58.496917,
+                "confidence": 0.841,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  58.484417,
+                  65.366508
+                ]
+              },
+              {
+                "row": 10,
+                "firstToken": "kesshite",
+                "currentNativeStart": 62.563319,
+                "observedOnset": 62.676917,
+                "confidence": 0.615,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.113598,
+                "comparisonWindow": [
+                  58.484417,
+                  65.366508
+                ]
+              },
+              {
+                "row": 11,
+                "firstToken": "kumori",
+                "currentNativeStart": 65.298461,
+                "observedOnset": 65.250961,
+                "confidence": 0.763,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0475,
+                "comparisonWindow": [
+                  64.738461,
+                  72.196367
+                ]
+              },
+              {
+                "row": 12,
+                "firstToken": "utsushi",
+                "currentNativeStart": 68.761375,
+                "observedOnset": 68.770961,
+                "confidence": 0.871,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.009586,
+                "comparisonWindow": [
+                  64.738461,
+                  72.196367
+                ]
+              },
+              {
+                "row": 13,
+                "firstToken": "mata",
+                "currentNativeStart": 72.140315,
+                "observedOnset": 71.592815,
+                "confidence": 0.0,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  71.580315,
+                  78.631349
+                ]
+              },
+              {
+                "row": 14,
+                "firstToken": "te",
+                "currentNativeStart": 76.004104,
+                "observedOnset": 75.952815,
+                "confidence": 0.739,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.051289,
+                "comparisonWindow": [
+                  71.580315,
+                  78.631349
+                ]
+              },
+              {
+                "row": 15,
+                "firstToken": "tada",
+                "currentNativeStart": 79.124125,
+                "observedOnset": 78.976625,
+                "confidence": 0.78,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.1475,
+                "comparisonWindow": [
+                  78.564125,
+                  87.293632
+                ]
+              },
+              {
+                "row": 16,
+                "firstToken": "omoi",
+                "currentNativeStart": 83.306813,
+                "observedOnset": 83.276625,
+                "confidence": 0.891,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.030188,
+                "comparisonWindow": [
+                  78.564125,
+                  87.293632
+                ]
+              },
+              {
+                "row": 17,
+                "firstToken": "utsusu",
+                "currentNativeStart": 87.516493,
+                "observedOnset": 86.968993,
+                "confidence": 0.259,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  86.956493,
+                  96.83464
+                ]
+              },
+              {
+                "row": 18,
+                "firstToken": "negaeba",
+                "currentNativeStart": 93.415643,
+                "observedOnset": 93.568993,
+                "confidence": 0.652,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.15335,
+                "comparisonWindow": [
+                  86.956493,
+                  96.83464
+                ]
+              },
+              {
+                "row": 19,
+                "firstToken": "kagayaki",
+                "currentNativeStart": 97.174465,
+                "observedOnset": 97.246965,
+                "confidence": 0.522,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0725,
+                "comparisonWindow": [
+                  96.614465,
+                  105.75025
+                ]
+              },
+              {
+                "row": 20,
+                "firstToken": "sagashitetanda",
+                "currentNativeStart": 101.342158,
+                "observedOnset": 101.346965,
+                "confidence": 0.467,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.004807,
+                "comparisonWindow": [
+                  96.614465,
+                  105.75025
+                ]
+              },
+              {
+                "row": 21,
+                "firstToken": "tada",
+                "currentNativeStart": 120.853223,
+                "observedOnset": 120.705723,
+                "confidence": 0.618,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.1475,
+                "comparisonWindow": [
+                  120.293223,
+                  129.014733
+                ]
+              },
+              {
+                "row": 22,
+                "firstToken": "omoi",
+                "currentNativeStart": 124.979929,
+                "observedOnset": 125.045723,
+                "confidence": 0.887,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.065794,
+                "comparisonWindow": [
+                  120.293223,
+                  129.014733
+                ]
+              }
+            ]
+          },
+          "vs": {
+            "leadEstimateIsDiagnosticOnly": true,
+            "confidentSampleCount": 12,
+            "medianDisplayMinusVoice": -0.049549,
+            "observations": [
+              {
+                "row": 0,
+                "firstToken": "tada",
+                "currentNativeStart": 9.595929,
+                "observedOnset": 9.388429,
+                "confidence": 0.782,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.2075,
+                "comparisonWindow": [
+                  9.035929,
+                  24.636281
+                ]
+              },
+              {
+                "row": 1,
+                "firstToken": "omoi",
+                "currentNativeStart": 13.80261,
+                "observedOnset": 13.728429,
+                "confidence": 0.823,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.074181,
+                "comparisonWindow": [
+                  9.035929,
+                  24.636281
+                ]
+              },
+              {
+                "row": 2,
+                "firstToken": "sagashiteta",
+                "currentNativeStart": 17.906323,
+                "observedOnset": 17.808429,
+                "confidence": 0.548,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.097894,
+                "comparisonWindow": [
+                  9.035929,
+                  24.636281
+                ]
+              },
+              {
+                "row": 5,
+                "firstToken": "utsuri",
+                "currentNativeStart": 45.317727,
+                "observedOnset": 44.770227,
+                "confidence": 0.47,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  44.757726999999996,
+                  51.550079
+                ]
+              },
+              {
+                "row": 6,
+                "firstToken": "omoi",
+                "currentNativeStart": 48.763296,
+                "observedOnset": 48.790227,
+                "confidence": 0.759,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.026931,
+                "comparisonWindow": [
+                  44.757726999999996,
+                  51.550079
+                ]
+              },
+              {
+                "row": 7,
+                "firstToken": "yubi",
+                "currentNativeStart": 52.260276,
+                "observedOnset": 51.712776,
+                "confidence": 0.003,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  51.700275999999995,
+                  59.161454
+                ]
+              },
+              {
+                "row": 8,
+                "firstToken": "sono",
+                "currentNativeStart": 55.658484,
+                "observedOnset": 55.712776,
+                "confidence": 0.747,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.054292,
+                "comparisonWindow": [
+                  51.700275999999995,
+                  59.161454
+                ]
+              },
+              {
+                "row": 9,
+                "firstToken": "ima",
+                "currentNativeStart": 59.044417,
+                "observedOnset": 59.410984,
+                "confidence": 0.209,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.366567,
+                "comparisonWindow": [
+                  55.098484,
+                  61.993061
+                ]
+              },
+              {
+                "row": 11,
+                "firstToken": "kumori",
+                "currentNativeStart": 65.298461,
+                "observedOnset": 64.750961,
+                "confidence": 0.095,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  64.738461,
+                  72.196367
+                ]
+              },
+              {
+                "row": 12,
+                "firstToken": "utsushi",
+                "currentNativeStart": 68.761375,
+                "observedOnset": 68.790961,
+                "confidence": 0.003,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.029586,
+                "comparisonWindow": [
+                  64.738461,
+                  72.196367
+                ]
+              },
+              {
+                "row": 14,
+                "firstToken": "te",
+                "currentNativeStart": 76.004104,
+                "observedOnset": 75.996604,
+                "confidence": 0.04,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0075,
+                "comparisonWindow": [
+                  75.444104,
+                  82.785046
+                ]
+              },
+              {
+                "row": 15,
+                "firstToken": "tada",
+                "currentNativeStart": 79.124125,
+                "observedOnset": 78.996604,
+                "confidence": 0.7,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.127521,
+                "comparisonWindow": [
+                  75.444104,
+                  82.785046
+                ]
+              },
+              {
+                "row": 17,
+                "firstToken": "utsusu",
+                "currentNativeStart": 87.516493,
+                "observedOnset": 86.968993,
+                "confidence": 0.196,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  86.956493,
+                  96.83464
+                ]
+              },
+              {
+                "row": 18,
+                "firstToken": "negaeba",
+                "currentNativeStart": 93.415643,
+                "observedOnset": 93.548993,
+                "confidence": 0.295,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.13335,
+                "comparisonWindow": [
+                  86.956493,
+                  96.83464
+                ]
+              },
+              {
+                "row": 19,
+                "firstToken": "kagayaki",
+                "currentNativeStart": 97.174465,
+                "observedOnset": 97.266965,
+                "confidence": 0.628,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0925,
+                "comparisonWindow": [
+                  96.614465,
+                  105.75025
+                ]
+              },
+              {
+                "row": 20,
+                "firstToken": "sagashitetanda",
+                "currentNativeStart": 101.342158,
+                "observedOnset": 101.386965,
+                "confidence": 0.526,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.044807,
+                "comparisonWindow": [
+                  96.614465,
+                  105.75025
+                ]
+              },
+              {
+                "row": 21,
+                "firstToken": "tada",
+                "currentNativeStart": 120.853223,
+                "observedOnset": 120.725723,
+                "confidence": 0.117,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.1275,
+                "comparisonWindow": [
+                  120.293223,
+                  129.014733
+                ]
+              },
+              {
+                "row": 22,
+                "firstToken": "omoi",
+                "currentNativeStart": 124.979929,
+                "observedOnset": 125.965723,
+                "confidence": 0.475,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.985794,
+                "comparisonWindow": [
+                  120.293223,
+                  129.014733
+                ]
+              },
+              {
+                "row": 23,
+                "firstToken": "utsusu",
+                "currentNativeStart": 129.069646,
+                "observedOnset": 128.522146,
+                "confidence": 0.089,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  128.509646,
+                  138.564738
+                ]
+              },
+              {
+                "row": 24,
+                "firstToken": "negaeba",
+                "currentNativeStart": 135.329683,
+                "observedOnset": 135.342146,
+                "confidence": 0.004,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.012463,
+                "comparisonWindow": [
+                  128.509646,
+                  138.564738
+                ]
+              },
+              {
+                "row": 25,
+                "firstToken": "kagayaki",
+                "currentNativeStart": 138.857577,
+                "observedOnset": 138.990077,
+                "confidence": 0.905,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.1325,
+                "comparisonWindow": [
+                  138.297577,
+                  149.859196
+                ]
+              },
+              {
+                "row": 26,
+                "firstToken": "mitsuketanda",
+                "currentNativeStart": 143.031268,
+                "observedOnset": 143.110077,
+                "confidence": 0.768,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.078809,
+                "comparisonWindow": [
+                  138.297577,
+                  149.859196
+                ]
+              }
+            ]
+          }
+        },
+        "decisions": [
+          "实装 462 和 403 两版第一遍「ただ」分别在 G9.428429 和 G9.388429 开始。前两个原生单元均提前 170 毫秒。",
+          "上游提示早段的四五百毫秒晚差，实际同唱录音的第 2、4、5、6、8 行已经在实装的约 15–55 毫秒附近。共享显示起点和长尾重叠的行仍按实际单元和交叉混音分别检查。",
+          "中段及末端的相同歌词使用各自唱次。第二遍「ただ」旧轴领先／滞后仅约 0.13 秒，附近音节的偏差不随它整句移动。末次的初音入声不确定，保留。"
+        ],
+        "virtualSingerGameSha256": "efdf635944fe57e91b3a4ef37e49639a856952c5a35c2144d302fd472f8cf4ba",
+        "virtualSingerAssetbundle": "vs_0180_01",
+        "virtualSingerGameVocalId": 403,
+        "playbackBeforeSha256": "ce59aaef2976e560d0e7d7da46171c7d9b83c8119f1deeb75d489bb7bb1337b3",
+        "playbackAfterSha256": "6f1dbb7900b6510f8888bc63c0d7827e9f62db5ea3c4638299be14dd7e051454",
+        "timingCorrections": [
+          {
+            "row": 0,
+            "oldCueStart": 9.595929,
+            "newCueStart": 9.425929,
+            "affectedWordIndices": [
+              0,
+              1
+            ],
+            "priorWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 9.595929,
+                "end": 9.867844
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 9.867844,
+                "end": 10.051786
+              }
+            ],
+            "correctedWords": [
+              {
+                "from": 0,
+                "to": 1,
+                "start": 9.425929,
+                "end": 9.697844
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "start": 9.697844,
+                "end": 9.881786
+              }
+            ],
+            "projectionPhaseDeltaSeconds": -0.17,
+            "stageBeforePreviousNativeImportCue": 9.3985
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 182,
+      "title": "Flyer!",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "local_correction_followup",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "400901270",
+              "title": "Flyer!",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003Mmdhy3cGtkq",
+              "format": "qrc",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "adopted_recalibrated_native_units",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/400901270/source.words.json",
+              "rawSha256": "c882dea308b116347f250f2cc6b71800aa42dc5e3fa37a83a00f7e390db0685d",
+              "reason": "目前原生歌词时间来源之一。此次应用明确的已证实局部相位，保留原生词块。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "Flyer! 官方歌词或同演唱完整发行",
+              "date": "2026-11-28",
+              "status": "ok",
+              "candidateIds": [
+                "gr4FAlsibeg"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "gr4FAlsibeg",
+              "title": "Flyer!",
+              "artists": [
+                "Vivid BAD SQUAD",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=gr4FAlsibeg",
+              "format": "WebM/Opus",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "matchesGameRecording": true,
+              "sha256": "6553a852adf9bc6ce84db9b9556f0a82ca7663689ede940c69c21cf132a48ae7",
+              "reason": "同演唱正式发行音轨与实装各段对齐。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "local_correction_followup",
+        "vocalId": 533,
+        "assetbundle": "se_0182_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0182_01/se_0182_01.mp3",
+        "gameAudioSha256": "4a9d4a31db391b87daec9453ba2c74a70314acbc084500b393aef9e59166d036",
+        "verifiedAudioBands": [
+          {
+            "start": 7.0,
+            "end": 80.0,
+            "n": 71,
+            "shift": -6.409375,
+            "r": 0.816189
+          },
+          {
+            "start": 79.0,
+            "end": 129.0,
+            "n": 47,
+            "shift": 85.505313,
+            "r": 0.913044
+          }
+        ],
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-27-low-native-publisher-fourth.json"
+        ],
+        "priorScreenerCandidate": {
+          "metrics": {
+            "n": 29,
+            "medianLocalMinusUpstream": 0.17037,
+            "mad": 0.111871,
+            "shareOver150ms": 0.5862,
+            "shareOver200ms": 0.3793,
+            "minimum": -1.764699,
+            "maximum": 0.778596
+          },
+          "flaggedRows": [
+            {
+              "localRow": 5,
+              "upstreamRow": 5,
+              "localMinusUpstream": 0.283419,
+              "localOnset": 33.723419,
+              "upstreamMappedOnset": 33.44
+            },
+            {
+              "localRow": 6,
+              "upstreamRow": 6,
+              "localMinusUpstream": 0.265316,
+              "localOnset": 36.205316,
+              "upstreamMappedOnset": 35.94
+            },
+            {
+              "localRow": 8,
+              "upstreamRow": 8,
+              "localMinusUpstream": 0.239411,
+              "localOnset": 41.999411,
+              "upstreamMappedOnset": 41.76
+            },
+            {
+              "localRow": 10,
+              "upstreamRow": 10,
+              "localMinusUpstream": 0.282241,
+              "localOnset": 47.062241,
+              "upstreamMappedOnset": 46.78
+            },
+            {
+              "localRow": 12,
+              "upstreamRow": 12,
+              "localMinusUpstream": 0.328817,
+              "localOnset": 54.188817,
+              "upstreamMappedOnset": 53.86
+            },
+            {
+              "localRow": 17,
+              "upstreamRow": 17,
+              "localMinusUpstream": 0.178662,
+              "localOnset": 70.358662,
+              "upstreamMappedOnset": 70.18
+            },
+            {
+              "localRow": 19,
+              "upstreamRow": 19,
+              "localMinusUpstream": -0.233383,
+              "localOnset": 75.766617,
+              "upstreamMappedOnset": 76.0
+            },
+            {
+              "localRow": 20,
+              "upstreamRow": 21,
+              "localMinusUpstream": 0.37875,
+              "localOnset": 80.77875,
+              "upstreamMappedOnset": 80.4
+            },
+            {
+              "localRow": 21,
+              "upstreamRow": 22,
+              "localMinusUpstream": 0.19359,
+              "localOnset": 82.67359,
+              "upstreamMappedOnset": 82.48
+            },
+            {
+              "localRow": 24,
+              "upstreamRow": 25,
+              "localMinusUpstream": 0.197527,
+              "localOnset": 90.797527,
+              "upstreamMappedOnset": 90.6
+            },
+            {
+              "localRow": 25,
+              "upstreamRow": 26,
+              "localMinusUpstream": 0.24404,
+              "localOnset": 94.98404,
+              "upstreamMappedOnset": 94.74
+            },
+            {
+              "localRow": 26,
+              "upstreamRow": 27,
+              "localMinusUpstream": 0.273492,
+              "localOnset": 96.233492,
+              "upstreamMappedOnset": 95.96
+            },
+            {
+              "localRow": 28,
+              "upstreamRow": 29,
+              "localMinusUpstream": 0.17037,
+              "localOnset": 101.43037,
+              "upstreamMappedOnset": 101.26
+            },
+            {
+              "localRow": 29,
+              "upstreamRow": 30,
+              "localMinusUpstream": 0.31603,
+              "localOnset": 103.25603,
+              "upstreamMappedOnset": 102.94
+            },
+            {
+              "localRow": 30,
+              "upstreamRow": 31,
+              "localMinusUpstream": 0.778596,
+              "localOnset": 107.618596,
+              "upstreamMappedOnset": 106.84
+            },
+            {
+              "localRow": 31,
+              "upstreamRow": 32,
+              "localMinusUpstream": -1.764699,
+              "localOnset": 109.575301,
+              "upstreamMappedOnset": 111.34
+            },
+            {
+              "localRow": 32,
+              "upstreamRow": 33,
+              "localMinusUpstream": 0.634331,
+              "localOnset": 115.154331,
+              "upstreamMappedOnset": 114.52
+            }
+          ]
+        },
+        "oldCutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0182/source-snapshot/cut-map.json",
+        "oldCutMapSha256": "c1a7f25e09c1b7a0d401b1272bc237d78bd65519c62b2b8aadfa587e318e0c6c",
+        "oldGameSplices": [
+          {
+            "target_time": 80.77875,
+            "source_before": 72.95375,
+            "source_after": 164.8705,
+            "removed_source_seconds": 91.91675000000001,
+            "search_range": [
+              72.0,
+              88.0
+            ]
+          }
+        ],
+        "wordTimedRows": 35,
+        "wordUnits": 256,
+        "onsetComparisons": {
+          "mix": {
+            "leadEstimateIsDiagnosticOnly": true,
+            "confidentSampleCount": 23,
+            "medianDisplayMinusVoice": -0.0325,
+            "observations": [
+              {
+                "row": 0,
+                "firstToken": "wao",
+                "currentNativeStart": 8.989534,
+                "observedOnset": 8.982034,
+                "confidence": 0.695,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0075,
+                "comparisonWindow": [
+                  8.429534,
+                  11.890500000000001
+                ]
+              },
+              {
+                "row": 1,
+                "firstToken": "wao",
+                "currentNativeStart": 13.942318,
+                "observedOnset": 14.134818,
+                "confidence": 0.063,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.1925,
+                "comparisonWindow": [
+                  13.382318,
+                  22.111181
+                ]
+              },
+              {
+                "row": 2,
+                "firstToken": "wao",
+                "currentNativeStart": 19.255231,
+                "observedOnset": 19.214818,
+                "confidence": 0.068,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.040413,
+                "comparisonWindow": [
+                  13.382318,
+                  22.111181
+                ]
+              },
+              {
+                "row": 3,
+                "firstToken": "wao",
+                "currentNativeStart": 27.098056,
+                "observedOnset": 26.550556,
+                "confidence": 0.001,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  26.538056,
+                  29.602878999999998
+                ]
+              },
+              {
+                "row": 4,
+                "firstToken": "dokomade",
+                "currentNativeStart": 29.405858,
+                "observedOnset": 28.858358,
+                "confidence": 0.01,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  28.845858,
+                  38.806177
+                ]
+              },
+              {
+                "row": 5,
+                "firstToken": "sore",
+                "currentNativeStart": 33.723419,
+                "observedOnset": 33.718358,
+                "confidence": 0.82,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.005061,
+                "comparisonWindow": [
+                  28.845858,
+                  38.806177
+                ]
+              },
+              {
+                "row": 6,
+                "firstToken": "tada",
+                "currentNativeStart": 36.205316,
+                "observedOnset": 36.438358,
+                "confidence": 0.924,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.233042,
+                "comparisonWindow": [
+                  28.845858,
+                  38.806177
+                ]
+              },
+              {
+                "row": 7,
+                "firstToken": "ano",
+                "currentNativeStart": 38.810258,
+                "observedOnset": 38.262758,
+                "confidence": 0.908,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  38.250257999999995,
+                  44.552254
+                ]
+              },
+              {
+                "row": 8,
+                "firstToken": "aoku",
+                "currentNativeStart": 41.999411,
+                "observedOnset": 42.022758,
+                "confidence": 0.818,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.023347,
+                "comparisonWindow": [
+                  38.250257999999995,
+                  44.552254
+                ]
+              },
+              {
+                "row": 9,
+                "firstToken": "mada",
+                "currentNativeStart": 44.372268,
+                "observedOnset": 44.424768,
+                "confidence": 0.46,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0525,
+                "comparisonWindow": [
+                  43.812267999999996,
+                  50.12827
+                ]
+              },
+              {
+                "row": 10,
+                "firstToken": "mayou",
+                "currentNativeStart": 47.062241,
+                "observedOnset": 46.964768,
+                "confidence": 0.63,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.097473,
+                "comparisonWindow": [
+                  43.812267999999996,
+                  50.12827
+                ]
+              },
+              {
+                "row": 11,
+                "firstToken": "osanai",
+                "currentNativeStart": 49.90827,
+                "observedOnset": 49.82077,
+                "confidence": 0.688,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0875,
+                "comparisonWindow": [
+                  49.34827,
+                  58.959462
+                ]
+              },
+              {
+                "row": 12,
+                "firstToken": "fumidasu",
+                "currentNativeStart": 54.188817,
+                "observedOnset": 54.28077,
+                "confidence": 0.824,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.091953,
+                "comparisonWindow": [
+                  49.34827,
+                  58.959462
+                ]
+              },
+              {
+                "row": 13,
+                "firstToken": "bokura",
+                "currentNativeStart": 59.054576,
+                "observedOnset": 59.107076,
+                "confidence": 0.654,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0525,
+                "comparisonWindow": [
+                  58.494575999999995,
+                  64.932621
+                ]
+              },
+              {
+                "row": 14,
+                "firstToken": "akogare",
+                "currentNativeStart": 62.203714,
+                "observedOnset": 62.387076,
+                "confidence": 0.03,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.183362,
+                "comparisonWindow": [
+                  58.494575999999995,
+                  64.932621
+                ]
+              },
+              {
+                "row": 15,
+                "firstToken": "kimi",
+                "currentNativeStart": 64.719624,
+                "observedOnset": 64.172124,
+                "confidence": 0.261,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  64.159624,
+                  70.41260199999999
+                ]
+              },
+              {
+                "row": 16,
+                "firstToken": "egakidasun",
+                "currentNativeStart": 67.22653,
+                "observedOnset": 66.932124,
+                "confidence": 0.334,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.294406,
+                "comparisonWindow": [
+                  64.159624,
+                  70.41260199999999
+                ]
+              },
+              {
+                "row": 17,
+                "firstToken": "ano",
+                "currentNativeStart": 70.358662,
+                "observedOnset": 69.811162,
+                "confidence": 0.213,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  69.798662,
+                  78.995705
+                ]
+              },
+              {
+                "row": 18,
+                "firstToken": "nando",
+                "currentNativeStart": 74.471149,
+                "observedOnset": 74.571162,
+                "confidence": 0.707,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.100013,
+                "comparisonWindow": [
+                  69.798662,
+                  78.995705
+                ]
+              },
+              {
+                "row": 19,
+                "firstToken": "kono",
+                "currentNativeStart": 75.766617,
+                "observedOnset": 76.011162,
+                "confidence": 0.855,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.244545,
+                "comparisonWindow": [
+                  69.798662,
+                  78.995705
+                ]
+              },
+              {
+                "row": 20,
+                "firstToken": "furaia",
+                "currentNativeStart": 80.77875,
+                "observedOnset": 80.79125,
+                "confidence": 0.0,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": -0.0125,
+                "comparisonWindow": [
+                  80.77875,
+                  87.718334
+                ]
+              },
+              {
+                "row": 21,
+                "firstToken": "hibike",
+                "currentNativeStart": 82.67359,
+                "observedOnset": 82.57125,
+                "confidence": 0.243,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.10234,
+                "comparisonWindow": [
+                  80.77875,
+                  87.718334
+                ]
+              },
+              {
+                "row": 22,
+                "firstToken": "furaia",
+                "currentNativeStart": 85.485606,
+                "observedOnset": 85.61125,
+                "confidence": 0.442,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.125644,
+                "comparisonWindow": [
+                  80.77875,
+                  87.718334
+                ]
+              },
+              {
+                "row": 23,
+                "firstToken": "sarakedasun",
+                "currentNativeStart": 87.607373,
+                "observedOnset": 87.639873,
+                "confidence": 0.38,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0325,
+                "comparisonWindow": [
+                  87.047373,
+                  95.20403999999999
+                ]
+              },
+              {
+                "row": 24,
+                "firstToken": "ano",
+                "currentNativeStart": 90.797527,
+                "observedOnset": 90.859873,
+                "confidence": 0.698,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.062346,
+                "comparisonWindow": [
+                  87.047373,
+                  95.20403999999999
+                ]
+              },
+              {
+                "row": 25,
+                "firstToken": "itsudatte",
+                "currentNativeStart": 94.98404,
+                "observedOnset": 94.97654,
+                "confidence": 0.831,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0075,
+                "comparisonWindow": [
+                  94.42403999999999,
+                  99.406559
+                ]
+              },
+              {
+                "row": 26,
+                "firstToken": "kono",
+                "currentNativeStart": 96.233492,
+                "observedOnset": 96.39654,
+                "confidence": 0.717,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.163048,
+                "comparisonWindow": [
+                  94.42403999999999,
+                  99.406559
+                ]
+              },
+              {
+                "row": 27,
+                "firstToken": "asatte",
+                "currentNativeStart": 99.373627,
+                "observedOnset": 99.366127,
+                "confidence": 0.519,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.0075,
+                "comparisonWindow": [
+                  98.813627,
+                  107.658542
+                ]
+              },
+              {
+                "row": 28,
+                "firstToken": "kumo",
+                "currentNativeStart": 101.43037,
+                "observedOnset": 101.486127,
+                "confidence": 0.608,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.055757,
+                "comparisonWindow": [
+                  98.813627,
+                  107.658542
+                ]
+              },
+              {
+                "row": 29,
+                "firstToken": "egakidasu",
+                "currentNativeStart": 103.25603,
+                "observedOnset": 103.146127,
+                "confidence": 0.909,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.109903,
+                "comparisonWindow": [
+                  98.813627,
+                  107.658542
+                ]
+              },
+              {
+                "row": 30,
+                "firstToken": "wao",
+                "currentNativeStart": 107.618596,
+                "observedOnset": 107.271096,
+                "confidence": 0.808,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.3475,
+                "comparisonWindow": [
+                  107.058596,
+                  117.711176
+                ]
+              },
+              {
+                "row": 31,
+                "firstToken": "wao",
+                "currentNativeStart": 109.575301,
+                "observedOnset": 110.451096,
+                "confidence": 0.071,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.875795,
+                "comparisonWindow": [
+                  107.058596,
+                  117.711176
+                ]
+              },
+              {
+                "row": 32,
+                "firstToken": "tobitateba",
+                "currentNativeStart": 115.154331,
+                "observedOnset": 115.271096,
+                "confidence": 0.575,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.116765,
+                "comparisonWindow": [
+                  107.058596,
+                  117.711176
+                ]
+              },
+              {
+                "row": 33,
+                "firstToken": "wao",
+                "currentNativeStart": 117.491152,
+                "observedOnset": 116.943652,
+                "confidence": 0.0,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  116.931152,
+                  127.96684499999999
+                ]
+              },
+              {
+                "row": 34,
+                "firstToken": "wao",
+                "currentNativeStart": 125.313969,
+                "observedOnset": 122.603652,
+                "confidence": 0.726,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 2.710317,
+                "comparisonWindow": [
+                  116.931152,
+                  127.96684499999999
+                ]
+              }
+            ]
+          },
+          "album": {
+            "leadEstimateIsDiagnosticOnly": true,
+            "confidentSampleCount": 15,
+            "medianDisplayMinusVoice": -0.025987,
+            "observations": [
+              {
+                "row": 4,
+                "firstToken": "dokomade",
+                "currentNativeStart": 29.405858,
+                "observedOnset": 28.858358,
+                "confidence": 0.003,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  28.845858,
+                  38.806177
+                ]
+              },
+              {
+                "row": 5,
+                "firstToken": "sore",
+                "currentNativeStart": 33.723419,
+                "observedOnset": 33.698358,
+                "confidence": 0.81,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.025061,
+                "comparisonWindow": [
+                  28.845858,
+                  38.806177
+                ]
+              },
+              {
+                "row": 6,
+                "firstToken": "tada",
+                "currentNativeStart": 36.205316,
+                "observedOnset": 36.438358,
+                "confidence": 0.926,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.233042,
+                "comparisonWindow": [
+                  28.845858,
+                  38.806177
+                ]
+              },
+              {
+                "row": 7,
+                "firstToken": "ano",
+                "currentNativeStart": 38.810258,
+                "observedOnset": 38.362758,
+                "confidence": 0.578,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.4475,
+                "comparisonWindow": [
+                  38.250257999999995,
+                  44.552254
+                ]
+              },
+              {
+                "row": 8,
+                "firstToken": "aoku",
+                "currentNativeStart": 41.999411,
+                "observedOnset": 42.022758,
+                "confidence": 0.756,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.023347,
+                "comparisonWindow": [
+                  38.250257999999995,
+                  44.552254
+                ]
+              },
+              {
+                "row": 10,
+                "firstToken": "mayou",
+                "currentNativeStart": 47.062241,
+                "observedOnset": 46.514741,
+                "confidence": 0.633,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  46.502241,
+                  54.160727
+                ]
+              },
+              {
+                "row": 11,
+                "firstToken": "osanai",
+                "currentNativeStart": 49.90827,
+                "observedOnset": 49.874741,
+                "confidence": 0.746,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.033529,
+                "comparisonWindow": [
+                  46.502241,
+                  54.160727
+                ]
+              },
+              {
+                "row": 12,
+                "firstToken": "fumidasu",
+                "currentNativeStart": 54.188817,
+                "observedOnset": 54.281317,
+                "confidence": 0.833,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0925,
+                "comparisonWindow": [
+                  53.628817,
+                  58.959462
+                ]
+              },
+              {
+                "row": 15,
+                "firstToken": "kimi",
+                "currentNativeStart": 64.719624,
+                "observedOnset": 64.172124,
+                "confidence": 0.249,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  64.159624,
+                  70.41260199999999
+                ]
+              },
+              {
+                "row": 16,
+                "firstToken": "egakidasun",
+                "currentNativeStart": 67.22653,
+                "observedOnset": 66.992124,
+                "confidence": 0.382,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.234406,
+                "comparisonWindow": [
+                  64.159624,
+                  70.41260199999999
+                ]
+              },
+              {
+                "row": 17,
+                "firstToken": "ano",
+                "currentNativeStart": 70.358662,
+                "observedOnset": 69.811162,
+                "confidence": 0.018,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": 0.5475,
+                "comparisonWindow": [
+                  69.798662,
+                  75.812554
+                ]
+              },
+              {
+                "row": 18,
+                "firstToken": "nando",
+                "currentNativeStart": 74.471149,
+                "observedOnset": 74.571162,
+                "confidence": 0.716,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.100013,
+                "comparisonWindow": [
+                  69.798662,
+                  75.812554
+                ]
+              },
+              {
+                "row": 20,
+                "firstToken": "furaia",
+                "currentNativeStart": 80.77875,
+                "observedOnset": 80.79125,
+                "confidence": 0.0,
+                "anchoredAtWindowStart": true,
+                "displayMinusVoiceSeconds": -0.0125,
+                "comparisonWindow": [
+                  80.77875,
+                  87.718334
+                ]
+              },
+              {
+                "row": 21,
+                "firstToken": "hibike",
+                "currentNativeStart": 82.67359,
+                "observedOnset": 82.53125,
+                "confidence": 0.397,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.14234,
+                "comparisonWindow": [
+                  80.77875,
+                  87.718334
+                ]
+              },
+              {
+                "row": 22,
+                "firstToken": "furaia",
+                "currentNativeStart": 85.485606,
+                "observedOnset": 86.33125,
+                "confidence": 0.0,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.845644,
+                "comparisonWindow": [
+                  80.77875,
+                  87.718334
+                ]
+              },
+              {
+                "row": 24,
+                "firstToken": "ano",
+                "currentNativeStart": 90.797527,
+                "observedOnset": 90.890027,
+                "confidence": 0.713,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0925,
+                "comparisonWindow": [
+                  90.237527,
+                  96.28343
+                ]
+              },
+              {
+                "row": 25,
+                "firstToken": "itsudatte",
+                "currentNativeStart": 94.98404,
+                "observedOnset": 95.010027,
+                "confidence": 0.837,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.025987,
+                "comparisonWindow": [
+                  90.237527,
+                  96.28343
+                ]
+              },
+              {
+                "row": 27,
+                "firstToken": "asatte",
+                "currentNativeStart": 99.373627,
+                "observedOnset": 99.426127,
+                "confidence": 0.685,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.0525,
+                "comparisonWindow": [
+                  98.813627,
+                  107.658542
+                ]
+              },
+              {
+                "row": 28,
+                "firstToken": "kumo",
+                "currentNativeStart": 101.43037,
+                "observedOnset": 101.506127,
+                "confidence": 0.63,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.075757,
+                "comparisonWindow": [
+                  98.813627,
+                  107.658542
+                ]
+              },
+              {
+                "row": 29,
+                "firstToken": "egakidasu",
+                "currentNativeStart": 103.25603,
+                "observedOnset": 103.146127,
+                "confidence": 0.865,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.109903,
+                "comparisonWindow": [
+                  98.813627,
+                  107.658542
+                ]
+              },
+              {
+                "row": 30,
+                "firstToken": "wao",
+                "currentNativeStart": 107.618596,
+                "observedOnset": 107.36853,
+                "confidence": 0.029,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.250066,
+                "comparisonWindow": [
+                  102.69603,
+                  109.795301
+                ]
+              },
+              {
+                "row": 31,
+                "firstToken": "wao",
+                "currentNativeStart": 109.575301,
+                "observedOnset": 109.331096,
+                "confidence": 0.024,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.244205,
+                "comparisonWindow": [
+                  107.058596,
+                  117.711176
+                ]
+              },
+              {
+                "row": 32,
+                "firstToken": "tobitateba",
+                "currentNativeStart": 115.154331,
+                "observedOnset": 115.251096,
+                "confidence": 0.625,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": -0.096765,
+                "comparisonWindow": [
+                  107.058596,
+                  117.711176
+                ]
+              },
+              {
+                "row": 33,
+                "firstToken": "wao",
+                "currentNativeStart": 117.491152,
+                "observedOnset": 117.043652,
+                "confidence": 0.0,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 0.4475,
+                "comparisonWindow": [
+                  116.931152,
+                  127.96684499999999
+                ]
+              },
+              {
+                "row": 34,
+                "firstToken": "wao",
+                "currentNativeStart": 125.313969,
+                "observedOnset": 122.603652,
+                "confidence": 0.857,
+                "anchoredAtWindowStart": false,
+                "displayMinusVoiceSeconds": 2.710317,
+                "comparisonWindow": [
+                  116.931152,
+                  127.96684499999999
+                ]
+              }
+            ]
+          }
+        },
+        "decisions": [
+          "末段首个五声 Wow 组的句轴本来对，逐字聚合块的首端晚了 291 毫秒，将它回到同一次呼声在原始游戏 QRC 的首词边界。",
+          "后续连续 Wow 重复组的自动识别可以用错唱次，保持原有独立分组。末次一起前置的 Wow 有提示但逐字只覆盖「飛び立てば」以后的实唱词，必须以可对应的首词比较。",
+          "旧筛查中大部分开头候选直接核对为接近或提前。第 16 行首个拟合音靠近前句合唱尾部，而本句后面各词不支持同向平移。"
+        ],
+        "standaloneEnhancedLrc": "本来按该次原生分组保存先前校准的起点，保留更细的源词块。",
+        "playbackBeforeSha256": "ad6912006dc03232b8f75756da5ed7f7f39f2e05173dc0da25e5f9f01c52b85a",
+        "playbackAfterSha256": "063d7873fc539a39c84ed14de45363e46a9f22250908df64bb2319589d4578cf",
+        "timingCorrections": [
+          {
+            "row": 30,
+            "oldNativeBounds": [
+              107.618596,
+              109.575301
+            ],
+            "newNativeBounds": [
+              107.327373,
+              109.575301
+            ],
+            "sourceRecord": "400901270",
+            "archiveSourceRow": 56,
+            "archiveRawToken": "Wow, ",
+            "archiveNativeSourceStartMs": 191350,
+            "verifiedSungTiming": 107.271096,
+            "basis": "原生呼声首次边界和同一实际发生的五声组，双录音相位校准支持。"
+          }
+        ]
+      }
+    }
+  ]
+}

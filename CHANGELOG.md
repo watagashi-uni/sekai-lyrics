@@ -4,6 +4,11 @@
 
 ## 2026-11-28
 
+- 《偽物人間40号》补回「嗚呼」及原生逐字中保留的重复词，校准前半段的局部延迟。《クリスタルスノウ》按初音ミク实装和两份同录音发行校准副歌首字、片尾字界及提前显示的句轴。[偽物人間40号](reports/word-timing-search-2026-11-28-0571-playback-vocal-clock.json) · [クリスタルスノウ](reports/word-timing-search-2026-11-28-0593-playback-vocal-clock.json)
+- 《ネクストネスト》补上开场标题采样，《円尾坂の仕立屋》补齐第一句对白的两个实装发声组。《彗惺》新增同录音工程检索记录，两处唱句继续使用逐句提示。[ネクストネスト](reports/word-timing-search-2026-11-28-0043-intro-sampling.json) · [円尾坂の仕立屋](reports/word-timing-search-2026-11-28-0347-physical-opening-speech.json) · [彗惺](reports/word-timing-search-2026-11-28-0755-vocal-project-followup.json)
+- 按实装录音校准《Miku》《ミライ》《Flyer!》《街》《仮死化》的偏晚词点。《星空オーケストラ》复核后沿用现有轴。[前三首](reports/word-timing-search-2026-11-28-0153-0180-0182-direct-delays.json) · [后三首](reports/word-timing-search-2026-11-28-0217-0267-0282-direct-delay.json)
+- 复核《みくみくにしてあげる♪【してやんよ】》《拝啓ドッペルゲンガー》和《レイニースノードロップ》上轮留下的时间点，修正实装证实的偏晚字界。[实装复核](reports/word-timing-search-2026-11-28-0124-0175-0283-residual-delay.json)
+
 - 《正解》和《CRASH THE PARTY》按实装复核历史筛查点。旧的大幅偏差来自相邻唱段，沿用现有时间轴。[实装复核](reports/word-timing-search-2026-11-28-0804-0679-direct-delay.json)
 
 - 《アイスドロップ》按实装及同唱发行校准 189 个原生词点，提前中位数为 139 毫秒，并修正一处误跟上句尾音的字幕。《群青讃歌》复核后沿用现有轴，补记对应的 QQ 原生记录。[アイスドロップ](reports/word-timing-search-2026-11-28-0140-native-delay.json) · [群青讃歌](reports/word-timing-search-2026-11-28-0141-native-delay-review.json)

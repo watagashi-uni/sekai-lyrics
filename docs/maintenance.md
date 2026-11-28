@@ -86,7 +86,7 @@ Excel 是本次快照报告，构建脚本不会自动更新它。不要在只�
 
 ## 全库筛查歌词延迟
 
-运行 `python3 scripts/screen-lyric-delay.py /tmp/lyric-delay.json`，把历史声学起点与当前播放文件按演唱版本和有序原文重新匹配。正值表示当前显示比声学起点晚。可通过 `--consensus-dir` 补入已保存的 `*/evidence/consensus-report.json`，通过 `--ordered-upstream-comparison` 补入同演唱的上游逐句比较。用 `--review-batch` 关联逐曲实装复核报告，脚本会校验其中记录的播放文件哈希。
+运行 `python3 scripts/screen-lyric-delay.py /tmp/lyric-delay.json`，把历史声学起点与当前播放文件按演唱版本和有序原文重新匹配。正值表示当前显示比声学起点晚。可通过 `--consensus-dir` 补入已保存的 `*/evidence/consensus-report.json`，通过 `--ordered-upstream-comparison` 补入同演唱的上游逐句比较。用 `--review-batch` 从旧到新关联逐曲实装复核报告，脚本会校验每首歌最后一份复核报告记录的播放文件哈希。
 
 历史中位数在歌词起点后来分段变动、演唱版本不同或无法可靠重连时标为未知。筛查候选须核对实装各唱段及每处剪辑，再依据可信的同录音原生词点修正。筛查脚本只输出报告。[首次全库筛查](../reports/lyric-delay-screen-2026-11-28.json)
 
