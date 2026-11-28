@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-28",
+  "scope": "按用户截图和实际 QQ 原档纠正曲目署名误入歌词。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 331,
+      "title": "39",
+      "wordTimingSearch": false,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "215235184",
+              "title": "39",
+              "artists": [
+                "DECO*27",
+                "sasakure.UK"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004TJqAo453Ytc",
+              "pulled": true,
+              "status": "ok",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "nativeSourceUnitCount": 522,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/215235184/source.words.json",
+              "rawSha256": "525afc9019d2a73649fbc39d48ca12177eecf5780cd7e000863054766512b762",
+              "decision": "historical_candidate",
+              "reviewPurpose": "credit_fragment_removed_from_active_playback",
+              "reason": "第 0–2 行是曲名、作者及词曲署名。第 3 行起为歌词，当前其余歌词及词点继续使用。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "beforeSha256": "3f35a4e3f871f6659101a5eaa249e52f44648a4feac19d78f6a443071e727b7c",
+        "afterSha256": "4b801f1c6e7ea9cf23ed61cb17df58ec12449a83d077f2a60c67dfa0d8e7ba00",
+        "removed": {
+          "playbackRow": 0,
+          "cueStart": 9,
+          "text": "・ニーナ)/sasakure.UK (ササクレ・ユーケイ)",
+          "wordUnits": 13
+        },
+        "matchedNativeRows": [
+          {
+            "row_index": 0,
+            "start_ms": 0,
+            "duration_ms": 9117,
+            "end_ms": 9117,
+            "text": "39 - DECO*27 (デコ・ニーナ)/sasakure.UK (ササクレ・ユーケイ)"
+          },
+          {
+            "row_index": 1,
+            "start_ms": 9118,
+            "duration_ms": 2872,
+            "end_ms": 11990,
+            "text": "词：DECO*27"
+          },
+          {
+            "row_index": 2,
+            "start_ms": 11990,
+            "duration_ms": 3135,
+            "end_ms": 15125,
+            "text": "曲：sasakure.UK"
+          },
+          {
+            "row_index": 3,
+            "start_ms": 15126,
+            "duration_ms": 4945,
+            "end_ms": 20071,
+            "text": "「はじめまして」とか 何回言ったっけ"
+          }
+        ],
+        "firstLyric": {
+          "text": "「はじめまして」とか 何回言ったっけ",
+          "cueStart": 20.123,
+          "sourceRow": 3
+        },
+        "comparison": {
+          "bilingualSHA256": "9b080b9396684ce4e0daf2094f6a570dbc40e81719351f7095e50bad78b62cc6",
+          "translationSHA256": "ce65064a89f24bfa57075b327d74ad7fa3a341cb4e03e01da9abe07d8b0de425",
+          "result": "原双语稿及译文从实际唱词开始。"
+        },
+        "decision": "撤下 09 秒的歌曲信息，保留实际歌词和原有逐字。"
+      }
+    }
+  ]
+}

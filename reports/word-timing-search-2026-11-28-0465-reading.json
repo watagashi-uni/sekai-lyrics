@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-28",
+  "scope": "复核《嬢王》游戏版第 12 行缺少的平假名注音。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 465,
+      "title": "嬢王",
+      "wordTimingSearch": false,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "八王子P 嬢王 feat. 初音ミク q*Left",
+              "status": "ok",
+              "candidateIds": [
+                "7-A2FC4q4ac"
+              ],
+              "requestUrl": "https://www.youtube.com/watch?v=7-A2FC4q4ac"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "7-A2FC4q4ac",
+              "title": "嬢王",
+              "artists": [
+                "八王子P",
+                "初音ミク"
+              ],
+              "lyricist": "q*Left",
+              "source_url": "https://www.youtube.com/watch?v=7-A2FC4q4ac",
+              "status": "ok",
+              "pulled": true,
+              "format": "official WebM/Opus audio and MP4 video",
+              "hasLyricWordUnits": false,
+              "rawSha256": "777207ba67b1a5c13971a908809f1b5e59b0efb2bd3a54887fc74bbe552929e4",
+              "rawEvidence": "https://www.youtube.com/watch?v=7-A2FC4q4ac",
+              "decision": "same_recording_reading_reference",
+              "reason": "实际拉取作者发布同一初音未来录音，目标窗口与实装局部波形对应。"
+            }
+          ]
+        },
+        "utaten": {
+          "queries": [
+            {
+              "query": "嬢王 不遇のカルマ 跳梁跋扈 ふりがな",
+              "status": "ok",
+              "candidateIds": [
+                "hw24032501"
+              ],
+              "requestUrl": "https://utaten.com/lyric/hw24032501/"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "hw24032501",
+              "title": "嬢王",
+              "artists": [
+                "八王子P",
+                "初音ミク"
+              ],
+              "source_url": "https://utaten.com/lyric/hw24032501/",
+              "status": "ok",
+              "pulled": true,
+              "format": "HTML with furigana",
+              "hasLyricWordUnits": false,
+              "rawSha256": "c7bc9d4f0515475822cd74d5a08d5954d6a59643efeeb732aa847e090fdb6459",
+              "rawEvidence": "https://utaten.com/lyric/hw24032501/",
+              "decision": "adopted_reading",
+              "reason": "拉取同一曲歌词页面，本文字顺序同游戏，两个 ruby 元素分别直接给出对应读音。"
+            }
+          ]
+        }
+      },
+      "readingReview": {
+        "recordId": "0465-reading-2026-11-28",
+        "row": 11,
+        "projectRow": 11,
+        "vocalId": 1003,
+        "assetbundle": "vs_0465_01",
+        "cueStart": 44.871,
+        "text": "不遇のカルマ 跳梁跋扈",
+        "upstreamText": "不遇のカルマ 跋扈跳梁",
+        "beforeRuby": [],
+        "afterRuby": [
+          {
+            "from": 0,
+            "to": 2,
+            "reading": "ふぐう"
+          },
+          {
+            "from": 7,
+            "to": 11,
+            "reading": "ちょうりょうばっこ"
+          }
+        ],
+        "beforeRomaji": "fuguu no karuma chouryou bakko",
+        "romaji": "fuguu no karuma chouryou bakko",
+        "beforeRomajiSource": "generated",
+        "romajiSource": "reviewed",
+        "beforeSha256": "b6d77c46eaf1a2827c9b8c1b3c254e38b9bd4590cc8a8c65b292eea1f2e54347",
+        "afterSha256": "4b0fdcfaac44e71a424d724a1500495473843283b2999cf62af226cee02e51f2",
+        "gameAudio": {
+          "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0465_01/vs_0465_01.mp3",
+          "sha256": "93a479fb498559ed57d5279723ffa33aace6a26078a28097ccb32a23c2f8b8f0"
+        },
+        "officialSourceMinusGameSeconds": -8.77875,
+        "correspondingWaveWindows": [
+          {
+            "targetStart": 41.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.966921,
+            "alternativeCorrelation": 0.371351
+          },
+          {
+            "targetStart": 42.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.957261,
+            "alternativeCorrelation": 0.428107
+          },
+          {
+            "targetStart": 43.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.951369,
+            "alternativeCorrelation": 0.559042
+          },
+          {
+            "targetStart": 44.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.94862,
+            "alternativeCorrelation": 0.50111
+          },
+          {
+            "targetStart": 45.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.949172,
+            "alternativeCorrelation": 0.225132
+          },
+          {
+            "targetStart": 46.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.9467,
+            "alternativeCorrelation": 0.211474
+          },
+          {
+            "targetStart": 47.0,
+            "sourceMinusTarget": -8.77875,
+            "correlation": 0.963343,
+            "alternativeCorrelation": 0.502129
+          }
+        ],
+        "cause": "LRC 的「跳梁跋扈」与原项目双语记录的「跋扈跳梁」全文不完全相同，之前没有发布匹配此文本及 cue 的注音数据。",
+        "decision": "用实装与正式歌唱版本及公开明确注音交叉确认读音，保持现有 LRC 文本，在双语源行补正确显示字段。",
+        "wordTimingChanged": false,
+        "wordUnitCountOnRow": 10,
+        "singerAssignmentsChanged": false,
+        "readingsFile": "lyrics/0465/readings.reviewed.json",
+        "validation": [
+          "add-furigana --only 465",
+          "add-romaji limited to 0465",
+          "Viewer lyricsForVocal and lyricRuns retain both ruby groups and all original highlight units"
+        ],
+        "crossCheckedVocalPronunciation": [
+          {
+            "file": "game.mp3",
+            "gameWindow": [
+              44.72,
+              47.0
+            ],
+            "freeDecode": "gasuku|no|aidashoubyou|nai",
+            "scores": [
+              {
+                "candidate": "fuguunokarumachouryoubakko",
+                "meanLogProbability": -1.6158
+              },
+              {
+                "candidate": "fuguunokarumabakkochouryou",
+                "meanLogProbability": -1.7229
+              }
+            ]
+          },
+          {
+            "file": "game.mp3",
+            "gameWindow": [
+              44.55,
+              47.18
+            ],
+            "freeDecode": "idasuku|no|kaire|da|shoubyou|naio",
+            "scores": [
+              {
+                "candidate": "fuguunokarumachouryoubakko",
+                "meanLogProbability": -1.497
+              },
+              {
+                "candidate": "fuguunokarumabakkochouryou",
+                "meanLogProbability": -1.6936
+              }
+            ]
+          },
+          {
+            "file": "official.webm",
+            "gameWindow": [
+              44.72,
+              47.0
+            ],
+            "freeDecode": "mamaku|no|taima|shouyou|dai",
+            "scores": [
+              {
+                "candidate": "fuguunokarumachouryoubakko",
+                "meanLogProbability": -1.433
+              },
+              {
+                "candidate": "fuguunokarumabakkochouryou",
+                "meanLogProbability": -1.6037
+              }
+            ]
+          },
+          {
+            "file": "official.webm",
+            "gameWindow": [
+              44.55,
+              47.18
+            ],
+            "freeDecode": "aitafuku|no|kaete|na|shouryou|naio",
+            "scores": [
+              {
+                "candidate": "fuguunokarumachouryoubakko",
+                "meanLogProbability": -1.4482
+              },
+              {
+                "candidate": "fuguunokarumabakkochouryou",
+                "meanLogProbability": -1.7533
+              }
+            ]
+          }
+        ],
+        "officialVideoFrameEvidence": {
+          "sourceRangeSeconds": [
+            37.1,
+            38.1
+          ],
+          "shows": [
+            "不遇のカルマ",
+            "跳梁跋扈"
+          ],
+          "videoSha256": "be249b96df3d462480f8403e04f4d45b9977ba734f9913e20745a09ec7f65dfc",
+          "inspectedContactSheetSha256": "5e8ee41668fe3488b55679958b517773932d3f51d4361ae61b11e0c3c636d8c1",
+          "method": "源视频按 6 帧／秒读取字序。"
+        }
+      }
+    }
+  ]
+}
