@@ -4,6 +4,7 @@
 
 ## 2026-11-28
 
+- 《ジグソーパズル》按镜音レン实装音轨逐句复核。校正 25 行，其中 23 行的逐字起点提前 0.11–0.28 秒，并分别核对三次长音的起声。[延迟复核](reports/word-timing-search-2026-11-28-0796-line-clock-recheck.json)
 - 按当前播放文件重建 Excel。725 首中有 598 首每行都有逐字、15 首为部分行、112 首仅逐句；在歌曲清单注明部分行保留逐句的数量和依据。[Excel 覆盖清单](reports/lyrics-coverage.xlsx)
 - 复核 22 首的实装局部延迟候选。《パメラ》补回四处 ah，《トリコロージュ》补回「の」。《ぼかろころしあむ》的「微四倍」提前约 0.49 秒，并校准《カナデトモスソラ》《ノンブレス・オブリージュ》《妄想感傷代償連盟》和《あちこちデートさん》中确认错位的词界。[延迟复核](reports/lyric-delay-screen-2026-11-28.json) · [仍用逐句显示的行及依据](reports/word-timing-search-2026-11-28-current-line-only-review.json)
 - 《ULTRA C》用镜音リン、レン同录音卡拉的逐字扫色补回 Ha 和 Ah，按实装校准接下来的两行。[核验记录](reports/word-timing-search-2026-11-28-0471-local-audio-review.json)
