@@ -13,6 +13,16 @@
 7. 执行 `node scripts/build-playback.mjs` 和 `node scripts/validate.mjs`。
 8. 发布：在维护服务器上用 `scripts/publish-cos.py` 增量上传（见下文）。
 
+## 刷新 Excel 覆盖清单
+
+`reports/lyrics-coverage.xlsx` 单独生成。先确认目录和播放文件已更新，再传入同一份日服 master 的 `musics.json` 和 `musicVocals.json` 所在目录。
+
+```sh
+uv run --no-project --with openpyxl==3.1.5 python scripts/build-coverage-xlsx.py /path/to/masterdata --revision "$(git rev-parse --short HEAD)"
+```
+
+覆盖行数与逐字单元按当前 `lyrics.json` 统计。游戏发布、原曲发行日期及纯音乐标记取自 master，来源明细取自各曲 `sources.json`。
+
 ## 增量发布
 
 每首歌是一个按内容哈希命名的文件，`version.json` 只是“音乐 ID → 哈希”的指针。改一首歌只会改变这一首的哈希，所以只需上传这一首的新文件，再更新 `version.json`。

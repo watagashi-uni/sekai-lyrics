@@ -9,7 +9,7 @@ Project SEKAI 游戏音频用的同步歌词成品，包含日文、已有的中
 
 每首歌的具体来源见 `sources.json`、`lyrics.json` 和 Excel。
 
-本批歌词数据已于 **2026-11-14** 合并更新，之后的修正逐条记录在 [更新记录](CHANGELOG.md)，下表已包含这些修正（Excel 仍为 2026-11-12 快照）：
+下表反映当前仓库中的播放数据。逐次修正见 [更新记录](CHANGELOG.md)，Excel 的生成时间和对应播放提交见工作簿的「说明与统计」。
 
 | 项目 | 数量 |
 | --- | ---: |
@@ -32,7 +32,7 @@ Project SEKAI 游戏音频用的同步歌词成品，包含日文、已有的中
 
 ## 下载与目录
 
-- [Excel 覆盖清单](reports/lyrics-coverage.xlsx)：按游戏发布时间从早到晚排列，含覆盖情况、译者、平台、来源链接和记录 ID。
+- [Excel 覆盖清单](reports/lyrics-coverage.xlsx)按游戏发布时间排列，列出逐字与逐句行数、译者、来源链接和记录 ID。
 - [来源与检索历史清单](reports/source-history-audit.csv)汇总当前时间轴来源、QQ 搜索与拉取结果、网易云记录编号、MoeSekai 和 Sekaipedia 分唱核查及证据路径。[详细证据](reports/source-history-audit.json)、[无逐字跟进表](reports/word-timing-followup.csv)、[已保存 QQ QRC 候选](reports/qq-word-candidates.csv)。
 - [歌曲目录](catalog.json)：歌曲 ID、标题、播放版本、时长、逐字覆盖及来源摘要。
 - [`lyrics/`](lyrics/)：按音乐 ID 分目录的歌词成品。
