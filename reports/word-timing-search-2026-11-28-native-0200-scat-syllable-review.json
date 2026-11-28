@@ -1,0 +1,1080 @@
+{
+  "date": "2026-11-28",
+  "scope": "复查两段实装拟声与两次句尾的原生逐字覆盖",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 200,
+      "title": "ガランド",
+      "wordTimingSearch": true,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "467443957",
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001oW44M4XXI0Z",
+              "title": "ガランド",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "format": "QRC",
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/467443957/source.words.json",
+              "rawSha256": "34d8d58a88ae47ead1a5ca39968b39c3c2cf3246c704d282490ffaa699b9b1a8",
+              "decision": "existing_word_units_preserved_no_new_exact_native_units",
+              "reason": "原生第 22 与 45 行只给「今」的整体时间，没有独立的「は」，也未给这两次尾随拟声；同一录音的原生 ASS 为独立补充。"
+            }
+          ]
+        },
+        "karaoke_mugen": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "ed74b6f0-d8fb-4516-abfe-007ad927f2d7",
+              "title": "ガランド",
+              "artists": [
+                "Len Kagamine",
+                "Kento Itô",
+                "Fumiya Imai",
+                "Vivid BAD SQUAD"
+              ],
+              "timingAuthors": [
+                "puyo"
+              ],
+              "source_url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/ed74b6f0-d8fb-4516-abfe-007ad927f2d7.ass",
+              "recordingUrl": "https://kara.moe/downloads/medias/ed74b6f0-d8fb-4516-abfe-007ad927f2d7.mp4",
+              "fetched": true,
+              "format": "ASS karaoke",
+              "hasLyricWordUnits": true,
+              "responseSha256": "b532d50992a7140fb65d82fc403bf3c5c29c3e2826ab2a007f83f51c91949937",
+              "decision": "existing_word_units_preserved",
+              "reason": "重新实取同一 ASS 与媒体。六个当前缺口中，两句没有独立「は」，另四句现有拟声拼写、分行与原生音节数不一致，沿用已能逐词对应的部分。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0200-scat-syllable-review.json"
+            }
+          ]
+        },
+        "publisher": {
+          "queries": [
+            {
+              "query": "ピコン ガランド 公式 歌詞 考えたって今は Vivid BAD SQUAD Scat ガランド Akito Toya official",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "SXC2wO1XdMI",
+                  "source_url": "https://www.youtube.com/watch?v=SXC2wO1XdMI",
+                  "title": "ガランド",
+                  "artists": [
+                    "ピコン",
+                    "初音ミク"
+                  ]
+                },
+                {
+                  "id": "_PbC",
+                  "source_url": "https://piapro.jp/t/_PbC",
+                  "title": "ガランド_offvocal",
+                  "artists": [
+                    "ピコン"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "SXC2wO1XdMI",
+              "source_url": "https://www.youtube.com/watch?v=SXC2wO1XdMI",
+              "title": "ガランド",
+              "artists": [
+                "ピコン",
+                "初音ミク"
+              ],
+              "fetched": false,
+              "format": "indexed description",
+              "hasLyricWordUnits": false,
+              "decision": "author_display_only",
+              "reason": "索引中的文字写「今は」，未实取音频或逐字。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0200-scat-syllable-review.json"
+            },
+            {
+              "id": "_PbC",
+              "source_url": "https://piapro.jp/t/_PbC",
+              "title": "ガランド_offvocal",
+              "artists": [
+                "ピコン"
+              ],
+              "fetched": false,
+              "format": "indexed text",
+              "hasLyricWordUnits": false,
+              "decision": "author_alternate_display_only",
+              "reason": "索引中的投稿文字写「今」，这份文字本身不能作为实装字界。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0200-scat-syllable-review.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-karaoke-mugen-adopted.json",
+          "reports/word-timing-search-2026-11-27-native-0200-native-oh.json"
+        ],
+        "afterSha256": "2a12c1a5aff77c3a7b6e124fba7cec2499fd030a9a30967efaca228afc79dd7c",
+        "recheckedRows": [
+          18,
+          19,
+          20,
+          25,
+          26,
+          27
+        ],
+        "watchMedia": "https://kara.moe/downloads/medias/ed74b6f0-d8fb-4516-abfe-007ad927f2d7.mp4",
+        "mediaClockReview": {
+          "sourceSha256": "c703cd9671d292299c90f1ab65ee63950e4a162d6adb87613a807e866825a490",
+          "gameSha256": "1e0c7a2f03b45f5bf3974ca58df9df6416691ffbc73725a9b11fec127d9a6ccb",
+          "windows": 125,
+          "medianCorrelation": 0.953577,
+          "sourceMinusGame": -8.759375,
+          "examples": [
+            {
+              "targetStart": 65.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.929503,
+              "alternativeCorrelation": 0.515773
+            },
+            {
+              "targetStart": 67.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.946992,
+              "alternativeCorrelation": 0.568522
+            },
+            {
+              "targetStart": 68.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.952479,
+              "alternativeCorrelation": 0.522687
+            },
+            {
+              "targetStart": 69.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.949759,
+              "alternativeCorrelation": 0.481198
+            },
+            {
+              "targetStart": 70.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.94348,
+              "alternativeCorrelation": 0.487274
+            },
+            {
+              "targetStart": 96.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.915977,
+              "alternativeCorrelation": 0.505616
+            },
+            {
+              "targetStart": 98.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.933832,
+              "alternativeCorrelation": 0.529574
+            },
+            {
+              "targetStart": 99.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.942504,
+              "alternativeCorrelation": 0.518157
+            },
+            {
+              "targetStart": 100.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.937247,
+              "alternativeCorrelation": 0.507639
+            },
+            {
+              "targetStart": 101.0,
+              "sourceMinusTarget": -8.759375,
+              "correlation": 0.933774,
+              "alternativeCorrelation": 0.497154
+            }
+          ],
+          "assLyrics": [
+            {
+              "assLine": 58,
+              "rawStart": "0:00:55.61",
+              "units": [
+                [
+                  "k​'",
+                  55.61,
+                  55.68,
+                  64.369375,
+                  64.439375
+                ],
+                [
+                  "rou",
+                  55.68,
+                  56.04,
+                  64.439375,
+                  64.799375
+                ],
+                [
+                  "nin?",
+                  56.04,
+                  56.37,
+                  64.799375,
+                  65.129375
+                ],
+                [
+                  "byou",
+                  56.37,
+                  56.7,
+                  65.129375,
+                  65.459375
+                ],
+                [
+                  "nin?",
+                  56.7,
+                  57.0,
+                  65.459375,
+                  65.759375
+                ],
+                [
+                  "kan",
+                  57.0,
+                  57.33,
+                  65.759375,
+                  66.089375
+                ],
+                [
+                  "ga",
+                  57.33,
+                  57.5,
+                  66.089375,
+                  66.259375
+                ],
+                [
+                  "e",
+                  57.5,
+                  57.65,
+                  66.259375,
+                  66.409375
+                ],
+                [
+                  "tat",
+                  57.65,
+                  57.99,
+                  66.409375,
+                  66.749375
+                ],
+                [
+                  "te",
+                  57.99,
+                  58.13,
+                  66.749375,
+                  66.889375
+                ],
+                [
+                  "i",
+                  58.13,
+                  58.29,
+                  66.889375,
+                  67.049375
+                ],
+                [
+                  "ma",
+                  58.29,
+                  58.62,
+                  67.049375,
+                  67.379375
+                ]
+              ]
+            },
+            {
+              "assLine": 59,
+              "rawStart": "0:00:58.79",
+              "units": [
+                [
+                  "ah",
+                  58.79,
+                  59.11,
+                  67.549375,
+                  67.869375
+                ],
+                [
+                  "ah",
+                  59.11,
+                  59.45,
+                  67.869375,
+                  68.209375
+                ],
+                [
+                  "a",
+                  59.45,
+                  59.57,
+                  68.209375,
+                  68.329375
+                ],
+                [
+                  "la",
+                  59.57,
+                  59.8,
+                  68.329375,
+                  68.559375
+                ],
+                [
+                  "la",
+                  59.8,
+                  59.91,
+                  68.559375,
+                  68.669375
+                ],
+                [
+                  "la",
+                  59.91,
+                  60.24,
+                  68.669375,
+                  68.999375
+                ],
+                [
+                  "ta",
+                  60.24,
+                  60.55,
+                  68.999375,
+                  69.309375
+                ],
+                [
+                  "tu",
+                  60.55,
+                  60.75,
+                  69.309375,
+                  69.509375
+                ],
+                [
+                  "ru",
+                  60.75,
+                  60.88,
+                  69.509375,
+                  69.639375
+                ],
+                [
+                  "la",
+                  60.88,
+                  61.2,
+                  69.639375,
+                  69.959375
+                ]
+              ]
+            },
+            {
+              "assLine": 60,
+              "rawStart": "0:01:01.20",
+              "units": [
+                [
+                  "ah",
+                  61.2,
+                  61.34,
+                  69.959375,
+                  70.099375
+                ],
+                [
+                  "ah",
+                  61.34,
+                  61.7,
+                  70.099375,
+                  70.459375
+                ],
+                [
+                  "ah",
+                  61.7,
+                  62.03,
+                  70.459375,
+                  70.789375
+                ],
+                [
+                  "a",
+                  62.03,
+                  62.16,
+                  70.789375,
+                  70.919375
+                ],
+                [
+                  "la",
+                  62.16,
+                  62.31,
+                  70.919375,
+                  71.069375
+                ],
+                [
+                  "la",
+                  62.31,
+                  62.49,
+                  71.069375,
+                  71.249375
+                ],
+                [
+                  "la",
+                  62.49,
+                  62.8,
+                  71.249375,
+                  71.559375
+                ],
+                [
+                  "ta",
+                  62.8,
+                  62.99,
+                  71.559375,
+                  71.749375
+                ]
+              ]
+            },
+            {
+              "assLine": 66,
+              "rawStart": "0:01:26.59",
+              "units": [
+                [
+                  "k​'",
+                  86.59,
+                  86.67,
+                  95.349375,
+                  95.429375
+                ],
+                [
+                  "rou",
+                  86.67,
+                  87.01,
+                  95.429375,
+                  95.769375
+                ],
+                [
+                  "nin?",
+                  87.01,
+                  87.31,
+                  95.769375,
+                  96.069375
+                ],
+                [
+                  "byou",
+                  87.31,
+                  87.63,
+                  96.069375,
+                  96.389375
+                ],
+                [
+                  "nin?",
+                  87.63,
+                  87.94,
+                  96.389375,
+                  96.699375
+                ],
+                [
+                  "kan",
+                  87.94,
+                  88.27,
+                  96.699375,
+                  97.029375
+                ],
+                [
+                  "ga",
+                  88.27,
+                  88.45,
+                  97.029375,
+                  97.209375
+                ],
+                [
+                  "e",
+                  88.45,
+                  88.6,
+                  97.209375,
+                  97.359375
+                ],
+                [
+                  "tat",
+                  88.6,
+                  88.91,
+                  97.359375,
+                  97.669375
+                ],
+                [
+                  "te",
+                  88.91,
+                  89.11,
+                  97.669375,
+                  97.869375
+                ],
+                [
+                  "i",
+                  89.11,
+                  89.25,
+                  97.869375,
+                  98.009375
+                ],
+                [
+                  "ma",
+                  89.25,
+                  89.69,
+                  98.009375,
+                  98.449375
+                ]
+              ]
+            },
+            {
+              "assLine": 67,
+              "rawStart": "0:01:29.75",
+              "units": [
+                [
+                  "ah",
+                  89.75,
+                  90.07,
+                  98.509375,
+                  98.829375
+                ],
+                [
+                  "ah",
+                  90.07,
+                  90.41,
+                  98.829375,
+                  99.169375
+                ],
+                [
+                  "a",
+                  90.41,
+                  90.53,
+                  99.169375,
+                  99.289375
+                ],
+                [
+                  "la",
+                  90.53,
+                  90.76,
+                  99.289375,
+                  99.519375
+                ],
+                [
+                  "la",
+                  90.76,
+                  90.87,
+                  99.519375,
+                  99.629375
+                ],
+                [
+                  "la",
+                  90.87,
+                  91.2,
+                  99.629375,
+                  99.959375
+                ],
+                [
+                  "ta",
+                  91.2,
+                  91.51,
+                  99.959375,
+                  100.269375
+                ],
+                [
+                  "tu",
+                  91.51,
+                  91.71,
+                  100.269375,
+                  100.469375
+                ],
+                [
+                  "ru",
+                  91.71,
+                  91.84,
+                  100.469375,
+                  100.599375
+                ],
+                [
+                  "la",
+                  91.84,
+                  92.16,
+                  100.599375,
+                  100.919375
+                ]
+              ]
+            },
+            {
+              "assLine": 68,
+              "rawStart": "0:01:32.17",
+              "units": [
+                [
+                  "ah",
+                  92.17,
+                  92.31,
+                  100.929375,
+                  101.069375
+                ],
+                [
+                  "ah",
+                  92.31,
+                  92.67,
+                  101.069375,
+                  101.429375
+                ],
+                [
+                  "ah",
+                  92.67,
+                  93.0,
+                  101.429375,
+                  101.759375
+                ],
+                [
+                  "a",
+                  93.0,
+                  93.13,
+                  101.759375,
+                  101.889375
+                ],
+                [
+                  "la",
+                  93.13,
+                  93.28,
+                  101.889375,
+                  102.039375
+                ],
+                [
+                  "la",
+                  93.28,
+                  93.46,
+                  102.039375,
+                  102.219375
+                ],
+                [
+                  "la",
+                  93.46,
+                  93.77,
+                  102.219375,
+                  102.529375
+                ],
+                [
+                  "ta",
+                  93.77,
+                  93.96,
+                  102.529375,
+                  102.719375
+                ]
+              ]
+            }
+          ]
+        },
+        "assSha256": "b532d50992a7140fb65d82fc403bf3c5c29c3e2826ab2a007f83f51c91949937",
+        "phoneticChecks": [
+          {
+            "assetbundle": "an_0200_01",
+            "sha256": "3dbffa5f31b73a159f825ee90b576ebac165692b72e026a321693d1abe67d5b8",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/an_0200_01/an_0200_01.mp3",
+            "probes": [
+              {
+                "gameWindow": [
+                  65.6,
+                  67.64
+                ],
+                "unconstrainedPhones": "kangaetate|imaa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.571173,
+                  "kangaetatteimawa": -0.618371
+                }
+              },
+              {
+                "gameWindow": [
+                  65.64,
+                  67.67
+                ],
+                "unconstrainedPhones": "i|kangaetate|imaa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.57697,
+                  "kangaetatteimawa": -0.614924
+                }
+              },
+              {
+                "gameWindow": [
+                  96.55,
+                  98.66
+                ],
+                "unconstrainedPhones": "ikangaetate|imaa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.56854,
+                  "kangaetatteimawa": -0.591194
+                }
+              },
+              {
+                "gameWindow": [
+                  96.59,
+                  98.69
+                ],
+                "unconstrainedPhones": "i|kangaetate|imaa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.590351,
+                  "kangaetatteimawa": -0.621212
+                }
+              },
+              {
+                "gameWindow": [
+                  68.4,
+                  71.96
+                ],
+                "unconstrainedPhones": "aaenaaaat|ta|",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.612937,
+                  "laladadadalalalalaohla": -1.656988,
+                  "lataturulaahahahala": -1.602528,
+                  "dadadulalalalaohla": -1.629956
+                }
+              },
+              {
+                "gameWindow": [
+                  68.44000000000001,
+                  71.99
+                ],
+                "unconstrainedPhones": "araaa|aaaaraaato|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.696671,
+                  "laladadadalalalalaohla": -1.722767,
+                  "lataturulaahahahala": -1.683943,
+                  "dadadulalalalaohla": -1.715091
+                }
+              },
+              {
+                "gameWindow": [
+                  99.38,
+                  102.96
+                ],
+                "unconstrainedPhones": "nrretururunararrete|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.476971,
+                  "laladadadalalalalaohla": -1.576165,
+                  "lataturulaahahahala": -1.455742,
+                  "dadadulalalalaohla": -1.516329
+                }
+              },
+              {
+                "gameWindow": [
+                  99.42,
+                  102.99
+                ],
+                "unconstrainedPhones": "araretruru|anararrete||o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.584691,
+                  "laladadadalalalalaohla": -1.681916,
+                  "lataturulaahahahala": -1.56636,
+                  "dadadulalalalaohla": -1.634936
+                }
+              }
+            ]
+          },
+          {
+            "assetbundle": "an_0200_02",
+            "sha256": "c78d6082bf7158fed968124492de8a1a5c7ef3726ed477ef863ecaa9f4ae6744",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/an_0200_02/an_0200_02.mp3",
+            "probes": [
+              {
+                "gameWindow": [
+                  65.6,
+                  67.64
+                ],
+                "unconstrainedPhones": "n|gan|kan|tateimoa",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.068687,
+                  "kangaetatteimawa": -1.111783
+                }
+              },
+              {
+                "gameWindow": [
+                  65.64,
+                  67.67
+                ],
+                "unconstrainedPhones": "u|gankan|tateimoa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.935896,
+                  "kangaetatteimawa": -0.984094
+                }
+              },
+              {
+                "gameWindow": [
+                  96.55,
+                  98.66
+                ],
+                "unconstrainedPhones": "ain|gan|gain|tate|moa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.937406,
+                  "kangaetatteimawa": -1.008682
+                }
+              },
+              {
+                "gameWindow": [
+                  96.59,
+                  98.69
+                ],
+                "unconstrainedPhones": "i|gan|tgain|tate|moa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.865148,
+                  "kangaetatteimawa": -0.928152
+                }
+              },
+              {
+                "gameWindow": [
+                  68.4,
+                  71.96
+                ],
+                "unconstrainedPhones": "amaman|ten|ttudaaana|ta|",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.335919,
+                  "laladadadalalalalaohla": -1.468528,
+                  "lataturulaahahahala": -1.323141,
+                  "dadadulalalalaohla": -1.466615
+                }
+              },
+              {
+                "gameWindow": [
+                  68.44000000000001,
+                  71.99
+                ],
+                "unconstrainedPhones": "ana|tentdaaana|ta|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.307485,
+                  "laladadadalalalalaohla": -1.398539,
+                  "lataturulaahahahala": -1.290757,
+                  "dadadulalalalaohla": -1.394583
+                }
+              },
+              {
+                "gameWindow": [
+                  99.38,
+                  102.96
+                ],
+                "unconstrainedPhones": "anaturaaramnat|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.18271,
+                  "laladadadalalalalaohla": -1.376091,
+                  "lataturulaahahahala": -1.16291,
+                  "dadadulalalalaohla": -1.344462
+                }
+              },
+              {
+                "gameWindow": [
+                  99.42,
+                  102.99
+                ],
+                "unconstrainedPhones": "aramatruroaaramat|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.2642,
+                  "laladadadalalalalaohla": -1.451656,
+                  "lataturulaahahahala": -1.241321,
+                  "dadadulalalalaohla": -1.40816
+                }
+              }
+            ]
+          },
+          {
+            "assetbundle": "se_0200_01",
+            "sha256": "1e0c7a2f03b45f5bf3974ca58df9df6416691ffbc73725a9b11fec127d9a6ccb",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0200_01/se_0200_01.mp3",
+            "probes": [
+              {
+                "gameWindow": [
+                  65.6,
+                  67.64
+                ],
+                "unconstrainedPhones": "ukantae|date|imoa",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.051359,
+                  "kangaetatteimawa": -1.118418
+                }
+              },
+              {
+                "gameWindow": [
+                  65.64,
+                  67.67
+                ],
+                "unconstrainedPhones": "nkantae|date|moa",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.962625,
+                  "kangaetatteimawa": -1.038988
+                }
+              },
+              {
+                "gameWindow": [
+                  96.55,
+                  98.66
+                ],
+                "unconstrainedPhones": "itongai|date|imao",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.096586,
+                  "kangaetatteimawa": -1.141853
+                }
+              },
+              {
+                "gameWindow": [
+                  96.59,
+                  98.69
+                ],
+                "unconstrainedPhones": "tongai|date|imao",
+                "hypothesisScores": {
+                  "kangaetatteima": -0.994482,
+                  "kangaetatteimawa": -1.047727
+                }
+              },
+              {
+                "gameWindow": [
+                  68.4,
+                  71.96
+                ],
+                "unconstrainedPhones": "n|nin|ntuiaaan|n|nanatka|a",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.77672,
+                  "laladadadalalalalaohla": -1.83211,
+                  "lataturulaahahahala": -1.77183,
+                  "dadadulalalalaohla": -1.806004
+                }
+              },
+              {
+                "gameWindow": [
+                  68.44000000000001,
+                  71.99
+                ],
+                "unconstrainedPhones": "n|niun|tuiaaaaan|na|natka|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.776852,
+                  "laladadadalalalalaohla": -1.843958,
+                  "lataturulaahahahala": -1.771754,
+                  "dadadulalalalaohla": -1.818164
+                }
+              },
+              {
+                "gameWindow": [
+                  99.38,
+                  102.96
+                ],
+                "unconstrainedPhones": "attaerarat|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.278141,
+                  "laladadadalalalalaohla": -1.382766,
+                  "lataturulaahahahala": -1.260645,
+                  "dadadulalalalaohla": -1.34686
+                }
+              },
+              {
+                "gameWindow": [
+                  99.42,
+                  102.99
+                ],
+                "unconstrainedPhones": "rararattaraerarat|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.300111,
+                  "laladadadalalalalaohla": -1.391732,
+                  "lataturulaahahahala": -1.284687,
+                  "dadadulalalalaohla": -1.369025
+                }
+              }
+            ]
+          },
+          {
+            "assetbundle": "vs_0200_01",
+            "sha256": "9725b2170cbf1b0fcb496dffb41783f3e7d179d0aa38bac53b5abf91a021a678",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0200_01/vs_0200_01.mp3",
+            "probes": [
+              {
+                "gameWindow": [
+                  65.6,
+                  67.64
+                ],
+                "unconstrainedPhones": "eikoro|tate|noo",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.721004,
+                  "kangaetatteimawa": -1.677146
+                }
+              },
+              {
+                "gameWindow": [
+                  65.64,
+                  67.67
+                ],
+                "unconstrainedPhones": "i|koro|tate|noo",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.736848,
+                  "kangaetatteimawa": -1.661028
+                }
+              },
+              {
+                "gameWindow": [
+                  96.55,
+                  98.66
+                ],
+                "unconstrainedPhones": "ika|mo|ta|tdei|mo|o",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.6212,
+                  "kangaetatteimawa": -1.593994
+                }
+              },
+              {
+                "gameWindow": [
+                  96.59,
+                  98.69
+                ],
+                "unconstrainedPhones": "i|ka|mo|ta|tei|moo",
+                "hypothesisScores": {
+                  "kangaetatteima": -1.5701,
+                  "kangaetatteimawa": -1.572681
+                }
+              },
+              {
+                "gameWindow": [
+                  68.4,
+                  71.96
+                ],
+                "unconstrainedPhones": "n|n|tati|namaiarra|a",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.770385,
+                  "laladadadalalalalaohla": -1.809933,
+                  "lataturulaahahahala": -1.752864,
+                  "dadadulalalalaohla": -1.783417
+                }
+              },
+              {
+                "gameWindow": [
+                  68.44000000000001,
+                  71.99
+                ],
+                "unconstrainedPhones": "mniai|n|ttati|nnamaiaa",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.743097,
+                  "laladadadalalalalaohla": -1.781495,
+                  "lataturulaahahahala": -1.725156,
+                  "dadadulalalalaohla": -1.753219
+                }
+              },
+              {
+                "gameWindow": [
+                  99.38,
+                  102.96
+                ],
+                "unconstrainedPhones": "mnma|ran|tatainmanante|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.533571,
+                  "laladadadalalalalaohla": -1.617999,
+                  "lataturulaahahahala": -1.524124,
+                  "dadadulalalalaohla": -1.610492
+                }
+              },
+              {
+                "gameWindow": [
+                  99.42,
+                  102.99
+                ],
+                "unconstrainedPhones": "nanran|taitainmanantoe|o",
+                "hypothesisScores": {
+                  "lalataturulaahahahala": -1.528937,
+                  "laladadadalalalalaohla": -1.628442,
+                  "lataturulaahahahala": -1.514101,
+                  "dadadulalalalaohla": -1.613589
+                }
+              }
+            ]
+          }
+        ],
+        "decision": "no_additional_exact_units_mapped",
+        "disposition": "重拉的同录音媒体与团体实装有 125 个逐窗高关联匹配。原生 ASS 两组均为前 10 个和后 8 个擦色音节；显示为 7 个和 12 个音节，总数不同且各版本的转写差异无法逐音一一对应。已用的首五与末四维持现在的独立单元。两处「は」在两种同步字幕均无独立单位，四个游戏音轨的音素复核也未分出稳定起点。原字幕和原生时间沿用。"
+      }
+    }
+  ]
+}

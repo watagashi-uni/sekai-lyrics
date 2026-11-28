@@ -1,0 +1,2629 @@
+{
+  "date": "2026-11-28",
+  "scope": "コールボーイ官方同唱、原唱卡拉与剩余句内呼声复核",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 505,
+      "title": "コールボーイ",
+      "wordTimingSearch": true,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "コールボーイ Vivid BAD SQUAD ztHZrb1E4V4 公式 2DMV",
+              "status": "ok",
+              "candidateIds": [
+                "ztHZrb1E4V4"
+              ]
+            },
+            {
+              "query": "コールボーイ syudou 原曲 on vocal karaoke subtitles",
+              "status": "ok",
+              "candidateIds": [
+                "viY3BoCaxYQ"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "ztHZrb1E4V4",
+              "title": "コールボーイ / Vivid BAD SQUAD × 初音ミク",
+              "artists": [
+                "Vivid BAD SQUAD",
+                "東雲彰人",
+                "青柳冬弥",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=ztHZrb1E4V4",
+              "format": "官方 2DMV 音视频",
+              "hasLyricWordUnits": false,
+              "pulled": true,
+              "status": "ok",
+              "sha256": "d70201b2215d6f2fe9e51ffd89fbcdc000ef59ffdeec6ef1429ee31a28e194e3",
+              "decision": "same_playable_recording_voice_check",
+              "reason": "独立定位默认录音的段时钟，并核对视频字形与实装人声。所查括号呼声未显示独立歌词单元。"
+            },
+            {
+              "id": "viY3BoCaxYQ",
+              "title": "【syudou Feat. Hatsune Miku】Call Boy (English Subs)",
+              "artists": [
+                "syudou",
+                "初音ミク",
+                "Mage",
+                "aquariantwin"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=viY3BoCaxYQ",
+              "format": "烧录英文字幕视频",
+              "hasLyricWordUnits": false,
+              "pulled": true,
+              "status": "ok",
+              "sha256": "0cf9b61f111609543734083dad6dcd6bca5918d3171ea6818f88687f888d4a9e",
+              "decision": "checked_no_independent_lyric_word_units",
+              "reason": "实际下载；影片保留原唱及正文英文字幕。没有发布可下载 ASS，描述的 Karaoke/Lyrics 指向作者 Piapro 主页，所查字幕未分离相关呼声。"
+            }
+          ]
+        },
+        "niconico": {
+          "queries": [
+            {
+              "query": "コールボーイ ニコカラ On Vocal ±0 sm34963017",
+              "status": "ok",
+              "candidateIds": [
+                "sm34964105"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "sm34964105",
+              "title": "【ニコカラ】コールボーイ《syudou》(On Vocal)±0",
+              "artists": [
+                "syudou",
+                "初音ミク",
+                "★ぺるたん✪"
+              ],
+              "source_url": "https://www.nicovideo.jp/watch/sm34964105",
+              "format": "原唱 on-vocal 擦色视频",
+              "hasLyricWordUnits": true,
+              "hasTargetAdlibUnits": false,
+              "pulled": true,
+              "status": "ok",
+              "sha256": "55d14217d369ad45e4b3cd2699ad9129240c8489f1f236419211742c522eb85d",
+              "decision": "reviewed_native_wipes_without_target_adlibs",
+              "reason": "影片确有正文逐字擦色，同录音与可玩初音版两段均核实。逐段看过目标画面，字幕不单列所缺呼声和笑声。"
+            }
+          ]
+        },
+        "mugen_ass_archive": {
+          "queries": [
+            {
+              "query": "コールボーイ｜Call Boy syudou ASS",
+              "status": "no_evidence_in_local_snapshot"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0505-distinct-vocal-callouts.json",
+          "reports/word-timing-search-2026-11-27-native-karaoke-mugen-index.json"
+        ],
+        "playbackAfterSha256": "f92b0a56d381fec52ab05f85b788c0a6a9b0c05311c85d151e5f5cfda315df70",
+        "usedGameVocalIds": {
+          "default": 1514,
+          "alternate": 1062
+        },
+        "assetAudioSha256": {
+          "se_0505_01": "e3512faf02edb59016002b4c8a6b179c3a8b777c7889f478e2237ea2cf86c270",
+          "vs_0505_01": "8213fab9ab7c23a29d4a8a916e133f8625a1532762b5baefa1ab56fa4ae8ad36"
+        },
+        "voiceIsolation": {
+          "model": "UVR-MDX-NET-Voc_FT",
+          "windowOrigins": [
+            63,
+            102
+          ],
+          "stemSha256": {
+            "se-102_(Vocals)_UVR-MDX-NET-Voc_FT.flac": "48e4444dcca57480583cb25ce8159a030ca6cecf25c1f9a6bcc61e203a49e1ca",
+            "se-63_(Vocals)_UVR-MDX-NET-Voc_FT.flac": "7a5d1641deeb0c64915866f527d70e340e4a29f07aa98f15a2a1b82bcde51209"
+          }
+        },
+        "sameRecordingComparisons": {
+          "yt-official2dmv": {
+            "mediaSha256": "d70201b2215d6f2fe9e51ffd89fbcdc000ef59ffdeec6ef1429ee31a28e194e3",
+            "gameReferenceVocalId": 1514,
+            "matchedWindows": [
+              {
+                "targetStart": 64.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.973005,
+                "alternativeCorrelation": 0.579631
+              },
+              {
+                "targetStart": 67.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.973181,
+                "alternativeCorrelation": 0.520435
+              },
+              {
+                "targetStart": 68.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.976581,
+                "alternativeCorrelation": 0.565834
+              },
+              {
+                "targetStart": 74.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.971135,
+                "alternativeCorrelation": 0.496286
+              },
+              {
+                "targetStart": 75.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.969304,
+                "alternativeCorrelation": 0.570447
+              },
+              {
+                "targetStart": 76.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.968714,
+                "alternativeCorrelation": 0.527038
+              },
+              {
+                "targetStart": 77.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.972501,
+                "alternativeCorrelation": 0.517097
+              },
+              {
+                "targetStart": 78.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.9757,
+                "alternativeCorrelation": 0.48104
+              },
+              {
+                "targetStart": 79.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.972051,
+                "alternativeCorrelation": 0.573736
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": -7.419375,
+                "correlation": 0.802534,
+                "alternativeCorrelation": 0.747676
+              },
+              {
+                "targetStart": 81.0,
+                "sourceMinusTarget": 54.231875,
+                "correlation": 0.858638,
+                "alternativeCorrelation": 0.670127
+              },
+              {
+                "targetStart": 102.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.873692,
+                "alternativeCorrelation": 0.644215
+              },
+              {
+                "targetStart": 105.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.85859,
+                "alternativeCorrelation": 0.514656
+              },
+              {
+                "targetStart": 106.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.863924,
+                "alternativeCorrelation": 0.534317
+              },
+              {
+                "targetStart": 113.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.874155,
+                "alternativeCorrelation": 0.534985
+              },
+              {
+                "targetStart": 114.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.875887,
+                "alternativeCorrelation": 0.588513
+              },
+              {
+                "targetStart": 115.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.860636,
+                "alternativeCorrelation": 0.533775
+              },
+              {
+                "targetStart": 118.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.864477,
+                "alternativeCorrelation": 0.552604
+              },
+              {
+                "targetStart": 119.0,
+                "sourceMinusTarget": 67.442813,
+                "correlation": 0.903201,
+                "alternativeCorrelation": 0.67343
+              }
+            ]
+          },
+          "nico-original-karaoke": {
+            "mediaSha256": "55d14217d369ad45e4b3cd2699ad9129240c8489f1f236419211742c522eb85d",
+            "gameReferenceVocalId": 1062,
+            "matchedWindows": [
+              {
+                "targetStart": 64.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.746765,
+                "alternativeCorrelation": 0.365175
+              },
+              {
+                "targetStart": 67.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.773571,
+                "alternativeCorrelation": 0.514301
+              },
+              {
+                "targetStart": 68.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.801781,
+                "alternativeCorrelation": 0.516387
+              },
+              {
+                "targetStart": 74.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.779357,
+                "alternativeCorrelation": 0.478456
+              },
+              {
+                "targetStart": 75.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.779117,
+                "alternativeCorrelation": 0.519178
+              },
+              {
+                "targetStart": 76.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.784224,
+                "alternativeCorrelation": 0.406318
+              },
+              {
+                "targetStart": 77.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.792918,
+                "alternativeCorrelation": 0.386811
+              },
+              {
+                "targetStart": 78.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.794985,
+                "alternativeCorrelation": 0.431647
+              },
+              {
+                "targetStart": 79.0,
+                "sourceMinusTarget": -7.80875,
+                "correlation": 0.807649,
+                "alternativeCorrelation": 0.6294
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": 53.842813,
+                "correlation": 0.699901,
+                "alternativeCorrelation": 0.58259
+              },
+              {
+                "targetStart": 81.0,
+                "sourceMinusTarget": 53.842813,
+                "correlation": 0.732762,
+                "alternativeCorrelation": 0.436854
+              },
+              {
+                "targetStart": 102.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.850996,
+                "alternativeCorrelation": 0.463371
+              },
+              {
+                "targetStart": 105.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.817275,
+                "alternativeCorrelation": 0.43271
+              },
+              {
+                "targetStart": 106.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.861228,
+                "alternativeCorrelation": 0.485244
+              },
+              {
+                "targetStart": 113.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.879209,
+                "alternativeCorrelation": 0.371638
+              },
+              {
+                "targetStart": 114.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.858764,
+                "alternativeCorrelation": 0.45138
+              },
+              {
+                "targetStart": 115.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.859327,
+                "alternativeCorrelation": 0.404914
+              },
+              {
+                "targetStart": 118.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.916385,
+                "alternativeCorrelation": 0.49252
+              },
+              {
+                "targetStart": 119.0,
+                "sourceMinusTarget": 67.05375,
+                "correlation": 0.911597,
+                "alternativeCorrelation": 0.603632
+              }
+            ]
+          },
+          "yt-english-subbed-original": {
+            "mediaSha256": "0cf9b61f111609543734083dad6dcd6bca5918d3171ea6818f88687f888d4a9e",
+            "gameReferenceVocalId": 1062,
+            "matchedWindows": [
+              {
+                "targetStart": 64.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.810953,
+                "alternativeCorrelation": 0.3571
+              },
+              {
+                "targetStart": 67.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.840278,
+                "alternativeCorrelation": 0.499436
+              },
+              {
+                "targetStart": 68.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.858558,
+                "alternativeCorrelation": 0.52745
+              },
+              {
+                "targetStart": 74.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.832703,
+                "alternativeCorrelation": 0.480871
+              },
+              {
+                "targetStart": 75.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.838896,
+                "alternativeCorrelation": 0.491781
+              },
+              {
+                "targetStart": 76.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.849163,
+                "alternativeCorrelation": 0.469195
+              },
+              {
+                "targetStart": 77.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.857394,
+                "alternativeCorrelation": 0.441927
+              },
+              {
+                "targetStart": 78.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.862056,
+                "alternativeCorrelation": 0.484482
+              },
+              {
+                "targetStart": 79.0,
+                "sourceMinusTarget": -7.81875,
+                "correlation": 0.867666,
+                "alternativeCorrelation": 0.691611
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": 53.8325,
+                "correlation": 0.722536,
+                "alternativeCorrelation": 0.628738
+              },
+              {
+                "targetStart": 81.0,
+                "sourceMinusTarget": 53.8325,
+                "correlation": 0.757034,
+                "alternativeCorrelation": 0.493553
+              },
+              {
+                "targetStart": 102.0,
+                "sourceMinusTarget": 67.04375,
+                "correlation": 0.651393,
+                "alternativeCorrelation": 0.480709
+              },
+              {
+                "targetStart": 105.0,
+                "sourceMinusTarget": 67.043437,
+                "correlation": 0.589214,
+                "alternativeCorrelation": 0.412836
+              },
+              {
+                "targetStart": 106.0,
+                "sourceMinusTarget": 67.04375,
+                "correlation": 0.657016,
+                "alternativeCorrelation": 0.50817
+              },
+              {
+                "targetStart": 113.0,
+                "sourceMinusTarget": 67.043437,
+                "correlation": 0.6705,
+                "alternativeCorrelation": 0.402414
+              },
+              {
+                "targetStart": 114.0,
+                "sourceMinusTarget": 67.04375,
+                "correlation": 0.654472,
+                "alternativeCorrelation": 0.44192
+              },
+              {
+                "targetStart": 115.0,
+                "sourceMinusTarget": 67.04375,
+                "correlation": 0.678784,
+                "alternativeCorrelation": 0.392943
+              },
+              {
+                "targetStart": 118.0,
+                "sourceMinusTarget": 67.043437,
+                "correlation": 0.632284,
+                "alternativeCorrelation": 0.475933
+              },
+              {
+                "targetStart": 119.0,
+                "sourceMinusTarget": 67.043437,
+                "correlation": 0.684856,
+                "alternativeCorrelation": 0.612543
+              }
+            ]
+          }
+        },
+        "sameGameGroupVideoSourceMinusGame": -8.9659375,
+        "assArchiveEvidence": [
+          {
+            "file": "karaoke-index.json",
+            "sha256": "1ad73573ba85b227141aa1d34cea76a018b92120e8e9aa352c9d0bd019c8fcc5",
+            "searched": [
+              "コールボーイ",
+              "Call Boy"
+            ]
+          },
+          {
+            "file": "mugen-native.json",
+            "sha256": "657963d5de4c2db5822028a45208732b8eb96d9915c6614c89c43796debe23bb",
+            "searched": [
+              "コールボーイ",
+              "Call Boy"
+            ]
+          }
+        ],
+        "visualReviewSeconds": {
+          "official": [
+            [
+              58.8,
+              61.1
+            ],
+            [
+              67.75,
+              69.22
+            ],
+            [
+              69.4,
+              70.8
+            ],
+            [
+              172.9,
+              174.6
+            ],
+            [
+              181.8,
+              183.0
+            ],
+            [
+              184.5,
+              187.7
+            ]
+          ],
+          "mikuKaraoke": [
+            [
+              58.5,
+              60.7
+            ],
+            [
+              67.35,
+              69.2
+            ],
+            [
+              69.1,
+              70.5
+            ],
+            [
+              72.75,
+              73.6
+            ],
+            [
+              172.8,
+              174.3
+            ],
+            [
+              181.5,
+              183.0
+            ],
+            [
+              185.4,
+              187.7
+            ]
+          ]
+        },
+        "phoneComparisons": {
+          "14": [
+            {
+              "source": "game",
+              "window": [
+                66.75,
+                68.9
+              ],
+              "groups": [
+                {
+                  "text": "benkai",
+                  "start": 66.8025,
+                  "end": 68.1425,
+                  "confidence": 0.646
+                },
+                {
+                  "text": "woo",
+                  "start": 68.3625,
+                  "end": 68.5625,
+                  "confidence": 0.244
+                },
+                {
+                  "text": "nondara",
+                  "start": 68.5825,
+                  "end": 68.9025,
+                  "confidence": 0.384
+                }
+              ],
+              "greedy": "g t e n k a i m o n d a"
+            },
+            {
+              "source": "game",
+              "window": [
+                66.88,
+                68.5
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 66.8925,
+                  "end": 68.1525,
+                  "confidence": 0.747
+                },
+                {
+                  "text": "woo",
+                  "start": 68.4125,
+                  "end": 68.4925,
+                  "confidence": 0.006
+                }
+              ],
+              "greedy": "e i k a i m"
+            },
+            {
+              "source": "official",
+              "window": [
+                66.75,
+                68.9
+              ],
+              "groups": [
+                {
+                  "text": "benkai",
+                  "start": 66.8025,
+                  "end": 68.1225,
+                  "confidence": 0.658
+                },
+                {
+                  "text": "woo",
+                  "start": 68.3625,
+                  "end": 68.6025,
+                  "confidence": 0.226
+                },
+                {
+                  "text": "nondara",
+                  "start": 68.6225,
+                  "end": 68.9025,
+                  "confidence": 0.381
+                }
+              ],
+              "greedy": "g t e n k a i a i m o n d a"
+            },
+            {
+              "source": "official",
+              "window": [
+                66.88,
+                68.5
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 66.8925,
+                  "end": 68.1525,
+                  "confidence": 0.745
+                },
+                {
+                  "text": "woo",
+                  "start": 68.3725,
+                  "end": 68.4925,
+                  "confidence": 0.008
+                }
+              ],
+              "greedy": "e i k a i | m"
+            },
+            {
+              "source": "color",
+              "window": [
+                66.75,
+                68.9
+              ],
+              "groups": [
+                {
+                  "text": "benkai",
+                  "start": 66.8025,
+                  "end": 68.1225,
+                  "confidence": 0.348
+                },
+                {
+                  "text": "woo",
+                  "start": 68.1425,
+                  "end": 68.6025,
+                  "confidence": 0.207
+                },
+                {
+                  "text": "nondara",
+                  "start": 68.6225,
+                  "end": 68.9025,
+                  "confidence": 0.313
+                }
+              ],
+              "greedy": "p a n | k o i m o n d a"
+            },
+            {
+              "source": "color",
+              "window": [
+                66.88,
+                68.5
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 66.8925,
+                  "end": 68.1325,
+                  "confidence": 0.524
+                },
+                {
+                  "text": "woo",
+                  "start": 68.4125,
+                  "end": 68.4925,
+                  "confidence": 0.047
+                }
+              ],
+              "greedy": "e i k a s h i m"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                66.75,
+                68.9
+              ],
+              "groups": [
+                {
+                  "text": "benkai",
+                  "start": 67.4425,
+                  "end": 68.0825,
+                  "confidence": 0.082
+                },
+                {
+                  "text": "woo",
+                  "start": 68.4025,
+                  "end": 68.6025,
+                  "confidence": 0.144
+                },
+                {
+                  "text": "nondara",
+                  "start": 68.6225,
+                  "end": 68.7825,
+                  "confidence": 0.058
+                }
+              ],
+              "greedy": "s o e"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                66.88,
+                68.5
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 67.4125,
+                  "end": 68.0925,
+                  "confidence": 0.161
+                },
+                {
+                  "text": "woo",
+                  "start": 68.3925,
+                  "end": 68.4925,
+                  "confidence": 0.085
+                }
+              ],
+              "greedy": "s i"
+            },
+            {
+              "source": "author",
+              "window": [
+                66.75,
+                68.9
+              ],
+              "groups": [
+                {
+                  "text": "benkai",
+                  "start": 68.4225,
+                  "end": 68.5625,
+                  "confidence": 0.062
+                },
+                {
+                  "text": "woo",
+                  "start": 68.5825,
+                  "end": 68.6625,
+                  "confidence": 0.198
+                },
+                {
+                  "text": "nondara",
+                  "start": 68.6825,
+                  "end": 68.9025,
+                  "confidence": 0.099
+                }
+              ],
+              "greedy": "k o r e"
+            },
+            {
+              "source": "author",
+              "window": [
+                66.88,
+                68.5
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 66.9125,
+                  "end": 66.9725,
+                  "confidence": 0.069
+                },
+                {
+                  "text": "woo",
+                  "start": 66.9925,
+                  "end": 67.1125,
+                  "confidence": 0.036
+                }
+              ],
+              "greedy": ""
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                66.75,
+                68.9
+              ],
+              "groups": [
+                {
+                  "text": "benkai",
+                  "start": 66.8225,
+                  "end": 68.1025,
+                  "confidence": 0.347
+                },
+                {
+                  "text": "woo",
+                  "start": 68.4225,
+                  "end": 68.6825,
+                  "confidence": 0.225
+                },
+                {
+                  "text": "nondara",
+                  "start": 68.7025,
+                  "end": 68.9025,
+                  "confidence": 0.257
+                }
+              ],
+              "greedy": "d e n | h a i m o d a"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                66.88,
+                68.5
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 66.8925,
+                  "end": 68.1725,
+                  "confidence": 0.603
+                },
+                {
+                  "text": "woo",
+                  "start": 68.4125,
+                  "end": 68.4925,
+                  "confidence": 0.022
+                }
+              ],
+              "greedy": "e | k a i | m"
+            }
+          ],
+          "17": [
+            {
+              "source": "game",
+              "window": [
+                75.25,
+                77.05
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 75.7025,
+                  "end": 76.4425,
+                  "confidence": 0.172
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.4625,
+                  "end": 76.5625,
+                  "confidence": 0.089
+                },
+                {
+                  "text": "dont",
+                  "start": 76.6825,
+                  "end": 77.0425,
+                  "confidence": 0.087
+                }
+              ],
+              "greedy": "o m i a i | o"
+            },
+            {
+              "source": "game",
+              "window": [
+                75.57,
+                76.8
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 76.1625,
+                  "end": 76.5825,
+                  "confidence": 0.15
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.6425,
+                  "end": 76.8025,
+                  "confidence": 0.09
+                }
+              ],
+              "greedy": "n a a i | i"
+            },
+            {
+              "source": "game",
+              "window": [
+                74.63,
+                77.15
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 74.8425,
+                  "end": 76.6025,
+                  "confidence": 0.434
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.7425,
+                  "end": 76.8825,
+                  "confidence": 0.099
+                },
+                {
+                  "text": "dont|stop",
+                  "start": 76.9025,
+                  "end": 77.1425,
+                  "confidence": 0.06
+                }
+              ],
+              "greedy": "t a t e m o | i | s a i | t o a o i |"
+            },
+            {
+              "source": "official",
+              "window": [
+                75.25,
+                77.05
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 75.6625,
+                  "end": 76.6825,
+                  "confidence": 0.201
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.7225,
+                  "end": 76.9425,
+                  "confidence": 0.115
+                },
+                {
+                  "text": "dont",
+                  "start": 76.9625,
+                  "end": 77.0425,
+                  "confidence": 0.067
+                }
+              ],
+              "greedy": "o | m i s a i k a o | o"
+            },
+            {
+              "source": "official",
+              "window": [
+                75.57,
+                76.8
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 76.1625,
+                  "end": 76.6225,
+                  "confidence": 0.225
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.6825,
+                  "end": 76.8025,
+                  "confidence": 0.101
+                }
+              ],
+              "greedy": "n a i k a"
+            },
+            {
+              "source": "official",
+              "window": [
+                74.63,
+                77.15
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 74.8825,
+                  "end": 76.6225,
+                  "confidence": 0.461
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.7225,
+                  "end": 76.9425,
+                  "confidence": 0.159
+                },
+                {
+                  "text": "dont|stop",
+                  "start": 76.9625,
+                  "end": 77.1425,
+                  "confidence": 0.018
+                }
+              ],
+              "greedy": "t a t e | m o | i k a i | k a"
+            },
+            {
+              "source": "color",
+              "window": [
+                75.25,
+                77.05
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 75.6825,
+                  "end": 76.6625,
+                  "confidence": 0.206
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.6825,
+                  "end": 76.7825,
+                  "confidence": 0.028
+                },
+                {
+                  "text": "dont",
+                  "start": 76.8025,
+                  "end": 77.0425,
+                  "confidence": 0.079
+                }
+              ],
+              "greedy": "o m i s a i k o"
+            },
+            {
+              "source": "color",
+              "window": [
+                75.57,
+                76.8
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 76.1625,
+                  "end": 76.6025,
+                  "confidence": 0.21
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.6425,
+                  "end": 76.8025,
+                  "confidence": 0.102
+                }
+              ],
+              "greedy": "n i a i | k a"
+            },
+            {
+              "source": "color",
+              "window": [
+                74.63,
+                77.15
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 74.8825,
+                  "end": 76.6225,
+                  "confidence": 0.398
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.7425,
+                  "end": 76.9425,
+                  "confidence": 0.122
+                },
+                {
+                  "text": "dont|stop",
+                  "start": 76.9625,
+                  "end": 77.1425,
+                  "confidence": 0.036
+                }
+              ],
+              "greedy": "t a t e | m o | i | | s a i | k a i"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                75.25,
+                77.05
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 75.2625,
+                  "end": 75.3825,
+                  "confidence": 0.07
+                },
+                {
+                  "text": "ahaha",
+                  "start": 75.4025,
+                  "end": 75.5025,
+                  "confidence": 0.038
+                },
+                {
+                  "text": "dont",
+                  "start": 75.5625,
+                  "end": 76.1025,
+                  "confidence": 0.064
+                }
+              ],
+              "greedy": "o | i"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                75.57,
+                76.8
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 75.6025,
+                  "end": 75.8825,
+                  "confidence": 0.107
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.0625,
+                  "end": 76.3225,
+                  "confidence": 0.046
+                }
+              ],
+              "greedy": "i | o"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                74.63,
+                77.15
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 74.9625,
+                  "end": 76.3025,
+                  "confidence": 0.376
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.3225,
+                  "end": 76.4625,
+                  "confidence": 0.358
+                },
+                {
+                  "text": "dont|stop",
+                  "start": 76.4825,
+                  "end": 76.7825,
+                  "confidence": 0.024
+                }
+              ],
+              "greedy": "s a m o | i p h a"
+            },
+            {
+              "source": "author",
+              "window": [
+                75.25,
+                77.05
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 75.2625,
+                  "end": 75.3825,
+                  "confidence": 0.067
+                },
+                {
+                  "text": "ahaha",
+                  "start": 75.4025,
+                  "end": 75.5025,
+                  "confidence": 0.047
+                },
+                {
+                  "text": "dont",
+                  "start": 75.5625,
+                  "end": 76.2225,
+                  "confidence": 0.085
+                }
+              ],
+              "greedy": "o |"
+            },
+            {
+              "source": "author",
+              "window": [
+                75.57,
+                76.8
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 75.6025,
+                  "end": 75.9225,
+                  "confidence": 0.101
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.1825,
+                  "end": 76.3225,
+                  "confidence": 0.071
+                }
+              ],
+              "greedy": "i t"
+            },
+            {
+              "source": "author",
+              "window": [
+                74.63,
+                77.15
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 74.9225,
+                  "end": 76.1825,
+                  "confidence": 0.15
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.2025,
+                  "end": 76.3025,
+                  "confidence": 0.08
+                },
+                {
+                  "text": "dont|stop",
+                  "start": 76.3225,
+                  "end": 76.5025,
+                  "confidence": 0.042
+                }
+              ],
+              "greedy": "s e | n o | i p a"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                75.25,
+                77.05
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 75.2625,
+                  "end": 76.2225,
+                  "confidence": 0.107
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.2425,
+                  "end": 76.3425,
+                  "confidence": 0.128
+                },
+                {
+                  "text": "dont",
+                  "start": 76.6825,
+                  "end": 77.0425,
+                  "confidence": 0.093
+                }
+              ],
+              "greedy": "o i i t o"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                75.57,
+                76.8
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 76.1425,
+                  "end": 76.6225,
+                  "confidence": 0.229
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.6625,
+                  "end": 76.8025,
+                  "confidence": 0.09
+                }
+              ],
+              "greedy": "n p a i a i | t p a"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                74.63,
+                77.15
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 74.6425,
+                  "end": 76.6825,
+                  "confidence": 0.184
+                },
+                {
+                  "text": "ahaha",
+                  "start": 76.7025,
+                  "end": 76.9425,
+                  "confidence": 0.233
+                },
+                {
+                  "text": "dont|stop",
+                  "start": 76.9625,
+                  "end": 77.1425,
+                  "confidence": 0.032
+                }
+              ],
+              "greedy": "e | s e m o i h a i t a |"
+            }
+          ],
+          "18": [
+            {
+              "source": "game",
+              "window": [
+                76.7,
+                79.1
+              ],
+              "groups": [
+                {
+                  "text": "stop",
+                  "start": 76.7125,
+                  "end": 76.8325,
+                  "confidence": 0.088
+                },
+                {
+                  "text": "woo",
+                  "start": 77.2925,
+                  "end": 77.6125,
+                  "confidence": 0.269
+                },
+                {
+                  "text": "kamawazu",
+                  "start": 78.1125,
+                  "end": 79.0925,
+                  "confidence": 0.242
+                }
+              ],
+              "greedy": "p i n | s t o t o c a o n a r a s f u"
+            },
+            {
+              "source": "game",
+              "window": [
+                79.3,
+                81.38
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 79.3125,
+                  "end": 80.7925,
+                  "confidence": 0.139
+                },
+                {
+                  "text": "uh|oh",
+                  "start": 80.8125,
+                  "end": 81.3725,
+                  "confidence": 0.116
+                }
+              ],
+              "greedy": "i | i | m o m o | i a o"
+            },
+            {
+              "source": "game",
+              "window": [
+                79.68,
+                81.98
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 79.6925,
+                  "end": 79.7525,
+                  "confidence": 0.026
+                },
+                {
+                  "text": "a|o",
+                  "start": 80.5525,
+                  "end": 81.3725,
+                  "confidence": 0.394
+                }
+              ],
+              "greedy": "o u | m i t k a i a o t"
+            },
+            {
+              "source": "official",
+              "window": [
+                76.7,
+                79.1
+              ],
+              "groups": [
+                {
+                  "text": "stop",
+                  "start": 76.7125,
+                  "end": 76.9125,
+                  "confidence": 0.108
+                },
+                {
+                  "text": "woo",
+                  "start": 77.2725,
+                  "end": 77.6525,
+                  "confidence": 0.263
+                },
+                {
+                  "text": "kamawazu",
+                  "start": 78.0525,
+                  "end": 79.0925,
+                  "confidence": 0.342
+                }
+              ],
+              "greedy": "s p o ' n | s t o t o k a n a r a | f u"
+            },
+            {
+              "source": "color",
+              "window": [
+                76.7,
+                79.1
+              ],
+              "groups": [
+                {
+                  "text": "stop",
+                  "start": 76.7125,
+                  "end": 76.9125,
+                  "confidence": 0.08
+                },
+                {
+                  "text": "woo",
+                  "start": 77.2925,
+                  "end": 77.6125,
+                  "confidence": 0.287
+                },
+                {
+                  "text": "kamawazu",
+                  "start": 78.0725,
+                  "end": 79.0925,
+                  "confidence": 0.323
+                }
+              ],
+              "greedy": "o n | s t o t o k a n a r a | f u"
+            },
+            {
+              "source": "color",
+              "window": [
+                79.3,
+                81.38
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 79.3125,
+                  "end": 80.7525,
+                  "confidence": 0.149
+                },
+                {
+                  "text": "uh|oh",
+                  "start": 80.7725,
+                  "end": 81.3725,
+                  "confidence": 0.154
+                }
+              ],
+              "greedy": "i | m o | i a o a o"
+            },
+            {
+              "source": "color",
+              "window": [
+                79.68,
+                81.98
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 79.6925,
+                  "end": 79.7525,
+                  "confidence": 0.045
+                },
+                {
+                  "text": "a|o",
+                  "start": 80.5525,
+                  "end": 81.3725,
+                  "confidence": 0.312
+                }
+              ],
+              "greedy": "o | n i | a o t"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                76.7,
+                79.1
+              ],
+              "groups": [
+                {
+                  "text": "stop",
+                  "start": 77.0525,
+                  "end": 77.8125,
+                  "confidence": 0.446
+                },
+                {
+                  "text": "woo",
+                  "start": 78.0725,
+                  "end": 78.1525,
+                  "confidence": 0.029
+                },
+                {
+                  "text": "kamawazu",
+                  "start": 78.1725,
+                  "end": 79.0925,
+                  "confidence": 0.184
+                }
+              ],
+              "greedy": "i a n t o p | | a n a s"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                79.3,
+                81.38
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 79.4125,
+                  "end": 79.6525,
+                  "confidence": 0.053
+                },
+                {
+                  "text": "uh|oh",
+                  "start": 79.6725,
+                  "end": 80.6925,
+                  "confidence": 0.059
+                }
+              ],
+              "greedy": "o o a a"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                79.68,
+                81.98
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 79.6925,
+                  "end": 80.3125,
+                  "confidence": 0.196
+                },
+                {
+                  "text": "a|o",
+                  "start": 80.6325,
+                  "end": 81.0925,
+                  "confidence": 0.311
+                }
+              ],
+              "greedy": "a i n i n | n | k k a o"
+            },
+            {
+              "source": "author",
+              "window": [
+                76.7,
+                79.1
+              ],
+              "groups": [
+                {
+                  "text": "stop",
+                  "start": 76.7325,
+                  "end": 77.6525,
+                  "confidence": 0.212
+                },
+                {
+                  "text": "woo",
+                  "start": 77.6925,
+                  "end": 77.7725,
+                  "confidence": 0.088
+                },
+                {
+                  "text": "kamawazu",
+                  "start": 77.8525,
+                  "end": 79.0925,
+                  "confidence": 0.316
+                }
+              ],
+              "greedy": "a n a n t o h a t a i m a n w a s"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                76.7,
+                79.1
+              ],
+              "groups": [
+                {
+                  "text": "stop",
+                  "start": 77.0725,
+                  "end": 77.4725,
+                  "confidence": 0.426
+                },
+                {
+                  "text": "woo",
+                  "start": 77.4925,
+                  "end": 77.5725,
+                  "confidence": 0.269
+                },
+                {
+                  "text": "kamawazu",
+                  "start": 78.0725,
+                  "end": 79.0925,
+                  "confidence": 0.351
+                }
+              ],
+              "greedy": "d b a n | s t o k a n a r a z u"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                79.3,
+                81.38
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 79.3125,
+                  "end": 80.8525,
+                  "confidence": 0.22
+                },
+                {
+                  "text": "uh|oh",
+                  "start": 80.8725,
+                  "end": 81.3525,
+                  "confidence": 0.102
+                }
+              ],
+              "greedy": "i | m o i s a r o k o"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                79.68,
+                81.98
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 79.6925,
+                  "end": 80.3125,
+                  "confidence": 0.243
+                },
+                {
+                  "text": "a|o",
+                  "start": 80.4725,
+                  "end": 81.5325,
+                  "confidence": 0.544
+                }
+              ],
+              "greedy": "o | i p a o | c o"
+            }
+          ],
+          "24": [
+            {
+              "source": "game",
+              "window": [
+                105.45,
+                107.65
+              ],
+              "groups": [
+                {
+                  "text": "genkai",
+                  "start": 105.4625,
+                  "end": 106.6025,
+                  "confidence": 0.348
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.9825,
+                  "end": 107.1825,
+                  "confidence": 0.157
+                },
+                {
+                  "text": "nondemo",
+                  "start": 107.2025,
+                  "end": 107.6425,
+                  "confidence": 0.205
+                }
+              ],
+              "greedy": "i u n k a i i n o d e | o r"
+            },
+            {
+              "source": "game",
+              "window": [
+                105.61,
+                106.92
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 105.6225,
+                  "end": 106.3825,
+                  "confidence": 0.21
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.4025,
+                  "end": 106.6625,
+                  "confidence": 0.064
+                }
+              ],
+              "greedy": "a k k i a k r r"
+            },
+            {
+              "source": "official",
+              "window": [
+                105.45,
+                107.65
+              ],
+              "groups": [
+                {
+                  "text": "genkai",
+                  "start": 105.4625,
+                  "end": 106.5025,
+                  "confidence": 0.342
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.9625,
+                  "end": 107.1425,
+                  "confidence": 0.172
+                },
+                {
+                  "text": "nondemo",
+                  "start": 107.1625,
+                  "end": 107.6425,
+                  "confidence": 0.255
+                }
+              ],
+              "greedy": "i u k a i m o g e m o n"
+            },
+            {
+              "source": "official",
+              "window": [
+                105.61,
+                106.92
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 105.7825,
+                  "end": 106.2025,
+                  "confidence": 0.145
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.2425,
+                  "end": 106.4225,
+                  "confidence": 0.023
+                }
+              ],
+              "greedy": "p p i i"
+            },
+            {
+              "source": "color",
+              "window": [
+                105.45,
+                107.65
+              ],
+              "groups": [
+                {
+                  "text": "genkai",
+                  "start": 105.4625,
+                  "end": 106.5825,
+                  "confidence": 0.32
+                },
+                {
+                  "text": "woohoo",
+                  "start": 107.0025,
+                  "end": 107.1625,
+                  "confidence": 0.093
+                },
+                {
+                  "text": "nondemo",
+                  "start": 107.1825,
+                  "end": 107.6425,
+                  "confidence": 0.22
+                }
+              ],
+              "greedy": "i u k a i i m a d e | o r"
+            },
+            {
+              "source": "color",
+              "window": [
+                105.61,
+                106.92
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 105.6225,
+                  "end": 105.7625,
+                  "confidence": 0.121
+                },
+                {
+                  "text": "woohoo",
+                  "start": 105.8625,
+                  "end": 106.6625,
+                  "confidence": 0.023
+                }
+              ],
+              "greedy": "k r r r"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                105.45,
+                107.65
+              ],
+              "groups": [
+                {
+                  "text": "genkai",
+                  "start": 105.4625,
+                  "end": 105.6425,
+                  "confidence": 0.066
+                },
+                {
+                  "text": "woohoo",
+                  "start": 105.9025,
+                  "end": 106.2225,
+                  "confidence": 0.055
+                },
+                {
+                  "text": "nondemo",
+                  "start": 106.7825,
+                  "end": 107.1225,
+                  "confidence": 0.084
+                }
+              ],
+              "greedy": "i | i i i i i | i | o u"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                105.61,
+                106.92
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 105.6225,
+                  "end": 105.6825,
+                  "confidence": 0.039
+                },
+                {
+                  "text": "woohoo",
+                  "start": 105.9225,
+                  "end": 106.2425,
+                  "confidence": 0.067
+                }
+              ],
+              "greedy": "o | o |"
+            },
+            {
+              "source": "author",
+              "window": [
+                105.45,
+                107.65
+              ],
+              "groups": [
+                {
+                  "text": "genkai",
+                  "start": 105.4625,
+                  "end": 106.3425,
+                  "confidence": 0.144
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.8825,
+                  "end": 107.1425,
+                  "confidence": 0.171
+                },
+                {
+                  "text": "nondemo",
+                  "start": 107.1625,
+                  "end": 107.5425,
+                  "confidence": 0.067
+                }
+              ],
+              "greedy": "i k a i i o i"
+            },
+            {
+              "source": "author",
+              "window": [
+                105.61,
+                106.92
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 105.9425,
+                  "end": 106.3825,
+                  "confidence": 0.237
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.4025,
+                  "end": 106.7025,
+                  "confidence": 0.06
+                }
+              ],
+              "greedy": "a s h i"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                105.45,
+                107.65
+              ],
+              "groups": [
+                {
+                  "text": "genkai",
+                  "start": 105.4625,
+                  "end": 106.4225,
+                  "confidence": 0.398
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.9625,
+                  "end": 107.1225,
+                  "confidence": 0.036
+                },
+                {
+                  "text": "nondemo",
+                  "start": 107.1425,
+                  "end": 107.6425,
+                  "confidence": 0.202
+                }
+              ],
+              "greedy": "e n t a i m u g e m o n a"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                105.61,
+                106.92
+              ],
+              "groups": [
+                {
+                  "text": "kai",
+                  "start": 105.7225,
+                  "end": 106.4225,
+                  "confidence": 0.393
+                },
+                {
+                  "text": "woohoo",
+                  "start": 106.7625,
+                  "end": 106.9225,
+                  "confidence": 0.025
+                }
+              ],
+              "greedy": "n t a i |"
+            }
+          ],
+          "27": [
+            {
+              "source": "game",
+              "window": [
+                113.82,
+                115.59
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 113.8525,
+                  "end": 115.3725,
+                  "confidence": 0.338
+                },
+                {
+                  "text": "ahaha",
+                  "start": 115.3925,
+                  "end": 115.4925,
+                  "confidence": 0.052
+                },
+                {
+                  "text": "wont",
+                  "start": 115.5125,
+                  "end": 115.5925,
+                  "confidence": 0.077
+                }
+              ],
+              "greedy": "p i a i a i a n i p a i c o"
+            },
+            {
+              "source": "game",
+              "window": [
+                114.2,
+                115.27
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 114.2125,
+                  "end": 114.5725,
+                  "confidence": 0.214
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.7525,
+                  "end": 115.2725,
+                  "confidence": 0.099
+                }
+              ],
+              "greedy": "e i p p a i"
+            },
+            {
+              "source": "official",
+              "window": [
+                113.82,
+                115.59
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 113.8525,
+                  "end": 115.2925,
+                  "confidence": 0.201
+                },
+                {
+                  "text": "ahaha",
+                  "start": 115.3125,
+                  "end": 115.4125,
+                  "confidence": 0.027
+                },
+                {
+                  "text": "wont",
+                  "start": 115.4325,
+                  "end": 115.5925,
+                  "confidence": 0.092
+                }
+              ],
+              "greedy": "o u o | n i i a i o | o |"
+            },
+            {
+              "source": "official",
+              "window": [
+                114.2,
+                115.27
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 114.2125,
+                  "end": 114.4925,
+                  "confidence": 0.137
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.8925,
+                  "end": 115.2725,
+                  "confidence": 0.043
+                }
+              ],
+              "greedy": "m i i i"
+            },
+            {
+              "source": "color",
+              "window": [
+                113.82,
+                115.59
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 113.8325,
+                  "end": 115.3725,
+                  "confidence": 0.345
+                },
+                {
+                  "text": "ahaha",
+                  "start": 115.3925,
+                  "end": 115.4925,
+                  "confidence": 0.058
+                },
+                {
+                  "text": "wont",
+                  "start": 115.5125,
+                  "end": 115.5925,
+                  "confidence": 0.084
+                }
+              ],
+              "greedy": "p i o i o i o n i p a i c o"
+            },
+            {
+              "source": "color",
+              "window": [
+                114.2,
+                115.27
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 114.2125,
+                  "end": 114.5525,
+                  "confidence": 0.181
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.7525,
+                  "end": 115.2725,
+                  "confidence": 0.106
+                }
+              ],
+              "greedy": "e i m p a i |"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                113.82,
+                115.59
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 113.8325,
+                  "end": 114.4325,
+                  "confidence": 0.125
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.5325,
+                  "end": 114.6325,
+                  "confidence": 0.052
+                },
+                {
+                  "text": "wont",
+                  "start": 114.6525,
+                  "end": 115.2325,
+                  "confidence": 0.09
+                }
+              ],
+              "greedy": "i i s n n"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                114.2,
+                115.27
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 114.2125,
+                  "end": 114.4325,
+                  "confidence": 0.096
+                },
+                {
+                  "text": "ahaha",
+                  "start": 115.1725,
+                  "end": 115.2725,
+                  "confidence": 0.07
+                }
+              ],
+              "greedy": "| |"
+            },
+            {
+              "source": "author",
+              "window": [
+                113.82,
+                115.59
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 113.8325,
+                  "end": 114.7325,
+                  "confidence": 0.096
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.7525,
+                  "end": 114.8725,
+                  "confidence": 0.114
+                },
+                {
+                  "text": "wont",
+                  "start": 115.2325,
+                  "end": 115.5925,
+                  "confidence": 0.097
+                }
+              ],
+              "greedy": "a | i s i a m i | t o i"
+            },
+            {
+              "source": "author",
+              "window": [
+                114.2,
+                115.27
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 114.7325,
+                  "end": 115.1525,
+                  "confidence": 0.15
+                },
+                {
+                  "text": "ahaha",
+                  "start": 115.1725,
+                  "end": 115.2725,
+                  "confidence": 0.055
+                }
+              ],
+              "greedy": "i n a o m i i"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                113.82,
+                115.59
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 114.1325,
+                  "end": 114.8125,
+                  "confidence": 0.177
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.8325,
+                  "end": 114.9925,
+                  "confidence": 0.171
+                },
+                {
+                  "text": "wont",
+                  "start": 115.1925,
+                  "end": 115.5925,
+                  "confidence": 0.229
+                }
+              ],
+              "greedy": "o u i s a i | w n"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                114.2,
+                115.27
+              ],
+              "groups": [
+                {
+                  "text": "pai",
+                  "start": 114.2125,
+                  "end": 114.4325,
+                  "confidence": 0.119
+                },
+                {
+                  "text": "ahaha",
+                  "start": 114.6725,
+                  "end": 115.2725,
+                  "confidence": 0.099
+                }
+              ],
+              "greedy": "i | s i w"
+            }
+          ],
+          "28": [
+            {
+              "source": "game",
+              "window": [
+                118.74,
+                121.28
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 118.7525,
+                  "end": 119.2925,
+                  "confidence": 0.221
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.3125,
+                  "end": 119.4125,
+                  "confidence": 0.083
+                }
+              ],
+              "greedy": "i p i p i"
+            },
+            {
+              "source": "game",
+              "window": [
+                119.0,
+                121.2
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 119.1325,
+                  "end": 119.3725,
+                  "confidence": 0.127
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.3925,
+                  "end": 119.4925,
+                  "confidence": 0.048
+                }
+              ],
+              "greedy": "r i |"
+            },
+            {
+              "source": "official",
+              "window": [
+                118.74,
+                121.28
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 118.7525,
+                  "end": 119.4925,
+                  "confidence": 0.434
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.5125,
+                  "end": 120.5725,
+                  "confidence": 0.031
+                }
+              ],
+              "greedy": "i p a i"
+            },
+            {
+              "source": "official",
+              "window": [
+                119.0,
+                121.2
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 119.1325,
+                  "end": 119.4325,
+                  "confidence": 0.105
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.4525,
+                  "end": 119.5525,
+                  "confidence": 0.04
+                }
+              ],
+              "greedy": "r i |"
+            },
+            {
+              "source": "color",
+              "window": [
+                118.74,
+                121.28
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 118.7525,
+                  "end": 119.3325,
+                  "confidence": 0.308
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.3525,
+                  "end": 119.4525,
+                  "confidence": 0.156
+                }
+              ],
+              "greedy": "i p a i"
+            },
+            {
+              "source": "color",
+              "window": [
+                119.0,
+                121.2
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 119.1325,
+                  "end": 119.3725,
+                  "confidence": 0.114
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.3925,
+                  "end": 119.4925,
+                  "confidence": 0.063
+                }
+              ],
+              "greedy": "r i r i |"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                118.74,
+                121.28
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 118.7525,
+                  "end": 119.4525,
+                  "confidence": 0.134
+                },
+                {
+                  "text": "ahaha",
+                  "start": 120.5325,
+                  "end": 120.6325,
+                  "confidence": 0.029
+                }
+              ],
+              "greedy": "i n | p i i | | i |"
+            },
+            {
+              "source": "virtual",
+              "window": [
+                119.0,
+                121.2
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 119.0725,
+                  "end": 119.3325,
+                  "confidence": 0.128
+                },
+                {
+                  "text": "ahaha",
+                  "start": 120.2125,
+                  "end": 120.4125,
+                  "confidence": 0.036
+                }
+              ],
+              "greedy": "i | | |"
+            },
+            {
+              "source": "author",
+              "window": [
+                118.74,
+                121.28
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 118.7725,
+                  "end": 119.8325,
+                  "confidence": 0.104
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.9725,
+                  "end": 120.1325,
+                  "confidence": 0.054
+                }
+              ],
+              "greedy": "i i | p o"
+            },
+            {
+              "source": "author",
+              "window": [
+                119.0,
+                121.2
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 119.1725,
+                  "end": 119.3325,
+                  "confidence": 0.141
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.7925,
+                  "end": 120.1325,
+                  "confidence": 0.049
+                }
+              ],
+              "greedy": ""
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                118.74,
+                121.28
+              ],
+              "groups": [
+                {
+                  "text": "mou|ippai",
+                  "start": 118.7525,
+                  "end": 119.1925,
+                  "confidence": 0.097
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.2325,
+                  "end": 119.7725,
+                  "confidence": 0.106
+                }
+              ],
+              "greedy": "p f"
+            },
+            {
+              "source": "seSeparated",
+              "window": [
+                119.0,
+                121.2
+              ],
+              "groups": [
+                {
+                  "text": "ippai",
+                  "start": 119.0125,
+                  "end": 119.1325,
+                  "confidence": 0.067
+                },
+                {
+                  "text": "ahaha",
+                  "start": 119.1525,
+                  "end": 119.2525,
+                  "confidence": 0.095
+                }
+              ],
+              "greedy": ""
+            }
+          ]
+        },
+        "rows": [
+          {
+            "row": 14,
+            "displayedAdlib": "woo",
+            "result": "not_confirmed",
+            "reason": "默认同唱长窗把弱 woo 假设放在 68.36–68.68 秒。此时已进入之后独立歌词，短窗置信接近零。两套字幕此处均仅绘出正文。",
+            "unchangedGameBounds": [
+              64.51987,
+              68.08588
+            ]
+          },
+          {
+            "row": 17,
+            "displayedAdlib": "あはは",
+            "result": "not_confirmed",
+            "reason": "各种窗下落点跨 75.4–76.94 秒，并常进入下一句。不把背景混音模型拟合当作独立笑声时码。",
+            "unchangedGameBounds": [
+              73.331309,
+              76.39446
+            ]
+          },
+          {
+            "row": 18,
+            "displayedAdlib": "woo／uh oh",
+            "result": "acoustic_candidate_without_independent_boundary",
+            "reason": "前一呼声在三个默认同唱混音拟合约 77.27–77.65 秒，分离人声为 77.49–77.57 秒。与上一英语单词尾仍重叠，无字幕独立边界。后一呼声的宽先验拟合和主唱杯字及随后的剪辑重叠，亦无独立区间。",
+            "unchangedGameBounds": [
+              76.38687,
+              82.20987
+            ]
+          },
+          {
+            "row": 24,
+            "displayedAdlib": "woohoo",
+            "result": "not_confirmed",
+            "reason": "长窗拟合落在下一唱句的 106.96 秒附近，缩窗和分离后失去独立可重复的尾呼声。两套字幕均只显示正文。",
+            "unchangedGameBounds": [
+              102.976207,
+              106.66775
+            ]
+          },
+          {
+            "row": 27,
+            "displayedAdlib": "あはは",
+            "result": "not_confirmed",
+            "reason": "无可信的稳定发声点。部分模型拟合已越过该行和下一句开始，且与第一次笑声来源不同。",
+            "unchangedGameBounds": [
+              111.903731,
+              114.93575
+            ]
+          },
+          {
+            "row": 28,
+            "displayedAdlib": "あはは",
+            "result": "not_confirmed",
+            "reason": "原唱卡拉直到结束仅显示拉长的「杯」，默认的官方动画也仅显示该正文与后续切画。分离人声和多个混音没有独立可复核笑声区间。",
+            "unchangedGameBounds": [
+              114.936,
+              120.58
+            ]
+          }
+        ],
+        "adoptedWordUnits": 0,
+        "decision": "保留现行歌词。已找到同录音的原生擦色，但目标间奏没有独立拟声词单元。只有第 18 行首呼声有局部模型候选，尚不足以定起尾。"
+      }
+    }
+  ]
+}

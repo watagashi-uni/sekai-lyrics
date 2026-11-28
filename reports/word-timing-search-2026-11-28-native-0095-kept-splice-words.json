@@ -1,0 +1,1726 @@
+{
+  "date": "2026-11-28",
+  "scope": "核实实装剪辑两侧保留的逐字，裁去双语显示中的完整录音残留",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 95,
+      "title": "威風堂々",
+      "wordTimingSearch": false,
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "524236481",
+              "title": "威風堂々 (Pomp and Circumstance) (Pomp and Circumstance)",
+              "artists": [
+                "青柳冬弥"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000vuo290l65YH",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "fetchedInPreviousBatch": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/524236481/source.words.json",
+              "rawSha256": "bd4fd94f5d18a74e34fdd0400d902af5b39839141941ae0cbad01a9d48e1e06a",
+              "decision": "adopted_existing_native_words_verified_at_splice",
+              "reason": "两段按 QQ 原生第 11 行头部及第 28–29 行尾部对应实装。前次补入的所有原生逐字保留；裁去歌词底稿中属于完整版未保留的文字。",
+              "fetchedFromArchive": true
+            }
+          ]
+        },
+        "publisher": {
+          "queries": [
+            {
+              "query": "威風堂々 Vivid BAD SQUAD KAITO プロセカ 公式 0095 威風堂々 MV SEGA アルバム",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "I36IQ3cEPAo",
+                  "source_url": "https://www.youtube.com/watch?v=I36IQ3cEPAo",
+                  "title": "威風堂々 / Vivid BAD SQUAD × KAITO",
+                  "artists": [
+                    "Vivid BAD SQUAD",
+                    "KAITO"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "I36IQ3cEPAo",
+              "source_url": "https://www.youtube.com/watch?v=I36IQ3cEPAo",
+              "title": "威風堂々 / Vivid BAD SQUAD × KAITO",
+              "artists": [
+                "Vivid BAD SQUAD",
+                "KAITO"
+              ],
+              "fetched": true,
+              "format": "WebM/Opus audio",
+              "hasLyricWordUnits": false,
+              "decision": "same_recording_splice_verified",
+              "reason": "官方完整版用于锁定两侧录音位置；原生词点已由 QQ 同录音给定。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0095-kept-splice-words.json"
+            },
+            {
+              "source_url": "https://karent.jp/album/3185",
+              "title": "Vivid BAD SQUAD SEKAI ALBUM vol.1",
+              "fetched": false,
+              "format": "release_metadata",
+              "hasLyricWordUnits": false,
+              "decision": "publisher_release_metadata_only",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0095-kept-splice-words.json"
+            }
+          ]
+        },
+        "dictionary": {
+          "queries": [
+            {
+              "query": "怖気づく おじけづく 辞書 怖気付く デジタル大辞泉",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "452353",
+                  "source_url": "https://kotobank.jp/word/%E6%80%96%E6%B0%97%E4%BB%98%E3%81%8F-452353",
+                  "title": "怖気付く",
+                  "artists": []
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "452353",
+              "source_url": "https://kotobank.jp/word/%E6%80%96%E6%B0%97%E4%BB%98%E3%81%8F-452353",
+              "title": "怖気付く",
+              "artists": [],
+              "fetched": false,
+              "format": "indexed reading",
+              "hasLyricWordUnits": false,
+              "decision": "reading_only",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0095-kept-splice-words.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": "reports/word-timing-search-2026-11-27-low-native-ninth-0095.json",
+        "baselinePlaybackSha256": "83e4c785c7c74ca019ae3b50ad08ec0a6d031282909a6be9f7153c3519181bfa",
+        "afterSha256": "1a0a7b30530ee17ae3d848491c49755f4dfe8ac661e28ca8d080a6913e78ed99",
+        "gameBoundary": 47.77,
+        "directAudioChecks": {
+          "publisher": "https://www.youtube.com/watch?v=I36IQ3cEPAo",
+          "publisherSha256": "1d5802ac8c51e35bfdd56f0ed31e9927209e91d10330de67f7b9663ac9c0d77b",
+          "sampleRate": 6400,
+          "officialCutBands": [
+            {
+              "sourceMinusGame": -7.132656,
+              "medianNcc": 0.944662,
+              "gameWindowStarts": [
+                8.0,
+                23.0
+              ],
+              "windows": 16
+            },
+            {
+              "sourceMinusGame": 0.251875,
+              "medianNcc": 0.978977,
+              "gameWindowStarts": [
+                24.0,
+                45.0
+              ],
+              "windows": 22
+            },
+            {
+              "sourceMinusGame": 46.405781,
+              "medianNcc": 0.98099,
+              "gameWindowStarts": [
+                47.0,
+                149.0
+              ],
+              "windows": 103
+            }
+          ],
+          "controls": {
+            "af_0095_01.mp3": {
+              "sha256": "7253303a4031ade1f6cda0ebd27ec414ee6710afda64ebf9be56356cc0e2ea63",
+              "duration": 153.5,
+              "compared": [
+                {
+                  "start": 46.6,
+                  "publisherBands": [
+                    [
+                      0.251563,
+                      0.534263
+                    ],
+                    [
+                      46.388125,
+                      0.064176
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.000313,
+                    0.54624
+                  ]
+                },
+                {
+                  "start": 46.9,
+                  "publisherBands": [
+                    [
+                      0.237187,
+                      0.182039
+                    ],
+                    [
+                      46.416094,
+                      0.058987
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.000156,
+                    0.175426
+                  ]
+                },
+                {
+                  "start": 47.1,
+                  "publisherBands": [
+                    [
+                      0.257188,
+                      0.095163
+                    ],
+                    [
+                      46.404375,
+                      0.086659
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.005313,
+                    0.106046
+                  ]
+                },
+                {
+                  "start": 47.4,
+                  "publisherBands": [
+                    [
+                      0.237187,
+                      0.143741
+                    ],
+                    [
+                      46.397188,
+                      0.17335
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.13788
+                  ]
+                },
+                {
+                  "start": 47.62,
+                  "publisherBands": [
+                    [
+                      0.271094,
+                      0.181276
+                    ],
+                    [
+                      46.408281,
+                      0.193202
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.005625,
+                    0.18684
+                  ]
+                },
+                {
+                  "start": 47.65,
+                  "publisherBands": [
+                    [
+                      0.257188,
+                      0.252558
+                    ],
+                    [
+                      46.408281,
+                      0.255259
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.005625,
+                    0.2464
+                  ]
+                },
+                {
+                  "start": 47.7,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.529789
+                    ],
+                    [
+                      46.405781,
+                      0.59195
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.602282
+                  ]
+                },
+                {
+                  "start": 47.76,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.72758
+                    ],
+                    [
+                      46.405781,
+                      0.798653
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.80524
+                  ]
+                },
+                {
+                  "start": 47.82,
+                  "publisherBands": [
+                    [
+                      0.252031,
+                      0.773638
+                    ],
+                    [
+                      46.405781,
+                      0.841153
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.840838
+                  ]
+                },
+                {
+                  "start": 47.9,
+                  "publisherBands": [
+                    [
+                      0.252812,
+                      0.777276
+                    ],
+                    [
+                      46.405625,
+                      0.825013
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.000156,
+                    0.822861
+                  ]
+                },
+                {
+                  "start": 48.04,
+                  "publisherBands": [
+                    [
+                      0.266094,
+                      0.592011
+                    ],
+                    [
+                      46.405781,
+                      0.668801
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.664032
+                  ]
+                },
+                {
+                  "start": 48.37,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.725893
+                    ],
+                    [
+                      46.405625,
+                      0.788116
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.000156,
+                    0.792717
+                  ]
+                },
+                {
+                  "start": 48.75,
+                  "publisherBands": [
+                    [
+                      0.252344,
+                      0.716939
+                    ],
+                    [
+                      46.405781,
+                      0.764331
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.737641
+                  ]
+                }
+              ],
+              "vocalId": 572,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/af_0095_01/af_0095_01.mp3",
+              "vocalProbe": [
+                {
+                  "window": [
+                    46.8,
+                    50.46
+                  ],
+                  "greedy": "hititen|wa|iranaioshikesuta|yarou|no",
+                  "scores": {
+                    "kept": -1.132108,
+                    "previousVerse": -1.568222,
+                    "withGhostRepeat": -1.864162
+                  }
+                },
+                {
+                  "window": [
+                    47.75,
+                    50.39
+                  ],
+                  "greedy": "ten|wa|iranai|ohiketsuitagamou|no",
+                  "scores": {
+                    "kept": -1.143476,
+                    "previousVerse": -1.952871,
+                    "withGhostRepeat": -2.621398
+                  }
+                }
+              ]
+            },
+            "an_0095_01.mp3": {
+              "sha256": "bd9017fecd5121a9d6e033dc1e4ca430b05a3811613cf07f3fcd2f6ca975a15a",
+              "duration": 154.0,
+              "compared": [
+                {
+                  "start": 46.6,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.774519
+                    ],
+                    [
+                      46.395938,
+                      0.079001
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.775388
+                  ]
+                },
+                {
+                  "start": 46.9,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.796399
+                    ],
+                    [
+                      46.416094,
+                      0.065352
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.804752
+                  ]
+                },
+                {
+                  "start": 47.1,
+                  "publisherBands": [
+                    [
+                      0.252812,
+                      0.404865
+                    ],
+                    [
+                      46.413906,
+                      0.109974
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.002656,
+                    0.335623
+                  ]
+                },
+                {
+                  "start": 47.4,
+                  "publisherBands": [
+                    [
+                      0.245,
+                      0.403399
+                    ],
+                    [
+                      46.404844,
+                      0.279603
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.006875,
+                    0.448847
+                  ]
+                },
+                {
+                  "start": 47.62,
+                  "publisherBands": [
+                    [
+                      0.259531,
+                      0.430941
+                    ],
+                    [
+                      46.414375,
+                      0.328058
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.007656,
+                    0.440153
+                  ]
+                },
+                {
+                  "start": 47.65,
+                  "publisherBands": [
+                    [
+                      0.259531,
+                      0.442521
+                    ],
+                    [
+                      46.414375,
+                      0.375235
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.007656,
+                    0.449416
+                  ]
+                },
+                {
+                  "start": 47.7,
+                  "publisherBands": [
+                    [
+                      0.249531,
+                      0.338137
+                    ],
+                    [
+                      46.403281,
+                      0.453172
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.002344,
+                    0.41918
+                  ]
+                },
+                {
+                  "start": 47.76,
+                  "publisherBands": [
+                    [
+                      0.243594,
+                      0.547762
+                    ],
+                    [
+                      46.397969,
+                      0.507465
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.007812,
+                    0.511833
+                  ]
+                },
+                {
+                  "start": 47.82,
+                  "publisherBands": [
+                    [
+                      0.235,
+                      0.618669
+                    ],
+                    [
+                      46.38875,
+                      0.628947
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.016563,
+                    0.625117
+                  ]
+                },
+                {
+                  "start": 47.9,
+                  "publisherBands": [
+                    [
+                      0.237969,
+                      0.460849
+                    ],
+                    [
+                      46.390625,
+                      0.460493
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.015156,
+                    0.442786
+                  ]
+                },
+                {
+                  "start": 48.04,
+                  "publisherBands": [
+                    [
+                      0.262813,
+                      0.512513
+                    ],
+                    [
+                      46.402656,
+                      0.463323
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.001563,
+                    0.483198
+                  ]
+                },
+                {
+                  "start": 48.37,
+                  "publisherBands": [
+                    [
+                      0.263125,
+                      0.391483
+                    ],
+                    [
+                      46.416406,
+                      0.537631
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.010625,
+                    0.548581
+                  ]
+                },
+                {
+                  "start": 48.75,
+                  "publisherBands": [
+                    [
+                      0.235469,
+                      0.539219
+                    ],
+                    [
+                      46.389531,
+                      0.556806
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.01625,
+                    0.557304
+                  ]
+                }
+              ],
+              "vocalId": 232,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/an_0095_01/an_0095_01.mp3",
+              "vocalProbe": [
+                {
+                  "window": [
+                    46.8,
+                    50.46
+                  ],
+                  "greedy": "irai|sube|wa|iraiohikezuite|yamou|non",
+                  "scores": {
+                    "kept": -0.826472,
+                    "previousVerse": -1.480584,
+                    "withGhostRepeat": -2.010196
+                  }
+                },
+                {
+                  "window": [
+                    47.75,
+                    50.39
+                  ],
+                  "greedy": "te|a|irai|ohikezuita|yamou|n",
+                  "scores": {
+                    "kept": -1.066712,
+                    "previousVerse": -1.785498,
+                    "withGhostRepeat": -2.522865
+                  }
+                }
+              ]
+            },
+            "an_0095_02.mp3": {
+              "sha256": "0245c57e83a5c9965f7db57d944b673ac3a40bb819b037d270cbc1a5bdae7b0c",
+              "duration": 154.0,
+              "compared": [
+                {
+                  "start": 46.6,
+                  "publisherBands": [
+                    [
+                      0.235156,
+                      0.63113
+                    ],
+                    [
+                      46.397344,
+                      0.053116
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.016875,
+                    0.632803
+                  ]
+                },
+                {
+                  "start": 46.9,
+                  "publisherBands": [
+                    [
+                      0.258437,
+                      0.106855
+                    ],
+                    [
+                      46.400625,
+                      0.060467
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.015156,
+                    0.108235
+                  ]
+                },
+                {
+                  "start": 47.1,
+                  "publisherBands": [
+                    [
+                      0.248906,
+                      0.169151
+                    ],
+                    [
+                      46.391719,
+                      0.297934
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.002969,
+                    0.159055
+                  ]
+                },
+                {
+                  "start": 47.4,
+                  "publisherBands": [
+                    [
+                      0.268125,
+                      0.13733
+                    ],
+                    [
+                      46.404063,
+                      0.214907
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.01625,
+                    0.1414
+                  ]
+                },
+                {
+                  "start": 47.62,
+                  "publisherBands": [
+                    [
+                      0.253906,
+                      0.296057
+                    ],
+                    [
+                      46.390781,
+                      0.190497
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.001875,
+                    0.289187
+                  ]
+                },
+                {
+                  "start": 47.65,
+                  "publisherBands": [
+                    [
+                      0.253906,
+                      0.35932
+                    ],
+                    [
+                      46.3875,
+                      0.246284
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.001875,
+                    0.346238
+                  ]
+                },
+                {
+                  "start": 47.7,
+                  "publisherBands": [
+                    [
+                      0.25,
+                      0.364905
+                    ],
+                    [
+                      46.387813,
+                      0.319149
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.001875,
+                    0.304625
+                  ]
+                },
+                {
+                  "start": 47.76,
+                  "publisherBands": [
+                    [
+                      0.244062,
+                      0.57325
+                    ],
+                    [
+                      46.388281,
+                      0.526397
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.007344,
+                    0.523021
+                  ]
+                },
+                {
+                  "start": 47.82,
+                  "publisherBands": [
+                    [
+                      0.235625,
+                      0.579889
+                    ],
+                    [
+                      46.38875,
+                      0.644467
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.017031,
+                    0.646366
+                  ]
+                },
+                {
+                  "start": 47.9,
+                  "publisherBands": [
+                    [
+                      0.236875,
+                      0.527312
+                    ],
+                    [
+                      46.416406,
+                      0.427459
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.010625,
+                    0.434546
+                  ]
+                },
+                {
+                  "start": 48.04,
+                  "publisherBands": [
+                    [
+                      0.262969,
+                      0.477752
+                    ],
+                    [
+                      46.404063,
+                      0.436621
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.003125,
+                    0.422778
+                  ]
+                },
+                {
+                  "start": 48.37,
+                  "publisherBands": [
+                    [
+                      0.237344,
+                      0.439038
+                    ],
+                    [
+                      46.416094,
+                      0.482938
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.010313,
+                    0.495268
+                  ]
+                },
+                {
+                  "start": 48.75,
+                  "publisherBands": [
+                    [
+                      0.235781,
+                      0.533357
+                    ],
+                    [
+                      46.388906,
+                      0.595891
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.016875,
+                    0.583565
+                  ]
+                }
+              ],
+              "vocalId": 233,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/an_0095_02/an_0095_02.mp3",
+              "vocalProbe": [
+                {
+                  "window": [
+                    46.8,
+                    50.46
+                  ],
+                  "greedy": "iranaisubete|wa|iranaioshikezuita|yabou|no|",
+                  "scores": {
+                    "kept": -0.66976,
+                    "previousVerse": -1.465725,
+                    "withGhostRepeat": -1.928892
+                  }
+                },
+                {
+                  "window": [
+                    47.75,
+                    50.39
+                  ],
+                  "greedy": "te|wa|iranaioshiketsuita|yabou|no",
+                  "scores": {
+                    "kept": -0.940109,
+                    "previousVerse": -1.874555,
+                    "withGhostRepeat": -2.532892
+                  }
+                }
+              ]
+            },
+            "an_0095_03.mp3": {
+              "sha256": "e0dc8ed759fb03b1b3c5cfeb1e8c583a35b46826bfc0e68182ceb8aee9c285ce",
+              "duration": 153.5,
+              "compared": [
+                {
+                  "start": 46.6,
+                  "publisherBands": [
+                    [
+                      0.2375,
+                      0.627694
+                    ],
+                    [
+                      46.387344,
+                      0.053654
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.014531,
+                    0.639312
+                  ]
+                },
+                {
+                  "start": 46.9,
+                  "publisherBands": [
+                    [
+                      0.2375,
+                      0.38344
+                    ],
+                    [
+                      46.386406,
+                      0.049569
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.011562,
+                    0.377383
+                  ]
+                },
+                {
+                  "start": 47.1,
+                  "publisherBands": [
+                    [
+                      0.2575,
+                      0.196659
+                    ],
+                    [
+                      46.389375,
+                      0.263566
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.012188,
+                    0.142913
+                  ]
+                },
+                {
+                  "start": 47.4,
+                  "publisherBands": [
+                    [
+                      0.232031,
+                      0.300499
+                    ],
+                    [
+                      46.402969,
+                      0.447637
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.00625,
+                    0.284313
+                  ]
+                },
+                {
+                  "start": 47.62,
+                  "publisherBands": [
+                    [
+                      0.236719,
+                      0.308395
+                    ],
+                    [
+                      46.401406,
+                      0.321669
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.015156,
+                    0.343568
+                  ]
+                },
+                {
+                  "start": 47.65,
+                  "publisherBands": [
+                    [
+                      0.243594,
+                      0.33065
+                    ],
+                    [
+                      46.401406,
+                      0.354778
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.015156,
+                    0.347266
+                  ]
+                },
+                {
+                  "start": 47.7,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.52764
+                    ],
+                    [
+                      46.405781,
+                      0.602651
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.594973
+                  ]
+                },
+                {
+                  "start": 47.76,
+                  "publisherBands": [
+                    [
+                      0.252344,
+                      0.640222
+                    ],
+                    [
+                      46.405781,
+                      0.76205
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.749678
+                  ]
+                },
+                {
+                  "start": 47.82,
+                  "publisherBands": [
+                    [
+                      0.252344,
+                      0.683418
+                    ],
+                    [
+                      46.405938,
+                      0.837084
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.000156,
+                    0.837877
+                  ]
+                },
+                {
+                  "start": 47.9,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.652765
+                    ],
+                    [
+                      46.405781,
+                      0.833325
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.837521
+                  ]
+                },
+                {
+                  "start": 48.04,
+                  "publisherBands": [
+                    [
+                      0.266719,
+                      0.621903
+                    ],
+                    [
+                      46.405781,
+                      0.664877
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.000156,
+                    0.642162
+                  ]
+                },
+                {
+                  "start": 48.37,
+                  "publisherBands": [
+                    [
+                      0.251563,
+                      0.679685
+                    ],
+                    [
+                      46.405781,
+                      0.723973
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    0.737211
+                  ]
+                },
+                {
+                  "start": 48.75,
+                  "publisherBands": [
+                    [
+                      0.252344,
+                      0.636349
+                    ],
+                    [
+                      46.406562,
+                      0.676843
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.000781,
+                    0.668851
+                  ]
+                }
+              ],
+              "vocalId": 234,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/an_0095_03/an_0095_03.mp3",
+              "vocalProbe": [
+                {
+                  "window": [
+                    46.8,
+                    50.46
+                  ],
+                  "greedy": "oiaitsuatdtewa|itaai|o|iketuita|yakou|mo",
+                  "scores": {
+                    "kept": -1.287918,
+                    "previousVerse": -1.683813,
+                    "withGhostRepeat": -1.808704
+                  }
+                },
+                {
+                  "window": [
+                    47.75,
+                    50.39
+                  ],
+                  "greedy": "apea|intea|fai|o|hiketsuita|yako|o|mo",
+                  "scores": {
+                    "kept": -1.46016,
+                    "previousVerse": -2.073931,
+                    "withGhostRepeat": -1.994445
+                  }
+                }
+              ]
+            },
+            "se_0095_01.mp3": {
+              "sha256": "8a04799646e20cd213e555f4f39070c7a7709a2597cb1f4d2dc76cd6ef9a8fa8",
+              "duration": 153.5,
+              "compared": [
+                {
+                  "start": 46.6,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.956866
+                    ],
+                    [
+                      46.399219,
+                      0.078747
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 46.9,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.887668
+                    ],
+                    [
+                      46.41625,
+                      0.087331
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.1,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.804177
+                    ],
+                    [
+                      46.401875,
+                      0.162162
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.4,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.86328
+                    ],
+                    [
+                      46.401719,
+                      0.24369
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.62,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.943747
+                    ],
+                    [
+                      46.389219,
+                      0.39162
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.65,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.934966
+                    ],
+                    [
+                      46.406719,
+                      0.357358
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.7,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.768131
+                    ],
+                    [
+                      46.405781,
+                      0.823311
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.76,
+                  "publisherBands": [
+                    [
+                      0.251875,
+                      0.772795
+                    ],
+                    [
+                      46.405781,
+                      0.983125
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.82,
+                  "publisherBands": [
+                    [
+                      0.251406,
+                      0.771662
+                    ],
+                    [
+                      46.405781,
+                      0.98817
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 47.9,
+                  "publisherBands": [
+                    [
+                      0.250937,
+                      0.688684
+                    ],
+                    [
+                      46.405781,
+                      0.9928
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 48.04,
+                  "publisherBands": [
+                    [
+                      0.252969,
+                      0.513485
+                    ],
+                    [
+                      46.405781,
+                      0.961662
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 48.37,
+                  "publisherBands": [
+                    [
+                      0.252344,
+                      0.690377
+                    ],
+                    [
+                      46.405781,
+                      0.980465
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                },
+                {
+                  "start": 48.75,
+                  "publisherBands": [
+                    [
+                      0.251719,
+                      0.721509
+                    ],
+                    [
+                      46.405781,
+                      0.974522
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.0,
+                    1.0
+                  ]
+                }
+              ],
+              "vocalId": 230,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0095_01/se_0095_01.mp3",
+              "vocalProbe": [
+                {
+                  "window": [
+                    46.8,
+                    50.46
+                  ],
+                  "greedy": "iranai|subete|wa|iranai|woshikezuitara|bou|no",
+                  "scores": {
+                    "kept": -0.864114,
+                    "previousVerse": -1.508331,
+                    "withGhostRepeat": -1.958833
+                  }
+                },
+                {
+                  "window": [
+                    47.75,
+                    50.39
+                  ],
+                  "greedy": "te|wa|iranai|woshikezsuitarya|bou|n",
+                  "scores": {
+                    "kept": -1.021888,
+                    "previousVerse": -1.881252,
+                    "withGhostRepeat": -2.50633
+                  }
+                }
+              ]
+            },
+            "vs_0095_01.mp3": {
+              "sha256": "2b9655c873e5bf4c12ee13feed2e41736a8f4b0c8c8952d10a7af3b9c1a8a269",
+              "duration": 154.0,
+              "compared": [
+                {
+                  "start": 46.6,
+                  "publisherBands": [
+                    [
+                      0.238281,
+                      0.15227
+                    ],
+                    [
+                      46.397969,
+                      0.045599
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.013594,
+                    0.150275
+                  ]
+                },
+                {
+                  "start": 46.9,
+                  "publisherBands": [
+                    [
+                      0.26375,
+                      0.042097
+                    ],
+                    [
+                      46.385937,
+                      0.028819
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.0025,
+                    0.039916
+                  ]
+                },
+                {
+                  "start": 47.1,
+                  "publisherBands": [
+                    [
+                      0.232656,
+                      0.119229
+                    ],
+                    [
+                      46.414844,
+                      0.054725
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.016563,
+                    0.104541
+                  ]
+                },
+                {
+                  "start": 47.4,
+                  "publisherBands": [
+                    [
+                      0.249531,
+                      0.090886
+                    ],
+                    [
+                      46.387344,
+                      0.141435
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.004063,
+                    0.075824
+                  ]
+                },
+                {
+                  "start": 47.62,
+                  "publisherBands": [
+                    [
+                      0.248438,
+                      0.043404
+                    ],
+                    [
+                      46.425781,
+                      0.035617
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.010313,
+                    0.04538
+                  ]
+                },
+                {
+                  "start": 47.65,
+                  "publisherBands": [
+                    [
+                      0.248438,
+                      0.046389
+                    ],
+                    [
+                      46.387969,
+                      0.036986
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.015156,
+                    0.039529
+                  ]
+                },
+                {
+                  "start": 47.7,
+                  "publisherBands": [
+                    [
+                      0.252344,
+                      0.397223
+                    ],
+                    [
+                      46.40625,
+                      0.429733
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.000625,
+                    0.383592
+                  ]
+                },
+                {
+                  "start": 47.76,
+                  "publisherBands": [
+                    [
+                      0.234844,
+                      0.49933
+                    ],
+                    [
+                      46.389063,
+                      0.462591
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.017031,
+                    0.467667
+                  ]
+                },
+                {
+                  "start": 47.82,
+                  "publisherBands": [
+                    [
+                      0.243281,
+                      0.327998
+                    ],
+                    [
+                      46.397031,
+                      0.32184
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.008281,
+                    0.323021
+                  ]
+                },
+                {
+                  "start": 47.9,
+                  "publisherBands": [
+                    [
+                      0.231875,
+                      0.260603
+                    ],
+                    [
+                      46.385781,
+                      0.281065
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.004063,
+                    0.206598
+                  ]
+                },
+                {
+                  "start": 48.04,
+                  "publisherBands": [
+                    [
+                      0.235156,
+                      0.149331
+                    ],
+                    [
+                      46.388594,
+                      0.159078
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.017031,
+                    0.147428
+                  ]
+                },
+                {
+                  "start": 48.37,
+                  "publisherBands": [
+                    [
+                      0.231875,
+                      0.221371
+                    ],
+                    [
+                      46.409687,
+                      0.208703
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    0.003281,
+                    0.218767
+                  ]
+                },
+                {
+                  "start": 48.75,
+                  "publisherBands": [
+                    [
+                      0.243906,
+                      0.303557
+                    ],
+                    [
+                      46.398125,
+                      0.27799
+                    ]
+                  ],
+                  "defaultGameClock": [
+                    -0.007656,
+                    0.277619
+                  ]
+                }
+              ],
+              "vocalId": 143,
+              "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0095_01/vs_0095_01.mp3",
+              "vocalProbe": [
+                {
+                  "window": [
+                    46.8,
+                    50.46
+                  ],
+                  "greedy": "iradai|subete|wa|inanaiochikizuitarya|domo|no",
+                  "scores": {
+                    "kept": -0.857097,
+                    "previousVerse": -1.3357,
+                    "withGhostRepeat": -2.014511
+                  }
+                },
+                {
+                  "window": [
+                    47.75,
+                    50.39
+                  ],
+                  "greedy": "te|one|iranaiohikizuitarya|domom",
+                  "scores": {
+                    "kept": -1.303175,
+                    "previousVerse": -2.004289,
+                    "withGhostRepeat": -2.681309
+                  }
+                }
+              ]
+            }
+          },
+          "publisherPreviousVerseContrast": [
+            {
+              "window": [
+                46.8,
+                50.46
+              ],
+              "greedy": "iranai|subete|wa|iranaimigakiagetefu|jamana"
+            },
+            {
+              "window": [
+                47.75,
+                50.39
+              ],
+              "greedy": "te|wa|iranai|migakiageterujanaman"
+            }
+          ]
+        },
+        "displayRows": [
+          {
+            "row": 5,
+            "originalProjectIndex": 5,
+            "game": [
+              46.967698,
+              47.77
+            ],
+            "retainedDisplay": "いらない　全て",
+            "removedPrefix": "",
+            "removedSuffix": "はいらない　磨き上げてる邪魔な PRIDE"
+          },
+          {
+            "row": 6,
+            "originalProjectIndex": 14,
+            "game": [
+              47.77,
+              50.59525
+            ],
+            "retainedDisplay": "はいらない　怖気づいた野望の TRY",
+            "removedPrefix": "いらない　全て",
+            "removedSuffix": ""
+          }
+        ],
+        "wordUnitsAdded": 0,
+        "wordUnitsRemoved": 0,
+        "disposition": "两段按 QQ 原生第 11 行头部及第 28–29 行尾部对应实装。前次补入的所有原生逐字保留；裁去歌词底稿中属于完整版未保留的文字。 保留原项目正文、译文和索引，裁切后的两行使用原译的相应片段和现有分唱。",
+        "reviewedReading": "剪口后第一字为上一句「全て」的助词，读「わ」；原注音误把「怖気」拆读，改为「おじけ」。"
+      }
+    }
+  ]
+}

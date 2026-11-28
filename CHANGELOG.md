@@ -4,6 +4,11 @@
 
 ## 2026-11-28
 
+- 《QUEEN》用 GUMI 同录音卡拉字幕补齐 6 次「パパパパ」的 24 个逐字点。《Q》补回剪口后仍唱出的「ぱ」。《おこちゃま戦争》补入两段对白中的 9 个逐字点。[QUEEN](reports/word-timing-search-2026-11-28-native-0506-queen-adlibs.json) · [Q](reports/word-timing-search-2026-11-28-0539-0202-inline-voice-review.json) · [おこちゃま戦争](reports/word-timing-search-2026-11-28-0307-retained-short-phrases.json)
+- 《妄想感傷代償連盟》按同录音分色字幕补回剪口前的「あぁ」。尾段拟声继续保留原显示。[两段唱次核验](reports/word-timing-search-2026-11-28-native-0194-ah-adlibs.json)
+- 《威風堂々》核对六个实装音轨，裁去两行双语字幕中仅完整版保留的歌词，同步译文与注音。[剪口核验](reports/word-timing-search-2026-11-28-native-0095-kept-splice-words.json)
+- 延迟筛查补用明确匹配的游戏音源包，纳入缺少演唱版本编号的《イガク》和《アンヘル》。[延迟筛查](reports/lyric-delay-screen-2026-11-28.json)
+
 - 复核上一轮剩余的 7 首延迟候选。《Miku》《ミライ》《スノーマン》《悪徳のジャッジメント》《番凩》校准实装可确认的字词，《Flyer!》补回原生逐字中的 Wow，《ハジメテノオト》沿用剪口保留的首字时间。[Miku、ミライ、Flyer!](reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json) · [スノーマン、悪徳のジャッジメント](reports/word-timing-search-2026-11-28-0343-0348-residual-delay.json) · [番凩](reports/word-timing-search-2026-11-28-0403-connected-vocal-anchors.json) · [ハジメテノオト](reports/word-timing-search-2026-11-28-0470-game-cut-phase-exception.json)
 - 《いーあるふぁんくらぶ》按原生逐字和实装人声补回开场地名及「你好漢語」。《おこちゃま戦争》用双声部卡拉字幕还原重叠的对白词点。《ちがう!!!》补上两处能与实装对应的喊声。[いーあるふぁんくらぶ](reports/word-timing-search-2026-11-28-native-0174-published-vocal-stems.json) · [おこちゃま戦争](reports/word-timing-search-2026-11-28-0307-simultaneous-dialogue-wipes.json) · [ちがう!!!](reports/word-timing-search-2026-11-28-0475-shout-and-backing-wipes.json)
 - 《YY》补齐 14 行的括号应答和合唱，《キャットフード》补齐 5 行中的回唱、剪口哼唱和片假名词尾。[两首实装字幕核验](reports/word-timing-search-2026-11-28-0266-0530-intraline-ass.json)
