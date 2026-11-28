@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-28",
+  "scope": "レグルス（REMIX）三个原唱片段的实装逐字延迟复核。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 777,
+      "title": "レグルス（REMIX）",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "no_delay_confirmed",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "470640538",
+              "title": "レグルス",
+              "artists": [
+                "ゆうゆ",
+                "鏡音リン"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003LZVyR4Krnk7",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "decision": "existing_native_units_retained",
+              "evidence": "reports/word-timing-search-2026-11-19-0777-0796.json",
+              "reason": "继续使用本仓库已存的原唱 QRC。实装与创作者混音分三段对应原唱，局部相位随混音速度与剪接变化。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "レグルス（REMIX） NgDAc8F4yEA 作者视频 ja 手动字幕",
+              "status": "empty_subtitle_tracks_for_requested_language",
+              "candidateIds": [
+                "NgDAc8F4yEA"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "NgDAc8F4yEA",
+              "title": "レグルス（REMIX）",
+              "artists": [
+                "ゆうゆ",
+                "鏡音リン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=NgDAc8F4yEA",
+              "format": "作者混音 Opus 音轨",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "963aee6e1ad40ee9eb6041c66004f1a729df9ad29dc323a7c52975009a70afd0",
+              "decision": "same_game_recording_audio_control",
+              "evidence": "reports/evidence/new-songs-2026-11-19-alignment.json",
+              "reason": "音轨用于分段对照。重新请求日语手动字幕，视频提取成功，同次响应无请求的字幕轨。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "1688a72da0aad3a61e639dc9f17223098c7acb8f70e1cb7dd729bddd6787f0ba",
+        "playbackAfterSha256": "1688a72da0aad3a61e639dc9f17223098c7acb8f70e1cb7dd729bddd6787f0ba",
+        "vocalId": 1334,
+        "assetbundle": "vs_0777_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0777_01/vs_0777_01.mp3",
+        "gameAudioSha256": "fb0cf397ccc876484ee24f2403d68431ea960b2de72c97bb25b5749228c41330",
+        "previousEvidence": [
+          "reports/evidence/new-songs-2026-11-19-alignment.json",
+          "reports/word-timing-search-2026-11-19-0777-0796.json"
+        ],
+        "priorSourceControl": {
+          "gameMinusRemixSeconds": 8.916667,
+          "sameMixedRecordingComparedAt": 74,
+          "sections": [
+            {
+              "rows": [
+                0,
+                11
+              ],
+              "originalVideoFromRemix": [
+                1.027303473,
+                0.1187543147
+              ]
+            },
+            {
+              "rows": [
+                12,
+                12
+              ],
+              "originalVideoFromRemix": [
+                1.02820519,
+                13.189640909
+              ]
+            },
+            {
+              "rows": [
+                13,
+                18
+              ],
+              "originalVideoFromRemix": [
+                1.0272657,
+                41.22030863
+              ]
+            }
+          ],
+          "releasedOriginalAlbumMinusOriginalVideoSeconds": 0.2725
+        },
+        "directReview": {
+          "method": "实装、作者同混音与该混音声部分离，三路同一游戏时钟。按相邻歌词上下文复核 CTC 词头，低置信词头仅作候选，结合下一可辨音素及既有切点。",
+          "demucsRemixVoiceSha256": "b1988e7a2bb019a76ccab6d5d773ee3610200a64b2d8e77620330d91a62de180",
+          "onsetUnits": [
+            "game_seconds",
+            "first_phoneme_confidence"
+          ],
+          "firstWords": [
+            {
+              "row": 0,
+              "nativeFirst": 25.455,
+              "romanizedLead": "madoi",
+              "game": [
+                25.3375,
+                0.676
+              ],
+              "remix": [
+                25.3575,
+                0.632
+              ],
+              "remix_vocals": [
+                25.3375,
+                0.402
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 1,
+              "nativeFirst": 31.729,
+              "romanizedLead": "furezu",
+              "game": [
+                31.7775,
+                0.003
+              ],
+              "remix": [
+                31.8175,
+                0.001
+              ],
+              "remix_vocals": [
+                30.5975,
+                0.015
+              ],
+              "disposition": "首音素模型把握较低；可辨的后续辅音/元音没有整行落后的证据。"
+            },
+            {
+              "row": 2,
+              "nativeFirst": 37.716,
+              "romanizedLead": "sou",
+              "game": [
+                38.0375,
+                0.137
+              ],
+              "remix": [
+                38.0175,
+                0.001
+              ],
+              "remix_vocals": [
+                38.1575,
+                0.002
+              ],
+              "disposition": "首音素模型把握较低；可辨的后续辅音/元音没有整行落后的证据。"
+            },
+            {
+              "row": 3,
+              "nativeFirst": 40.93,
+              "romanizedLead": "nando",
+              "game": [
+                40.2925,
+                0.189
+              ],
+              "remix": [
+                40.2925,
+                0.047
+              ],
+              "remix_vocals": [
+                40.2925,
+                0.004
+              ],
+              "disposition": "首词落在强制对齐片段的最左可用帧，后续可辨的 mae 与现有 QRC 相邻单元对应；不以这一帧提前整行。"
+            },
+            {
+              "row": 4,
+              "nativeFirst": 44.14,
+              "romanizedLead": "mou",
+              "game": [
+                44.1925,
+                0.246
+              ],
+              "remix": [
+                44.1725,
+                0.735
+              ],
+              "remix_vocals": [
+                44.1125,
+                0.64
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 5,
+              "nativeFirst": 50.144,
+              "romanizedLead": "itsuka",
+              "game": [
+                50.1725,
+                0.828
+              ],
+              "remix": [
+                50.1725,
+                0.806
+              ],
+              "remix_vocals": [
+                50.1925,
+                0.559
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 6,
+              "nativeFirst": 53.423,
+              "romanizedLead": "ano",
+              "game": [
+                53.4855,
+                0.687
+              ],
+              "remix": [
+                53.4855,
+                0.876
+              ],
+              "remix_vocals": [
+                52.7855,
+                0.005
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 7,
+              "nativeFirst": 59.949,
+              "romanizedLead": "hitomi",
+              "game": [
+                59.9855,
+                0.693
+              ],
+              "remix": [
+                59.9655,
+                0.794
+              ],
+              "remix_vocals": [
+                59.9655,
+                0.546
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 8,
+              "nativeFirst": 63.206,
+              "romanizedLead": "onegai",
+              "game": [
+                63.1855,
+                0.748
+              ],
+              "remix": [
+                63.1855,
+                0.854
+              ],
+              "remix_vocals": [
+                63.1255,
+                0.637
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 9,
+              "nativeFirst": 66.421,
+              "romanizedLead": "kuragari",
+              "game": [
+                66.4635,
+                0.025
+              ],
+              "remix": [
+                66.3835,
+                0.577
+              ],
+              "remix_vocals": [
+                66.3835,
+                0.557
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 10,
+              "nativeFirst": 72.544,
+              "romanizedLead": "negai",
+              "game": [
+                72.5635,
+                0.777
+              ],
+              "remix": [
+                72.5835,
+                0.719
+              ],
+              "remix_vocals": [
+                72.6035,
+                0.671
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 11,
+              "nativeFirst": 79.352,
+              "romanizedLead": "tooku",
+              "game": [
+                79.3835,
+                0.561
+              ],
+              "remix": [
+                79.3835,
+                0.562
+              ],
+              "remix_vocals": [
+                79.4035,
+                0.014
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 12,
+              "nativeFirst": 96.63,
+              "romanizedLead": "soko",
+              "game": [
+                96.7725,
+                0.07
+              ],
+              "remix": [
+                96.7525,
+                0.384
+              ],
+              "remix_vocals": [
+                96.7725,
+                0.231
+              ],
+              "disposition": "首音素模型把握较低；可辨的后续辅音/元音没有整行落后的证据。"
+            },
+            {
+              "row": 13,
+              "nativeFirst": 114.456,
+              "romanizedLead": "ano",
+              "game": [
+                114.3585,
+                0.751
+              ],
+              "remix": [
+                114.3785,
+                0.636
+              ],
+              "remix_vocals": [
+                114.3385,
+                0.724
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 14,
+              "nativeFirst": 120.793,
+              "romanizedLead": "hitomi",
+              "game": [
+                120.7785,
+                0.625
+              ],
+              "remix": [
+                120.7785,
+                0.621
+              ],
+              "remix_vocals": [
+                120.7385,
+                0.607
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 15,
+              "nativeFirst": 127.263,
+              "romanizedLead": "kuragari",
+              "game": [
+                127.1785,
+                0.479
+              ],
+              "remix": [
+                127.1985,
+                0.624
+              ],
+              "remix_vocals": [
+                127.0985,
+                0.632
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 16,
+              "nativeFirst": 133.345,
+              "romanizedLead": "negai",
+              "game": [
+                133.3875,
+                0.706
+              ],
+              "remix": [
+                133.3875,
+                0.612
+              ],
+              "remix_vocals": [
+                133.3875,
+                0.689
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 17,
+              "nativeFirst": 140.151,
+              "romanizedLead": "tooku",
+              "game": [
+                140.2475,
+                0.051
+              ],
+              "remix": [
+                140.2075,
+                0.119
+              ],
+              "remix_vocals": [
+                140.1275,
+                0.0
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            },
+            {
+              "row": 18,
+              "nativeFirst": 143.166,
+              "romanizedLead": "ten",
+              "game": [
+                143.2075,
+                0.314
+              ],
+              "remix": [
+                143.2075,
+                0.457
+              ],
+              "remix_vocals": [
+                143.1875,
+                0.317
+              ],
+              "disposition": "保持已映射的原生逐字。"
+            }
+          ],
+          "stableAllThreeMixes": [
+            {
+              "row": 0,
+              "oldMinusAllThreeMedianSeconds": 0.1175
+            },
+            {
+              "row": 4,
+              "oldMinusAllThreeMedianSeconds": -0.0325
+            },
+            {
+              "row": 5,
+              "oldMinusAllThreeMedianSeconds": -0.0285
+            },
+            {
+              "row": 7,
+              "oldMinusAllThreeMedianSeconds": -0.0165
+            },
+            {
+              "row": 8,
+              "oldMinusAllThreeMedianSeconds": 0.0205
+            },
+            {
+              "row": 10,
+              "oldMinusAllThreeMedianSeconds": -0.0395
+            },
+            {
+              "row": 13,
+              "oldMinusAllThreeMedianSeconds": 0.0975
+            },
+            {
+              "row": 14,
+              "oldMinusAllThreeMedianSeconds": 0.0145
+            },
+            {
+              "row": 15,
+              "oldMinusAllThreeMedianSeconds": 0.0845
+            },
+            {
+              "row": 16,
+              "oldMinusAllThreeMedianSeconds": -0.0425
+            },
+            {
+              "row": 18,
+              "oldMinusAllThreeMedianSeconds": -0.0415
+            }
+          ],
+          "existingCoverage": {
+            "rows": 19,
+            "wordUnits": 276
+          }
+        },
+        "decision": "已核对三个配速片段，包括中间独立短句、最后副歌承接与首段低置信词头。可稳定区分的起音在逐字标签前后自然分布；短句偏早候选和被上下文截断的帧均不能证明现有逐字整体偏晚。保持原来的三段映射。"
+      }
+    }
+  ]
+}

@@ -4,6 +4,10 @@
 
 ## 2026-11-28
 
+- 《ジグソーパズル》用实装和同录音的声乐谱校准两句，补回「の模様」「ジグザグザグ」等保留唱词。《スロウライト》用作者原唱和伴奏复核，补回「鏡」及末遍 Fly。[ジグソーパズル](reports/word-timing-search-2026-11-28-0796-intraline-score-delay.json) · [スロウライト](reports/word-timing-search-2026-11-28-0826-physical-lead-words.json)
+- 《Ribbon》按实装、同录音发行和作者分轨校准 17 行，句首提前约 0.26–0.81 秒。复核《Brand New Day》《イガク》《とうほう☆ワンダーランド》和《レグルス（REMIX）》的候选，沿用现有逐字。[Ribbon](reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json) · [延迟筛查](reports/lyric-delay-screen-2026-11-28.json)
+- 《アンヘル》校准两段连唱的 7 个句首及两个相邻尾字，其中三次「無い」分别对应各自的实际发声。[アンヘル](reports/word-timing-search-2026-11-28-0562-direct-audio-delay.json)
+
 - 《QUEEN》用 GUMI 同录音卡拉字幕补齐 6 次「パパパパ」的 24 个逐字点。《Q》补回剪口后仍唱出的「ぱ」。《おこちゃま戦争》补入两段对白中的 9 个逐字点。[QUEEN](reports/word-timing-search-2026-11-28-native-0506-queen-adlibs.json) · [Q](reports/word-timing-search-2026-11-28-0539-0202-inline-voice-review.json) · [おこちゃま戦争](reports/word-timing-search-2026-11-28-0307-retained-short-phrases.json)
 - 《妄想感傷代償連盟》按同录音分色字幕补回剪口前的「あぁ」。尾段拟声继续保留原显示。[两段唱次核验](reports/word-timing-search-2026-11-28-native-0194-ah-adlibs.json)
 - 《威風堂々》核对六个实装音轨，裁去两行双语字幕中仅完整版保留的歌词，同步译文与注音。[剪口核验](reports/word-timing-search-2026-11-28-native-0095-kept-splice-words.json)

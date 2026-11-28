@@ -1,0 +1,866 @@
+{
+  "date": "2026-11-28",
+  "scope": "用片内原始音频、作者正式 MV 与横滨出库的 QRC 复核イガク全曲的歌词延迟。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 515,
+      "title": "イガク",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "no_delay_confirmed",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "475092142",
+              "title": "イガク (医学)",
+              "artists": [
+                "原口沙輔"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0017iX753jIu0L",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/source-only/0515/evidence/source.native-words.json",
+              "rawSha256": "69767af7f9665ce9e184fb323dac5c6aa09a102f2ec4b98e640efb217ae5fd97",
+              "rawProviderEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/source-only/0515/evidence/515-QQ-475092142.json",
+              "rawProviderSha256": "343f6d8ecff1bb9d0fd8b2be8ce38e35bd9785569d51553b6824906379155fc0",
+              "decision": "existing_native_units_retained",
+              "reason": "当前 371 个原生词单位的两端逐一对应原始 QRC；实装与官方音频对照未发现可重映射的晚唱段。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "イガク 原口沙輔 重音テト official F38EuG2dAyM",
+              "status": "ok",
+              "candidateIds": [
+                "F38EuG2dAyM"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "F38EuG2dAyM",
+              "title": "イガク - 重音テト",
+              "artists": [
+                "原口沙輔",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=F38EuG2dAyM",
+              "format": "作者 MV Opus 音轨",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "a01a3478daba0cda0d5941557c2a78e27fffe00a5fa69246cb02eee5de577c24",
+              "decision": "same_recording_full_song_timing_control",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json",
+              "reason": "本次读取 MV 音轨，与实装做人声时间及全曲波形比对；四次字形和短促发声的证据见此前记录。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "3c70ce69c0a2a1bf6b51c546810fc2dd2b1f908d740fd9816f9fbd1f7d24c19c",
+        "playbackAfterSha256": "3c70ce69c0a2a1bf6b51c546810fc2dd2b1f908d740fd9816f9fbd1f7d24c19c",
+        "vocalId": 1072,
+        "assetbundle": "vs_0515_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0515_01/vs_0515_01.mp3",
+        "gameAudioSha256": "b9b6c38813a2425e1b08e04db868dd062f961bd7c2e3561201fcb9188b4c6e7d",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0439-0515-vocal-events.json",
+          "reports/start-calibration-2026-11.json"
+        ],
+        "archivedCutMap": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/source-only/0515/evidence/cut-map.json",
+        "archivedProjection": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/source-only/0515/game.words.json",
+        "nativeProjectionChecks": {
+          "qqWordUnits": 371,
+          "physicallyAuditedMVCalls": 4,
+          "unenhancedProjectionPunctuationOrSpaceUnits": 20
+        },
+        "waveformComparison": {
+          "sampleRate": 3200,
+          "windowSeconds": 3,
+          "hopSeconds": 1,
+          "sourceMinusGameSeconds": -8.97875,
+          "n": 118,
+          "firstLastWindowStart": [
+            9.0,
+            126.0
+          ],
+          "medianCorrelation": 0.974288
+        },
+        "method": "使用实装与作者 MV 在同一实装坐标的独立解码 PCM，分别做 16 kHz 日语音素强制对齐。重复上下文窗口，优先保留前一句也在同窗的定位。估计只用于校验，保留现有的原生高亮时间。",
+        "onsetSummary": {
+          "medianPlaybackFirstUnitMinusEstimatedFirstPhoneSeconds": -0.0705,
+          "minMaxSeconds": [
+            -0.1705,
+            0.0723
+          ],
+          "sampledSungRows": 38,
+          "separatelyMeasuredCalls": 4
+        },
+        "playbackRows": [
+          {
+            "row": 0,
+            "displayedFirstUnitSecond": 21.69,
+            "nativeQrcUnitsMatched": 0,
+            "physicalGameAudioInterval": [
+              21.69,
+              21.842
+            ]
+          },
+          {
+            "row": 1,
+            "displayedFirstUnitSecond": 22.14475,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "gameFirstPhone": 22.0825,
+              "mvMappedFirstPhone": 22.0625,
+              "firstThreePosteriorMean": [
+                0.21,
+                0.195
+              ]
+            }
+          },
+          {
+            "row": 2,
+            "displayedFirstUnitSecond": 24.79275,
+            "nativeQrcUnitsMatched": 6,
+            "comparison": {
+              "rows": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "gameFirstPhone": 24.8825,
+              "mvMappedFirstPhone": 24.8825,
+              "firstThreePosteriorMean": [
+                0.537,
+                0.526
+              ]
+            }
+          },
+          {
+            "row": 3,
+            "displayedFirstUnitSecond": 27.60275,
+            "nativeQrcUnitsMatched": 6,
+            "comparison": {
+              "rows": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "gameFirstPhone": 27.7825,
+              "mvMappedFirstPhone": 27.7225,
+              "firstThreePosteriorMean": [
+                0.561,
+                0.569
+              ]
+            }
+          },
+          {
+            "row": 4,
+            "displayedFirstUnitSecond": 30.36975,
+            "nativeQrcUnitsMatched": 10,
+            "comparison": {
+              "rows": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "gameFirstPhone": 30.3352,
+              "mvMappedFirstPhone": 30.3352,
+              "firstThreePosteriorMean": [
+                0.909,
+                0.895
+              ]
+            }
+          },
+          {
+            "row": 5,
+            "displayedFirstUnitSecond": 33.18675,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "gameFirstPhone": 33.3552,
+              "mvMappedFirstPhone": 33.3552,
+              "firstThreePosteriorMean": [
+                0.384,
+                0.29
+              ]
+            }
+          },
+          {
+            "row": 6,
+            "displayedFirstUnitSecond": 36.06875,
+            "nativeQrcUnitsMatched": 6,
+            "comparison": {
+              "rows": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "gameFirstPhone": 36.1752,
+              "mvMappedFirstPhone": 36.1752,
+              "firstThreePosteriorMean": [
+                0.587,
+                0.522
+              ]
+            }
+          },
+          {
+            "row": 7,
+            "displayedFirstUnitSecond": 38.96975,
+            "nativeQrcUnitsMatched": 13,
+            "comparison": {
+              "rows": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "gameFirstPhone": 38.9993,
+              "mvMappedFirstPhone": 38.9993,
+              "firstThreePosteriorMean": [
+                0.489,
+                0.569
+              ]
+            }
+          },
+          {
+            "row": 8,
+            "displayedFirstUnitSecond": 44.278,
+            "nativeQrcUnitsMatched": 0,
+            "physicalGameAudioInterval": [
+              44.278,
+              44.431
+            ]
+          },
+          {
+            "row": 9,
+            "displayedFirstUnitSecond": 44.56275,
+            "nativeQrcUnitsMatched": 13,
+            "comparison": {
+              "rows": [
+                6,
+                7,
+                8,
+                9
+              ],
+              "gameFirstPhone": 44.6412,
+              "mvMappedFirstPhone": 44.6412,
+              "firstThreePosteriorMean": [
+                0.635,
+                0.479
+              ]
+            }
+          },
+          {
+            "row": 10,
+            "displayedFirstUnitSecond": 47.43075,
+            "nativeQrcUnitsMatched": 15,
+            "comparison": {
+              "rows": [
+                9,
+                10,
+                11,
+                12
+              ],
+              "gameFirstPhone": 47.4552,
+              "mvMappedFirstPhone": 47.4552,
+              "firstThreePosteriorMean": [
+                0.641,
+                0.655
+              ]
+            }
+          },
+          {
+            "row": 11,
+            "displayedFirstUnitSecond": 51.28475,
+            "nativeQrcUnitsMatched": 12,
+            "comparison": {
+              "rows": [
+                9,
+                10,
+                11,
+                12
+              ],
+              "gameFirstPhone": 51.3552,
+              "mvMappedFirstPhone": 51.3552,
+              "firstThreePosteriorMean": [
+                0.365,
+                0.38
+              ]
+            }
+          },
+          {
+            "row": 12,
+            "displayedFirstUnitSecond": 55.572,
+            "nativeQrcUnitsMatched": 0,
+            "physicalGameAudioInterval": [
+              55.572,
+              55.717
+            ]
+          },
+          {
+            "row": 13,
+            "displayedFirstUnitSecond": 55.93475,
+            "nativeQrcUnitsMatched": 12,
+            "comparison": {
+              "rows": [
+                10,
+                11,
+                12,
+                13
+              ],
+              "gameFirstPhone": 55.9633,
+              "mvMappedFirstPhone": 55.9832,
+              "firstThreePosteriorMean": [
+                0.429,
+                0.433
+              ]
+            }
+          },
+          {
+            "row": 14,
+            "displayedFirstUnitSecond": 58.65475,
+            "nativeQrcUnitsMatched": 10,
+            "comparison": {
+              "rows": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "gameFirstPhone": 58.7645,
+              "mvMappedFirstPhone": 58.7645,
+              "firstThreePosteriorMean": [
+                0.558,
+                0.674
+              ]
+            }
+          },
+          {
+            "row": 15,
+            "displayedFirstUnitSecond": 61.49675,
+            "nativeQrcUnitsMatched": 11,
+            "comparison": {
+              "rows": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "gameFirstPhone": 61.5845,
+              "mvMappedFirstPhone": 61.5845,
+              "firstThreePosteriorMean": [
+                0.216,
+                0.315
+              ]
+            }
+          },
+          {
+            "row": 16,
+            "displayedFirstUnitSecond": 63.99875,
+            "nativeQrcUnitsMatched": 13,
+            "comparison": {
+              "rows": [
+                15,
+                16,
+                17,
+                18
+              ],
+              "gameFirstPhone": 64.0692,
+              "mvMappedFirstPhone": 64.0692,
+              "firstThreePosteriorMean": [
+                0.226,
+                0.272
+              ]
+            }
+          },
+          {
+            "row": 17,
+            "displayedFirstUnitSecond": 65.40675,
+            "nativeQrcUnitsMatched": 11,
+            "comparison": {
+              "rows": [
+                15,
+                16,
+                17,
+                18
+              ],
+              "gameFirstPhone": 65.4693,
+              "mvMappedFirstPhone": 65.4693,
+              "firstThreePosteriorMean": [
+                0.115,
+                0.166
+              ]
+            }
+          },
+          {
+            "row": 18,
+            "displayedFirstUnitSecond": 67.12975,
+            "nativeQrcUnitsMatched": 12,
+            "comparison": {
+              "rows": [
+                15,
+                16,
+                17,
+                18
+              ],
+              "gameFirstPhone": 67.2493,
+              "mvMappedFirstPhone": 67.2493,
+              "firstThreePosteriorMean": [
+                0.19,
+                0.211
+              ]
+            }
+          },
+          {
+            "row": 19,
+            "displayedFirstUnitSecond": 69.92175,
+            "nativeQrcUnitsMatched": 10,
+            "comparison": {
+              "rows": [
+                18,
+                19,
+                20,
+                21
+              ],
+              "gameFirstPhone": 70.1022,
+              "mvMappedFirstPhone": 70.0823,
+              "firstThreePosteriorMean": [
+                0.44,
+                0.499
+              ]
+            }
+          },
+          {
+            "row": 20,
+            "displayedFirstUnitSecond": 72.80275,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                18,
+                19,
+                20,
+                21
+              ],
+              "gameFirstPhone": 72.9223,
+              "mvMappedFirstPhone": 72.9022,
+              "firstThreePosteriorMean": [
+                0.34,
+                0.232
+              ]
+            }
+          },
+          {
+            "row": 21,
+            "displayedFirstUnitSecond": 75.32175,
+            "nativeQrcUnitsMatched": 11,
+            "comparison": {
+              "rows": [
+                18,
+                19,
+                20,
+                21
+              ],
+              "gameFirstPhone": 75.3822,
+              "mvMappedFirstPhone": 75.3623,
+              "firstThreePosteriorMean": [
+                0.214,
+                0.284
+              ]
+            }
+          },
+          {
+            "row": 22,
+            "displayedFirstUnitSecond": 76.65475,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                21,
+                22,
+                23
+              ],
+              "gameFirstPhone": 76.7742,
+              "mvMappedFirstPhone": 76.7742,
+              "firstThreePosteriorMean": [
+                0.289,
+                0.311
+              ]
+            }
+          },
+          {
+            "row": 23,
+            "displayedFirstUnitSecond": 78.14875,
+            "nativeQrcUnitsMatched": 4,
+            "comparison": {
+              "rows": [
+                21,
+                22,
+                23
+              ],
+              "gameFirstPhone": 78.1543,
+              "mvMappedFirstPhone": 78.1543,
+              "firstThreePosteriorMean": [
+                0.554,
+                0.557
+              ]
+            }
+          },
+          {
+            "row": 24,
+            "displayedFirstUnitSecond": 89.455,
+            "nativeQrcUnitsMatched": 0,
+            "physicalGameAudioInterval": [
+              89.455,
+              89.6
+            ]
+          },
+          {
+            "row": 25,
+            "displayedFirstUnitSecond": 89.85875,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                24,
+                25,
+                26
+              ],
+              "gameFirstPhone": 89.8125,
+              "mvMappedFirstPhone": 89.8125,
+              "firstThreePosteriorMean": [
+                0.209,
+                0.236
+              ]
+            }
+          },
+          {
+            "row": 26,
+            "displayedFirstUnitSecond": 92.59475,
+            "nativeQrcUnitsMatched": 6,
+            "comparison": {
+              "rows": [
+                24,
+                25,
+                26
+              ],
+              "gameFirstPhone": 92.7125,
+              "mvMappedFirstPhone": 92.6925,
+              "firstThreePosteriorMean": [
+                0.75,
+                0.623
+              ]
+            }
+          },
+          {
+            "row": 27,
+            "displayedFirstUnitSecond": 94.82975,
+            "nativeQrcUnitsMatched": 8,
+            "comparison": {
+              "rows": [
+                24,
+                25,
+                26,
+                27
+              ],
+              "gameFirstPhone": 94.9675,
+              "mvMappedFirstPhone": 94.9475,
+              "firstThreePosteriorMean": [
+                0.293,
+                0.349
+              ]
+            }
+          },
+          {
+            "row": 28,
+            "displayedFirstUnitSecond": 95.54475,
+            "nativeQrcUnitsMatched": 8,
+            "comparison": {
+              "rows": [
+                27,
+                28,
+                29,
+                30
+              ],
+              "gameFirstPhone": 95.4822,
+              "mvMappedFirstPhone": 95.4822,
+              "firstThreePosteriorMean": [
+                0.102,
+                0.2
+              ]
+            }
+          },
+          {
+            "row": 29,
+            "displayedFirstUnitSecond": 96.76475,
+            "nativeQrcUnitsMatched": 8,
+            "comparison": {
+              "rows": [
+                27,
+                28,
+                29,
+                30
+              ],
+              "gameFirstPhone": 96.7023,
+              "mvMappedFirstPhone": 96.7023,
+              "firstThreePosteriorMean": [
+                0.341,
+                0.353
+              ]
+            }
+          },
+          {
+            "row": 30,
+            "displayedFirstUnitSecond": 97.98575,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                27,
+                28,
+                29,
+                30
+              ],
+              "gameFirstPhone": 98.0623,
+              "mvMappedFirstPhone": 98.0623,
+              "firstThreePosteriorMean": [
+                0.506,
+                0.514
+              ]
+            }
+          },
+          {
+            "row": 31,
+            "displayedFirstUnitSecond": 102.49275,
+            "nativeQrcUnitsMatched": 12,
+            "comparison": {
+              "rows": [
+                30,
+                31,
+                32,
+                33
+              ],
+              "gameFirstPhone": 102.5383,
+              "mvMappedFirstPhone": 102.5383,
+              "firstThreePosteriorMean": [
+                0.239,
+                0.225
+              ]
+            }
+          },
+          {
+            "row": 32,
+            "displayedFirstUnitSecond": 105.26075,
+            "nativeQrcUnitsMatched": 10,
+            "comparison": {
+              "rows": [
+                30,
+                31,
+                32,
+                33
+              ],
+              "gameFirstPhone": 105.3782,
+              "mvMappedFirstPhone": 105.3383,
+              "firstThreePosteriorMean": [
+                0.115,
+                0.167
+              ]
+            }
+          },
+          {
+            "row": 33,
+            "displayedFirstUnitSecond": 108.13075,
+            "nativeQrcUnitsMatched": 11,
+            "comparison": {
+              "rows": [
+                30,
+                31,
+                32,
+                33
+              ],
+              "gameFirstPhone": 108.1983,
+              "mvMappedFirstPhone": 108.1983,
+              "firstThreePosteriorMean": [
+                0.324,
+                0.296
+              ]
+            }
+          },
+          {
+            "row": 34,
+            "displayedFirstUnitSecond": 110.56975,
+            "nativeQrcUnitsMatched": 13,
+            "comparison": {
+              "rows": [
+                33,
+                34,
+                35,
+                36
+              ],
+              "gameFirstPhone": 110.6633,
+              "mvMappedFirstPhone": 110.6432,
+              "firstThreePosteriorMean": [
+                0.213,
+                0.337
+              ]
+            }
+          },
+          {
+            "row": 35,
+            "displayedFirstUnitSecond": 112.04975,
+            "nativeQrcUnitsMatched": 11,
+            "comparison": {
+              "rows": [
+                33,
+                34,
+                35,
+                36
+              ],
+              "gameFirstPhone": 112.1033,
+              "mvMappedFirstPhone": 112.0833,
+              "firstThreePosteriorMean": [
+                0.187,
+                0.192
+              ]
+            }
+          },
+          {
+            "row": 36,
+            "displayedFirstUnitSecond": 113.94875,
+            "nativeQrcUnitsMatched": 11,
+            "comparison": {
+              "rows": [
+                36,
+                37,
+                38,
+                39
+              ],
+              "gameFirstPhone": 113.8812,
+              "mvMappedFirstPhone": 113.8812,
+              "firstThreePosteriorMean": [
+                0.257,
+                0.276
+              ]
+            }
+          },
+          {
+            "row": 37,
+            "displayedFirstUnitSecond": 116.74775,
+            "nativeQrcUnitsMatched": 8,
+            "comparison": {
+              "rows": [
+                36,
+                37,
+                38,
+                39
+              ],
+              "gameFirstPhone": 116.8413,
+              "mvMappedFirstPhone": 116.8213,
+              "firstThreePosteriorMean": [
+                0.472,
+                0.562
+              ]
+            }
+          },
+          {
+            "row": 38,
+            "displayedFirstUnitSecond": 119.53975,
+            "nativeQrcUnitsMatched": 9,
+            "comparison": {
+              "rows": [
+                36,
+                37,
+                38,
+                39
+              ],
+              "gameFirstPhone": 119.5012,
+              "mvMappedFirstPhone": 119.5012,
+              "firstThreePosteriorMean": [
+                0.113,
+                0.125
+              ]
+            }
+          },
+          {
+            "row": 39,
+            "displayedFirstUnitSecond": 121.87075,
+            "nativeQrcUnitsMatched": 13,
+            "comparison": {
+              "rows": [
+                38,
+                39,
+                40,
+                41
+              ],
+              "gameFirstPhone": 121.9523,
+              "mvMappedFirstPhone": 121.9523,
+              "firstThreePosteriorMean": [
+                0.178,
+                0.174
+              ]
+            }
+          },
+          {
+            "row": 40,
+            "displayedFirstUnitSecond": 123.32275,
+            "nativeQrcUnitsMatched": 10,
+            "comparison": {
+              "rows": [
+                39,
+                40,
+                41
+              ],
+              "gameFirstPhone": 123.3632,
+              "mvMappedFirstPhone": 123.3632,
+              "firstThreePosteriorMean": [
+                0.436,
+                0.373
+              ]
+            }
+          },
+          {
+            "row": 41,
+            "displayedFirstUnitSecond": 124.79475,
+            "nativeQrcUnitsMatched": 4,
+            "comparison": {
+              "rows": [
+                38,
+                39,
+                40,
+                41
+              ],
+              "gameFirstPhone": 124.7523,
+              "mvMappedFirstPhone": 124.7523,
+              "firstThreePosteriorMean": [
+                0.659,
+                0.669
+              ]
+            }
+          }
+        ],
+        "decision": "未发现整曲、整段或大于 0.2 秒且跨上下文可复验的局部晚点。第 15、21、30、38 行把该行放在模型窗口首行时出现约 0.3–0.4 秒的假早首音，保留前一句时消失；首音后的连续音节也不支持提前。四次「ユ！」使用已复测的实装声音边界，原轴保留。"
+      }
+    }
+  ]
+}

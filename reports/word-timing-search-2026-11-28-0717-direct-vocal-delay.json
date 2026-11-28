@@ -1,0 +1,3302 @@
+{
+  "date": "2026-11-28",
+  "scope": "Ribbon 同唱实装与作者多轨复核并校准全段逐句及原生逐字。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 717,
+      "title": "Ribbon",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "clock_corrected",
+      "providers": {
+        "kugou": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "784999934",
+              "title": "Ribbon",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://lyrics.kugou.com/search?keyword=Ribbon+sabio&man=yes&client=pc&duration=223000&ver=1",
+              "format": "KRC",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "sha256": "fff631dd97896c15c9d1d331290fc3b5fd2b204ef1f9bae5302e032af56d160a",
+              "decision": "retimed_existing_native_units",
+              "evidence": "reports/word-timing-search-2026-11-27-native-0603-0717-0759-playable.json",
+              "reason": "同唱原生词单位继续沿用。歌词源通用時計映射后依然有分布不均的延迟，复核并校准局部词头。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [
+            {
+              "query": "Ribbon sabio _a-eNWjvw1g 手动日语字幕",
+              "status": "ok",
+              "candidateIds": [
+                "_a-eNWjvw1g",
+                "Pb75Uj0euew"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "_a-eNWjvw1g",
+              "title": "Ribbon feat. 重音テト",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=_a-eNWjvw1g",
+              "format": "日语 JSON3 字幕",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "only_line_level_caption",
+              "reason": "手动日文字幕仅有行时间，没有逐字偏移。",
+              "sha256": "c9deddf5475d4ad93f00ceca8283f2c2a6a1274902a15352813c27c3471fa877",
+              "evidence": "reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json"
+            },
+            {
+              "id": "Pb75Uj0euew",
+              "title": "Ribbon",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=Pb75Uj0euew",
+              "format": "正式单曲音轨",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "same_recording_audio_control",
+              "reason": "正式单曲录音与游戏人声波形同相，转换到实装时钟。",
+              "sha256": "ba8169776bfd1a1b5775f4a13bdedfb7c2bfb23209d4daf3e8187b467903dbe2",
+              "evidence": "reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json"
+            }
+          ]
+        },
+        "creator_drive": {
+          "queries": [
+            {
+              "query": "作者公开伴奏 https://x.gd/Byt9R 内的三组分轨及 Vocal_Synth_MIDI",
+              "status": "ok",
+              "candidateIds": [
+                "12yQu-s9UekMW10jEaPy90PsXF3RD1-Tn",
+                "1jy0cWFyiL4cveR8RqyS3wsANbWuaz2Li",
+                "1NGC-8CLiviP_zSvUjDuJoHMDUbR8zMit",
+                "1uzfehC4OsefpPLx2sS0HM0pwTZQ44x3T"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "12yQu-s9UekMW10jEaPy90PsXF3RD1-Tn",
+              "title": "WithOutMain_Vo_All_Stem.wav",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://drive.google.com/file/d/12yQu-s9UekMW10jEaPy90PsXF3RD1-Tn/view",
+              "format": "48 kHz 立体声 WAV",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "accompaniment_cancellation_reference",
+              "reason": "核对作者伴奏工程与正式单曲、实装的采样相位后，拟合并扣除伴奏。",
+              "sha256": "9af7922a25adfe2f5c5b7aff42b2ab5c794059b8c2a30be882901cbfde921093",
+              "evidence": "reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json"
+            },
+            {
+              "id": "1jy0cWFyiL4cveR8RqyS3wsANbWuaz2Li",
+              "title": "Drums_All_STEM.wav",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://drive.google.com/file/d/1jy0cWFyiL4cveR8RqyS3wsANbWuaz2Li/view",
+              "format": "48 kHz 立体声 WAV",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "accompaniment_cancellation_reference",
+              "reason": "核对作者伴奏工程与正式单曲、实装的采样相位后，拟合并扣除伴奏。",
+              "sha256": "da3e21b1986a9d79ccf0653158c4d62bfeeeac4dca6efa00e4a2eb069a66acaf",
+              "evidence": "reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json"
+            },
+            {
+              "id": "1NGC-8CLiviP_zSvUjDuJoHMDUbR8zMit",
+              "title": "Others_All_STEM.wav",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://drive.google.com/file/d/1NGC-8CLiviP_zSvUjDuJoHMDUbR8zMit/view",
+              "format": "48 kHz 立体声 WAV",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "accompaniment_cancellation_reference",
+              "reason": "核对作者伴奏工程与正式单曲、实装的采样相位后，拟合并扣除伴奏。",
+              "sha256": "c0af4e15bbbdd91a95461e049cdbc79dffd007940bf83d3d126c75672e6ff037",
+              "evidence": "reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json"
+            },
+            {
+              "id": "1uzfehC4OsefpPLx2sS0HM0pwTZQ44x3T",
+              "title": "Vocal_Synth_MIDI.mid",
+              "artists": [
+                "sabio",
+                "重音テト"
+              ],
+              "source_url": "https://drive.google.com/file/d/1uzfehC4OsefpPLx2sS0HM0pwTZQ44x3T/view",
+              "format": "MIDI",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "instrument_not_lyric_units",
+              "reason": "MIDI 包含多声部合成伴奏音符，歌词事件为零，未用作词点。",
+              "sha256": "f5e4a66e58b4af5157c5ffbdf35297984e5fdfaf4f296cbbbe57ecdde3db1244",
+              "evidence": "reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "b70b64b660b0292f8110f6685edd1a7efd1aeae0a1825541d4673b4767f4df1f",
+        "playbackAfterSha256": "d3c343e1344e822e10b95b7ed7dfedc8917cb4c8d151d538a4443e379aed9f94",
+        "vocalId": 1274,
+        "assetbundle": "vs_0717_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0717_01/vs_0717_01.mp3",
+        "gameAudioSha256": "6a9563e74f58283c7dae9a7bcc7a17eb1de891992528a602352ab78db83128b8",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0603-0717-0759-playable.json",
+          "reports/word-timing-search-2026-11-28-native-0717-retire-faded-line.json"
+        ],
+        "audioPhase": {
+          "gameMinusStudioSeconds": 9.3984375,
+          "priorCorrelationWindows": 93,
+          "authorMIDIConstantBpm": 128,
+          "creatorBackingMinusEachRecordingSeconds": {
+            "game": -7.5236875,
+            "single": 1.8748125
+          },
+          "decomposition": "16 kHz stereo, three author backing stems, bandwise 21-tap weighted fit to real game and studio mixes. Stem subtraction is a control alongside each mixed recording."
+        },
+        "timingComparison": {
+          "clock": "game_seconds",
+          "nearbyAcousticOnsetFields": [
+            "startSeconds",
+            "firstPhonemeConfidence"
+          ],
+          "oldAndNewRows": [
+            {
+              "row": 0,
+              "oldFirst": 10.9595,
+              "verifiedFirst": 10.522,
+              "lineAdvance": 0.4375,
+              "anchors": [
+                {
+                  "phrase": "きっと",
+                  "nativeGameTime": 10.9595,
+                  "adoptedGameTime": 10.522,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        10.522,
+                        0.762
+                      ]
+                    ],
+                    "single": [
+                      [
+                        10.522,
+                        0.75
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        10.522,
+                        0.781
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        10.522,
+                        0.758
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "訳",
+                  "nativeGameTime": 13.4065,
+                  "adoptedGameTime": 12.892,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        12.882,
+                        0.763
+                      ]
+                    ],
+                    "single": [
+                      [
+                        12.882,
+                        0.753
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        12.882,
+                        0.76
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        12.902,
+                        0.721
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "も",
+                  "nativeGameTime": 13.9005,
+                  "adoptedGameTime": 13.362,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        13.362,
+                        0.695
+                      ],
+                      [
+                        13.322,
+                        0.695
+                      ]
+                    ],
+                    "single": [
+                      [
+                        13.362,
+                        0.686
+                      ],
+                      [
+                        13.342,
+                        0.686
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        13.362,
+                        0.708
+                      ],
+                      [
+                        13.322,
+                        0.708
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        13.362,
+                        0.684
+                      ],
+                      [
+                        13.342,
+                        0.684
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "なく",
+                  "nativeGameTime": 14.1275,
+                  "adoptedGameTime": 13.602,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        13.602,
+                        0.794
+                      ],
+                      [
+                        13.562,
+                        0.794
+                      ]
+                    ],
+                    "single": [
+                      [
+                        13.602,
+                        0.762
+                      ],
+                      [
+                        13.582,
+                        0.762
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        13.602,
+                        0.778
+                      ],
+                      [
+                        13.582,
+                        0.778
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        13.622,
+                        0.748
+                      ],
+                      [
+                        13.582,
+                        0.748
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "出会い",
+                  "nativeGameTime": 14.6255,
+                  "adoptedGameTime": 14.082,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        14.082,
+                        0.829
+                      ],
+                      [
+                        14.042,
+                        0.829
+                      ]
+                    ],
+                    "single": [
+                      [
+                        14.082,
+                        0.825
+                      ],
+                      [
+                        14.042,
+                        0.825
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        14.082,
+                        0.817
+                      ],
+                      [
+                        14.062,
+                        0.817
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        14.082,
+                        0.8
+                      ],
+                      [
+                        14.062,
+                        0.8
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "僕ら",
+                  "nativeGameTime": 15.3485,
+                  "adoptedGameTime": 14.782,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        14.782,
+                        0.738
+                      ],
+                      [
+                        14.702,
+                        0.738
+                      ]
+                    ],
+                    "single": [
+                      [
+                        14.782,
+                        0.74
+                      ],
+                      [
+                        14.722,
+                        0.74
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        14.782,
+                        0.771
+                      ],
+                      [
+                        14.742,
+                        0.771
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        14.782,
+                        0.749
+                      ],
+                      [
+                        14.742,
+                        0.749
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 1,
+              "oldFirst": 17.1145,
+              "verifiedFirst": 16.662,
+              "lineAdvance": 0.4525,
+              "anchors": [
+                {
+                  "phrase": "息",
+                  "nativeGameTime": 17.1145,
+                  "adoptedGameTime": 16.662,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        16.662,
+                        0.878
+                      ]
+                    ],
+                    "single": [
+                      [
+                        16.702,
+                        0.885
+                      ],
+                      [
+                        16.662,
+                        0.885
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        16.662,
+                        0.881
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        16.662,
+                        0.871
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "を",
+                  "nativeGameTime": 17.3265,
+                  "adoptedGameTime": 17.132,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        17.142,
+                        0.607
+                      ],
+                      [
+                        17.102,
+                        0.607
+                      ]
+                    ],
+                    "single": [
+                      [
+                        17.162,
+                        0.595
+                      ],
+                      [
+                        17.122,
+                        0.595
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        17.162,
+                        0.634
+                      ],
+                      [
+                        17.122,
+                        0.634
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        17.162,
+                        0.596
+                      ],
+                      [
+                        17.122,
+                        0.596
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "して",
+                  "nativeGameTime": 17.5575,
+                  "adoptedGameTime": 17.322,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        17.322,
+                        0.659
+                      ],
+                      [
+                        17.282,
+                        0.659
+                      ]
+                    ],
+                    "single": [
+                      [
+                        17.322,
+                        0.65
+                      ],
+                      [
+                        17.302,
+                        0.65
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        17.342,
+                        0.69
+                      ],
+                      [
+                        17.302,
+                        0.69
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        17.342,
+                        0.666
+                      ],
+                      [
+                        17.322,
+                        0.666
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "費やした",
+                  "nativeGameTime": 17.9945,
+                  "adoptedGameTime": 17.812,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        17.802,
+                        0.585
+                      ],
+                      [
+                        17.762,
+                        0.585
+                      ]
+                    ],
+                    "single": [
+                      [
+                        17.802,
+                        0.618
+                      ],
+                      [
+                        17.762,
+                        0.618
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        17.822,
+                        0.583
+                      ],
+                      [
+                        17.782,
+                        0.583
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        17.822,
+                        0.566
+                      ],
+                      [
+                        17.782,
+                        0.566
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "時間",
+                  "nativeGameTime": 20.0475,
+                  "adoptedGameTime": 19.432,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        19.422,
+                        0.852
+                      ],
+                      [
+                        19.382,
+                        0.852
+                      ]
+                    ],
+                    "single": [
+                      [
+                        19.422,
+                        0.847
+                      ],
+                      [
+                        19.402,
+                        0.847
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        19.442,
+                        0.814
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        19.442,
+                        0.813
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "が",
+                  "nativeGameTime": 20.8425,
+                  "adoptedGameTime": 20.862,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        20.862,
+                        0.91
+                      ],
+                      [
+                        20.782,
+                        0.91
+                      ]
+                    ],
+                    "single": [
+                      [
+                        20.862,
+                        0.887
+                      ],
+                      [
+                        20.802,
+                        0.887
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        20.862,
+                        0.891
+                      ],
+                      [
+                        20.822,
+                        0.891
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        20.862,
+                        0.856
+                      ],
+                      [
+                        20.822,
+                        0.856
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "昨日",
+                  "nativeGameTime": 22.8295,
+                  "adoptedGameTime": 22.242,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        22.242,
+                        0.767
+                      ],
+                      [
+                        22.222,
+                        0.767
+                      ]
+                    ],
+                    "single": [
+                      [
+                        22.242,
+                        0.768
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        22.242,
+                        0.746
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        22.242,
+                        0.723
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "に",
+                  "nativeGameTime": 23.7785,
+                  "adoptedGameTime": 23.222,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        23.202,
+                        0.794
+                      ],
+                      [
+                        23.142,
+                        0.794
+                      ]
+                    ],
+                    "single": [
+                      [
+                        23.222,
+                        0.777
+                      ],
+                      [
+                        23.142,
+                        0.777
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        23.222,
+                        0.805
+                      ],
+                      [
+                        23.162,
+                        0.805
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        23.222,
+                        0.779
+                      ],
+                      [
+                        23.162,
+                        0.779
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "なる",
+                  "nativeGameTime": 24.1995,
+                  "adoptedGameTime": 23.682,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        23.682,
+                        0.851
+                      ],
+                      [
+                        23.602,
+                        0.851
+                      ]
+                    ],
+                    "single": [
+                      [
+                        23.682,
+                        0.849
+                      ],
+                      [
+                        23.602,
+                        0.849
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        23.682,
+                        0.853
+                      ],
+                      [
+                        23.602,
+                        0.853
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        23.682,
+                        0.813
+                      ],
+                      [
+                        23.602,
+                        0.813
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 2,
+              "oldFirst": 26.1505,
+              "verifiedFirst": 25.572,
+              "lineAdvance": 0.5785,
+              "anchors": [
+                {
+                  "phrase": "いつか",
+                  "nativeGameTime": 26.1505,
+                  "adoptedGameTime": 25.572,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        25.602,
+                        0.686
+                      ],
+                      [
+                        25.562,
+                        0.715
+                      ]
+                    ],
+                    "single": [
+                      [
+                        25.602,
+                        0.736
+                      ],
+                      [
+                        25.562,
+                        0.736
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        25.602,
+                        0.779
+                      ],
+                      [
+                        25.562,
+                        0.779
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        25.602,
+                        0.726
+                      ],
+                      [
+                        25.562,
+                        0.726
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "終わる",
+                  "nativeGameTime": 28.5005,
+                  "adoptedGameTime": 27.902,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        27.902,
+                        0.778
+                      ]
+                    ],
+                    "single": [
+                      [
+                        27.902,
+                        0.691
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        27.902,
+                        0.844
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        27.902,
+                        0.683
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "日",
+                  "nativeGameTime": 29.1655,
+                  "adoptedGameTime": 28.582,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        28.562,
+                        0.728
+                      ],
+                      [
+                        28.522,
+                        0.728
+                      ]
+                    ],
+                    "single": [
+                      [
+                        28.582,
+                        0.686
+                      ],
+                      [
+                        28.522,
+                        0.686
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        28.582,
+                        0.706
+                      ],
+                      [
+                        28.562,
+                        0.706
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        28.602,
+                        0.688
+                      ],
+                      [
+                        28.562,
+                        0.688
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "が",
+                  "nativeGameTime": 29.3955,
+                  "adoptedGameTime": 28.842,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        28.842,
+                        0.696
+                      ],
+                      [
+                        28.802,
+                        0.696
+                      ]
+                    ],
+                    "single": [
+                      [
+                        28.842,
+                        0.691
+                      ],
+                      [
+                        28.802,
+                        0.691
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        28.842,
+                        0.684
+                      ],
+                      [
+                        28.822,
+                        0.684
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        28.842,
+                        0.68
+                      ],
+                      [
+                        28.822,
+                        0.68
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "来て",
+                  "nativeGameTime": 29.5845,
+                  "adoptedGameTime": 29.062,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        29.042,
+                        0.738
+                      ],
+                      [
+                        29.022,
+                        0.738
+                      ]
+                    ],
+                    "single": [
+                      [
+                        29.062,
+                        0.762
+                      ],
+                      [
+                        29.022,
+                        0.762
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        29.062,
+                        0.681
+                      ],
+                      [
+                        29.042,
+                        0.681
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        29.062,
+                        0.656
+                      ],
+                      [
+                        29.042,
+                        0.656
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "僕ら",
+                  "nativeGameTime": 30.0105,
+                  "adoptedGameTime": 29.542,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        29.542,
+                        0.724
+                      ],
+                      [
+                        29.522,
+                        0.724
+                      ]
+                    ],
+                    "single": [
+                      [
+                        29.542,
+                        0.724
+                      ],
+                      [
+                        29.522,
+                        0.724
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        29.562,
+                        0.747
+                      ],
+                      [
+                        29.522,
+                        0.747
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        29.562,
+                        0.713
+                      ],
+                      [
+                        29.522,
+                        0.713
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 3,
+              "oldFirst": 32.1175,
+              "verifiedFirst": 31.66,
+              "lineAdvance": 0.4575,
+              "anchors": [
+                {
+                  "phrase": "遠い",
+                  "nativeGameTime": 32.1175,
+                  "adoptedGameTime": 31.66,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        31.66,
+                        0.654
+                      ]
+                    ],
+                    "single": [
+                      [
+                        31.66,
+                        0.632
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        31.7,
+                        0.084
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        31.7,
+                        0.021
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "場所",
+                  "nativeGameTime": 32.7195,
+                  "adoptedGameTime": 32.365,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        32.38,
+                        0.464
+                      ],
+                      [
+                        32.36,
+                        0.464
+                      ]
+                    ],
+                    "single": [
+                      [
+                        32.4,
+                        0.417
+                      ],
+                      [
+                        32.38,
+                        0.417
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        32.4,
+                        0.02
+                      ],
+                      [
+                        32.36,
+                        0.018
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        32.42,
+                        0.032
+                      ],
+                      [
+                        32.36,
+                        0.021
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "へ",
+                  "nativeGameTime": 33.1915,
+                  "adoptedGameTime": 32.84,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        32.84,
+                        0.574
+                      ],
+                      [
+                        32.82,
+                        0.574
+                      ]
+                    ],
+                    "single": [
+                      [
+                        32.84,
+                        0.55
+                      ],
+                      [
+                        32.82,
+                        0.55
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        32.82,
+                        0.657
+                      ],
+                      [
+                        32.84,
+                        0.657
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        32.82,
+                        0.62
+                      ],
+                      [
+                        32.84,
+                        0.62
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "旅立つ",
+                  "nativeGameTime": 33.4645,
+                  "adoptedGameTime": 33.065,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        33.06,
+                        0.695
+                      ],
+                      [
+                        33.04,
+                        0.695
+                      ]
+                    ],
+                    "single": [
+                      [
+                        33.08,
+                        0.376
+                      ],
+                      [
+                        33.06,
+                        0.376
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        33.06,
+                        0.724
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        33.06,
+                        0.654
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "時",
+                  "nativeGameTime": 34.5415,
+                  "adoptedGameTime": 34.46,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        34.46,
+                        0.64
+                      ],
+                      [
+                        34.42,
+                        0.64
+                      ]
+                    ],
+                    "single": [
+                      [
+                        34.46,
+                        0.671
+                      ],
+                      [
+                        34.44,
+                        0.671
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        34.46,
+                        0.795
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        34.44,
+                        0.734
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "まで",
+                  "nativeGameTime": 35.6485,
+                  "adoptedGameTime": 35.41,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        35.42,
+                        0.099
+                      ],
+                      [
+                        35.4,
+                        0.099
+                      ]
+                    ],
+                    "single": [
+                      [
+                        35.42,
+                        0.244
+                      ],
+                      [
+                        35.4,
+                        0.244
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        35.4,
+                        0.813
+                      ],
+                      [
+                        35.34,
+                        0.813
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        35.4,
+                        0.743
+                      ],
+                      [
+                        35.34,
+                        0.743
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 4,
+              "oldFirst": 37.7885,
+              "verifiedFirst": 37.27,
+              "lineAdvance": 0.5185,
+              "anchors": [
+                {
+                  "phrase": "その",
+                  "nativeGameTime": 37.7885,
+                  "adoptedGameTime": 37.27,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        37.26,
+                        0.668
+                      ]
+                    ],
+                    "single": [
+                      [
+                        37.26,
+                        0.694
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        37.28,
+                        0.677
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        37.28,
+                        0.634
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "瞬間",
+                  "nativeGameTime": 38.3605,
+                  "adoptedGameTime": 37.94,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        37.94,
+                        0.582
+                      ],
+                      [
+                        37.86,
+                        0.582
+                      ]
+                    ],
+                    "single": [
+                      [
+                        37.94,
+                        0.596
+                      ],
+                      [
+                        37.86,
+                        0.596
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        37.94,
+                        0.704
+                      ],
+                      [
+                        37.86,
+                        0.704
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        37.94,
+                        0.668
+                      ],
+                      [
+                        37.86,
+                        0.668
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "まで",
+                  "nativeGameTime": 39.5365,
+                  "adoptedGameTime": 39.16,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        39.24,
+                        0.0
+                      ],
+                      [
+                        39.22,
+                        0.0
+                      ]
+                    ],
+                    "single": [
+                      [
+                        39.26,
+                        0.0
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        39.16,
+                        0.788
+                      ],
+                      [
+                        39.06,
+                        0.788
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        39.16,
+                        0.734
+                      ],
+                      [
+                        39.08,
+                        0.734
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 5,
+              "oldFirst": 41.8105,
+              "verifiedFirst": 41.27,
+              "lineAdvance": 0.5405,
+              "anchors": [
+                {
+                  "phrase": "名前",
+                  "nativeGameTime": 41.8105,
+                  "adoptedGameTime": 41.27,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        41.28,
+                        0.663
+                      ]
+                    ],
+                    "single": [
+                      [
+                        41.28,
+                        0.553
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        41.26,
+                        0.811
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        41.26,
+                        0.815
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "の",
+                  "nativeGameTime": 42.6555,
+                  "adoptedGameTime": 42.66,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        42.68,
+                        0.44
+                      ],
+                      [
+                        42.64,
+                        0.44
+                      ]
+                    ],
+                    "single": [
+                      [
+                        42.76,
+                        0.076
+                      ],
+                      [
+                        42.68,
+                        0.079
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        42.66,
+                        0.715
+                      ],
+                      [
+                        42.62,
+                        0.715
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        42.66,
+                        0.688
+                      ],
+                      [
+                        42.62,
+                        0.688
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "ない",
+                  "nativeGameTime": 43.2645,
+                  "adoptedGameTime": 43.14,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        43.14,
+                        0.568
+                      ],
+                      [
+                        43.12,
+                        0.568
+                      ]
+                    ],
+                    "single": [
+                      [
+                        43.16,
+                        0.643
+                      ],
+                      [
+                        43.1,
+                        0.643
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        43.12,
+                        0.732
+                      ],
+                      [
+                        43.06,
+                        0.732
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        43.12,
+                        0.709
+                      ],
+                      [
+                        43.06,
+                        0.709
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 6,
+              "oldFirst": 45.4705,
+              "verifiedFirst": 45.013,
+              "lineAdvance": 0.4575,
+              "anchors": [
+                {
+                  "phrase": "日々",
+                  "nativeGameTime": 45.4705,
+                  "adoptedGameTime": 45.013,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        45.013,
+                        0.753
+                      ]
+                    ],
+                    "single": [
+                      [
+                        45.013,
+                        0.665
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        44.993,
+                        0.751
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        44.973,
+                        0.707
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "を",
+                  "nativeGameTime": 46.2645,
+                  "adoptedGameTime": 45.943,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        45.953,
+                        0.618
+                      ],
+                      [
+                        45.893,
+                        0.618
+                      ]
+                    ],
+                    "single": [
+                      [
+                        45.973,
+                        0.69
+                      ],
+                      [
+                        45.933,
+                        0.69
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        45.953,
+                        0.62
+                      ],
+                      [
+                        45.873,
+                        0.62
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        45.933,
+                        0.616
+                      ],
+                      [
+                        45.853,
+                        0.616
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 7,
+              "oldFirst": 49.2105,
+              "verifiedFirst": 48.743,
+              "lineAdvance": 0.4675,
+              "anchors": [
+                {
+                  "phrase": "愛",
+                  "nativeGameTime": 49.2105,
+                  "adoptedGameTime": 48.743,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        48.753,
+                        0.839
+                      ]
+                    ],
+                    "single": [
+                      [
+                        48.733,
+                        0.908
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        48.753,
+                        0.886
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        48.713,
+                        0.908
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "を",
+                  "nativeGameTime": 49.6505,
+                  "adoptedGameTime": 49.673,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        49.653,
+                        0.582
+                      ],
+                      [
+                        49.573,
+                        0.582
+                      ]
+                    ],
+                    "single": [
+                      [
+                        49.713,
+                        0.616
+                      ],
+                      [
+                        49.633,
+                        0.616
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        49.693,
+                        0.59
+                      ],
+                      [
+                        49.653,
+                        0.59
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        49.693,
+                        0.593
+                      ],
+                      [
+                        49.633,
+                        0.593
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "繋いだら",
+                  "nativeGameTime": 50.5335,
+                  "adoptedGameTime": 50.093,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        50.093,
+                        0.037
+                      ]
+                    ],
+                    "single": [
+                      [
+                        50.073,
+                        0.403
+                      ],
+                      [
+                        50.013,
+                        0.403
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        50.093,
+                        0.587
+                      ],
+                      [
+                        50.073,
+                        0.587
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        50.073,
+                        0.717
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 8,
+              "oldFirst": 52.7555,
+              "verifiedFirst": 52.273,
+              "lineAdvance": 0.4825,
+              "anchors": [
+                {
+                  "phrase": "リボン",
+                  "nativeGameTime": 52.7555,
+                  "adoptedGameTime": 52.273,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        52.213,
+                        0.022
+                      ],
+                      [
+                        52.233,
+                        0.026
+                      ]
+                    ],
+                    "single": [
+                      [
+                        52.273,
+                        0.099
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        52.273,
+                        0.018
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        52.273,
+                        0.026
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "を",
+                  "nativeGameTime": 53.4225,
+                  "adoptedGameTime": 52.933,
+                  "nearbyAcousticOnsets": {
+                    "single": [
+                      [
+                        52.973,
+                        0.499
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        52.933,
+                        0.6
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        52.933,
+                        0.53
+                      ],
+                      [
+                        52.873,
+                        0.53
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "かけよう",
+                  "nativeGameTime": 53.6595,
+                  "adoptedGameTime": 53.183,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        53.213,
+                        0.316
+                      ],
+                      [
+                        53.153,
+                        0.316
+                      ]
+                    ],
+                    "single": [
+                      [
+                        53.193,
+                        0.774
+                      ],
+                      [
+                        53.153,
+                        0.774
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        53.173,
+                        0.539
+                      ],
+                      [
+                        53.153,
+                        0.539
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        53.173,
+                        0.61
+                      ],
+                      [
+                        53.133,
+                        0.61
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 9,
+              "oldFirst": 59.5985,
+              "verifiedFirst": 59.061,
+              "lineAdvance": 0.5375,
+              "anchors": [
+                {
+                  "phrase": "何",
+                  "nativeGameTime": 59.5985,
+                  "adoptedGameTime": 59.061,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        59.061,
+                        0.807
+                      ]
+                    ],
+                    "single": [
+                      [
+                        59.061,
+                        0.767
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        59.061,
+                        0.743
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        59.081,
+                        0.693
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "一つ",
+                  "nativeGameTime": 60.1015,
+                  "adoptedGameTime": 59.541,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        59.541,
+                        0.853
+                      ],
+                      [
+                        59.481,
+                        0.853
+                      ]
+                    ],
+                    "single": [
+                      [
+                        59.541,
+                        0.856
+                      ],
+                      [
+                        59.481,
+                        0.856
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        59.561,
+                        0.825
+                      ],
+                      [
+                        59.521,
+                        0.825
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        59.561,
+                        0.828
+                      ],
+                      [
+                        59.521,
+                        0.828
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "も",
+                  "nativeGameTime": 60.9825,
+                  "adoptedGameTime": 60.471,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        60.461,
+                        0.795
+                      ],
+                      [
+                        60.421,
+                        0.795
+                      ]
+                    ],
+                    "single": [
+                      [
+                        60.461,
+                        0.778
+                      ],
+                      [
+                        60.401,
+                        0.778
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        60.481,
+                        0.784
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        60.481,
+                        0.802
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "じゃ",
+                  "nativeGameTime": 61.8165,
+                  "adoptedGameTime": 61.401,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        61.401,
+                        0.754
+                      ],
+                      [
+                        61.361,
+                        0.754
+                      ]
+                    ],
+                    "single": [
+                      [
+                        61.401,
+                        0.785
+                      ],
+                      [
+                        61.361,
+                        0.785
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        61.481,
+                        0.0
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        61.481,
+                        0.0
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "ない",
+                  "nativeGameTime": 62.1455,
+                  "adoptedGameTime": 61.641,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        61.641,
+                        0.732
+                      ]
+                    ],
+                    "single": [
+                      [
+                        61.641,
+                        0.735
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        61.721,
+                        0.056
+                      ],
+                      [
+                        61.681,
+                        0.055
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        61.721,
+                        0.084
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "さ",
+                  "nativeGameTime": 62.5535,
+                  "adoptedGameTime": 62.121,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        62.121,
+                        0.604
+                      ],
+                      [
+                        62.081,
+                        0.604
+                      ]
+                    ],
+                    "single": [
+                      [
+                        62.101,
+                        0.624
+                      ],
+                      [
+                        62.061,
+                        0.624
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        62.121,
+                        0.782
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        62.101,
+                        0.604
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 10,
+              "oldFirst": 63.0955,
+              "verifiedFirst": 62.591,
+              "lineAdvance": 0.5045,
+              "anchors": [
+                {
+                  "phrase": "まるで",
+                  "nativeGameTime": 63.0955,
+                  "adoptedGameTime": 62.591,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        62.581,
+                        0.793
+                      ]
+                    ],
+                    "single": [
+                      [
+                        62.581,
+                        0.766
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        62.601,
+                        0.728
+                      ],
+                      [
+                        62.581,
+                        0.728
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        62.601,
+                        0.735
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "違う",
+                  "nativeGameTime": 63.7015,
+                  "adoptedGameTime": 63.281,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        63.281,
+                        0.619
+                      ],
+                      [
+                        63.221,
+                        0.619
+                      ]
+                    ],
+                    "single": [
+                      [
+                        63.261,
+                        0.592
+                      ],
+                      [
+                        63.181,
+                        0.592
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        63.301,
+                        0.66
+                      ],
+                      [
+                        63.241,
+                        0.66
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        63.301,
+                        0.652
+                      ],
+                      [
+                        63.261,
+                        0.652
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "から",
+                  "nativeGameTime": 64.5775,
+                  "adoptedGameTime": 64.221,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        64.221,
+                        0.822
+                      ],
+                      [
+                        64.161,
+                        0.822
+                      ]
+                    ],
+                    "single": [
+                      [
+                        64.221,
+                        0.718
+                      ],
+                      [
+                        64.161,
+                        0.718
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        64.241,
+                        0.571
+                      ],
+                      [
+                        64.201,
+                        0.571
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        64.221,
+                        0.682
+                      ],
+                      [
+                        64.201,
+                        0.682
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "惹かれた",
+                  "nativeGameTime": 65.1925,
+                  "adoptedGameTime": 64.711,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        64.701,
+                        0.772
+                      ],
+                      [
+                        64.661,
+                        0.772
+                      ]
+                    ],
+                    "single": [
+                      [
+                        64.701,
+                        0.732
+                      ],
+                      [
+                        64.661,
+                        0.732
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        64.721,
+                        0.623
+                      ],
+                      [
+                        64.701,
+                        0.623
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        64.741,
+                        0.426
+                      ],
+                      [
+                        64.721,
+                        0.426
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 11,
+              "oldFirst": 67.0055,
+              "verifiedFirst": 66.581,
+              "lineAdvance": 0.4245,
+              "anchors": [
+                {
+                  "phrase": "何",
+                  "nativeGameTime": 67.0055,
+                  "adoptedGameTime": 66.581,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        66.581,
+                        0.829
+                      ]
+                    ],
+                    "single": [
+                      [
+                        66.581,
+                        0.785
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        66.581,
+                        0.741
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        66.581,
+                        0.699
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "一つ",
+                  "nativeGameTime": 67.4535,
+                  "adoptedGameTime": 67.041,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        67.041,
+                        0.872
+                      ],
+                      [
+                        67.001,
+                        0.872
+                      ]
+                    ],
+                    "single": [
+                      [
+                        67.041,
+                        0.856
+                      ],
+                      [
+                        67.001,
+                        0.856
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        67.041,
+                        0.833
+                      ],
+                      [
+                        67.021,
+                        0.833
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        67.061,
+                        0.84
+                      ],
+                      [
+                        67.021,
+                        0.84
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "も",
+                  "nativeGameTime": 68.3075,
+                  "adoptedGameTime": 67.981,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        68.021,
+                        0.007
+                      ],
+                      [
+                        67.961,
+                        0.006
+                      ]
+                    ],
+                    "single": [
+                      [
+                        68.001,
+                        0.219
+                      ],
+                      [
+                        67.941,
+                        0.219
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        67.981,
+                        0.665
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        67.981,
+                        0.658
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "変わらない",
+                  "nativeGameTime": 68.6365,
+                  "adoptedGameTime": 68.211,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        68.201,
+                        0.864
+                      ]
+                    ],
+                    "single": [
+                      [
+                        68.201,
+                        0.754
+                      ],
+                      [
+                        68.101,
+                        0.754
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        68.261,
+                        0.196
+                      ],
+                      [
+                        68.221,
+                        0.196
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        68.221,
+                        0.302
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "さ",
+                  "nativeGameTime": 69.8875,
+                  "adoptedGameTime": 69.641,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        69.641,
+                        0.476
+                      ]
+                    ],
+                    "single": [
+                      [
+                        69.641,
+                        0.451
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "displayHoldCappedAtNextCue": {
+                "oldMappedEnd": 70.138,
+                "newEnd": 70.107,
+                "nextRow": 12
+              }
+            },
+            {
+              "row": 12,
+              "oldFirst": 70.5845,
+              "verifiedFirst": 70.107,
+              "lineAdvance": 0.4775,
+              "anchors": [
+                {
+                  "phrase": "お揃い",
+                  "nativeGameTime": 70.5845,
+                  "adoptedGameTime": 70.107,
+                  "nearbyAcousticOnsets": {
+                    "game_residual": [
+                      [
+                        70.107,
+                        0.74
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        70.107,
+                        0.76
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "持つ",
+                  "nativeGameTime": 73.2195,
+                  "adoptedGameTime": 72.677,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        72.707,
+                        0.046
+                      ]
+                    ],
+                    "single": [
+                      [
+                        72.707,
+                        0.087
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        72.667,
+                        0.671
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        72.667,
+                        0.655
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 13,
+              "oldFirst": 74.3535,
+              "verifiedFirst": 74.077,
+              "lineAdvance": 0.2765,
+              "anchors": [
+                {
+                  "phrase": "答え",
+                  "nativeGameTime": 74.3535,
+                  "adoptedGameTime": 74.077,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        74.067,
+                        0.55
+                      ]
+                    ],
+                    "single": [
+                      [
+                        74.087,
+                        0.611
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        74.067,
+                        0.675
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        74.087,
+                        0.659
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "の",
+                  "nativeGameTime": 75.1785,
+                  "adoptedGameTime": 74.787,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        74.767,
+                        0.716
+                      ],
+                      [
+                        74.707,
+                        0.716
+                      ]
+                    ],
+                    "single": [
+                      [
+                        74.787,
+                        0.785
+                      ],
+                      [
+                        74.727,
+                        0.785
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        74.787,
+                        0.724
+                      ],
+                      [
+                        74.727,
+                        0.724
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        74.787,
+                        0.793
+                      ],
+                      [
+                        74.747,
+                        0.793
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "ない",
+                  "nativeGameTime": 75.9365,
+                  "adoptedGameTime": 75.477,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        75.467,
+                        0.516
+                      ],
+                      [
+                        75.387,
+                        0.516
+                      ]
+                    ],
+                    "single": [
+                      [
+                        75.467,
+                        0.605
+                      ],
+                      [
+                        75.387,
+                        0.605
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        75.487,
+                        0.688
+                      ],
+                      [
+                        75.367,
+                        0.688
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        75.487,
+                        0.664
+                      ],
+                      [
+                        75.367,
+                        0.664
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "世界",
+                  "nativeGameTime": 76.4415,
+                  "adoptedGameTime": 75.947,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        75.947,
+                        0.651
+                      ],
+                      [
+                        75.887,
+                        0.651
+                      ]
+                    ],
+                    "single": [
+                      [
+                        75.947,
+                        0.75
+                      ],
+                      [
+                        75.887,
+                        0.75
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        75.927,
+                        0.791
+                      ],
+                      [
+                        75.867,
+                        0.791
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        75.947,
+                        0.752
+                      ],
+                      [
+                        75.867,
+                        0.752
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "で",
+                  "nativeGameTime": 77.4605,
+                  "adoptedGameTime": 77.126,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        77.127,
+                        0.463
+                      ],
+                      [
+                        77.027,
+                        0.463
+                      ]
+                    ],
+                    "single": [
+                      [
+                        77.127,
+                        0.322
+                      ],
+                      [
+                        77.067,
+                        0.322
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        77.127,
+                        0.545
+                      ],
+                      [
+                        77.047,
+                        0.545
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        77.127,
+                        0.614
+                      ],
+                      [
+                        77.087,
+                        0.614
+                      ]
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "row": 14,
+              "oldFirst": 78.0945,
+              "verifiedFirst": 77.837,
+              "lineAdvance": 0.2575,
+              "anchors": [
+                {
+                  "phrase": "ありふれた",
+                  "nativeGameTime": 78.0945,
+                  "adoptedGameTime": 77.837,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        77.827,
+                        0.653
+                      ],
+                      [
+                        77.857,
+                        0.679
+                      ]
+                    ],
+                    "single": [
+                      [
+                        77.827,
+                        0.758
+                      ],
+                      [
+                        77.837,
+                        0.775
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        77.827,
+                        0.766
+                      ],
+                      [
+                        77.837,
+                        0.755
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        77.827,
+                        0.771
+                      ],
+                      [
+                        77.837,
+                        0.771
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "恋",
+                  "nativeGameTime": 79.8445,
+                  "adoptedGameTime": 79.467,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        79.487,
+                        0.313
+                      ],
+                      [
+                        79.427,
+                        0.313
+                      ],
+                      [
+                        79.477,
+                        0.171
+                      ],
+                      [
+                        79.457,
+                        0.171
+                      ]
+                    ],
+                    "single": [
+                      [
+                        79.467,
+                        0.5
+                      ],
+                      [
+                        79.447,
+                        0.5
+                      ],
+                      [
+                        79.477,
+                        0.522
+                      ],
+                      [
+                        79.437,
+                        0.522
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        79.467,
+                        0.628
+                      ],
+                      [
+                        79.427,
+                        0.628
+                      ],
+                      [
+                        79.457,
+                        0.8
+                      ],
+                      [
+                        79.417,
+                        0.8
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        79.467,
+                        0.664
+                      ],
+                      [
+                        79.427,
+                        0.664
+                      ],
+                      [
+                        79.477,
+                        0.612
+                      ],
+                      [
+                        79.437,
+                        0.612
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "を",
+                  "nativeGameTime": 80.3255,
+                  "adoptedGameTime": 79.997,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        79.987,
+                        0.534
+                      ],
+                      [
+                        79.967,
+                        0.534
+                      ],
+                      [
+                        79.997,
+                        0.672
+                      ],
+                      [
+                        79.957,
+                        0.672
+                      ]
+                    ],
+                    "single": [
+                      [
+                        80.047,
+                        0.676
+                      ],
+                      [
+                        79.947,
+                        0.676
+                      ],
+                      [
+                        80.037,
+                        0.69
+                      ],
+                      [
+                        79.937,
+                        0.69
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        79.967,
+                        0.555
+                      ],
+                      [
+                        79.927,
+                        0.555
+                      ],
+                      [
+                        79.997,
+                        0.677
+                      ],
+                      [
+                        79.977,
+                        0.677
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        79.987,
+                        0.581
+                      ],
+                      [
+                        79.927,
+                        0.581
+                      ],
+                      [
+                        79.997,
+                        0.684
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "displayHoldCappedAtNextCue": {
+                "oldMappedEnd": 81.578,
+                "newEnd": 81.577,
+                "nextRow": 15
+              }
+            },
+            {
+              "row": 15,
+              "oldFirst": 82.1065,
+              "verifiedFirst": 81.577,
+              "lineAdvance": 0.5295,
+              "anchors": [
+                {
+                  "phrase": "掛け違えた",
+                  "nativeGameTime": 82.1065,
+                  "adoptedGameTime": 81.577,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        81.597,
+                        0.358
+                      ]
+                    ],
+                    "single": [
+                      [
+                        81.577,
+                        0.465
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        81.577,
+                        0.703
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        81.597,
+                        0.677
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "を",
+                  "nativeGameTime": 84.6045,
+                  "adoptedGameTime": 84.657,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        84.657,
+                        0.606
+                      ],
+                      [
+                        84.617,
+                        0.606
+                      ]
+                    ],
+                    "single": [
+                      [
+                        84.637,
+                        0.567
+                      ],
+                      [
+                        84.557,
+                        0.567
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        84.697,
+                        0.685
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "displayHoldCappedAtNextCue": {
+                "oldMappedEnd": 85.657,
+                "newEnd": 85.077,
+                "nextRow": 16
+              }
+            },
+            {
+              "row": 16,
+              "oldFirst": 85.8815,
+              "verifiedFirst": 85.077,
+              "lineAdvance": 0.8045,
+              "anchors": [
+                {
+                  "phrase": "一つずつ",
+                  "nativeGameTime": 85.8815,
+                  "adoptedGameTime": 85.077,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        85.077,
+                        0.61
+                      ],
+                      [
+                        84.997,
+                        0.61
+                      ]
+                    ],
+                    "single": [
+                      [
+                        85.077,
+                        0.641
+                      ],
+                      [
+                        84.997,
+                        0.641
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        85.097,
+                        0.007
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "phrase": "外して",
+                  "nativeGameTime": 87.4595,
+                  "adoptedGameTime": 86.937,
+                  "nearbyAcousticOnsets": {
+                    "game": [
+                      [
+                        86.957,
+                        0.453
+                      ]
+                    ],
+                    "single": [
+                      [
+                        86.937,
+                        0.575
+                      ]
+                    ],
+                    "game_residual": [
+                      [
+                        86.937,
+                        0.837
+                      ]
+                    ],
+                    "single_residual": [
+                      [
+                        86.937,
+                        0.811
+                      ]
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "fieldsPreserved": [
+            "Japanese text",
+            "Chinese translation",
+            "ruby and romaji readings",
+            "UTF-16 ranges of all 159 native word units",
+            "two stanza breaks"
+          ],
+          "physicalLeadChecks": [
+            {
+              "row": 8,
+              "bandsHz": [
+                2600,
+                6000
+              ],
+              "windowSeconds": 0.032,
+              "clockSamples": [
+                [
+                  52.255,
+                  -30.9,
+                  -30.6
+                ],
+                [
+                  52.29,
+                  -20.7,
+                  -20.4
+                ],
+                [
+                  52.325,
+                  -18.3,
+                  -18.1
+                ]
+              ],
+              "note": "低置信リ词头用两个去伴奏声部同一时刻的辅音纹理，以及相邻を／かけよう的同组偏差复核。"
+            },
+            {
+              "row": 16,
+              "bandsHz": [
+                200,
+                900
+              ],
+              "windowSeconds": 0.032,
+              "clockSamples": [
+                [
+                  85.005,
+                  -33.4,
+                  -32.7
+                ],
+                [
+                  85.075,
+                  -30.1,
+                  -29.8
+                ],
+                [
+                  85.11,
+                  -21.7,
+                  -21.6
+                ]
+              ],
+              "note": "去伴奏的人声低频能量在上一句尾衰减后重新起升；与混合音轨 CTC 及后续外して区分。"
+            }
+          ],
+          "physicalEnergyFields": [
+            "game_seconds",
+            "game_dBFS",
+            "studio_dBFS"
+          ],
+          "fadedCueEvidence": "reports/word-timing-search-2026-11-28-native-0717-retire-faded-line.json"
+        },
+        "decision": "已确认 17 行原生 KRC 与实际人声的局部偏差。按各行受实装、正式单曲和作者分轨支持的词头复核和校准，两个相邻锚点之间按原生时间分布映射；同一行内可辨词头保持独立位置。与下一句重合的三段原始显示拖尾以对应词头结束。更新普通和增强 LRC、译文和双语镜像。尾奏前后保持实装的既有剪辑边界，旧淡出字幕仍退役。"
+      }
+    }
+  ]
+}
