@@ -221,18 +221,38 @@
     },
     {
       "usage": "逐字时间轴（呼声组首词校准）",
-      "provider": "QQ音乐／实装人声对照",
-      "recordId": "400901270",
-      "url": "https://y.qq.com/n/ryqq/songDetail/003Mmdhy3cGtkq",
+      "provider": "LRCLIB／实装人声对照",
+      "recordId": "5178437",
+      "url": "https://lrclib.net/api/get/5178437",
       "license": null,
-      "format": "qrc",
+      "format": "Lyricsfile YAML",
       "vocalId": 533,
       "assetbundle": "se_0182_01",
       "rows": [
         30
       ],
-      "note": "将结尾五次 Wow 的同一原生词块开始回到游戏归档中第一次呼声的位置，保留组尾及相邻重复唱次。",
-      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-direct-delays.json"
+      "note": "该次呼声首词来自实装归档的 LRCLIB 5178437 行 56。旧复查把混合归档里的该词误标为同歌的 QQ QRC。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-direct-delays.json",
+      "correctedAlignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json"
+    },
+    {
+      "usage": "逐字时间轴（原生呼声组补齐）",
+      "provider": "LRCLIB／实装人声对照",
+      "recordId": "5178437",
+      "url": "https://lrclib.net/api/get/5178437",
+      "format": "Lyricsfile YAML",
+      "license": null,
+      "vocalId": 533,
+      "assetbundle": "se_0182_01",
+      "rows": [
+        2,
+        3,
+        31,
+        33,
+        34
+      ],
+      "note": "从同曲同唱次的独立原生音节块组合显示为五声 Wow，采用真实第一词开始和原生组尾。连续唱次继续保留独立边界。独立 LRC 已有完整词块。",
+      "alignmentEvidence": "reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json"
     }
   ]
 }

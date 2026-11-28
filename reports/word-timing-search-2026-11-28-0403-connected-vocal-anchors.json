@@ -1,0 +1,4150 @@
+{
+  "date": "2026-11-28",
+  "scope": "番凩连续唱段延迟复核",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 403,
+      "title": "番凩",
+      "delayReviewStatus": "clock_corrected",
+      "wordTimingSearch": false,
+      "providers": {
+        "sony": {
+          "queries": [
+            {
+              "query": "番凩 DIVA version MEIKO KAITO 仕事してP Project DIVA 公式 音源 公式サントラ",
+              "status": "ok",
+              "candidateIds": [
+                "MHCL-1988-D2T2"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "MHCL-1988-D2T2",
+              "title": "番凩 -DIVA version-",
+              "artists": [
+                "hinayukki@仕事してP",
+                "MEIKO",
+                "KAITO"
+              ],
+              "source_url": "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/MHCL-1988",
+              "pulled": true,
+              "status": "ok",
+              "format": "官方曲单页面",
+              "hasLyricWordUnits": false,
+              "decision": "metadata_only",
+              "reason": "目录核对 DISC 2 曲目 2 的发行名称。实际对照音频使用以前拉取的 Future Tone 游戏录音。"
+            }
+          ]
+        },
+        "karent": {
+          "queries": [
+            {
+              "query": "番凩 MEIKO KAITO Project DIVA Arcade 公式",
+              "status": "ok",
+              "candidateIds": [
+                "1316"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "1316",
+              "title": "番凩 -初音ミク Project DIVA Arcade Edition-",
+              "artists": [
+                "hinayukki@仕事してP",
+                "MEIKO",
+                "KAITO"
+              ],
+              "source_url": "https://karent.jp/movie/1316",
+              "pulled": true,
+              "status": "ok",
+              "format": "发行元数据页面",
+              "hasLyricWordUnits": false,
+              "decision": "metadata_only",
+              "reason": "官方页确认 Arcade Edition 曲名、作者及角色，未使用该目录页作为歌词或声学文件。"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "rqgtsAq2SXg",
+              "title": "【MEIKO・KAITO】番凩【Project DIVA Future Tone】",
+              "artists": [
+                "hinayukki@仕事してP",
+                "MEIKO",
+                "KAITO"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=rqgtsAq2SXg",
+              "pulled": true,
+              "format": "decoded source audio",
+              "hasLyricWordUnits": false,
+              "sha256": "fb9ab1e6596e0fea0d19efc2f696202fafc6789dd78d391831ef9d8dddeaefc7",
+              "decision": "reused_earlier_continuous_recording_phoneme_reference",
+              "reason": "前后连唱窗同时核对实装原混音、分离人声和 DIVA Future Tone，修正「かわいた木の葉は」及「語るは」。逐字保留原生 QRC 两句各自的词界和唱次。"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "107669206",
+              "title": "番凩 (落叶秋风) (DIVA version)",
+              "artists": [
+                "MEIKO",
+                "KAITO"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004L12m71ioVDt",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "nativeSourceUnitCount": 372,
+              "nativeUnitsIncludingMetadataAndSpaces": 420,
+              "fetchedFromArchive": true,
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0403/evidence/selected/provider.words.json",
+              "sha256": "64b0849f5412ec91efe70d29e47a9d9b99327ebb6892ffe2b8a7c003e26f0d8c",
+              "decision": "adopted_connected_vocal_calibration",
+              "reason": "前后连唱窗同时核对实装原混音、分离人声和 DIVA Future Tone，修正「かわいた木の葉は」及「語るは」。逐字保留原生 QRC 两句各自的词界和唱次。"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "archiveReview": {
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-28-0403-diva-source-lag.json"
+        ],
+        "playbackBeforeSha256": "02948b6b88a43866efd595fdca740ee5cf567a3354ac9c9bc9efe344ca0a808d",
+        "playbackAfterSha256": "f01cc8ff508b89d30dbb53f207c45c9d7528f86438b4a514e7abac923bfcdb35",
+        "vocalId": 941,
+        "assetbundle": "vs_0403_01",
+        "gameAudioSha256": "0311c2f5c03a4d948101f9aa78f154607cf852a9a9f5bb5945df6dcb9e367341",
+        "separatedSampleSha256": {
+          "early": "d4d5fb56736c2df4ac79262e263e59fffe56ef3489161fb9c6a792028e448e82",
+          "late": "0ec9a4ad0afe2cf7711fe6e291fcd67918410e21d3f7a8cc400e2af0bc12e216"
+        },
+        "derivedDivaSourceMinusGameSeconds": {
+          "early": 4.80594,
+          "lateMain": 72.30625,
+          "lateCompetingRepeatedBacking": [
+            86.36875,
+            101.36875
+          ]
+        },
+        "method": "在同窗约束相邻完整唱句，分别核对实装混音、分离人声与已经确认的同唱参考。接近左窗边的低置信点通过相邻完整唱句排除。两条明确迟滞的唱句按实际首音及收尾线性重投影原生词界。后段 DIVA 重复伴奏的其他相位只是反证，实装词音决定是否调整。",
+        "decision": "第 1 行的实装混音、分离声和 DIVA 参考首音 23.091–23.111 秒，旧 23.4785。第 7 行的连续窗首音 53.343–53.404 秒，旧 53.6565。后段各首音保持在现时轴附近，孤立窗左边缘的早数值没有在完整上下句中重现。",
+        "retimedRows": [
+          {
+            "row": 1,
+            "before": [
+              23.4785,
+              27.8455
+            ],
+            "after": [
+              23.1,
+              27.79
+            ],
+            "nativeUnits": [
+              {
+                "nativeRow": 5,
+                "nativeUnit": 0,
+                "text": "か",
+                "nativeMs": [
+                  24219,
+                  24458
+                ],
+                "gameTime": [
+                  23.1,
+                  23.356677
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 1,
+                "text": "わ",
+                "nativeMs": [
+                  24458,
+                  24765
+                ],
+                "gameTime": [
+                  23.356677,
+                  23.686384
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 2,
+                "text": "い",
+                "nativeMs": [
+                  24765,
+                  25412
+                ],
+                "gameTime": [
+                  23.686384,
+                  24.381239
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 3,
+                "text": "た",
+                "nativeMs": [
+                  25412,
+                  25683
+                ],
+                "gameTime": [
+                  24.381239,
+                  24.672283
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 4,
+                "text": "木",
+                "nativeMs": [
+                  25683,
+                  26034
+                ],
+                "gameTime": [
+                  24.672283,
+                  25.049244
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 5,
+                "text": "の",
+                "nativeMs": [
+                  26034,
+                  26273
+                ],
+                "gameTime": [
+                  25.049244,
+                  25.305922
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 6,
+                "text": "葉",
+                "nativeMs": [
+                  26273,
+                  26568
+                ],
+                "gameTime": [
+                  25.305922,
+                  25.622741
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 7,
+                "text": "は",
+                "nativeMs": [
+                  26568,
+                  26815
+                ],
+                "gameTime": [
+                  25.622741,
+                  25.88801
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 8,
+                "text": "ひ",
+                "nativeMs": [
+                  26815,
+                  27070
+                ],
+                "gameTime": [
+                  25.88801,
+                  26.161871
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 9,
+                "text": "ら",
+                "nativeMs": [
+                  27070,
+                  27325
+                ],
+                "gameTime": [
+                  26.161871,
+                  26.435732
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 10,
+                "text": "ひ",
+                "nativeMs": [
+                  27325,
+                  27572
+                ],
+                "gameTime": [
+                  26.435732,
+                  26.701001
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 11,
+                "text": "ら",
+                "nativeMs": [
+                  27572,
+                  27899
+                ],
+                "gameTime": [
+                  26.701001,
+                  27.052187
+                ]
+              },
+              {
+                "nativeRow": 5,
+                "nativeUnit": 12,
+                "text": "と",
+                "nativeMs": [
+                  27899,
+                  28586
+                ],
+                "gameTime": [
+                  27.052187,
+                  27.79
+                ]
+              }
+            ]
+          },
+          {
+            "row": 7,
+            "before": [
+              53.6565,
+              55.8455
+            ],
+            "after": [
+              53.37,
+              55.67
+            ],
+            "nativeUnits": [
+              {
+                "nativeRow": 11,
+                "nativeUnit": 0,
+                "text": "語",
+                "nativeMs": [
+                  54397,
+                  54789
+                ],
+                "gameTime": [
+                  53.37,
+                  53.781878
+                ]
+              },
+              {
+                "nativeRow": 11,
+                "nativeUnit": 1,
+                "text": "る",
+                "nativeMs": [
+                  54789,
+                  55171
+                ],
+                "gameTime": [
+                  53.781878,
+                  54.183248
+                ]
+              },
+              {
+                "nativeRow": 11,
+                "nativeUnit": 2,
+                "text": "は",
+                "nativeMs": [
+                  55171,
+                  56586
+                ],
+                "gameTime": [
+                  54.183248,
+                  55.67
+                ]
+              }
+            ]
+          }
+        ],
+        "connectedPhraseMeasurements": [
+          {
+            "source": "mix",
+            "probe": [
+              17.759,
+              32.721999999999994
+            ],
+            "consecutiveRows": [
+              0,
+              1,
+              2
+            ],
+            "score": -0.5453,
+            "measurements": [
+              {
+                "row": 1,
+                "range": [
+                  23.0915,
+                  27.7715
+                ],
+                "firstConfidence": 0.794,
+                "meanConfidence": 0.732,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    23.0915,
+                    23.2315,
+                    0.775
+                  ],
+                  [
+                    "a",
+                    23.2315,
+                    23.3715,
+                    0.754
+                  ],
+                  [
+                    "w",
+                    23.3715,
+                    23.5115,
+                    0.853
+                  ],
+                  [
+                    "a",
+                    23.5115,
+                    23.6915,
+                    0.8
+                  ],
+                  [
+                    "a",
+                    27.0315,
+                    27.1315,
+                    0.798
+                  ],
+                  [
+                    "t",
+                    27.2315,
+                    27.5115,
+                    0.884
+                  ],
+                  [
+                    "o",
+                    27.5115,
+                    27.7715,
+                    0.76
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              22.8185,
+              32.721999999999994
+            ],
+            "consecutiveRows": [
+              1,
+              2
+            ],
+            "score": -0.6751,
+            "measurements": [
+              {
+                "row": 1,
+                "range": [
+                  23.151,
+                  27.771
+                ],
+                "firstConfidence": 0.281,
+                "meanConfidence": 0.58,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    23.151,
+                    23.171,
+                    0.005
+                  ],
+                  [
+                    "a",
+                    23.171,
+                    23.431,
+                    0.731
+                  ],
+                  [
+                    "w",
+                    23.431,
+                    23.451,
+                    0.108
+                  ],
+                  [
+                    "a",
+                    23.451,
+                    23.691,
+                    0.796
+                  ],
+                  [
+                    "a",
+                    26.991,
+                    27.131,
+                    0.687
+                  ],
+                  [
+                    "t",
+                    27.231,
+                    27.511,
+                    0.816
+                  ],
+                  [
+                    "o",
+                    27.511,
+                    27.771,
+                    0.707
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              45.891000000000005,
+              60.729
+            ],
+            "consecutiveRows": [
+              6,
+              7,
+              8
+            ],
+            "score": -0.8751,
+            "measurements": [
+              {
+                "row": 7,
+                "range": [
+                  53.3835,
+                  55.6235
+                ],
+                "firstConfidence": 0.875,
+                "meanConfidence": 0.87,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    53.3835,
+                    53.5635,
+                    0.897
+                  ],
+                  [
+                    "a",
+                    53.5635,
+                    53.7035,
+                    0.858
+                  ],
+                  [
+                    "t",
+                    53.7035,
+                    53.8435,
+                    0.869
+                  ],
+                  [
+                    "a",
+                    53.8435,
+                    54.0035,
+                    0.876
+                  ],
+                  [
+                    "u",
+                    54.1035,
+                    54.2035,
+                    0.809
+                  ],
+                  [
+                    "w",
+                    54.3035,
+                    54.9635,
+                    0.941
+                  ],
+                  [
+                    "a",
+                    54.9635,
+                    55.6235,
+                    0.916
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              52.996500000000005,
+              60.729
+            ],
+            "consecutiveRows": [
+              7,
+              8
+            ],
+            "score": -0.6665,
+            "measurements": [
+              {
+                "row": 7,
+                "range": [
+                  53.409,
+                  55.569
+                ],
+                "firstConfidence": 0.83,
+                "meanConfidence": 0.762,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    53.409,
+                    53.569,
+                    0.841
+                  ],
+                  [
+                    "a",
+                    53.569,
+                    53.709,
+                    0.819
+                  ],
+                  [
+                    "t",
+                    53.709,
+                    53.849,
+                    0.829
+                  ],
+                  [
+                    "a",
+                    53.849,
+                    54.009,
+                    0.851
+                  ],
+                  [
+                    "u",
+                    54.129,
+                    54.229,
+                    0.693
+                  ],
+                  [
+                    "w",
+                    54.309,
+                    54.849,
+                    0.377
+                  ],
+                  [
+                    "a",
+                    54.849,
+                    55.569,
+                    0.893
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              82.048,
+              93.5365
+            ],
+            "consecutiveRows": [
+              12,
+              13,
+              14
+            ],
+            "score": -0.9008,
+            "measurements": [
+              {
+                "row": 13,
+                "range": [
+                  86.4405,
+                  89.9605
+                ],
+                "firstConfidence": 0.501,
+                "meanConfidence": 0.498,
+                "boundaryPhones": [
+                  [
+                    "y",
+                    86.4405,
+                    86.5605,
+                    0.585
+                  ],
+                  [
+                    "u",
+                    86.5605,
+                    86.6805,
+                    0.612
+                  ],
+                  [
+                    "r",
+                    86.6805,
+                    86.7005,
+                    0.307
+                  ],
+                  [
+                    "e",
+                    86.7005,
+                    86.9005,
+                    0.589
+                  ],
+                  [
+                    "a",
+                    89.6005,
+                    89.7405,
+                    0.634
+                  ],
+                  [
+                    "r",
+                    89.7405,
+                    89.9005,
+                    0.562
+                  ],
+                  [
+                    "a",
+                    89.9005,
+                    89.9605,
+                    0.443
+                  ]
+                ]
+              },
+              {
+                "row": 14,
+                "range": [
+                  90.2005,
+                  93.5405
+                ],
+                "firstConfidence": 0.411,
+                "meanConfidence": 0.507,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    90.2005,
+                    90.3605,
+                    0.657
+                  ],
+                  [
+                    "a",
+                    90.3605,
+                    90.3805,
+                    0.007
+                  ],
+                  [
+                    "r",
+                    90.3805,
+                    90.5205,
+                    0.569
+                  ],
+                  [
+                    "e",
+                    90.5205,
+                    90.7205,
+                    0.522
+                  ],
+                  [
+                    "e",
+                    92.8605,
+                    92.9405,
+                    0.597
+                  ],
+                  [
+                    "n",
+                    93.3405,
+                    93.3605,
+                    0.001
+                  ],
+                  [
+                    "i",
+                    93.5005,
+                    93.5405,
+                    0.128
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              85.66250000000001,
+              97.8695
+            ],
+            "consecutiveRows": [
+              13,
+              14,
+              15
+            ],
+            "score": -0.7782,
+            "measurements": [
+              {
+                "row": 13,
+                "range": [
+                  85.675,
+                  90.115
+                ],
+                "firstConfidence": 0.215,
+                "meanConfidence": 0.59,
+                "boundaryPhones": [
+                  [
+                    "y",
+                    85.675,
+                    85.695,
+                    0.0
+                  ],
+                  [
+                    "u",
+                    85.695,
+                    85.715,
+                    0.001
+                  ],
+                  [
+                    "r",
+                    85.715,
+                    85.935,
+                    0.645
+                  ],
+                  [
+                    "e",
+                    85.935,
+                    86.495,
+                    0.641
+                  ],
+                  [
+                    "a",
+                    89.635,
+                    89.775,
+                    0.745
+                  ],
+                  [
+                    "r",
+                    89.775,
+                    89.875,
+                    0.405
+                  ],
+                  [
+                    "a",
+                    89.875,
+                    90.115,
+                    0.592
+                  ]
+                ]
+              },
+              {
+                "row": 14,
+                "range": [
+                  90.215,
+                  93.195
+                ],
+                "firstConfidence": 0.391,
+                "meanConfidence": 0.601,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    90.215,
+                    90.355,
+                    0.645
+                  ],
+                  [
+                    "a",
+                    90.355,
+                    90.375,
+                    0.004
+                  ],
+                  [
+                    "r",
+                    90.375,
+                    90.535,
+                    0.524
+                  ],
+                  [
+                    "e",
+                    90.535,
+                    90.955,
+                    0.666
+                  ],
+                  [
+                    "e",
+                    92.855,
+                    92.935,
+                    0.668
+                  ],
+                  [
+                    "n",
+                    93.035,
+                    93.115,
+                    0.683
+                  ],
+                  [
+                    "i",
+                    93.115,
+                    93.195,
+                    0.642
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  93.255,
+                  97.575
+                ],
+                "firstConfidence": 0.798,
+                "meanConfidence": 0.683,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    93.255,
+                    93.395,
+                    0.79
+                  ],
+                  [
+                    "a",
+                    93.395,
+                    93.495,
+                    0.741
+                  ],
+                  [
+                    "k",
+                    93.495,
+                    93.715,
+                    0.863
+                  ],
+                  [
+                    "e",
+                    93.715,
+                    93.955,
+                    0.795
+                  ],
+                  [
+                    "s",
+                    97.235,
+                    97.335,
+                    0.686
+                  ],
+                  [
+                    "h",
+                    97.335,
+                    97.435,
+                    0.556
+                  ],
+                  [
+                    "i",
+                    97.435,
+                    97.575,
+                    0.537
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              89.5415,
+              101.6035
+            ],
+            "consecutiveRows": [
+              14,
+              15,
+              16
+            ],
+            "score": -0.7315,
+            "measurements": [
+              {
+                "row": 14,
+                "range": [
+                  89.554,
+                  93.194
+                ],
+                "firstConfidence": 0.497,
+                "meanConfidence": 0.62,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    89.554,
+                    89.614,
+                    0.395
+                  ],
+                  [
+                    "a",
+                    89.614,
+                    90.114,
+                    0.667
+                  ],
+                  [
+                    "r",
+                    90.334,
+                    90.474,
+                    0.428
+                  ],
+                  [
+                    "e",
+                    90.474,
+                    90.694,
+                    0.561
+                  ],
+                  [
+                    "e",
+                    92.854,
+                    92.954,
+                    0.635
+                  ],
+                  [
+                    "n",
+                    93.034,
+                    93.114,
+                    0.644
+                  ],
+                  [
+                    "i",
+                    93.114,
+                    93.194,
+                    0.63
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  93.254,
+                  97.574
+                ],
+                "firstConfidence": 0.783,
+                "meanConfidence": 0.667,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    93.254,
+                    93.374,
+                    0.75
+                  ],
+                  [
+                    "a",
+                    93.374,
+                    93.494,
+                    0.741
+                  ],
+                  [
+                    "k",
+                    93.494,
+                    93.694,
+                    0.858
+                  ],
+                  [
+                    "e",
+                    93.694,
+                    93.934,
+                    0.757
+                  ],
+                  [
+                    "s",
+                    97.214,
+                    97.354,
+                    0.717
+                  ],
+                  [
+                    "h",
+                    97.354,
+                    97.494,
+                    0.555
+                  ],
+                  [
+                    "i",
+                    97.494,
+                    97.574,
+                    0.5
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  97.714,
+                  101.554
+                ],
+                "firstConfidence": 0.695,
+                "meanConfidence": 0.629,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.714,
+                    97.834,
+                    0.71
+                  ],
+                  [
+                    "o",
+                    97.834,
+                    97.934,
+                    0.769
+                  ],
+                  [
+                    "s",
+                    97.934,
+                    98.054,
+                    0.605
+                  ],
+                  [
+                    "u",
+                    98.054,
+                    98.194,
+                    0.692
+                  ],
+                  [
+                    "o",
+                    100.854,
+                    100.914,
+                    0.607
+                  ],
+                  [
+                    "n",
+                    100.994,
+                    101.294,
+                    0.829
+                  ],
+                  [
+                    "i",
+                    101.294,
+                    101.554,
+                    0.63
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              92.64450000000001,
+              105.2955
+            ],
+            "consecutiveRows": [
+              15,
+              16,
+              17
+            ],
+            "score": -0.8154,
+            "measurements": [
+              {
+                "row": 15,
+                "range": [
+                  92.657,
+                  97.577
+                ],
+                "firstConfidence": 0.002,
+                "meanConfidence": 0.637,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    92.657,
+                    92.677,
+                    0.004
+                  ],
+                  [
+                    "a",
+                    92.677,
+                    92.697,
+                    0.0
+                  ],
+                  [
+                    "k",
+                    92.697,
+                    92.717,
+                    0.001
+                  ],
+                  [
+                    "e",
+                    92.717,
+                    92.997,
+                    0.707
+                  ],
+                  [
+                    "s",
+                    97.217,
+                    97.357,
+                    0.774
+                  ],
+                  [
+                    "h",
+                    97.357,
+                    97.477,
+                    0.609
+                  ],
+                  [
+                    "i",
+                    97.477,
+                    97.577,
+                    0.508
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  97.697,
+                  101.417
+                ],
+                "firstConfidence": 0.772,
+                "meanConfidence": 0.7,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.697,
+                    97.817,
+                    0.755
+                  ],
+                  [
+                    "o",
+                    97.817,
+                    97.937,
+                    0.789
+                  ],
+                  [
+                    "s",
+                    97.937,
+                    98.077,
+                    0.773
+                  ],
+                  [
+                    "u",
+                    98.077,
+                    98.177,
+                    0.816
+                  ],
+                  [
+                    "o",
+                    100.857,
+                    100.897,
+                    0.647
+                  ],
+                  [
+                    "n",
+                    100.997,
+                    101.237,
+                    0.844
+                  ],
+                  [
+                    "i",
+                    101.237,
+                    101.417,
+                    0.685
+                  ]
+                ]
+              },
+              {
+                "row": 17,
+                "range": [
+                  101.437,
+                  105.157
+                ],
+                "firstConfidence": 0.799,
+                "meanConfidence": 0.748,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    101.437,
+                    101.577,
+                    0.801
+                  ],
+                  [
+                    "a",
+                    101.577,
+                    101.697,
+                    0.782
+                  ],
+                  [
+                    "k",
+                    101.697,
+                    101.797,
+                    0.813
+                  ],
+                  [
+                    "e",
+                    101.797,
+                    101.957,
+                    0.837
+                  ],
+                  [
+                    "o",
+                    104.597,
+                    104.677,
+                    0.704
+                  ],
+                  [
+                    "n",
+                    104.737,
+                    104.897,
+                    0.822
+                  ],
+                  [
+                    "i",
+                    104.897,
+                    105.157,
+                    0.72
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              96.9645,
+              109.0325
+            ],
+            "consecutiveRows": [
+              16,
+              17,
+              18
+            ],
+            "score": -0.8676,
+            "measurements": [
+              {
+                "row": 16,
+                "range": [
+                  97.677,
+                  101.437
+                ],
+                "firstConfidence": 0.759,
+                "meanConfidence": 0.64,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.677,
+                    97.817,
+                    0.72
+                  ],
+                  [
+                    "o",
+                    97.817,
+                    97.937,
+                    0.766
+                  ],
+                  [
+                    "s",
+                    97.937,
+                    98.057,
+                    0.79
+                  ],
+                  [
+                    "u",
+                    98.057,
+                    98.177,
+                    0.683
+                  ],
+                  [
+                    "o",
+                    100.857,
+                    100.917,
+                    0.582
+                  ],
+                  [
+                    "n",
+                    100.997,
+                    101.237,
+                    0.839
+                  ],
+                  [
+                    "i",
+                    101.237,
+                    101.437,
+                    0.665
+                  ]
+                ]
+              },
+              {
+                "row": 17,
+                "range": [
+                  101.457,
+                  105.157
+                ],
+                "firstConfidence": 0.735,
+                "meanConfidence": 0.709,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    101.457,
+                    101.577,
+                    0.718
+                  ],
+                  [
+                    "a",
+                    101.577,
+                    101.697,
+                    0.75
+                  ],
+                  [
+                    "k",
+                    101.697,
+                    101.817,
+                    0.736
+                  ],
+                  [
+                    "e",
+                    101.817,
+                    101.937,
+                    0.827
+                  ],
+                  [
+                    "o",
+                    104.597,
+                    104.657,
+                    0.643
+                  ],
+                  [
+                    "n",
+                    104.737,
+                    104.957,
+                    0.862
+                  ],
+                  [
+                    "i",
+                    104.957,
+                    105.157,
+                    0.7
+                  ]
+                ]
+              },
+              {
+                "row": 18,
+                "range": [
+                  105.197,
+                  108.937
+                ],
+                "firstConfidence": 0.787,
+                "meanConfidence": 0.677,
+                "boundaryPhones": [
+                  [
+                    "t",
+                    105.197,
+                    105.317,
+                    0.774
+                  ],
+                  [
+                    "o",
+                    105.317,
+                    105.437,
+                    0.757
+                  ],
+                  [
+                    "d",
+                    105.437,
+                    105.577,
+                    0.831
+                  ],
+                  [
+                    "o",
+                    105.577,
+                    105.757,
+                    0.771
+                  ],
+                  [
+                    "i",
+                    108.417,
+                    108.497,
+                    0.668
+                  ],
+                  [
+                    "r",
+                    108.497,
+                    108.697,
+                    0.864
+                  ],
+                  [
+                    "u",
+                    108.697,
+                    108.937,
+                    0.72
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "mix",
+            "probe": [
+              100.7895,
+              115.2315
+            ],
+            "consecutiveRows": [
+              17,
+              18,
+              19
+            ],
+            "score": -0.6847,
+            "measurements": [
+              {
+                "row": 17,
+                "range": [
+                  100.802,
+                  105.122
+                ],
+                "firstConfidence": 0.302,
+                "meanConfidence": 0.639,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    100.802,
+                    100.862,
+                    0.087
+                  ],
+                  [
+                    "a",
+                    100.862,
+                    100.922,
+                    0.047
+                  ],
+                  [
+                    "k",
+                    101.422,
+                    101.802,
+                    0.773
+                  ],
+                  [
+                    "e",
+                    101.802,
+                    101.942,
+                    0.79
+                  ],
+                  [
+                    "o",
+                    104.602,
+                    104.662,
+                    0.688
+                  ],
+                  [
+                    "n",
+                    104.742,
+                    104.942,
+                    0.835
+                  ],
+                  [
+                    "i",
+                    104.942,
+                    105.122,
+                    0.629
+                  ]
+                ]
+              },
+              {
+                "row": 18,
+                "range": [
+                  105.202,
+                  108.902
+                ],
+                "firstConfidence": 0.791,
+                "meanConfidence": 0.668,
+                "boundaryPhones": [
+                  [
+                    "t",
+                    105.202,
+                    105.322,
+                    0.778
+                  ],
+                  [
+                    "o",
+                    105.322,
+                    105.442,
+                    0.779
+                  ],
+                  [
+                    "d",
+                    105.442,
+                    105.562,
+                    0.817
+                  ],
+                  [
+                    "o",
+                    105.562,
+                    105.742,
+                    0.767
+                  ],
+                  [
+                    "i",
+                    108.422,
+                    108.502,
+                    0.68
+                  ],
+                  [
+                    "r",
+                    108.502,
+                    108.682,
+                    0.807
+                  ],
+                  [
+                    "u",
+                    108.682,
+                    108.902,
+                    0.641
+                  ]
+                ]
+              },
+              {
+                "row": 19,
+                "range": [
+                  108.942,
+                  115.222
+                ],
+                "firstConfidence": 0.757,
+                "meanConfidence": 0.642,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    108.942,
+                    109.062,
+                    0.702
+                  ],
+                  [
+                    "a",
+                    109.062,
+                    109.182,
+                    0.771
+                  ],
+                  [
+                    "w",
+                    109.182,
+                    109.302,
+                    0.799
+                  ],
+                  [
+                    "a",
+                    109.302,
+                    109.422,
+                    0.76
+                  ],
+                  [
+                    "s",
+                    112.222,
+                    113.082,
+                    0.823
+                  ],
+                  [
+                    "h",
+                    113.082,
+                    114.382,
+                    0.929
+                  ],
+                  [
+                    "i",
+                    114.382,
+                    115.222,
+                    0.872
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalEarly",
+            "probe": [
+              18,
+              32.721999999999994
+            ],
+            "consecutiveRows": [
+              0,
+              1,
+              2
+            ],
+            "score": -0.6535,
+            "measurements": [
+              {
+                "row": 1,
+                "range": [
+                  23.0925,
+                  27.7925
+                ],
+                "firstConfidence": 0.596,
+                "meanConfidence": 0.584,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    23.0925,
+                    23.1725,
+                    0.423
+                  ],
+                  [
+                    "a",
+                    23.1725,
+                    23.3325,
+                    0.653
+                  ],
+                  [
+                    "w",
+                    23.3325,
+                    23.4725,
+                    0.711
+                  ],
+                  [
+                    "a",
+                    23.4725,
+                    23.6525,
+                    0.653
+                  ],
+                  [
+                    "a",
+                    26.9525,
+                    27.0925,
+                    0.607
+                  ],
+                  [
+                    "t",
+                    27.1725,
+                    27.4925,
+                    0.844
+                  ],
+                  [
+                    "o",
+                    27.4925,
+                    27.7925,
+                    0.728
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalEarly",
+            "probe": [
+              22.8185,
+              32.721999999999994
+            ],
+            "consecutiveRows": [
+              1,
+              2
+            ],
+            "score": -0.7705,
+            "measurements": [
+              {
+                "row": 1,
+                "range": [
+                  22.831,
+                  27.791
+                ],
+                "firstConfidence": 0.44,
+                "meanConfidence": 0.52,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    22.831,
+                    22.851,
+                    0.02
+                  ],
+                  [
+                    "a",
+                    23.131,
+                    23.371,
+                    0.669
+                  ],
+                  [
+                    "w",
+                    23.371,
+                    23.511,
+                    0.63
+                  ],
+                  [
+                    "a",
+                    23.511,
+                    23.691,
+                    0.671
+                  ],
+                  [
+                    "a",
+                    26.971,
+                    27.131,
+                    0.588
+                  ],
+                  [
+                    "t",
+                    27.231,
+                    27.571,
+                    0.757
+                  ],
+                  [
+                    "o",
+                    27.571,
+                    27.791,
+                    0.701
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalEarly",
+            "probe": [
+              45.891000000000005,
+              60.729
+            ],
+            "consecutiveRows": [
+              6,
+              7,
+              8
+            ],
+            "score": -0.8697,
+            "measurements": [
+              {
+                "row": 7,
+                "range": [
+                  53.3435,
+                  55.6635
+                ],
+                "firstConfidence": 0.716,
+                "meanConfidence": 0.743,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    53.3435,
+                    53.5235,
+                    0.766
+                  ],
+                  [
+                    "a",
+                    53.5235,
+                    53.6435,
+                    0.67
+                  ],
+                  [
+                    "t",
+                    53.6435,
+                    53.8035,
+                    0.713
+                  ],
+                  [
+                    "a",
+                    53.8035,
+                    53.9835,
+                    0.704
+                  ],
+                  [
+                    "u",
+                    54.0835,
+                    54.1835,
+                    0.646
+                  ],
+                  [
+                    "w",
+                    54.2835,
+                    54.9835,
+                    0.922
+                  ],
+                  [
+                    "a",
+                    54.9835,
+                    55.6635,
+                    0.889
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalEarly",
+            "probe": [
+              52.996500000000005,
+              60.729
+            ],
+            "consecutiveRows": [
+              7,
+              8
+            ],
+            "score": -0.5201,
+            "measurements": [
+              {
+                "row": 7,
+                "range": [
+                  53.349,
+                  55.629
+                ],
+                "firstConfidence": 0.837,
+                "meanConfidence": 0.827,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    53.349,
+                    53.549,
+                    0.846
+                  ],
+                  [
+                    "a",
+                    53.549,
+                    53.689,
+                    0.812
+                  ],
+                  [
+                    "t",
+                    53.689,
+                    53.849,
+                    0.853
+                  ],
+                  [
+                    "a",
+                    53.849,
+                    54.009,
+                    0.837
+                  ],
+                  [
+                    "u",
+                    54.109,
+                    54.189,
+                    0.665
+                  ],
+                  [
+                    "w",
+                    54.289,
+                    55.009,
+                    0.93
+                  ],
+                  [
+                    "a",
+                    55.009,
+                    55.629,
+                    0.931
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalLate",
+            "probe": [
+              82.048,
+              93.5365
+            ],
+            "consecutiveRows": [
+              12,
+              13,
+              14
+            ],
+            "score": -0.7899,
+            "measurements": [
+              {
+                "row": 13,
+                "range": [
+                  86.4405,
+                  90.1005
+                ],
+                "firstConfidence": 0.628,
+                "meanConfidence": 0.559,
+                "boundaryPhones": [
+                  [
+                    "y",
+                    86.4405,
+                    86.5605,
+                    0.595
+                  ],
+                  [
+                    "u",
+                    86.5605,
+                    86.6605,
+                    0.61
+                  ],
+                  [
+                    "r",
+                    86.6605,
+                    86.8005,
+                    0.679
+                  ],
+                  [
+                    "e",
+                    86.8005,
+                    86.9205,
+                    0.643
+                  ],
+                  [
+                    "a",
+                    89.6005,
+                    89.7405,
+                    0.642
+                  ],
+                  [
+                    "r",
+                    89.7405,
+                    89.9205,
+                    0.698
+                  ],
+                  [
+                    "a",
+                    89.9205,
+                    90.1005,
+                    0.615
+                  ]
+                ]
+              },
+              {
+                "row": 14,
+                "range": [
+                  90.2405,
+                  93.2405
+                ],
+                "firstConfidence": 0.444,
+                "meanConfidence": 0.571,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    90.2405,
+                    90.3605,
+                    0.462
+                  ],
+                  [
+                    "a",
+                    90.3605,
+                    90.4205,
+                    0.297
+                  ],
+                  [
+                    "r",
+                    90.4205,
+                    90.5405,
+                    0.572
+                  ],
+                  [
+                    "e",
+                    90.5405,
+                    90.6805,
+                    0.572
+                  ],
+                  [
+                    "e",
+                    92.8405,
+                    92.9405,
+                    0.581
+                  ],
+                  [
+                    "n",
+                    93.0205,
+                    93.1205,
+                    0.61
+                  ],
+                  [
+                    "i",
+                    93.1205,
+                    93.2405,
+                    0.535
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalLate",
+            "probe": [
+              85.66250000000001,
+              97.8695
+            ],
+            "consecutiveRows": [
+              13,
+              14,
+              15
+            ],
+            "score": -0.8183,
+            "measurements": [
+              {
+                "row": 13,
+                "range": [
+                  85.675,
+                  90.155
+                ],
+                "firstConfidence": 0.238,
+                "meanConfidence": 0.585,
+                "boundaryPhones": [
+                  [
+                    "y",
+                    85.675,
+                    85.695,
+                    0.0
+                  ],
+                  [
+                    "u",
+                    85.695,
+                    85.715,
+                    0.0
+                  ],
+                  [
+                    "r",
+                    85.715,
+                    85.955,
+                    0.713
+                  ],
+                  [
+                    "e",
+                    85.955,
+                    86.495,
+                    0.654
+                  ],
+                  [
+                    "a",
+                    89.575,
+                    89.775,
+                    0.7
+                  ],
+                  [
+                    "r",
+                    89.775,
+                    89.995,
+                    0.732
+                  ],
+                  [
+                    "a",
+                    89.995,
+                    90.155,
+                    0.626
+                  ]
+                ]
+              },
+              {
+                "row": 14,
+                "range": [
+                  90.295,
+                  93.215
+                ],
+                "firstConfidence": 0.207,
+                "meanConfidence": 0.588,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    90.295,
+                    90.315,
+                    0.003
+                  ],
+                  [
+                    "a",
+                    90.315,
+                    90.335,
+                    0.008
+                  ],
+                  [
+                    "r",
+                    90.335,
+                    90.535,
+                    0.609
+                  ],
+                  [
+                    "e",
+                    90.535,
+                    90.695,
+                    0.642
+                  ],
+                  [
+                    "e",
+                    92.855,
+                    92.975,
+                    0.646
+                  ],
+                  [
+                    "n",
+                    93.035,
+                    93.135,
+                    0.665
+                  ],
+                  [
+                    "i",
+                    93.135,
+                    93.215,
+                    0.611
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  93.275,
+                  97.595
+                ],
+                "firstConfidence": 0.75,
+                "meanConfidence": 0.62,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    93.275,
+                    93.415,
+                    0.744
+                  ],
+                  [
+                    "a",
+                    93.415,
+                    93.515,
+                    0.68
+                  ],
+                  [
+                    "k",
+                    93.515,
+                    93.715,
+                    0.825
+                  ],
+                  [
+                    "e",
+                    93.715,
+                    94.015,
+                    0.74
+                  ],
+                  [
+                    "s",
+                    97.235,
+                    97.355,
+                    0.673
+                  ],
+                  [
+                    "h",
+                    97.355,
+                    97.455,
+                    0.539
+                  ],
+                  [
+                    "i",
+                    97.455,
+                    97.595,
+                    0.466
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalLate",
+            "probe": [
+              89.5415,
+              101.6035
+            ],
+            "consecutiveRows": [
+              14,
+              15,
+              16
+            ],
+            "score": -0.8002,
+            "measurements": [
+              {
+                "row": 14,
+                "range": [
+                  89.554,
+                  93.194
+                ],
+                "firstConfidence": 0.447,
+                "meanConfidence": 0.54,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    89.554,
+                    89.614,
+                    0.33
+                  ],
+                  [
+                    "a",
+                    89.614,
+                    90.234,
+                    0.617
+                  ],
+                  [
+                    "r",
+                    90.334,
+                    90.534,
+                    0.393
+                  ],
+                  [
+                    "e",
+                    90.534,
+                    90.694,
+                    0.544
+                  ],
+                  [
+                    "e",
+                    92.854,
+                    92.954,
+                    0.579
+                  ],
+                  [
+                    "n",
+                    93.034,
+                    93.134,
+                    0.55
+                  ],
+                  [
+                    "i",
+                    93.134,
+                    93.194,
+                    0.531
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  93.274,
+                  97.614
+                ],
+                "firstConfidence": 0.693,
+                "meanConfidence": 0.586,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    93.274,
+                    93.414,
+                    0.653
+                  ],
+                  [
+                    "a",
+                    93.414,
+                    93.514,
+                    0.641
+                  ],
+                  [
+                    "k",
+                    93.514,
+                    93.714,
+                    0.784
+                  ],
+                  [
+                    "e",
+                    93.714,
+                    93.974,
+                    0.656
+                  ],
+                  [
+                    "s",
+                    97.214,
+                    97.354,
+                    0.643
+                  ],
+                  [
+                    "h",
+                    97.354,
+                    97.474,
+                    0.51
+                  ],
+                  [
+                    "i",
+                    97.474,
+                    97.614,
+                    0.497
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  97.714,
+                  101.514
+                ],
+                "firstConfidence": 0.606,
+                "meanConfidence": 0.539,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.714,
+                    97.834,
+                    0.631
+                  ],
+                  [
+                    "o",
+                    97.834,
+                    97.954,
+                    0.645
+                  ],
+                  [
+                    "s",
+                    97.954,
+                    98.094,
+                    0.543
+                  ],
+                  [
+                    "u",
+                    98.094,
+                    98.174,
+                    0.529
+                  ],
+                  [
+                    "o",
+                    100.874,
+                    100.954,
+                    0.519
+                  ],
+                  [
+                    "n",
+                    101.014,
+                    101.294,
+                    0.695
+                  ],
+                  [
+                    "i",
+                    101.294,
+                    101.514,
+                    0.588
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalLate",
+            "probe": [
+              92.64450000000001,
+              105.2955
+            ],
+            "consecutiveRows": [
+              15,
+              16,
+              17
+            ],
+            "score": -0.9262,
+            "measurements": [
+              {
+                "row": 15,
+                "range": [
+                  92.657,
+                  97.577
+                ],
+                "firstConfidence": 0.001,
+                "meanConfidence": 0.439,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    92.657,
+                    92.677,
+                    0.003
+                  ],
+                  [
+                    "a",
+                    92.677,
+                    92.697,
+                    0.0
+                  ],
+                  [
+                    "k",
+                    92.697,
+                    92.717,
+                    0.001
+                  ],
+                  [
+                    "e",
+                    92.717,
+                    92.957,
+                    0.55
+                  ],
+                  [
+                    "s",
+                    97.157,
+                    97.297,
+                    0.592
+                  ],
+                  [
+                    "h",
+                    97.297,
+                    97.417,
+                    0.525
+                  ],
+                  [
+                    "i",
+                    97.417,
+                    97.577,
+                    0.417
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  97.657,
+                  101.377
+                ],
+                "firstConfidence": 0.561,
+                "meanConfidence": 0.513,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.657,
+                    97.797,
+                    0.559
+                  ],
+                  [
+                    "o",
+                    97.797,
+                    97.917,
+                    0.556
+                  ],
+                  [
+                    "s",
+                    97.917,
+                    98.057,
+                    0.569
+                  ],
+                  [
+                    "u",
+                    98.057,
+                    98.137,
+                    0.489
+                  ],
+                  [
+                    "o",
+                    100.837,
+                    100.897,
+                    0.492
+                  ],
+                  [
+                    "n",
+                    100.977,
+                    101.197,
+                    0.69
+                  ],
+                  [
+                    "i",
+                    101.197,
+                    101.377,
+                    0.503
+                  ]
+                ]
+              },
+              {
+                "row": 17,
+                "range": [
+                  101.457,
+                  105.297
+                ],
+                "firstConfidence": 0.548,
+                "meanConfidence": 0.544,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    101.457,
+                    101.537,
+                    0.445
+                  ],
+                  [
+                    "a",
+                    101.537,
+                    101.657,
+                    0.632
+                  ],
+                  [
+                    "k",
+                    101.657,
+                    101.777,
+                    0.566
+                  ],
+                  [
+                    "e",
+                    101.777,
+                    101.917,
+                    0.631
+                  ],
+                  [
+                    "o",
+                    104.577,
+                    104.657,
+                    0.491
+                  ],
+                  [
+                    "n",
+                    104.717,
+                    104.897,
+                    0.582
+                  ],
+                  [
+                    "i",
+                    104.897,
+                    105.297,
+                    0.531
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalLate",
+            "probe": [
+              96.9645,
+              109.0325
+            ],
+            "consecutiveRows": [
+              16,
+              17,
+              18
+            ],
+            "score": -0.9014,
+            "measurements": [
+              {
+                "row": 16,
+                "range": [
+                  97.677,
+                  101.377
+                ],
+                "firstConfidence": 0.577,
+                "meanConfidence": 0.503,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.677,
+                    97.817,
+                    0.631
+                  ],
+                  [
+                    "o",
+                    97.817,
+                    97.957,
+                    0.609
+                  ],
+                  [
+                    "s",
+                    97.957,
+                    98.097,
+                    0.491
+                  ],
+                  [
+                    "u",
+                    98.097,
+                    98.177,
+                    0.453
+                  ],
+                  [
+                    "o",
+                    100.857,
+                    100.917,
+                    0.471
+                  ],
+                  [
+                    "n",
+                    100.997,
+                    101.237,
+                    0.64
+                  ],
+                  [
+                    "i",
+                    101.237,
+                    101.377,
+                    0.49
+                  ]
+                ]
+              },
+              {
+                "row": 17,
+                "range": [
+                  101.497,
+                  105.137
+                ],
+                "firstConfidence": 0.43,
+                "meanConfidence": 0.538,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    101.497,
+                    101.517,
+                    0.294
+                  ],
+                  [
+                    "a",
+                    101.517,
+                    101.717,
+                    0.617
+                  ],
+                  [
+                    "k",
+                    101.717,
+                    101.797,
+                    0.38
+                  ],
+                  [
+                    "e",
+                    101.797,
+                    101.937,
+                    0.626
+                  ],
+                  [
+                    "o",
+                    104.617,
+                    104.677,
+                    0.455
+                  ],
+                  [
+                    "n",
+                    104.757,
+                    104.957,
+                    0.619
+                  ],
+                  [
+                    "i",
+                    104.957,
+                    105.137,
+                    0.579
+                  ]
+                ]
+              },
+              {
+                "row": 18,
+                "range": [
+                  105.217,
+                  108.797
+                ],
+                "firstConfidence": 0.592,
+                "meanConfidence": 0.566,
+                "boundaryPhones": [
+                  [
+                    "t",
+                    105.217,
+                    105.337,
+                    0.581
+                  ],
+                  [
+                    "o",
+                    105.337,
+                    105.457,
+                    0.551
+                  ],
+                  [
+                    "d",
+                    105.457,
+                    105.577,
+                    0.644
+                  ],
+                  [
+                    "o",
+                    105.577,
+                    105.737,
+                    0.574
+                  ],
+                  [
+                    "i",
+                    108.417,
+                    108.477,
+                    0.469
+                  ],
+                  [
+                    "r",
+                    108.477,
+                    108.677,
+                    0.612
+                  ],
+                  [
+                    "u",
+                    108.677,
+                    108.797,
+                    0.519
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "vocalLate",
+            "probe": [
+              100.7895,
+              115.2315
+            ],
+            "consecutiveRows": [
+              17,
+              18,
+              19
+            ],
+            "score": -0.8195,
+            "measurements": [
+              {
+                "row": 17,
+                "range": [
+                  100.802,
+                  105.142
+                ],
+                "firstConfidence": 0.303,
+                "meanConfidence": 0.487,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    100.802,
+                    100.902,
+                    0.29
+                  ],
+                  [
+                    "a",
+                    101.402,
+                    101.422,
+                    0.026
+                  ],
+                  [
+                    "k",
+                    101.422,
+                    101.782,
+                    0.593
+                  ],
+                  [
+                    "e",
+                    101.782,
+                    101.902,
+                    0.567
+                  ],
+                  [
+                    "o",
+                    104.582,
+                    104.682,
+                    0.477
+                  ],
+                  [
+                    "n",
+                    104.702,
+                    104.922,
+                    0.604
+                  ],
+                  [
+                    "i",
+                    104.922,
+                    105.142,
+                    0.522
+                  ]
+                ]
+              },
+              {
+                "row": 18,
+                "range": [
+                  105.202,
+                  108.802
+                ],
+                "firstConfidence": 0.437,
+                "meanConfidence": 0.513,
+                "boundaryPhones": [
+                  [
+                    "t",
+                    105.202,
+                    105.242,
+                    0.268
+                  ],
+                  [
+                    "o",
+                    105.242,
+                    105.382,
+                    0.482
+                  ],
+                  [
+                    "d",
+                    105.382,
+                    105.522,
+                    0.562
+                  ],
+                  [
+                    "o",
+                    105.522,
+                    105.642,
+                    0.534
+                  ],
+                  [
+                    "i",
+                    108.382,
+                    108.442,
+                    0.442
+                  ],
+                  [
+                    "r",
+                    108.442,
+                    108.682,
+                    0.637
+                  ],
+                  [
+                    "u",
+                    108.682,
+                    108.802,
+                    0.508
+                  ]
+                ]
+              },
+              {
+                "row": 19,
+                "range": [
+                  108.922,
+                  115.142
+                ],
+                "firstConfidence": 0.476,
+                "meanConfidence": 0.455,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    108.922,
+                    109.042,
+                    0.444
+                  ],
+                  [
+                    "a",
+                    109.042,
+                    109.142,
+                    0.442
+                  ],
+                  [
+                    "w",
+                    109.142,
+                    109.242,
+                    0.543
+                  ],
+                  [
+                    "a",
+                    109.242,
+                    109.342,
+                    0.498
+                  ],
+                  [
+                    "s",
+                    112.162,
+                    112.882,
+                    0.839
+                  ],
+                  [
+                    "h",
+                    112.882,
+                    114.042,
+                    0.839
+                  ],
+                  [
+                    "i",
+                    114.042,
+                    115.142,
+                    0.917
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaMatchedFirst",
+            "probe": [
+              17.759,
+              32.721999999999994
+            ],
+            "consecutiveRows": [
+              0,
+              1,
+              2
+            ],
+            "score": -0.5928,
+            "measurements": [
+              {
+                "row": 1,
+                "range": [
+                  23.1115,
+                  27.7515
+                ],
+                "firstConfidence": 0.737,
+                "meanConfidence": 0.696,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    23.1115,
+                    23.2315,
+                    0.682
+                  ],
+                  [
+                    "a",
+                    23.2315,
+                    23.3915,
+                    0.743
+                  ],
+                  [
+                    "w",
+                    23.3915,
+                    23.5515,
+                    0.787
+                  ],
+                  [
+                    "a",
+                    23.5515,
+                    23.6915,
+                    0.748
+                  ],
+                  [
+                    "a",
+                    27.0515,
+                    27.1515,
+                    0.651
+                  ],
+                  [
+                    "t",
+                    27.2315,
+                    27.5315,
+                    0.737
+                  ],
+                  [
+                    "o",
+                    27.5315,
+                    27.7515,
+                    0.591
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaMatchedFirst",
+            "probe": [
+              45.891000000000005,
+              60.729
+            ],
+            "consecutiveRows": [
+              6,
+              7,
+              8
+            ],
+            "score": -0.7079,
+            "measurements": [
+              {
+                "row": 7,
+                "range": [
+                  53.4035,
+                  55.7435
+                ],
+                "firstConfidence": 0.823,
+                "meanConfidence": 0.849,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    53.4035,
+                    53.5635,
+                    0.811
+                  ],
+                  [
+                    "a",
+                    53.5635,
+                    53.7035,
+                    0.817
+                  ],
+                  [
+                    "t",
+                    53.7035,
+                    53.8635,
+                    0.842
+                  ],
+                  [
+                    "a",
+                    53.8635,
+                    54.0235,
+                    0.858
+                  ],
+                  [
+                    "u",
+                    54.1235,
+                    54.2035,
+                    0.753
+                  ],
+                  [
+                    "w",
+                    54.3035,
+                    54.9835,
+                    0.956
+                  ],
+                  [
+                    "a",
+                    54.9835,
+                    55.7435,
+                    0.955
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaLastClock",
+            "probe": [
+              82.048,
+              93.5365
+            ],
+            "consecutiveRows": [
+              12,
+              13,
+              14
+            ],
+            "score": -0.881,
+            "measurements": [
+              {
+                "row": 13,
+                "range": [
+                  86.4605,
+                  90.0605
+                ],
+                "firstConfidence": 0.456,
+                "meanConfidence": 0.544,
+                "boundaryPhones": [
+                  [
+                    "y",
+                    86.4605,
+                    86.5605,
+                    0.597
+                  ],
+                  [
+                    "u",
+                    86.5605,
+                    86.7005,
+                    0.715
+                  ],
+                  [
+                    "r",
+                    86.7005,
+                    86.7205,
+                    0.056
+                  ],
+                  [
+                    "e",
+                    86.7205,
+                    86.9205,
+                    0.799
+                  ],
+                  [
+                    "a",
+                    89.5805,
+                    89.7605,
+                    0.691
+                  ],
+                  [
+                    "r",
+                    89.7605,
+                    89.9005,
+                    0.678
+                  ],
+                  [
+                    "a",
+                    89.9005,
+                    90.0605,
+                    0.609
+                  ]
+                ]
+              },
+              {
+                "row": 14,
+                "range": [
+                  90.2005,
+                  93.2805
+                ],
+                "firstConfidence": 0.471,
+                "meanConfidence": 0.599,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    90.2005,
+                    90.3605,
+                    0.764
+                  ],
+                  [
+                    "a",
+                    90.3605,
+                    90.3805,
+                    0.001
+                  ],
+                  [
+                    "r",
+                    90.3805,
+                    90.5405,
+                    0.648
+                  ],
+                  [
+                    "e",
+                    90.5405,
+                    90.7005,
+                    0.607
+                  ],
+                  [
+                    "e",
+                    92.8605,
+                    92.9405,
+                    0.63
+                  ],
+                  [
+                    "n",
+                    93.0205,
+                    93.1205,
+                    0.63
+                  ],
+                  [
+                    "i",
+                    93.1205,
+                    93.2805,
+                    0.602
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaLastClock",
+            "probe": [
+              89.5415,
+              101.6035
+            ],
+            "consecutiveRows": [
+              14,
+              15,
+              16
+            ],
+            "score": -0.7842,
+            "measurements": [
+              {
+                "row": 14,
+                "range": [
+                  89.554,
+                  93.174
+                ],
+                "firstConfidence": 0.539,
+                "meanConfidence": 0.59,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    89.554,
+                    89.614,
+                    0.596
+                  ],
+                  [
+                    "a",
+                    89.614,
+                    90.414,
+                    0.737
+                  ],
+                  [
+                    "r",
+                    90.414,
+                    90.494,
+                    0.285
+                  ],
+                  [
+                    "e",
+                    90.494,
+                    90.694,
+                    0.525
+                  ],
+                  [
+                    "e",
+                    92.854,
+                    92.934,
+                    0.635
+                  ],
+                  [
+                    "n",
+                    93.014,
+                    93.094,
+                    0.669
+                  ],
+                  [
+                    "i",
+                    93.094,
+                    93.174,
+                    0.642
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  93.254,
+                  97.454
+                ],
+                "firstConfidence": 0.73,
+                "meanConfidence": 0.647,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    93.254,
+                    93.374,
+                    0.703
+                  ],
+                  [
+                    "a",
+                    93.374,
+                    93.494,
+                    0.718
+                  ],
+                  [
+                    "k",
+                    93.494,
+                    93.674,
+                    0.768
+                  ],
+                  [
+                    "e",
+                    93.674,
+                    93.934,
+                    0.708
+                  ],
+                  [
+                    "s",
+                    97.194,
+                    97.314,
+                    0.574
+                  ],
+                  [
+                    "h",
+                    97.314,
+                    97.414,
+                    0.515
+                  ],
+                  [
+                    "i",
+                    97.414,
+                    97.454,
+                    0.43
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  97.694,
+                  101.594
+                ],
+                "firstConfidence": 0.651,
+                "meanConfidence": 0.604,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.694,
+                    97.814,
+                    0.739
+                  ],
+                  [
+                    "o",
+                    97.814,
+                    97.954,
+                    0.692
+                  ],
+                  [
+                    "s",
+                    97.954,
+                    98.054,
+                    0.521
+                  ],
+                  [
+                    "u",
+                    98.054,
+                    98.174,
+                    0.316
+                  ],
+                  [
+                    "o",
+                    100.854,
+                    100.914,
+                    0.602
+                  ],
+                  [
+                    "n",
+                    100.954,
+                    101.234,
+                    0.668
+                  ],
+                  [
+                    "i",
+                    101.234,
+                    101.594,
+                    0.567
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaLastClock",
+            "probe": [
+              96.9645,
+              109.0325
+            ],
+            "consecutiveRows": [
+              16,
+              17,
+              18
+            ],
+            "score": -0.8456,
+            "measurements": [
+              {
+                "row": 16,
+                "range": [
+                  97.717,
+                  101.437
+                ],
+                "firstConfidence": 0.668,
+                "meanConfidence": 0.654,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.717,
+                    97.837,
+                    0.68
+                  ],
+                  [
+                    "o",
+                    97.837,
+                    97.957,
+                    0.728
+                  ],
+                  [
+                    "s",
+                    97.957,
+                    98.077,
+                    0.595
+                  ],
+                  [
+                    "u",
+                    98.077,
+                    98.197,
+                    0.718
+                  ],
+                  [
+                    "o",
+                    100.857,
+                    100.977,
+                    0.591
+                  ],
+                  [
+                    "n",
+                    100.997,
+                    101.177,
+                    0.379
+                  ],
+                  [
+                    "i",
+                    101.177,
+                    101.437,
+                    0.682
+                  ]
+                ]
+              },
+              {
+                "row": 17,
+                "range": [
+                  101.457,
+                  105.057
+                ],
+                "firstConfidence": 0.477,
+                "meanConfidence": 0.593,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    101.457,
+                    101.577,
+                    0.629
+                  ],
+                  [
+                    "a",
+                    101.577,
+                    101.737,
+                    0.768
+                  ],
+                  [
+                    "k",
+                    101.737,
+                    101.757,
+                    0.035
+                  ],
+                  [
+                    "e",
+                    101.757,
+                    101.937,
+                    0.802
+                  ],
+                  [
+                    "o",
+                    104.597,
+                    104.677,
+                    0.653
+                  ],
+                  [
+                    "n",
+                    104.757,
+                    104.897,
+                    0.752
+                  ],
+                  [
+                    "i",
+                    104.897,
+                    105.057,
+                    0.58
+                  ]
+                ]
+              },
+              {
+                "row": 18,
+                "range": [
+                  105.197,
+                  108.917
+                ],
+                "firstConfidence": 0.753,
+                "meanConfidence": 0.588,
+                "boundaryPhones": [
+                  [
+                    "t",
+                    105.197,
+                    105.317,
+                    0.76
+                  ],
+                  [
+                    "o",
+                    105.317,
+                    105.457,
+                    0.781
+                  ],
+                  [
+                    "d",
+                    105.457,
+                    105.557,
+                    0.717
+                  ],
+                  [
+                    "o",
+                    105.557,
+                    105.777,
+                    0.777
+                  ],
+                  [
+                    "i",
+                    108.417,
+                    108.497,
+                    0.607
+                  ],
+                  [
+                    "r",
+                    108.497,
+                    108.677,
+                    0.806
+                  ],
+                  [
+                    "u",
+                    108.677,
+                    108.917,
+                    0.676
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaOtherLate",
+            "probe": [
+              89.5415,
+              101.6035
+            ],
+            "consecutiveRows": [
+              14,
+              15,
+              16
+            ],
+            "score": -1.6116,
+            "measurements": [
+              {
+                "row": 14,
+                "range": [
+                  89.554,
+                  91.354
+                ],
+                "firstConfidence": 0.54,
+                "meanConfidence": 0.318,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    89.554,
+                    89.614,
+                    0.761
+                  ],
+                  [
+                    "a",
+                    89.614,
+                    89.774,
+                    0.84
+                  ],
+                  [
+                    "r",
+                    89.774,
+                    89.794,
+                    0.019
+                  ],
+                  [
+                    "e",
+                    89.794,
+                    89.874,
+                    0.629
+                  ],
+                  [
+                    "e",
+                    91.274,
+                    91.294,
+                    0.0
+                  ],
+                  [
+                    "n",
+                    91.314,
+                    91.334,
+                    0.0
+                  ],
+                  [
+                    "i",
+                    91.334,
+                    91.354,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  91.374,
+                  95.854
+                ],
+                "firstConfidence": 0.618,
+                "meanConfidence": 0.353,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    91.374,
+                    91.874,
+                    0.94
+                  ],
+                  [
+                    "a",
+                    91.874,
+                    92.074,
+                    0.914
+                  ],
+                  [
+                    "k",
+                    92.074,
+                    92.094,
+                    0.0
+                  ],
+                  [
+                    "e",
+                    92.094,
+                    92.114,
+                    0.0
+                  ],
+                  [
+                    "s",
+                    95.394,
+                    95.414,
+                    0.0
+                  ],
+                  [
+                    "h",
+                    95.414,
+                    95.434,
+                    0.0
+                  ],
+                  [
+                    "i",
+                    95.434,
+                    95.854,
+                    0.893
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  95.874,
+                  101.534
+                ],
+                "firstConfidence": 0.142,
+                "meanConfidence": 0.266,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    95.874,
+                    95.914,
+                    0.121
+                  ],
+                  [
+                    "o",
+                    95.914,
+                    96.014,
+                    0.304
+                  ],
+                  [
+                    "s",
+                    96.014,
+                    96.034,
+                    0.0
+                  ],
+                  [
+                    "u",
+                    96.034,
+                    96.374,
+                    0.917
+                  ],
+                  [
+                    "o",
+                    100.174,
+                    100.194,
+                    0.001
+                  ],
+                  [
+                    "n",
+                    100.214,
+                    100.234,
+                    0.001
+                  ],
+                  [
+                    "i",
+                    100.234,
+                    101.534,
+                    0.931
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaOtherLate",
+            "probe": [
+              96.9645,
+              109.0325
+            ],
+            "consecutiveRows": [
+              16,
+              17,
+              18
+            ],
+            "score": -0.973,
+            "measurements": [
+              {
+                "row": 16,
+                "range": [
+                  96.977,
+                  97.637
+                ],
+                "firstConfidence": 0.019,
+                "meanConfidence": 0.075,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    96.977,
+                    96.997,
+                    0.031
+                  ],
+                  [
+                    "o",
+                    96.997,
+                    97.017,
+                    0.003
+                  ],
+                  [
+                    "s",
+                    97.017,
+                    97.037,
+                    0.023
+                  ],
+                  [
+                    "u",
+                    97.037,
+                    97.057,
+                    0.006
+                  ],
+                  [
+                    "o",
+                    97.557,
+                    97.577,
+                    0.383
+                  ],
+                  [
+                    "n",
+                    97.597,
+                    97.617,
+                    0.005
+                  ],
+                  [
+                    "i",
+                    97.617,
+                    97.637,
+                    0.007
+                  ]
+                ]
+              },
+              {
+                "row": 17,
+                "range": [
+                  97.657,
+                  98.317
+                ],
+                "firstConfidence": 0.073,
+                "meanConfidence": 0.044,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    97.657,
+                    97.677,
+                    0.066
+                  ],
+                  [
+                    "a",
+                    97.677,
+                    97.697,
+                    0.016
+                  ],
+                  [
+                    "k",
+                    97.697,
+                    97.717,
+                    0.138
+                  ],
+                  [
+                    "e",
+                    97.717,
+                    97.737,
+                    0.001
+                  ],
+                  [
+                    "o",
+                    98.237,
+                    98.257,
+                    0.001
+                  ],
+                  [
+                    "n",
+                    98.277,
+                    98.297,
+                    0.0
+                  ],
+                  [
+                    "i",
+                    98.297,
+                    98.317,
+                    0.005
+                  ]
+                ]
+              },
+              {
+                "row": 18,
+                "range": [
+                  98.337,
+                  108.917
+                ],
+                "firstConfidence": 0.005,
+                "meanConfidence": 0.105,
+                "boundaryPhones": [
+                  [
+                    "t",
+                    98.337,
+                    98.357,
+                    0.013
+                  ],
+                  [
+                    "o",
+                    98.357,
+                    98.377,
+                    0.001
+                  ],
+                  [
+                    "d",
+                    98.377,
+                    98.397,
+                    0.0
+                  ],
+                  [
+                    "o",
+                    98.397,
+                    98.417,
+                    0.0
+                  ],
+                  [
+                    "i",
+                    99.977,
+                    101.197,
+                    0.88
+                  ],
+                  [
+                    "r",
+                    106.037,
+                    106.057,
+                    0.002
+                  ],
+                  [
+                    "u",
+                    108.897,
+                    108.917,
+                    0.005
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaOtherMiddle",
+            "probe": [
+              82.048,
+              93.5365
+            ],
+            "consecutiveRows": [
+              12,
+              13,
+              14
+            ],
+            "score": -0.9836,
+            "measurements": [
+              {
+                "row": 13,
+                "range": [
+                  82.6005,
+                  83.2405
+                ],
+                "firstConfidence": 0.046,
+                "meanConfidence": 0.061,
+                "boundaryPhones": [
+                  [
+                    "y",
+                    82.6005,
+                    82.6205,
+                    0.001
+                  ],
+                  [
+                    "u",
+                    82.6205,
+                    82.6405,
+                    0.135
+                  ],
+                  [
+                    "r",
+                    82.6405,
+                    82.6605,
+                    0.002
+                  ],
+                  [
+                    "e",
+                    82.6605,
+                    82.6805,
+                    0.002
+                  ],
+                  [
+                    "a",
+                    83.1805,
+                    83.2005,
+                    0.3
+                  ],
+                  [
+                    "r",
+                    83.2005,
+                    83.2205,
+                    0.0
+                  ],
+                  [
+                    "a",
+                    83.2205,
+                    83.2405,
+                    0.123
+                  ]
+                ]
+              },
+              {
+                "row": 14,
+                "range": [
+                  83.2605,
+                  93.5205
+                ],
+                "firstConfidence": 0.007,
+                "meanConfidence": 0.086,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    83.2605,
+                    83.2805,
+                    0.0
+                  ],
+                  [
+                    "a",
+                    83.2805,
+                    83.3005,
+                    0.02
+                  ],
+                  [
+                    "r",
+                    83.3005,
+                    83.3205,
+                    0.0
+                  ],
+                  [
+                    "e",
+                    83.3205,
+                    83.3405,
+                    0.0
+                  ],
+                  [
+                    "e",
+                    93.3805,
+                    93.4005,
+                    0.002
+                  ],
+                  [
+                    "n",
+                    93.4605,
+                    93.4805,
+                    0.003
+                  ],
+                  [
+                    "i",
+                    93.5005,
+                    93.5205,
+                    0.004
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "source": "divaOtherMiddle",
+            "probe": [
+              89.5415,
+              101.6035
+            ],
+            "consecutiveRows": [
+              14,
+              15,
+              16
+            ],
+            "score": -1.127,
+            "measurements": [
+              {
+                "row": 14,
+                "range": [
+                  90.514,
+                  91.634
+                ],
+                "firstConfidence": 0.056,
+                "meanConfidence": 0.049,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    90.514,
+                    90.534,
+                    0.031
+                  ],
+                  [
+                    "a",
+                    90.534,
+                    90.554,
+                    0.096
+                  ],
+                  [
+                    "r",
+                    90.554,
+                    90.574,
+                    0.041
+                  ],
+                  [
+                    "e",
+                    90.574,
+                    90.594,
+                    0.054
+                  ],
+                  [
+                    "e",
+                    91.474,
+                    91.494,
+                    0.038
+                  ],
+                  [
+                    "n",
+                    91.574,
+                    91.594,
+                    0.053
+                  ],
+                  [
+                    "i",
+                    91.614,
+                    91.634,
+                    0.084
+                  ]
+                ]
+              },
+              {
+                "row": 15,
+                "range": [
+                  91.794,
+                  94.474
+                ],
+                "firstConfidence": 0.045,
+                "meanConfidence": 0.048,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    91.794,
+                    91.814,
+                    0.021
+                  ],
+                  [
+                    "a",
+                    91.814,
+                    91.834,
+                    0.09
+                  ],
+                  [
+                    "k",
+                    91.834,
+                    91.854,
+                    0.024
+                  ],
+                  [
+                    "e",
+                    93.214,
+                    93.234,
+                    0.129
+                  ],
+                  [
+                    "s",
+                    94.414,
+                    94.434,
+                    0.038
+                  ],
+                  [
+                    "h",
+                    94.434,
+                    94.454,
+                    0.019
+                  ],
+                  [
+                    "i",
+                    94.454,
+                    94.474,
+                    0.056
+                  ]
+                ]
+              },
+              {
+                "row": 16,
+                "range": [
+                  94.514,
+                  98.294
+                ],
+                "firstConfidence": 0.044,
+                "meanConfidence": 0.054,
+                "boundaryPhones": [
+                  [
+                    "k",
+                    94.514,
+                    94.534,
+                    0.031
+                  ],
+                  [
+                    "o",
+                    94.534,
+                    94.554,
+                    0.066
+                  ],
+                  [
+                    "s",
+                    94.554,
+                    94.574,
+                    0.036
+                  ],
+                  [
+                    "u",
+                    94.574,
+                    94.594,
+                    0.018
+                  ],
+                  [
+                    "o",
+                    95.314,
+                    95.334,
+                    0.073
+                  ],
+                  [
+                    "n",
+                    98.054,
+                    98.074,
+                    0.061
+                  ],
+                  [
+                    "i",
+                    98.274,
+                    98.294,
+                    0.108
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

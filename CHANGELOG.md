@@ -4,6 +4,11 @@
 
 ## 2026-11-28
 
+- 复核上一轮剩余的 7 首延迟候选。《Miku》《ミライ》《スノーマン》《悪徳のジャッジメント》《番凩》校准实装可确认的字词，《Flyer!》补回原生逐字中的 Wow，《ハジメテノオト》沿用剪口保留的首字时间。[Miku、ミライ、Flyer!](reports/word-timing-search-2026-11-28-0153-0180-0182-context-delays.json) · [スノーマン、悪徳のジャッジメント](reports/word-timing-search-2026-11-28-0343-0348-residual-delay.json) · [番凩](reports/word-timing-search-2026-11-28-0403-connected-vocal-anchors.json) · [ハジメテノオト](reports/word-timing-search-2026-11-28-0470-game-cut-phase-exception.json)
+- 《いーあるふぁんくらぶ》按原生逐字和实装人声补回开场地名及「你好漢語」。《おこちゃま戦争》用双声部卡拉字幕还原重叠的对白词点。《ちがう!!!》补上两处能与实装对应的喊声。[いーあるふぁんくらぶ](reports/word-timing-search-2026-11-28-native-0174-published-vocal-stems.json) · [おこちゃま戦争](reports/word-timing-search-2026-11-28-0307-simultaneous-dialogue-wipes.json) · [ちがう!!!](reports/word-timing-search-2026-11-28-0475-shout-and-backing-wipes.json)
+- 《YY》补齐 14 行的括号应答和合唱，《キャットフード》补齐 5 行中的回唱、剪口哼唱和片假名词尾。[两首实装字幕核验](reports/word-timing-search-2026-11-28-0266-0530-intraline-ass.json)
+- 《偽物人間40号》补上后两次 JUNKIE 的同录音词点，《ファイアダンス》补上实装开头的 DECO。复核 235 首的行内缺口及已选原生档案。[偽物人間40号](reports/word-timing-search-2026-11-28-native-0571-latin-calls.json) · [ファイアダンス](reports/word-timing-search-2026-11-28-native-0576-0543-phrase-probes.json) · [行内档案复核](reports/word-timing-search-2026-11-28-native-inline-archive-recheck.json)
+
 - 《ジェヘナ》片尾两句补入 15 个经实装和同录音复核的英语词与词组，剪口处的另一次说唱仍沿用逐句。《Be The MUSIC!》复核四条叠说对白的声道及卡拉字幕，确认混音中仍无法分清各角色的词界。[ジェヘナ](reports/word-timing-search-2026-11-28-0272-english-physical-timing.json) · [Be The MUSIC!](reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json)
 - 复核上轮留下的实装唱段。《妄想アスパルテーム》和《脳天》校准偏晚唱句，《ハウトゥー世界征服》校准末遍「優しい」的首字和前句末韵母。《ハジメテノオト》的剪口残音保留现有原生词界。[妄想アスパルテーム](reports/word-timing-search-2026-11-28-0544-same-game-recording-vocal-anchors.json) · [脳天](reports/word-timing-search-2026-11-28-0545-remaining-vocal-anchors.json) · [ハウトゥー世界征服](reports/word-timing-search-2026-11-28-0672-last-chorus-vocal-clock.json) · [ハジメテノオト](reports/word-timing-search-2026-11-28-0470-cut-vowel-followup.json)
 - 《リモコン》和《傀儡のうつつ》继续校准实装确认偏晚的字界。《導火愛》另校准 11 个句首，其中一处旧提示晚约 1.65 秒。[三首复核](reports/word-timing-search-2026-11-28-native-0146-0735-0737-final-delay.json)
