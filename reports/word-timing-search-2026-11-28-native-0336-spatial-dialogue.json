@@ -1,0 +1,736 @@
+{
+  "date": "2026-11-28",
+  "scope": "0336 实装片尾重叠对白复核。补查 Off vocal 卡拉字幕，比较同唱声道及另一实装，检验是否存在可分辨的完整角色话组。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 336,
+      "title": "Be The MUSIC!",
+      "wordTimingSearch": true,
+      "providers": {
+        "bilibili": {
+          "queries": [
+            {
+              "query": "Be The MUSIC! on vocal / off vocal (セカイver.) karaoke p4",
+              "candidateIds": [
+                "BV1ovW4z2Ezr?p=4"
+              ],
+              "status": "ok",
+              "request": "https://api.bilibili.com/x/player/playurl?bvid=BV1ovW4z2Ezr&cid=33181205168&qn=16&fnval=0&otype=json&platform=html5",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json"
+            },
+            {
+              "query": "Be The MUSIC! — All Music MIKUdemy | 歌词分配 | 中字 分 P 清单",
+              "candidateIds": [
+                "BV1AL411D74i"
+              ],
+              "status": "ok",
+              "request": "https://api.bilibili.com/x/player/pagelist?bvid=BV1AL411D74i",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "BV1ovW4z2Ezr?p=4",
+              "cid": "33181205168",
+              "title": "Be The MUSIC! | off vocal (セカイver.)",
+              "artists": [
+                "キノシタ",
+                "All Music MIKUdemy"
+              ],
+              "artistsCreditContext": "原曲和セカイ版演唱归属。此次实际核验 Off vocal 页。",
+              "source_url": "https://www.bilibili.com/video/BV1ovW4z2Ezr/?p=4",
+              "status": "ok",
+              "format": "MP4 with burned-in karaoke graphics",
+              "fetched": true,
+              "hasLyricWordUnits": true,
+              "hasTargetLyricWordUnits": false,
+              "matchesGameEdit": false,
+              "decision": "no_independent_role_timing",
+              "reason": "发布长度为全曲。匹配实装片尾的画面呈现「ミクデミー」「（いぇい）」的卡拉 OK 标记，这两处已有逐字。目标重叠对白没有独立字幕或时标。减去额外伴奏后仍不能分辨完整角色话组。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json"
+            },
+            {
+              "id": "BV1AL411D74i",
+              "cid": "1079440180",
+              "title": "Be The MUSIC! — All Music MIKUdemy | 歌词分配 | 中字",
+              "artists": [
+                "All Music MIKUdemy"
+              ],
+              "source_url": "https://www.bilibili.com/video/BV1AL411D74i/",
+              "format": "JSON 视频分集元数据",
+              "fetched": false,
+              "metadataFetched": true,
+              "decision": "already_known_video_single_page",
+              "reason": "重查以前找到的分唱视频页面结构。接口只有一个 224 秒视频页，未列单独对白或 Off vocal 分页。本轮未重新拉取视频。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json"
+            }
+          ]
+        },
+        "game_audio": {
+          "queries": [
+            {
+              "query": "0336 musicVocal 2109 cl_0336_01 コネクトライブ(DAY1/DAY2)ver.",
+              "status": "ok",
+              "candidateIds": [
+                "cl_0336_01"
+              ],
+              "evidence": "reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "cl_0336_01",
+              "title": "Be The MUSIC! コネクトライブ(DAY1/DAY2)ver.",
+              "artists": [
+                "All Music MIKUdemy"
+              ],
+              "source_url": "https://assets-direct.unipjsk.com/ondemand/music/long/cl_0336_01/cl_0336_01.mp3",
+              "status": "ok",
+              "format": "MP3",
+              "fetched": true,
+              "hasLyricWordUnits": false,
+              "matchesGameRecording": false,
+              "decision": "different_target_dialogue_mix",
+              "reason": "该现场版本未复现实装目标对白波形。强相关的稳定偏移出现在结尾共同伴奏。",
+              "evidence": "reports/word-timing-search-2026-11-28-native-0336-spatial-dialogue.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "status": "held_no_complete_role_group_after_spatial_review",
+        "currentVocalId": 825,
+        "currentAssetbundle": null,
+        "currentPlaybackSha256": "fcecc342d5d60b5bbf95cdba0bdd3b131cd9c41031903659493654930ce93159",
+        "playbackAfterSha256": "fcecc342d5d60b5bbf95cdba0bdd3b131cd9c41031903659493654930ce93159",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-28-native-0336-residual-dialogue-review.json"
+        ],
+        "sameTakeAndControls": {
+          "game": {
+            "id": "825",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/se_0336_01/se_0336_01.mp3",
+            "format": "MP3",
+            "sha256": "4786349fa87ade381a6b3b595f8856a697ac0ae7acaa93ccb72288c187f060ed",
+            "sizeBytes": 3951639
+          },
+          "sameCastVideo": {
+            "id": "mZI9HEVh6Yw",
+            "url": "https://www.youtube.com/watch?v=mZI9HEVh6Yw",
+            "format": "MP4",
+            "sha256": "dbf6a0bbee75c8c9ca08aca8fcc2a066649deed49a9a391fb95a800f84a2609e",
+            "sizeBytes": 20305526
+          },
+          "sameCastCaptionVersion": {
+            "id": "DLDEg92j_xw",
+            "url": "https://www.youtube.com/watch?v=DLDEg92j_xw",
+            "format": "WebM clip",
+            "sha256": "7f408744c0fe855e72011e51535f6cfba13f4ebe9a22beb0947f3cdd47737e40",
+            "sizeBytes": 2006422
+          },
+          "sameCastColorCaptionVersion": {
+            "id": "bQ_fpKGROU4",
+            "url": "https://www.youtube.com/watch?v=bQ_fpKGROU4",
+            "format": "WebM clip",
+            "sha256": "ea9097e38f79876fa703fd16c12fe61d2355798743a91b07f4f901abc27d6ce1",
+            "sizeBytes": 1402313
+          },
+          "authorInstrumental": {
+            "id": "e-71",
+            "url": "https://piapro.jp/t/e-71",
+            "format": "MP3",
+            "sha256": "82c170311397fca04d425d6ead3afe7326172febb60e660aa786be78ca4b347b",
+            "sizeBytes": 6218688
+          },
+          "virtualSingerControl": {
+            "id": "vs_0336_01",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0336_01/vs_0336_01.mp3",
+            "format": "MP3",
+            "sha256": "d745f5da33d5e443151a2a369b79a8f0f35ffd8d16d7e19bb275c04585148ee5",
+            "sizeBytes": 3951639
+          }
+        },
+        "heldOutStereoPrediction": {
+          "method": "在已减去原作者配乐的残余上，从游戏的两个输入声道分别预测候选的两个输出声道。在目标窗之外的三个对照段拟合每条输入输出路径的 73 抽头 FIR，两段对白数据只用于验证。",
+          "speechBandHz": [
+            350,
+            6000
+          ],
+          "normalization": "ncc 为两个输出声道合计的归一化相关。uniqueResidualDb 为扣除预测波形后相对候选目标能量的分贝值。",
+          "residualWaveformSha256": {
+            "game": "2dd997e356406551403809f397a924e76dabb34d1c747256184b5abca5195774",
+            "album": "d59f445c72081acc28cf48ff02e29492d83cd818a773eb694b2051290adfc058",
+            "cn": "b5a17b5e88c7f2f6de037fdf1348e852623e83d6582c4f9c70184cb30b7e89c6",
+            "reiya": "1a392fc14d75911b2fd721da996cd682406c2b670a9410c6947c76060b81876b",
+            "virtual": "9b441eb7abec06fa80f4e0d8c7d5f439151994cf014ef08bccbf8801cd555bbf"
+          },
+          "speechBandResults": {
+            "album": {
+              "before": {
+                "ncc": 0.920015,
+                "uniqueResidualDb": -8.1359
+              },
+              "A": {
+                "ncc": 0.953404,
+                "uniqueResidualDb": -10.3935
+              },
+              "middle": {
+                "ncc": 0.972532,
+                "uniqueResidualDb": -12.6582
+              },
+              "B": {
+                "ncc": 0.920289,
+                "uniqueResidualDb": -8.0959
+              },
+              "after": {
+                "ncc": 0.928099,
+                "uniqueResidualDb": -8.3336
+              }
+            },
+            "cn": {
+              "before": {
+                "ncc": 0.912288,
+                "uniqueResidualDb": -7.7532
+              },
+              "A": {
+                "ncc": 0.946888,
+                "uniqueResidualDb": -9.8448
+              },
+              "middle": {
+                "ncc": 0.968037,
+                "uniqueResidualDb": -12.0111
+              },
+              "B": {
+                "ncc": 0.910244,
+                "uniqueResidualDb": -7.5977
+              },
+              "after": {
+                "ncc": 0.928783,
+                "uniqueResidualDb": -8.447
+              }
+            },
+            "reiya": {
+              "before": {
+                "ncc": 0.906673,
+                "uniqueResidualDb": -7.4957
+              },
+              "A": {
+                "ncc": 0.942255,
+                "uniqueResidualDb": -9.4836
+              },
+              "middle": {
+                "ncc": 0.964896,
+                "uniqueResidualDb": -11.606
+              },
+              "B": {
+                "ncc": 0.903361,
+                "uniqueResidualDb": -7.3054
+              },
+              "after": {
+                "ncc": 0.929767,
+                "uniqueResidualDb": -8.5005
+              }
+            },
+            "virtual": {
+              "before": {
+                "ncc": 0.059135,
+                "uniqueResidualDb": 0.1067
+              },
+              "A": {
+                "ncc": -0.006904,
+                "uniqueResidualDb": 0.8551
+              },
+              "middle": {
+                "ncc": 0.104935,
+                "uniqueResidualDb": 0.0152
+              },
+              "B": {
+                "ncc": -0.004682,
+                "uniqueResidualDb": 0.5356
+              },
+              "after": {
+                "ncc": 0.54321,
+                "uniqueResidualDb": -0.8719
+              }
+            }
+          },
+          "decision": "实装对白残余能预测同唱发行、中文字幕版和分色字幕版的对应残余。虚拟歌手版与实装在两段对白的相关接近零。三份同唱素材的相减剩余均未提供独立可辨的角色话组。"
+        },
+        "directionalDialogueSeparation": {
+          "method": "先计算语音频带相位相干和左右声道的电平差，再用标准差为 1.8 dB 的软权重保留七个方向的时频分量。正值表示左声道较强。对方向分量、同唱差分和 Off vocal 差分进行日语音素搜索。",
+          "weightedLaneCentersDb": [
+            -9,
+            -6,
+            -3,
+            0,
+            3,
+            6,
+            9
+          ],
+          "speechPanning": {
+            "A": {
+              "coherentEnergyFraction": 0.92597,
+              "signedBins": [
+                -18,
+                -12,
+                -8,
+                -5,
+                -3,
+                -1,
+                1,
+                3,
+                5,
+                8,
+                12,
+                18
+              ],
+              "weightedPanDistribution": [
+                0.005817,
+                0.030707,
+                0.114744,
+                0.048927,
+                0.088567,
+                0.279463,
+                0.156047,
+                0.084808,
+                0.074378,
+                0.104037,
+                0.012505
+              ],
+              "beamRmsDb": [
+                [
+                  -9,
+                  -25.3646
+                ],
+                [
+                  -6,
+                  -22.2035
+                ],
+                [
+                  -3,
+                  -22.0741
+                ],
+                [
+                  0,
+                  -17.1195
+                ],
+                [
+                  3,
+                  -19.5192
+                ],
+                [
+                  6,
+                  -23.6378
+                ],
+                [
+                  9,
+                  -22.5365
+                ]
+              ]
+            },
+            "B": {
+              "coherentEnergyFraction": 0.85101,
+              "signedBins": [
+                -18,
+                -12,
+                -8,
+                -5,
+                -3,
+                -1,
+                1,
+                3,
+                5,
+                8,
+                12,
+                18
+              ],
+              "weightedPanDistribution": [
+                0.010147,
+                0.085325,
+                0.036882,
+                0.026007,
+                0.054148,
+                0.142092,
+                0.135749,
+                0.409446,
+                0.082311,
+                0.014999,
+                0.002894
+              ],
+              "beamRmsDb": [
+                [
+                  -9,
+                  -27.9314
+                ],
+                [
+                  -6,
+                  -31.6638
+                ],
+                [
+                  -3,
+                  -28.8558
+                ],
+                [
+                  0,
+                  -23.928
+                ],
+                [
+                  3,
+                  -20.9399
+                ],
+                [
+                  6,
+                  -24.2126
+                ],
+                [
+                  9,
+                  -34.8538
+                ]
+              ]
+            }
+          },
+          "partialPrompt": {
+            "playbackRow": 59,
+            "directionLeftOverRightDb": 9,
+            "forcedPhonemeQuery": "matte",
+            "forcedGameWindowSeconds": [
+              155.4325,
+              156.4925
+            ],
+            "meanSymbolConfidence": 0.2814,
+            "minimumSymbolConfidence": 0.153,
+            "decision": "partial_unverified",
+            "reason": "目标混音里有共同声学事件，但模型未经约束的输出未读出该词。多个同唱版本复用对白混音，无法独立核准词边界或角色。"
+          },
+          "bestMinimumGroupMeanByQuery": {
+            "ufufu matte": 0.071,
+            "hei heei": 0.0812,
+            "omae tachi": 0.0762
+          },
+          "decision": "各方向仍混有不同声音。强制音素窗口仅作排查线索，不能作为完整话组的原生逐字。",
+          "sameDirectionCrossSourcePrompt": {
+            "query": "matte",
+            "directionLeftOverRightDb": 9,
+            "columns": [
+              "source",
+              "unconstrainedOutput",
+              "forcedOnset",
+              "forcedEnd",
+              "meanSymbolConfidence",
+              "minimumSymbolConfidence"
+            ],
+            "testedGameWindowsAndResults": [
+              {
+                "window": [
+                  154.76,
+                  156.73
+                ],
+                "scores": [
+                  [
+                    "game",
+                    "mactciene",
+                    155.4325,
+                    156.4925,
+                    0.282,
+                    0.153
+                  ],
+                  [
+                    "album",
+                    "atienen",
+                    155.5325,
+                    156.5525,
+                    0.3136,
+                    0.043
+                  ],
+                  [
+                    "cn",
+                    "lathihin",
+                    155.5325,
+                    156.4325,
+                    0.3466,
+                    0.047
+                  ],
+                  [
+                    "reiya",
+                    "aoaoaot|tstststeinen",
+                    155.4925,
+                    156.4525,
+                    0.175,
+                    0.087
+                  ],
+                  [
+                    "virtual",
+                    "ori",
+                    154.7925,
+                    155.1525,
+                    0.0444,
+                    0.01
+                  ]
+                ]
+              },
+              {
+                "window": [
+                  154.55,
+                  156.73
+                ],
+                "scores": [
+                  [
+                    "game",
+                    "astien",
+                    155.4825,
+                    156.4625,
+                    0.3292,
+                    0.176
+                  ],
+                  [
+                    "album",
+                    "astiene",
+                    155.6025,
+                    156.5225,
+                    0.208,
+                    0.017
+                  ],
+                  [
+                    "cn",
+                    "masthihin",
+                    155.4825,
+                    156.4825,
+                    0.3822,
+                    0.264
+                  ],
+                  [
+                    "reiya",
+                    "atieieieie",
+                    155.5625,
+                    156.5425,
+                    0.3438,
+                    0.168
+                  ],
+                  [
+                    "virtual",
+                    "tor",
+                    154.7225,
+                    155.1425,
+                    0.0824,
+                    0.016
+                  ]
+                ]
+              }
+            ],
+            "decision": "三份同唱资料和实装都可强制拟合相近的声音片段。改变输入窗后，有效同唱候选头尾仍偏移，未经约束的词形未一致。不同录音的虚拟歌手对照弱且时间另处。共同声学事件不足以确认该角色词边界。"
+          }
+        },
+        "earlierWaveformReuse": {
+          "method": "在前段实装同角色台词中，以 140/220/300 ms 短窗、45 ms 步长和三个频带与片尾留存残余做归一化波形匹配。",
+          "earlierPlaybackRow": 40,
+          "earlierGameWindowSeconds": [
+            107.28,
+            108.1
+          ],
+          "earlierAndOutroCommonText": "お前たち",
+          "expectedOutroPlaybackRow": 62,
+          "targetGameWindowSeconds": [
+            157.99,
+            160.14
+          ],
+          "vocalBandHz": [
+            500,
+            4900
+          ],
+          "maximumNormalizedCorrelation": {
+            "game": 0.283118,
+            "album": 0.290692,
+            "cn": 0.293831,
+            "reiya": 0.299706
+          },
+          "decision": "同角色同句开头没有稳定的同波形复用。其他角色说出的同类欢呼或片段作为对照也没有稳定复用。"
+        },
+        "newComparisonControls": {
+          "sekaiOffVocalKaraoke": {
+            "id": "BV1ovW4z2Ezr?p=4",
+            "sha256": "875729a123f4c2d1b0f0d8817ed9826b40c046c7a882570ca5863668ae0013f2",
+            "sizeBytes": 25868053,
+            "decodedDurationSeconds": 223.28308333333334,
+            "sourceMinusGameSeconds": 58.60602085,
+            "phaseColumns": [
+              "gameStart",
+              "sourceMinusGameSeconds",
+              "ncc"
+            ],
+            "selectedLowBandPhaseMatches": [
+              [
+                155.34,
+                58.606,
+                0.528159
+              ],
+              [
+                155.9,
+                58.6060417,
+                0.455471
+              ],
+              [
+                158.25,
+                58.606,
+                0.728145
+              ],
+              [
+                158.88,
+                58.6060417,
+                0.662105
+              ],
+              [
+                159.34,
+                58.606,
+                0.629607
+              ]
+            ],
+            "visualSceneSourceWindowSeconds": [
+              212.25,
+              219.75
+            ],
+            "captionsSeen": [
+              {
+                "text": "ミクデミー",
+                "existingPlaybackRow": 61
+              },
+              {
+                "text": "（いぇい）",
+                "existingPlaybackRow": 64
+              }
+            ],
+            "residualRmsColumns": [
+              "gameStart",
+              "gameEnd",
+              "before",
+              "after"
+            ],
+            "residualRms": [
+              [
+                154.87,
+                156.69,
+                0.30429765037146594,
+                0.28760297396233925
+              ],
+              [
+                158.08,
+                160.06,
+                0.22494256869874235,
+                0.1993237004018567
+              ]
+            ]
+          },
+          "connectLive": {
+            "id": 2109,
+            "assetbundle": "cl_0336_01",
+            "sha256": "697add447b5ca60acbad427074e3f2b56eeb59cfed758d5907ff35aab1d7f407",
+            "decodedDurationSeconds": 166.05879166666668,
+            "releaseConditionId": 11,
+            "archiveDisplayType": "none",
+            "selection": "streaming_live",
+            "selectedLowBandPhaseMatches": [
+              [
+                155.34,
+                1.8629583,
+                0.217628
+              ],
+              [
+                155.9,
+                -38.69,
+                0.270919
+              ],
+              [
+                158.25,
+                -0.0025833,
+                0.375952
+              ],
+              [
+                158.88,
+                -16.21875,
+                0.248943
+              ],
+              [
+                159.34,
+                -16.6009167,
+                0.271088
+              ],
+              [
+                159.91,
+                -0.0030833,
+                0.785578
+              ],
+              [
+                160.5,
+                -0.0052917,
+                0.753343
+              ]
+            ],
+            "decision": "对白期间没有稳定相位。结尾 159.91 和 160.5 秒附近低频伴奏相位才稳定在约 0 秒。"
+          }
+        },
+        "rowDispositions": [
+          {
+            "playbackRow": 59,
+            "bounds": [
+              154.87,
+              156.69
+            ],
+            "newWordUnits": 0,
+            "reason": "左声道权重较高的频段与多份同唱混音出现共同候选，但未经约束的输出未读出「待って」，未定位可归属的词边界。"
+          },
+          {
+            "playbackRow": 60,
+            "bounds": [
+              154.87,
+              156.69
+            ],
+            "newWordUnits": 0,
+            "reason": "多个角色的欢呼、笑声和连续台词重叠。定向提取未得到分属各人的完整话组。"
+          },
+          {
+            "playbackRow": 62,
+            "bounds": [
+              158.08,
+              160.06
+            ],
+            "newWordUnits": 0,
+            "reason": "前段同角色的相同开头没有匹配波形。尾段模型给出的短「啊」紧贴检验窗口左边界，缺独立角色证据。"
+          },
+          {
+            "playbackRow": 63,
+            "bounds": [
+              158.08,
+              160.06
+            ],
+            "newWordUnits": 0,
+            "reason": "两声短笑和相邻角色交叠，定向提取和其他混音差分未给出可复核的分别边界。"
+          }
+        ],
+        "adoptedRows": [],
+        "addedWordUnits": 0,
+        "gameClockSeconds": {
+          "before": [
+            154.12,
+            154.72
+          ],
+          "A": [
+            154.87,
+            156.69
+          ],
+          "middle": [
+            156.72,
+            158.04
+          ],
+          "B": [
+            158.08,
+            160.06
+          ],
+          "after": [
+            160.15,
+            161.18
+          ]
+        }
+      }
+    }
+  ]
+}
