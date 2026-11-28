@@ -390,7 +390,7 @@ def compare_consensus(current, candidates):
 
 
 def reviewed_songs(root, batches):
-    result = {}
+    latest = {}
     for batch in batches:
         path = root / batch
         for song in read_json(path)["songs"]:
@@ -402,12 +402,15 @@ def reviewed_songs(root, batches):
                 or archive.get("releaseCompared", {}).get("afterSha256")
             )
             assessment = song.get("delayReviewStatus", "clock_corrected")
-            current = root / "lyrics" / f"{music_id:04}" / "lyrics.json"
-            if not after or after != sha256(current.read_bytes()).hexdigest():
-                raise ValueError(
-                    f"review evidence does not match current playback for {music_id}"
-                )
-            result[music_id] = {"evidence": batch, "status": assessment}
+            latest[music_id] = (batch, assessment, after)
+    result = {}
+    for music_id, (batch, assessment, after) in latest.items():
+        current = root / "lyrics" / f"{music_id:04}" / "lyrics.json"
+        if not after or after != sha256(current.read_bytes()).hexdigest():
+            raise ValueError(
+                f"review evidence does not match current playback for {music_id}: {batch}"
+            )
+        result[music_id] = {"evidence": batch, "status": assessment}
     return result
 
 
@@ -418,7 +421,8 @@ def main():
     opts.add_argument("--base", default="ab13e68d495ffe0e2ade208c6276abbf8f318681")
     opts.add_argument("--consensus-dir", type=Path)
     opts.add_argument("--ordered-upstream-comparison", type=Path)
-    opts.add_argument("--review-batch", action="append", default=[])
+    opts.add_argument("--review-batch", action="append", default=[],
+                      help="Review history in order, with the current review last for each song.")
     opts.add_argument("--date")
     a = opts.parse_args()
     repo = a.repo
