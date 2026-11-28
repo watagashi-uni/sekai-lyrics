@@ -195,20 +195,15 @@ def song_result(entry, older, plan, current, historical_catalog):
             "historicalCtc": plan.get("ctcOffset"),
         }
     )
-    if (
-        not current.get("vocalId")
-        or len({current.get("vocalId"), older.get("vocalId"), plan.get("vocalId")}) != 1
-    ):
-        return {**info, "status": "vocal_id_mismatch_or_unknown"}
+    model_vocal = plan.get("vocalId")
+    current_vocal = info["currentVocalId"]
+    old_vocal = older.get("vocalId")
+    current_bundle = info["currentAssetbundle"]
+    old_catalog_bundle = historical_catalog.get(mid, {}).get("assetbundle")
+    old_bundle = older.get("assetbundle") or old_catalog_bundle
+    model_bundle = plan.get("assetbundle")
     explicit_assets = {
-        x
-        for x in (
-            info["currentAssetbundle"],
-            older.get("assetbundle"),
-            historical_catalog.get(mid, {}).get("assetbundle"),
-            plan.get("assetbundle"),
-        )
-        if x
+        x for x in (current_bundle, old_bundle, old_catalog_bundle, model_bundle) if x
     }
     if len(explicit_assets) > 1:
         return {
@@ -216,6 +211,16 @@ def song_result(entry, older, plan, current, historical_catalog):
             "status": "game_assetbundle_mismatch",
             "observedAssetbundles": sorted(explicit_assets),
         }
+    same_vocal = model_vocal and current_vocal == old_vocal == model_vocal
+    same_bundle = (
+        model_vocal
+        and current_bundle
+        and current_bundle == old_bundle == model_bundle
+        and current_vocal in (None, model_vocal)
+        and old_vocal in (None, model_vocal)
+    )
+    if not (same_vocal or same_bundle):
+        return {**info, "status": "vocal_id_mismatch_or_unknown"}
     pairs, same = match(old_rows, new_rows)
     basis, suspect = old_line_basis(old_rows, plan)
     report_stats = plan.get("ctcOffset") or {}
@@ -234,7 +239,11 @@ def song_result(entry, older, plan, current, historical_catalog):
     matched_word_pairs = len(word_stats) == old_word_n
     info.update(
         {
-            "recordingMatch": "same_vocal_id_and_compatible_assetbundle",
+            "recordingMatch": (
+                "same_vocal_id_and_compatible_assetbundle"
+                if same_vocal
+                else "matching_game_assetbundle_with_missing_vocal_id"
+            ),
             "rowMatched": len(pairs),
             "fullTextSequenceMatched": same,
             "unresolvedHistoricalChangeRows": sorted(suspect),
@@ -320,12 +329,12 @@ def archived_consensus(directory):
     return by_song
 
 
-def compare_consensus(current, candidates):
+def compare_consensus(current, vocal, candidates):
     local_rows = rows(current)
     results = []
     for vocal_id, path, report in candidates:
         if (
-            vocal_id != current.get("vocalId")
+            vocal_id != vocal
             or abs(report["duration"] - current["duration"]) > 0.15
         ):
             continue
@@ -448,7 +457,10 @@ def main():
             result = song_result(entry, older, plan, current, old_cat)
             if entry["musicId"] in verified:
                 result["review"] = verified[entry["musicId"]]
-            comparison = compare_consensus(current, consensus.get(entry["musicId"], []))
+            vocal = current.get("vocalId")
+            if result.get("recordingMatch") == "matching_game_assetbundle_with_missing_vocal_id":
+                vocal = result["historicalVocalId"]
+            comparison = compare_consensus(current, vocal, consensus.get(entry["musicId"], []))
             if comparison:
                 result["archivedConsensus"] = comparison
             lead = upstream.get(entry["musicId"])
@@ -514,7 +526,7 @@ def main():
         "currentRead": "working tree, including any local data changes",
         "meaning": "positive = stored display is later than historical audio onset; all offsets are historical screening, not adoption evidence",
         "matching": {
-            "identity": "current, baseline and archived model vocalId equal; non-null assetbundles agree",
+            "identity": "current, baseline and archived model vocalId agree with compatible assetbundles; missing vocal IDs may use one explicitly matching game assetbundle across all three",
             "rows": "ordered exact NFKC text without whitespace; shifted identical repeats require a unique adjacent anchor",
             "phase": "only inherit aggregate where possible sample rows reconcile to one phase within 60ms. Retain explicit model rows even when phase is unknown.",
             "rank": "conservative signed bound of at least 120ms and at least six contributing historical samples",
