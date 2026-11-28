@@ -1,0 +1,1951 @@
+{
+  "date": "2026-11-28",
+  "scope": "ドーナツホール 2024 实装连续唱词与原生来源复核。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 220,
+      "title": "ドーナツホール 2024",
+      "wordTimingSearch": true,
+      "delayReviewStatus": "clock_corrected",
+      "providers": {
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "220017649",
+              "title": "ドーナツホール",
+              "artists": [
+                "ハチ",
+                "GUMI"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000ZEWOG195yC1",
+              "pulled": true,
+              "format": "QRC",
+              "hasLyricWordUnits": true,
+              "sha256": "f8fe7e924f651431e14dc070becd507dac0cfae878b00e9c89452708bdc40419",
+              "decision": "adopted_existing_native_words_locally_mapped",
+              "reason": "保持原生歌词单位、唱次和端点次序。",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0220/evidence/selected/source.native-words.json",
+              "evidence": "reports/word-timing-search-2026-11-28-0220-context-delay-review.json"
+            }
+          ]
+        },
+        "piapro": {
+          "queries": [
+            {
+              "query": "ハチ ドーナツホール オケ",
+              "status": "ok",
+              "candidateIds": [
+                "ubhF"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "ubhF",
+              "title": "ドーナツホール　オケ",
+              "artists": [
+                "ハチ"
+              ],
+              "source_url": "https://piapro.jp/t/ubhF",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "e3593ed7fcf4965f244c7e859404c5d3271f5852630d8b5107d61958e691bed6",
+              "decision": "same_performance_backing_for_voice_control",
+              "reason": "作者原版伴奏，两段正确声纹显示常量相位，供两套人声控制使用。",
+              "evidence": "reports/word-timing-search-2026-11-28-0220-context-delay-review.json"
+            }
+          ]
+        },
+        "youtube": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "qnX2CdOBcDI",
+              "title": "ドーナツホール",
+              "artists": [
+                "ハチ",
+                "GUMI"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=qnX2CdOBcDI",
+              "pulled": true,
+              "format": "Opus",
+              "hasLyricWordUnits": false,
+              "sha256": "1360c996fa14b31f743c556642598cd0356358388cc9c67649eb8acf028cd945",
+              "decision": "same_game_recording_audio_control",
+              "reason": "原出版本与实装同唱。以既有两段剪辑相位把核对时刻转换成实装时钟。",
+              "evidence": "reports/word-timing-search-2026-11-28-0220-context-delay-review.json"
+            },
+            {
+              "id": "y7fu_nNQAEQ",
+              "title": "ドーナツホール 2024",
+              "artists": [
+                "ハチ",
+                "GUMI"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=y7fu_nNQAEQ",
+              "pulled": true,
+              "format": "Opus",
+              "hasLyricWordUnits": false,
+              "sha256": "f25a30dfdd1d43ff2156524dd0aabed54e5b797852bf1ee2dcbbf1b1d08653a5",
+              "decision": "different_mastering_retained_as_video_context",
+              "reason": "标题同名重制 MV，已存的逐段声纹显示该版音频不可替代旧发行的同录音控制。",
+              "evidence": "reports/word-timing-search-2026-11-28-0220-context-delay-review.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackBeforeSha256": "0b95f919d043ad82fd49eb7647f95c358689f1545a3996158524e959c6a6683f",
+        "playbackAfterSha256": "138fa53b170a9b46bc25acd1f737a467b8b4a369aa65a319a3b672f2408181fb",
+        "vocalId": 545,
+        "assetbundle": "vs_0220_01",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0220_01/vs_0220_01.mp3",
+        "gameAudioSha256": "8c05fd10345108b16a907947d6c1118bec71f424a7ae9a11b79736dd4b33fd16",
+        "previousEvidence": [
+          "reports/word-timing-search-2026-11-27-native-0220-0425-archived-qrc.json"
+        ],
+        "gameRowsCorrected": [
+          7,
+          9,
+          14,
+          34,
+          35
+        ],
+        "oldSingleLineSpikesVerified": {
+          "7": "旧估计落于前句末，修正实际晚点 0.165 秒。",
+          "9": "旧估计落于前句地球儀前后；「巡り巡って」有约 0.2 秒局部晚点，后段保持原生相位。",
+          "13": "实际词头在 41.98–42.00 秒，词轴 42.037 附近正常。",
+          "14": "旧估计仍在前句；确认只需把本句「瞼」提前约 0.15 秒。",
+          "35": "旧估计落于上句言葉；本句「静」约 134.927，前句「最」约 130.643，两句内部差值不恒定。"
+        },
+        "gameToOriginalMinusGameSeconds": [
+          2.527167,
+          61.57475
+        ],
+        "backingWaveformMatches": {
+          "instrumental": [
+            [
+              17,
+              0.0595,
+              0.5559
+            ],
+            [
+              23,
+              0.0595,
+              0.6203
+            ],
+            [
+              28,
+              0.0595,
+              0.5105
+            ],
+            [
+              30,
+              0.0595,
+              0.5973
+            ],
+            [
+              33,
+              0.0595,
+              0.6743
+            ],
+            [
+              34,
+              0.0595,
+              0.6836
+            ],
+            [
+              36,
+              0.0595,
+              0.5758
+            ],
+            [
+              41,
+              0.0595,
+              0.5188
+            ],
+            [
+              43,
+              0.0595,
+              0.5359
+            ],
+            [
+              45,
+              0.0595,
+              0.5841
+            ],
+            [
+              48,
+              0.0595,
+              0.4657
+            ],
+            [
+              60,
+              0.05925,
+              0.4153
+            ],
+            [
+              80,
+              0.05925,
+              0.3868
+            ],
+            [
+              118,
+              59.107,
+              0.4708
+            ],
+            [
+              124,
+              59.107,
+              0.4423
+            ],
+            [
+              129,
+              59.107,
+              0.6791
+            ],
+            [
+              131,
+              59.107,
+              0.4632
+            ],
+            [
+              134,
+              59.107,
+              0.4518
+            ],
+            [
+              135,
+              59.107,
+              0.4448
+            ],
+            [
+              137,
+              59.107,
+              0.4907
+            ],
+            [
+              140,
+              59.107,
+              0.4615
+            ]
+          ]
+        },
+        "backingCancellationFits": [
+          {
+            "source": "game_residual",
+            "seconds": [
+              24,
+              50
+            ],
+            "band": [
+              120,
+              450
+            ],
+            "monoPhaseBackingMinusMix": 0.06,
+            "fitCorrelation": 0.95592
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              24,
+              50
+            ],
+            "band": [
+              450,
+              1100
+            ],
+            "monoPhaseBackingMinusMix": 0.06,
+            "fitCorrelation": 0.53874
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              24,
+              50
+            ],
+            "band": [
+              1100,
+              2400
+            ],
+            "monoPhaseBackingMinusMix": 0.06,
+            "fitCorrelation": 0.61077
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              24,
+              50
+            ],
+            "band": [
+              2400,
+              4700
+            ],
+            "monoPhaseBackingMinusMix": 0.06,
+            "fitCorrelation": 0.78113
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              24,
+              50
+            ],
+            "band": [
+              4700,
+              6800
+            ],
+            "monoPhaseBackingMinusMix": 0.06,
+            "fitCorrelation": 0.70672
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              120,
+              145
+            ],
+            "band": [
+              120,
+              450
+            ],
+            "monoPhaseBackingMinusMix": 59.1069375,
+            "fitCorrelation": 0.94102
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              120,
+              145
+            ],
+            "band": [
+              450,
+              1100
+            ],
+            "monoPhaseBackingMinusMix": 59.1069375,
+            "fitCorrelation": 0.39104
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              120,
+              145
+            ],
+            "band": [
+              1100,
+              2400
+            ],
+            "monoPhaseBackingMinusMix": 59.1069375,
+            "fitCorrelation": 0.60398
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              120,
+              145
+            ],
+            "band": [
+              2400,
+              4700
+            ],
+            "monoPhaseBackingMinusMix": 59.1069375,
+            "fitCorrelation": 0.85751
+          },
+          {
+            "source": "game_residual",
+            "seconds": [
+              120,
+              145
+            ],
+            "band": [
+              4700,
+              6800
+            ],
+            "monoPhaseBackingMinusMix": 59.1069375,
+            "fitCorrelation": 0.63038
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              25,
+              53
+            ],
+            "band": [
+              120,
+              450
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.97399
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              25,
+              53
+            ],
+            "band": [
+              450,
+              1100
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.5389
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              25,
+              53
+            ],
+            "band": [
+              1100,
+              2400
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.63597
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              25,
+              53
+            ],
+            "band": [
+              2400,
+              4700
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.83761
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              25,
+              53
+            ],
+            "band": [
+              4700,
+              6800
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.80584
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              180,
+              206
+            ],
+            "band": [
+              120,
+              450
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.96134
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              180,
+              206
+            ],
+            "band": [
+              450,
+              1100
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.39164
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              180,
+              206
+            ],
+            "band": [
+              1100,
+              2400
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.61901
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              180,
+              206
+            ],
+            "band": [
+              2400,
+              4700
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.87533
+          },
+          {
+            "source": "original_residual",
+            "seconds": [
+              180,
+              206
+            ],
+            "band": [
+              4700,
+              6800
+            ],
+            "monoPhaseBackingMinusMix": -2.4678125,
+            "fitCorrelation": 0.7045
+          }
+        ],
+        "contextAudioControls": [
+          {
+            "row": 6,
+            "source": "game",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "sore",
+                28.424,
+                0.541
+              ],
+              [
+                "demo",
+                28.765,
+                0.615
+              ],
+              [
+                "anata",
+                29.005,
+                0.74
+              ],
+              [
+                "ga",
+                29.364,
+                0.455
+              ],
+              [
+                "nandaka",
+                29.485,
+                0.621
+              ]
+            ]
+          },
+          {
+            "row": 7,
+            "source": "game",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "omoidasenai",
+                30.084,
+                0.656
+              ],
+              [
+                "mama",
+                30.884,
+                0.505
+              ],
+              [
+                "de",
+                31.145,
+                0.457
+              ],
+              [
+                "irunda",
+                31.265,
+                0.675
+              ],
+              [
+                "na",
+                31.724,
+                0.658
+              ]
+            ]
+          },
+          {
+            "row": 8,
+            "source": "game",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "kanjousen",
+                32.205,
+                0.623
+              ],
+              [
+                "wa",
+                33.065,
+                0.002
+              ],
+              [
+                "chikyuugi",
+                33.145,
+                0.394
+              ],
+              [
+                "o",
+                33.705,
+                0.515
+              ]
+            ]
+          },
+          {
+            "row": 9,
+            "source": "game",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "meguri",
+                33.904,
+                0.308
+              ],
+              [
+                "megutte",
+                34.264,
+                0.0
+              ],
+              [
+                "asahi",
+                34.705,
+                0.505
+              ],
+              [
+                "o",
+                35.084,
+                0.409
+              ],
+              [
+                "ou",
+                35.224,
+                0.556
+              ],
+              [
+                "no",
+                35.544,
+                0.424
+              ],
+              [
+                "ni",
+                35.605,
+                0.601
+              ]
+            ]
+          },
+          {
+            "row": 13,
+            "source": "game",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "omoidasu",
+                41.983,
+                0.694
+              ],
+              [
+                "no",
+                42.584,
+                0.214
+              ],
+              [
+                "wa",
+                42.663,
+                0.476
+              ],
+              [
+                "sono",
+                42.803,
+                0.551
+              ],
+              [
+                "kao",
+                43.023,
+                0.632
+              ],
+              [
+                "da",
+                43.283,
+                0.658
+              ]
+            ]
+          },
+          {
+            "row": 14,
+            "source": "game",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "mabuta",
+                43.684,
+                0.396
+              ],
+              [
+                "ni",
+                44.144,
+                0.415
+              ],
+              [
+                "notta",
+                44.264,
+                0.302
+              ],
+              [
+                "awai",
+                44.663,
+                0.16
+              ],
+              [
+                "ame",
+                44.964,
+                0.442
+              ]
+            ]
+          },
+          {
+            "row": 34,
+            "source": "game",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "saigo",
+                130.647,
+                0.671
+              ],
+              [
+                "ni",
+                131.387,
+                0.414
+              ],
+              [
+                "omoidashita",
+                131.647,
+                0.518
+              ],
+              [
+                "sono",
+                132.806,
+                0.428
+              ],
+              [
+                "chiisa",
+                133.207,
+                0.467
+              ],
+              [
+                "na",
+                133.767,
+                0.484
+              ],
+              [
+                "kotoba",
+                133.946,
+                0.561
+              ]
+            ]
+          },
+          {
+            "row": 35,
+            "source": "game",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "shizuka",
+                134.927,
+                0.422
+              ],
+              [
+                "ni",
+                135.746,
+                0.06
+              ],
+              [
+                "kokyuu",
+                135.867,
+                0.458
+              ],
+              [
+                "o",
+                136.427,
+                0.334
+              ],
+              [
+                "awase",
+                136.526,
+                0.202
+              ],
+              [
+                "me",
+                136.987,
+                0.567
+              ],
+              [
+                "o",
+                137.367,
+                0.482
+              ],
+              [
+                "mihiraita",
+                137.547,
+                0.685
+              ]
+            ]
+          },
+          {
+            "row": 6,
+            "source": "since2013",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "sore",
+                28.424,
+                0.507
+              ],
+              [
+                "demo",
+                28.765,
+                0.564
+              ],
+              [
+                "anata",
+                29.005,
+                0.726
+              ],
+              [
+                "ga",
+                29.345,
+                0.42
+              ],
+              [
+                "nandaka",
+                29.465,
+                0.608
+              ]
+            ]
+          },
+          {
+            "row": 7,
+            "source": "since2013",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "omoidasenai",
+                30.084,
+                0.623
+              ],
+              [
+                "mama",
+                30.884,
+                0.494
+              ],
+              [
+                "de",
+                31.145,
+                0.398
+              ],
+              [
+                "irunda",
+                31.265,
+                0.661
+              ],
+              [
+                "na",
+                31.724,
+                0.626
+              ]
+            ]
+          },
+          {
+            "row": 8,
+            "source": "since2013",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "kanjousen",
+                32.205,
+                0.632
+              ],
+              [
+                "wa",
+                33.044,
+                0.08
+              ],
+              [
+                "chikyuugi",
+                33.145,
+                0.422
+              ],
+              [
+                "o",
+                33.705,
+                0.496
+              ]
+            ]
+          },
+          {
+            "row": 9,
+            "source": "since2013",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "meguri",
+                33.904,
+                0.197
+              ],
+              [
+                "megutte",
+                34.325,
+                0.001
+              ],
+              [
+                "asahi",
+                34.724,
+                0.475
+              ],
+              [
+                "o",
+                35.124,
+                0.316
+              ],
+              [
+                "ou",
+                35.184,
+                0.425
+              ],
+              [
+                "no",
+                35.525,
+                0.305
+              ],
+              [
+                "ni",
+                35.584,
+                0.582
+              ]
+            ]
+          },
+          {
+            "row": 13,
+            "source": "since2013",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "omoidasu",
+                42.004,
+                0.656
+              ],
+              [
+                "no",
+                42.584,
+                0.173
+              ],
+              [
+                "wa",
+                42.663,
+                0.468
+              ],
+              [
+                "sono",
+                42.803,
+                0.478
+              ],
+              [
+                "kao",
+                43.023,
+                0.559
+              ],
+              [
+                "da",
+                43.283,
+                0.58
+              ]
+            ]
+          },
+          {
+            "row": 14,
+            "source": "since2013",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "mabuta",
+                43.764,
+                0.364
+              ],
+              [
+                "ni",
+                44.163,
+                0.407
+              ],
+              [
+                "notta",
+                44.243,
+                0.456
+              ],
+              [
+                "awai",
+                44.663,
+                0.271
+              ],
+              [
+                "ame",
+                44.964,
+                0.463
+              ]
+            ]
+          },
+          {
+            "row": 34,
+            "source": "since2013",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "saigo",
+                130.647,
+                0.671
+              ],
+              [
+                "ni",
+                131.367,
+                0.456
+              ],
+              [
+                "omoidashita",
+                131.647,
+                0.459
+              ],
+              [
+                "sono",
+                132.806,
+                0.467
+              ],
+              [
+                "chiisa",
+                133.167,
+                0.472
+              ],
+              [
+                "na",
+                133.767,
+                0.515
+              ],
+              [
+                "kotoba",
+                133.927,
+                0.535
+              ]
+            ]
+          },
+          {
+            "row": 35,
+            "source": "since2013",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "shizuka",
+                134.906,
+                0.469
+              ],
+              [
+                "ni",
+                135.707,
+                0.214
+              ],
+              [
+                "kokyuu",
+                135.887,
+                0.068
+              ],
+              [
+                "o",
+                136.406,
+                0.39
+              ],
+              [
+                "awase",
+                136.506,
+                0.183
+              ],
+              [
+                "me",
+                136.987,
+                0.584
+              ],
+              [
+                "o",
+                137.367,
+                0.487
+              ],
+              [
+                "mihiraita",
+                137.547,
+                0.666
+              ]
+            ]
+          },
+          {
+            "row": 6,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "sore",
+                28.404,
+                0.52
+              ],
+              [
+                "demo",
+                28.744,
+                0.485
+              ],
+              [
+                "anata",
+                28.985,
+                0.586
+              ],
+              [
+                "ga",
+                29.364,
+                0.185
+              ],
+              [
+                "nandaka",
+                29.465,
+                0.477
+              ]
+            ]
+          },
+          {
+            "row": 7,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "omoidasenai",
+                30.064,
+                0.591
+              ],
+              [
+                "mama",
+                30.864,
+                0.482
+              ],
+              [
+                "de",
+                31.125,
+                0.37
+              ],
+              [
+                "irunda",
+                31.244,
+                0.592
+              ],
+              [
+                "na",
+                31.704,
+                0.64
+              ]
+            ]
+          },
+          {
+            "row": 8,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "kanjousen",
+                32.205,
+                0.558
+              ],
+              [
+                "wa",
+                33.044,
+                0.379
+              ],
+              [
+                "chikyuugi",
+                33.184,
+                0.044
+              ],
+              [
+                "o",
+                33.684,
+                0.236
+              ]
+            ]
+          },
+          {
+            "row": 9,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "meguri",
+                33.885,
+                0.382
+              ],
+              [
+                "megutte",
+                34.245,
+                0.411
+              ],
+              [
+                "asahi",
+                34.724,
+                0.56
+              ],
+              [
+                "o",
+                35.084,
+                0.387
+              ],
+              [
+                "ou",
+                35.205,
+                0.255
+              ],
+              [
+                "no",
+                35.425,
+                0.295
+              ],
+              [
+                "ni",
+                35.544,
+                0.156
+              ]
+            ]
+          },
+          {
+            "row": 13,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "omoidasu",
+                42.004,
+                0.627
+              ],
+              [
+                "no",
+                42.584,
+                0.208
+              ],
+              [
+                "wa",
+                42.663,
+                0.368
+              ],
+              [
+                "sono",
+                42.803,
+                0.438
+              ],
+              [
+                "kao",
+                43.084,
+                0.109
+              ],
+              [
+                "da",
+                43.283,
+                0.644
+              ]
+            ]
+          },
+          {
+            "row": 14,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "mabuta",
+                43.644,
+                0.483
+              ],
+              [
+                "ni",
+                44.144,
+                0.427
+              ],
+              [
+                "notta",
+                44.264,
+                0.317
+              ],
+              [
+                "awai",
+                44.663,
+                0.139
+              ],
+              [
+                "ame",
+                44.944,
+                0.573
+              ]
+            ]
+          },
+          {
+            "row": 34,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "saigo",
+                130.647,
+                0.657
+              ],
+              [
+                "ni",
+                131.387,
+                0.62
+              ],
+              [
+                "omoidashita",
+                131.607,
+                0.738
+              ],
+              [
+                "sono",
+                132.806,
+                0.531
+              ],
+              [
+                "chiisa",
+                133.167,
+                0.576
+              ],
+              [
+                "na",
+                133.746,
+                0.521
+              ],
+              [
+                "kotoba",
+                133.906,
+                0.644
+              ]
+            ]
+          },
+          {
+            "row": 35,
+            "source": "game_residual",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "shizuka",
+                134.927,
+                0.498
+              ],
+              [
+                "ni",
+                135.667,
+                0.491
+              ],
+              [
+                "kokyuu",
+                135.827,
+                0.304
+              ],
+              [
+                "o",
+                136.427,
+                0.424
+              ],
+              [
+                "awase",
+                136.506,
+                0.525
+              ],
+              [
+                "me",
+                136.966,
+                0.648
+              ],
+              [
+                "o",
+                137.367,
+                0.551
+              ],
+              [
+                "mihiraita",
+                137.526,
+                0.53
+              ]
+            ]
+          },
+          {
+            "row": 6,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "sore",
+                28.404,
+                0.478
+              ],
+              [
+                "demo",
+                28.645,
+                0.429
+              ],
+              [
+                "anata",
+                28.985,
+                0.612
+              ],
+              [
+                "ga",
+                29.364,
+                0.102
+              ],
+              [
+                "nandaka",
+                29.465,
+                0.521
+              ]
+            ]
+          },
+          {
+            "row": 7,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "omoidasenai",
+                30.084,
+                0.566
+              ],
+              [
+                "mama",
+                30.864,
+                0.483
+              ],
+              [
+                "de",
+                31.125,
+                0.415
+              ],
+              [
+                "irunda",
+                31.265,
+                0.59
+              ],
+              [
+                "na",
+                31.704,
+                0.627
+              ]
+            ]
+          },
+          {
+            "row": 8,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "kanjousen",
+                32.205,
+                0.58
+              ],
+              [
+                "wa",
+                33.044,
+                0.382
+              ],
+              [
+                "chikyuugi",
+                33.164,
+                0.478
+              ],
+              [
+                "o",
+                33.684,
+                0.249
+              ]
+            ]
+          },
+          {
+            "row": 9,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              26.272000000000002,
+              38.348
+            ],
+            "onsets": [
+              [
+                "meguri",
+                33.885,
+                0.432
+              ],
+              [
+                "megutte",
+                34.224,
+                0.466
+              ],
+              [
+                "asahi",
+                34.705,
+                0.612
+              ],
+              [
+                "o",
+                35.084,
+                0.416
+              ],
+              [
+                "ou",
+                35.224,
+                0.36
+              ],
+              [
+                "no",
+                35.404,
+                0.392
+              ],
+              [
+                "ni",
+                35.544,
+                0.243
+              ]
+            ]
+          },
+          {
+            "row": 13,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "omoidasu",
+                41.983,
+                0.605
+              ],
+              [
+                "no",
+                42.584,
+                0.309
+              ],
+              [
+                "wa",
+                42.703,
+                0.271
+              ],
+              [
+                "sono",
+                42.824,
+                0.399
+              ],
+              [
+                "kao",
+                43.044,
+                0.484
+              ],
+              [
+                "da",
+                43.283,
+                0.588
+              ]
+            ]
+          },
+          {
+            "row": 14,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              37.270999999999994,
+              47.997
+            ],
+            "onsets": [
+              [
+                "mabuta",
+                43.644,
+                0.495
+              ],
+              [
+                "ni",
+                44.144,
+                0.412
+              ],
+              [
+                "notta",
+                44.283,
+                0.104
+              ],
+              [
+                "awai",
+                44.663,
+                0.218
+              ],
+              [
+                "ame",
+                44.964,
+                0.538
+              ]
+            ]
+          },
+          {
+            "row": 34,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "saigo",
+                130.626,
+                0.619
+              ],
+              [
+                "ni",
+                131.367,
+                0.555
+              ],
+              [
+                "omoidashita",
+                131.587,
+                0.798
+              ],
+              [
+                "sono",
+                132.806,
+                0.486
+              ],
+              [
+                "chiisa",
+                133.167,
+                0.534
+              ],
+              [
+                "na",
+                133.746,
+                0.498
+              ],
+              [
+                "kotoba",
+                133.887,
+                0.603
+              ]
+            ]
+          },
+          {
+            "row": 35,
+            "source": "original_residual",
+            "windowGameSeconds": [
+              123.234,
+              143.061
+            ],
+            "onsets": [
+              [
+                "shizuka",
+                134.927,
+                0.489
+              ],
+              [
+                "ni",
+                135.667,
+                0.459
+              ],
+              [
+                "kokyuu",
+                135.806,
+                0.691
+              ],
+              [
+                "o",
+                136.406,
+                0.402
+              ],
+              [
+                "awase",
+                136.506,
+                0.492
+              ],
+              [
+                "me",
+                136.966,
+                0.626
+              ],
+              [
+                "o",
+                137.367,
+                0.504
+              ],
+              [
+                "mihiraita",
+                137.526,
+                0.482
+              ]
+            ]
+          }
+        ],
+        "assetsRowsInPlaybackOrder": [
+          {
+            "row": 6,
+            "previousDisplayHold": {
+              "from": 30.241,
+              "to": 30.076
+            }
+          },
+          {
+            "row": 7,
+            "before": 30.241,
+            "after": 30.076,
+            "oldPlainCue": 29.76,
+            "anchors": [
+              {
+                "from": 0,
+                "sourceGameClock": 30.241,
+                "verifiedGameClock": 30.076
+              },
+              {
+                "from": 6,
+                "sourceGameClock": 31.031,
+                "verifiedGameClock": 30.876
+              },
+              {
+                "from": 8,
+                "sourceGameClock": 31.291,
+                "verifiedGameClock": 31.135
+              },
+              {
+                "from": 9,
+                "sourceGameClock": 31.421,
+                "verifiedGameClock": 31.255
+              },
+              {
+                "from": 13,
+                "sourceGameClock": 31.91,
+                "verifiedGameClock": 31.714
+              }
+            ]
+          },
+          {
+            "row": 8,
+            "previousDisplayHold": {
+              "from": 34.099,
+              "to": 33.894
+            }
+          },
+          {
+            "row": 9,
+            "before": 34.099,
+            "after": 33.894,
+            "oldPlainCue": 33.2,
+            "anchors": [
+              {
+                "from": 0,
+                "sourceGameClock": 34.099,
+                "verifiedGameClock": 33.894
+              },
+              {
+                "from": 2,
+                "sourceGameClock": 34.449,
+                "verifiedGameClock": 34.244
+              },
+              {
+                "from": 5,
+                "sourceGameClock": 34.799,
+                "verifiedGameClock": 34.72
+              },
+              {
+                "from": 7,
+                "sourceGameClock": 35.009,
+                "verifiedGameClock": 35.009
+              }
+            ]
+          },
+          {
+            "row": 14,
+            "before": 43.797,
+            "after": 43.644,
+            "oldPlainCue": 42.96,
+            "anchors": [
+              {
+                "from": 0,
+                "sourceGameClock": 43.797,
+                "verifiedGameClock": 43.644
+              },
+              {
+                "from": 1,
+                "sourceGameClock": 44.117,
+                "verifiedGameClock": 44.117
+              }
+            ]
+          },
+          {
+            "row": 34,
+            "before": 130.982,
+            "after": 130.643,
+            "oldPlainCue": 131.03,
+            "anchors": [
+              {
+                "from": 0,
+                "sourceGameClock": 130.982,
+                "verifiedGameClock": 130.643
+              },
+              {
+                "from": 2,
+                "sourceGameClock": 131.482,
+                "verifiedGameClock": 131.376
+              },
+              {
+                "from": 3,
+                "sourceGameClock": 131.882,
+                "verifiedGameClock": 131.62
+              },
+              {
+                "from": 9,
+                "sourceGameClock": 133.002,
+                "verifiedGameClock": 132.806
+              },
+              {
+                "from": 11,
+                "sourceGameClock": 133.272,
+                "verifiedGameClock": 133.167
+              },
+              {
+                "from": 14,
+                "sourceGameClock": 133.772,
+                "verifiedGameClock": 133.914
+              }
+            ],
+            "previousDisplayHold": {
+              "from": 134.872,
+              "to": 134.927
+            }
+          },
+          {
+            "row": 35,
+            "before": 135.202,
+            "after": 134.927,
+            "oldPlainCue": 134.12,
+            "anchors": [
+              {
+                "from": 0,
+                "sourceGameClock": 135.202,
+                "verifiedGameClock": 134.927
+              },
+              {
+                "from": 2,
+                "sourceGameClock": 135.712,
+                "verifiedGameClock": 135.687
+              },
+              {
+                "from": 3,
+                "sourceGameClock": 136.072,
+                "verifiedGameClock": 135.847
+              },
+              {
+                "from": 5,
+                "sourceGameClock": 136.582,
+                "verifiedGameClock": 136.416
+              },
+              {
+                "from": 6,
+                "sourceGameClock": 136.822,
+                "verifiedGameClock": 136.516
+              },
+              {
+                "from": 10,
+                "sourceGameClock": 137.272,
+                "verifiedGameClock": 136.976
+              },
+              {
+                "from": 11,
+                "sourceGameClock": 137.421,
+                "verifiedGameClock": 137.367
+              },
+              {
+                "from": 12,
+                "sourceGameClock": 137.641,
+                "verifiedGameClock": 137.537
+              }
+            ]
+          }
+        ],
+        "decision": "按实装、同一旧发行及两套扣伴奏控制复核五行。相邻物理锚点间按原生 QRC 时间换算，确认无需更动的后续字沿用现有原生定位。对前面两句及末段一句的长显示拖尾，用实际相邻起声限制截止。保留所有原生文字范围和分句。"
+      }
+    }
+  ]
+}

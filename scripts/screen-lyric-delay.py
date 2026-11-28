@@ -312,6 +312,36 @@ def rankings(records, min_n):
     return out
 
 
+def local_onset_candidates(records, reviewed):
+    candidates = []
+    for record in records:
+        mid = record["musicId"]
+        status = reviewed.get(mid, {}).get("status")
+        if not record["currentWordTimedLines"] or status in {
+            "clock_corrected",
+            "no_delay_confirmed",
+        }:
+            continue
+        by_row = defaultdict(list)
+        for job in record.get("archivedConsensus", []):
+            for sample in job["samples"]:
+                if (
+                    sample["displayMinusOnset"] >= 0.45
+                    and sample["modelConfidence"] >= 0.8
+                ):
+                    by_row[sample["row"]].append({**sample, "jobId": job["jobId"]})
+        if len(by_row) < 2:
+            continue
+        samples = [
+            max(by_row[row], key=lambda sample: sample["modelConfidence"])
+            for row in sorted(by_row)
+        ]
+        candidates.append(
+            {"musicId": mid, "title": record["currentTitle"], "samples": samples}
+        )
+    return sorted(candidates, key=lambda song: (-len(song["samples"]), song["musicId"]))
+
+
 def archived_consensus(directory):
     by_song = defaultdict(list)
     if directory is None:
@@ -530,6 +560,7 @@ def main():
             "rows": "ordered exact NFKC text without whitespace; shifted identical repeats require a unique adjacent anchor",
             "phase": "only inherit aggregate where possible sample rows reconcile to one phase within 60ms. Retain explicit model rows even when phase is unknown.",
             "rank": "conservative signed bound of at least 120ms and at least six contributing historical samples",
+            "local": "for word-timed recordings awaiting direct review, at least two distinct archived rows with a candidate delay of 450ms or more and model confidence of at least 0.8",
         },
         "population": {
             "catalogSongs": len(catalog),
@@ -565,6 +596,7 @@ def main():
         "additionalArchivedConsensusLeads": archived_leads,
         "independentOrderedComparisonLeads": upstream_leads,
         "directReviews": verified,
+        "remainingLocalOnsetLeads": local_onset_candidates(found, verified),
         "remainingLateLeads": sorted(
             leads
             - {
@@ -586,6 +618,7 @@ def main():
     print(json.dumps(report["population"], ensure_ascii=False, indent=2))
     for k, b in ranking.items():
         print(k, {n: len(items) for n, items in b.items()}, b["lateCandidates"][:8])
+    print("local onset candidates", len(report["remainingLocalOnsetLeads"]))
 
 
 if __name__ == "__main__":

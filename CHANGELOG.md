@@ -4,6 +4,10 @@
 
 ## 2026-11-28
 
+- 按上下句复核实装延迟。《CR詠ZY》一处句首提前约 0.76 秒，《ドーナツホール 2024》校准 5 处，《モア！ジャンプ！モア！》《カレシのジュード》和《㋰責任集合体》也调整了能确认的首音。[延迟复核](reports/lyric-delay-screen-2026-11-28.json)
+- 《脳漿炸裂ガール》补回四处呼声和两遍应答。《踊れオーケストラ》补入「楽しい」前的两个「た」。《サイバーパンクデッドボーイ》补入 16 个逐字单元，「意味わかんねぇ」从正确唱次的首字开始高亮。[脳漿炸裂ガール](reports/word-timing-search-2026-11-28-0229-inline-vocal-cues.json) · [踊れオーケストラ](reports/word-timing-search-2026-11-28-0240-native-lead-syllables-delay.json) · [サイバーパンクデッドボーイ](reports/word-timing-search-2026-11-28-0452-context-delay-review.json)
+- 《ゴーストルール》用同录音原唱卡拉字幕补回四次 Hey 和五次「セイ」，并校准这些呼声前后的正文。[逐次唱段复核](reports/word-timing-search-2026-11-28-0199-raw-hey-say.json)
+
 - 《ジグソーパズル》用实装和同录音的声乐谱校准两句，补回「の模様」「ジグザグザグ」等保留唱词。《スロウライト》用作者原唱和伴奏复核，补回「鏡」及末遍 Fly。[ジグソーパズル](reports/word-timing-search-2026-11-28-0796-intraline-score-delay.json) · [スロウライト](reports/word-timing-search-2026-11-28-0826-physical-lead-words.json)
 - 《Ribbon》按实装、同录音发行和作者分轨校准 17 行，句首提前约 0.26–0.81 秒。复核《Brand New Day》《イガク》《とうほう☆ワンダーランド》和《レグルス（REMIX）》的候选，沿用现有逐字。[Ribbon](reports/word-timing-search-2026-11-28-0717-direct-vocal-delay.json) · [延迟筛查](reports/lyric-delay-screen-2026-11-28.json)
 - 《アンヘル》校准两段连唱的 7 个句首及两个相邻尾字，其中三次「無い」分别对应各自的实际发声。[アンヘル](reports/word-timing-search-2026-11-28-0562-direct-audio-delay.json)

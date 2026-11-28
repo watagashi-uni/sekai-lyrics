@@ -1,0 +1,1250 @@
+{
+  "date": "2026-11-28",
+  "scope": "ブリキノダンス的实装逐字时间复核与行内未计时文字检查。",
+  "songs": [
+    {
+      "musicId": 38,
+      "title": "ブリキノダンス",
+      "wordTimingSearch": true,
+      "adoptedWordLines": 0,
+      "adoptedWordUnits": 0,
+      "providers": {
+        "youtube": {
+          "queries": [
+            {
+              "query": "site:youtube.com/watch ブリキノダンス ワンダーランズ×ショウタイム official 鏡音レン",
+              "status": "ok",
+              "candidateIds": [
+                "msnpPsYN2oM"
+              ]
+            },
+            {
+              "query": "site:youtube.com/watch ブリキノダンス (feat. 天馬司 AP release ワンダーランズ",
+              "status": "ok",
+              "candidateIds": [
+                "CYPOmNpm1Os"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "msnpPsYN2oM",
+              "title": "ブリキノダンス",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "天馬司",
+                "神代類",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=msnpPsYN2oM",
+              "format": "official 3DMV audio",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "204952cedfdb079f89ffda3ed3a094e59f387ad2cef2f3a3a3c67a8f9deed924",
+              "decision": "matched_default_audio_connected_onset_check",
+              "reason": "同阵容官方 3DMV。按每个目标窗的实际相位将时间折回实装。",
+              "evidence": "reports/word-timing-search-2026-11-28-0038-context-delay-review.json"
+            },
+            {
+              "id": "CYPOmNpm1Os",
+              "title": "ブリキノダンス",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "天馬司",
+                "神代類",
+                "鏡音レン"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=CYPOmNpm1Os",
+              "format": "official album audio",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "5f29936bafd32a28fa2c7fda8801cfd46bc88e48717170152b206a2bcdfae890",
+              "decision": "reference_mix_not_used_for_onset_clock",
+              "reason": "录音发行索引及同阵容整版；四个目标附近没有足够稳定的逐采样相位，只采用已对相的 3DMV 和实装。",
+              "evidence": "reports/word-timing-search-2026-11-28-0038-context-delay-review.json"
+            }
+          ]
+        },
+        "kugou": {
+          "queries": [],
+          "fetched": [
+            {
+              "id": "114857206",
+              "title": "ブリキノダンス",
+              "artists": [
+                "ワンダーランズ×ショウタイム",
+                "天馬司",
+                "神代類",
+                "鏡音レン"
+              ],
+              "source_url": null,
+              "format": "KRC native JSON",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": true,
+              "decision": "reviewed_current_native_source",
+              "reason": "当前逐字在对应原生唱次已对齐，原生字点和已核剪段保留。",
+              "rawSha256": "f1d4790b7ea5f2054447b310fa7bd01e6faae63bf660971dc92212c62af89d6e",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/round3/stage/song-lyrics-v3/songs/0038/evidence/round3-candidate-krc-clean/source.native-words.json",
+              "evidence": "reports/word-timing-search-2026-11-28-0038-context-delay-review.json"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "playbackAfterSha256": "a9a5080d20e053cdeddec8c7310337b539ecbc022ff7ef80ebc019eba504089b",
+        "rowIndexOrigin": 0,
+        "scope": "核对四个旧逐字偏晚尖峰，以及全部 36 个当前行的演唱文字分段覆盖。",
+        "method": "MMS 日语转写按邻接三句联合约束，并保留单句窄窗作反例。3DMV 分别选择各句相位以消除小幅时钟漂移。KRC 原生逐字按已有游戏剪辑对应。",
+        "rows": [
+          {
+            "row": 8,
+            "lineStart": 34.781,
+            "currentFirstWord": 35.444213,
+            "oldScreen": {
+              "row": 8,
+              "currentStart": 35.444213,
+              "modelOnset": 34.781,
+              "displayMinusOnset": 0.663213,
+              "modelConfidence": 0.8636,
+              "jobId": "0038-36-sekai"
+            },
+            "contextChecks": [
+              {
+                "recording": "game",
+                "windowType": "connected",
+                "window": [
+                  33.501,
+                  37.091
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "n",
+                    35.4735,
+                    35.5135,
+                    0.473
+                  ],
+                  [
+                    "a",
+                    35.5135,
+                    35.5535,
+                    0.499
+                  ],
+                  [
+                    "n",
+                    35.5535,
+                    35.5935,
+                    0.45
+                  ],
+                  [
+                    "a",
+                    35.5935,
+                    35.6535,
+                    0.452
+                  ],
+                  [
+                    "m",
+                    35.6535,
+                    35.7535,
+                    0.58
+                  ],
+                  [
+                    "e",
+                    35.7535,
+                    35.7735,
+                    0.005
+                  ]
+                ],
+                "previousEnd": 35.2935,
+                "nextOnset": 36.1535
+              },
+              {
+                "recording": "game",
+                "windowType": "targeted",
+                "window": [
+                  34.241,
+                  36.34
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "n",
+                    34.2535,
+                    34.2735,
+                    0.0
+                  ],
+                  [
+                    "a",
+                    34.2735,
+                    34.8135,
+                    0.669
+                  ],
+                  [
+                    "n",
+                    34.8135,
+                    34.9535,
+                    0.286
+                  ],
+                  [
+                    "a",
+                    34.9535,
+                    34.9735,
+                    0.009
+                  ],
+                  [
+                    "m",
+                    34.9735,
+                    34.9935,
+                    0.0
+                  ],
+                  [
+                    "e",
+                    34.9935,
+                    35.3135,
+                    0.42
+                  ]
+                ]
+              },
+              {
+                "recording": "mv",
+                "windowType": "connected",
+                "window": [
+                  33.481313,
+                  37.071313
+                ],
+                "sourceMinusGame": -7.66125,
+                "firstPhonemes": [
+                  [
+                    "n",
+                    35.453813,
+                    35.493813,
+                    0.474
+                  ],
+                  [
+                    "a",
+                    35.493813,
+                    35.553813,
+                    0.516
+                  ],
+                  [
+                    "n",
+                    35.553813,
+                    35.593813,
+                    0.467
+                  ],
+                  [
+                    "a",
+                    35.593813,
+                    35.653813,
+                    0.431
+                  ],
+                  [
+                    "m",
+                    35.653813,
+                    35.733813,
+                    0.521
+                  ],
+                  [
+                    "e",
+                    35.733813,
+                    35.753813,
+                    0.017
+                  ]
+                ],
+                "previousEnd": 35.333813,
+                "nextOnset": 36.153813
+              },
+              {
+                "recording": "mv",
+                "windowType": "targeted",
+                "window": [
+                  34.221313,
+                  36.320313
+                ],
+                "sourceMinusGame": -7.66125,
+                "firstPhonemes": [
+                  [
+                    "n",
+                    34.233813,
+                    34.253813,
+                    0.0
+                  ],
+                  [
+                    "a",
+                    34.253813,
+                    34.813813,
+                    0.71
+                  ],
+                  [
+                    "n",
+                    34.813813,
+                    34.973813,
+                    0.292
+                  ],
+                  [
+                    "a",
+                    34.973813,
+                    35.113813,
+                    0.507
+                  ],
+                  [
+                    "m",
+                    35.113813,
+                    35.133813,
+                    0.0
+                  ],
+                  [
+                    "e",
+                    35.133813,
+                    35.293813,
+                    0.505
+                  ]
+                ]
+              }
+            ],
+            "decision": "两份录音的「斜め」在 35.45–35.51 秒附近开始，与首字 35.444 秒一致。旧 34.781 秒及单句窗强行分入的伪起音属于前一句。"
+          },
+          {
+            "row": 15,
+            "lineStart": 52.96,
+            "currentFirstWord": 53.515023,
+            "oldScreen": {
+              "row": 15,
+              "currentStart": 53.515023,
+              "modelOnset": 52.96,
+              "displayMinusOnset": 0.555023,
+              "modelConfidence": 0.848,
+              "jobId": "0038-36-sekai"
+            },
+            "contextChecks": [
+              {
+                "recording": "game",
+                "windowType": "connected",
+                "window": [
+                  52.633879,
+                  56.659
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "r",
+                    53.626379,
+                    53.646379,
+                    0.002
+                  ],
+                  [
+                    "o",
+                    53.646379,
+                    53.726379,
+                    0.483
+                  ],
+                  [
+                    "k",
+                    53.726379,
+                    53.746379,
+                    0.179
+                  ],
+                  [
+                    "k",
+                    53.766379,
+                    53.846379,
+                    0.627
+                  ],
+                  [
+                    "a",
+                    53.846379,
+                    53.926379,
+                    0.584
+                  ],
+                  [
+                    "n",
+                    53.926379,
+                    53.946379,
+                    0.236
+                  ]
+                ],
+                "previousEnd": 53.626379,
+                "nextOnset": 55.006379
+              },
+              {
+                "recording": "game",
+                "windowType": "targeted",
+                "window": [
+                  52.42,
+                  55.05432
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "r",
+                    52.4325,
+                    52.5525,
+                    0.528
+                  ],
+                  [
+                    "o",
+                    52.7125,
+                    52.8925,
+                    0.554
+                  ],
+                  [
+                    "k",
+                    52.8925,
+                    52.9125,
+                    0.002
+                  ],
+                  [
+                    "k",
+                    52.9325,
+                    52.9525,
+                    0.013
+                  ],
+                  [
+                    "a",
+                    52.9525,
+                    53.3325,
+                    0.544
+                  ],
+                  [
+                    "n",
+                    53.3325,
+                    53.4725,
+                    0.509
+                  ]
+                ]
+              },
+              {
+                "recording": "mv",
+                "windowType": "connected",
+                "window": [
+                  52.596067,
+                  56.621188
+                ],
+                "sourceMinusGame": -7.643125,
+                "firstPhonemes": [
+                  [
+                    "r",
+                    53.608567,
+                    53.628567,
+                    0.001
+                  ],
+                  [
+                    "o",
+                    53.628567,
+                    53.728567,
+                    0.497
+                  ],
+                  [
+                    "k",
+                    53.728567,
+                    53.748567,
+                    0.215
+                  ],
+                  [
+                    "k",
+                    53.768567,
+                    53.848567,
+                    0.62
+                  ],
+                  [
+                    "a",
+                    53.848567,
+                    53.908567,
+                    0.597
+                  ],
+                  [
+                    "n",
+                    53.908567,
+                    53.948567,
+                    0.445
+                  ]
+                ],
+                "previousEnd": 53.608567,
+                "nextOnset": 55.008567
+              },
+              {
+                "recording": "mv",
+                "windowType": "targeted",
+                "window": [
+                  52.382188,
+                  55.016508
+                ],
+                "sourceMinusGame": -7.643125,
+                "firstPhonemes": [
+                  [
+                    "r",
+                    52.394688,
+                    52.574688,
+                    0.326
+                  ],
+                  [
+                    "o",
+                    52.694688,
+                    52.894688,
+                    0.495
+                  ],
+                  [
+                    "k",
+                    52.894688,
+                    52.914688,
+                    0.006
+                  ],
+                  [
+                    "k",
+                    52.934688,
+                    52.954688,
+                    0.057
+                  ],
+                  [
+                    "a",
+                    52.954688,
+                    53.314688,
+                    0.427
+                  ],
+                  [
+                    "n",
+                    53.314688,
+                    53.474688,
+                    0.448
+                  ]
+                ]
+              }
+            ],
+            "decision": "连接前后文后「六感」第一个元音在约 53.63–53.67 秒，首字 53.515 秒略早。旧 52.96 秒仍为「釈迦釈迦善行」。"
+          },
+          {
+            "row": 18,
+            "lineStart": 57.121,
+            "currentFirstWord": 57.697905,
+            "oldScreen": {
+              "row": 18,
+              "currentStart": 57.697905,
+              "modelOnset": 57.121,
+              "displayMinusOnset": 0.576905,
+              "modelConfidence": 0.8628,
+              "jobId": "0038-36-sekai"
+            },
+            "contextChecks": [
+              {
+                "recording": "game",
+                "windowType": "connected",
+                "window": [
+                  56.268646,
+                  59.42
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "g",
+                    57.801146,
+                    57.821146,
+                    0.196
+                  ],
+                  [
+                    "i",
+                    57.821146,
+                    57.901146,
+                    0.503
+                  ],
+                  [
+                    "m",
+                    57.901146,
+                    57.961146,
+                    0.414
+                  ],
+                  [
+                    "a",
+                    57.961146,
+                    57.981146,
+                    0.367
+                  ],
+                  [
+                    "n",
+                    57.981146,
+                    58.041146,
+                    0.42
+                  ],
+                  [
+                    "n",
+                    58.061146,
+                    58.081146,
+                    0.418
+                  ]
+                ],
+                "previousEnd": 57.581146,
+                "nextOnset": 58.481146
+              },
+              {
+                "recording": "game",
+                "windowType": "targeted",
+                "window": [
+                  56.581,
+                  58.600068
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "g",
+                    56.5935,
+                    56.7135,
+                    0.188
+                  ],
+                  [
+                    "i",
+                    56.7135,
+                    57.5135,
+                    0.445
+                  ],
+                  [
+                    "m",
+                    57.8335,
+                    57.9735,
+                    0.306
+                  ],
+                  [
+                    "a",
+                    57.9735,
+                    57.9935,
+                    0.273
+                  ],
+                  [
+                    "n",
+                    57.9935,
+                    58.0535,
+                    0.379
+                  ],
+                  [
+                    "n",
+                    58.0735,
+                    58.0935,
+                    0.367
+                  ]
+                ]
+              },
+              {
+                "recording": "mv",
+                "windowType": "connected",
+                "window": [
+                  56.226771,
+                  59.378125
+                ],
+                "sourceMinusGame": -7.639062,
+                "firstPhonemes": [
+                  [
+                    "g",
+                    57.779271,
+                    57.839271,
+                    0.364
+                  ],
+                  [
+                    "i",
+                    57.839271,
+                    57.899271,
+                    0.489
+                  ],
+                  [
+                    "m",
+                    57.899271,
+                    57.959271,
+                    0.462
+                  ],
+                  [
+                    "a",
+                    57.959271,
+                    57.999271,
+                    0.364
+                  ],
+                  [
+                    "n",
+                    57.999271,
+                    58.039271,
+                    0.39
+                  ],
+                  [
+                    "n",
+                    58.059271,
+                    58.099271,
+                    0.436
+                  ]
+                ],
+                "previousEnd": 57.619271,
+                "nextOnset": 58.479271
+              },
+              {
+                "recording": "mv",
+                "windowType": "targeted",
+                "window": [
+                  56.539125,
+                  58.558193
+                ],
+                "sourceMinusGame": -7.639062,
+                "firstPhonemes": [
+                  [
+                    "g",
+                    56.591625,
+                    56.611625,
+                    0.005
+                  ],
+                  [
+                    "i",
+                    56.611625,
+                    57.491625,
+                    0.488
+                  ],
+                  [
+                    "m",
+                    57.831625,
+                    57.971625,
+                    0.293
+                  ],
+                  [
+                    "a",
+                    57.971625,
+                    57.991625,
+                    0.272
+                  ],
+                  [
+                    "n",
+                    57.991625,
+                    58.051625,
+                    0.418
+                  ],
+                  [
+                    "n",
+                    58.071625,
+                    58.091625,
+                    0.364
+                  ]
+                ]
+              }
+            ],
+            "decision": "「欺瞞」发音序列在约 57.78–57.82 秒开始，首字 57.698 秒略早。旧 57.121 秒在「新体系」中。"
+          },
+          {
+            "row": 31,
+            "lineStart": 82.346,
+            "currentFirstWord": 82.821201,
+            "oldScreen": {
+              "row": 31,
+              "currentStart": 82.821201,
+              "modelOnset": 82.346,
+              "displayMinusOnset": 0.475201,
+              "modelConfidence": 0.87762,
+              "jobId": "0038-36-sekai"
+            },
+            "contextChecks": [
+              {
+                "recording": "game",
+                "windowType": "connected",
+                "window": [
+                  79.906629,
+                  85.903
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "a",
+                    82.879129,
+                    82.899129,
+                    0.433
+                  ],
+                  [
+                    "a",
+                    82.919129,
+                    83.099129,
+                    0.603
+                  ],
+                  [
+                    "b",
+                    83.099129,
+                    83.119129,
+                    0.008
+                  ],
+                  [
+                    "a",
+                    83.119129,
+                    83.199129,
+                    0.336
+                  ],
+                  [
+                    "k",
+                    83.199129,
+                    83.219129,
+                    0.004
+                  ],
+                  [
+                    "u",
+                    83.219129,
+                    83.239129,
+                    0.03
+                  ]
+                ],
+                "previousEnd": 82.639129,
+                "nextOnset": 84.359129
+              },
+              {
+                "recording": "game",
+                "windowType": "targeted",
+                "window": [
+                  81.806,
+                  84.46
+                ],
+                "sourceMinusGame": 0,
+                "firstPhonemes": [
+                  [
+                    "a",
+                    81.8185,
+                    81.8585,
+                    0.035
+                  ],
+                  [
+                    "a",
+                    81.8785,
+                    82.3585,
+                    0.607
+                  ],
+                  [
+                    "b",
+                    82.3585,
+                    82.3785,
+                    0.001
+                  ],
+                  [
+                    "a",
+                    82.9185,
+                    83.2785,
+                    0.752
+                  ],
+                  [
+                    "k",
+                    83.2785,
+                    83.2985,
+                    0.003
+                  ],
+                  [
+                    "u",
+                    83.2985,
+                    83.3185,
+                    0.004
+                  ]
+                ]
+              },
+              {
+                "recording": "mv",
+                "windowType": "connected",
+                "window": [
+                  79.839442,
+                  85.835813
+                ],
+                "sourceMinusGame": -7.61375,
+                "firstPhonemes": [
+                  [
+                    "a",
+                    82.891942,
+                    82.911942,
+                    0.475
+                  ],
+                  [
+                    "a",
+                    82.931942,
+                    83.131942,
+                    0.632
+                  ],
+                  [
+                    "b",
+                    83.131942,
+                    83.151942,
+                    0.212
+                  ],
+                  [
+                    "a",
+                    83.151942,
+                    83.271942,
+                    0.365
+                  ],
+                  [
+                    "k",
+                    83.271942,
+                    83.291942,
+                    0.014
+                  ],
+                  [
+                    "u",
+                    83.291942,
+                    83.311942,
+                    0.016
+                  ]
+                ],
+                "previousEnd": 82.651942,
+                "nextOnset": 84.411942
+              },
+              {
+                "recording": "mv",
+                "windowType": "targeted",
+                "window": [
+                  81.738813,
+                  84.392813
+                ],
+                "sourceMinusGame": -7.61375,
+                "firstPhonemes": [
+                  [
+                    "a",
+                    81.811313,
+                    81.831313,
+                    0.044
+                  ],
+                  [
+                    "a",
+                    81.871313,
+                    82.311313,
+                    0.514
+                  ],
+                  [
+                    "b",
+                    82.331313,
+                    82.351313,
+                    0.005
+                  ],
+                  [
+                    "a",
+                    82.911313,
+                    83.271313,
+                    0.675
+                  ],
+                  [
+                    "k",
+                    83.271313,
+                    83.291313,
+                    0.105
+                  ],
+                  [
+                    "u",
+                    83.291313,
+                    83.311313,
+                    0.012
+                  ]
+                ]
+              }
+            ],
+            "decision": "「嗚呼」在 82.88–82.90 秒附近，首字 82.821 秒略早。82.346 秒仍在上一句「鳴らせ」，孤立探窗会把那个元音放到「嗚呼」。"
+          }
+        ],
+        "recordingComparisons": {
+          "album": {
+            "sha256": "5f29936bafd32a28fa2c7fda8801cfd46bc88e48717170152b206a2bcdfae890",
+            "trustedBands": [],
+            "selectedWindows": [
+              {
+                "targetStart": 31.0,
+                "sourceMinusTarget": 1.974063,
+                "correlation": 0.327015,
+                "alternativeCorrelation": 0.292758
+              },
+              {
+                "targetStart": 32.0,
+                "sourceMinusTarget": 1.974375,
+                "correlation": 0.349547,
+                "alternativeCorrelation": 0.313807
+              },
+              {
+                "targetStart": 33.0,
+                "sourceMinusTarget": -22.792813,
+                "correlation": 0.337644,
+                "alternativeCorrelation": 0.334161
+              },
+              {
+                "targetStart": 34.0,
+                "sourceMinusTarget": -3.607188,
+                "correlation": 0.352495,
+                "alternativeCorrelation": 0.332901
+              },
+              {
+                "targetStart": 35.0,
+                "sourceMinusTarget": -3.607188,
+                "correlation": 0.327185,
+                "alternativeCorrelation": 0.324514
+              },
+              {
+                "targetStart": 36.0,
+                "sourceMinusTarget": -3.607188,
+                "correlation": 0.358497,
+                "alternativeCorrelation": 0.297958
+              },
+              {
+                "targetStart": 50.0,
+                "sourceMinusTarget": -41.978437,
+                "correlation": 0.331563,
+                "alternativeCorrelation": 0.329386
+              },
+              {
+                "targetStart": 51.0,
+                "sourceMinusTarget": -41.978437,
+                "correlation": 0.31016,
+                "alternativeCorrelation": 0.306778
+              },
+              {
+                "targetStart": 52.0,
+                "sourceMinusTarget": -45.118437,
+                "correlation": 0.285392,
+                "alternativeCorrelation": 0.279614
+              },
+              {
+                "targetStart": 53.0,
+                "sourceMinusTarget": -20.350938,
+                "correlation": 0.317747,
+                "alternativeCorrelation": 0.287085
+              },
+              {
+                "targetStart": 54.0,
+                "sourceMinusTarget": -20.350938,
+                "correlation": 0.363081,
+                "alternativeCorrelation": 0.288487
+              },
+              {
+                "targetStart": 55.0,
+                "sourceMinusTarget": -20.350625,
+                "correlation": 0.347127,
+                "alternativeCorrelation": 0.301481
+              },
+              {
+                "targetStart": 56.0,
+                "sourceMinusTarget": -20.350625,
+                "correlation": 0.31901,
+                "alternativeCorrelation": 0.311922
+              },
+              {
+                "targetStart": 57.0,
+                "sourceMinusTarget": -48.258437,
+                "correlation": 0.296975,
+                "alternativeCorrelation": 0.292543
+              },
+              {
+                "targetStart": 58.0,
+                "sourceMinusTarget": -51.3975,
+                "correlation": 0.262481,
+                "alternativeCorrelation": 0.261194
+              },
+              {
+                "targetStart": 59.0,
+                "sourceMinusTarget": -24.188125,
+                "correlation": 0.268485,
+                "alternativeCorrelation": 0.264752
+              },
+              {
+                "targetStart": 79.0,
+                "sourceMinusTarget": -72.3275,
+                "correlation": 0.246591,
+                "alternativeCorrelation": 0.242474
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": -44.769062,
+                "correlation": 0.248524,
+                "alternativeCorrelation": 0.244205
+              },
+              {
+                "targetStart": 81.0,
+                "sourceMinusTarget": -68.14125,
+                "correlation": 0.274427,
+                "alternativeCorrelation": 0.250919
+              },
+              {
+                "targetStart": 82.0,
+                "sourceMinusTarget": -68.141563,
+                "correlation": 0.283105,
+                "alternativeCorrelation": 0.264474
+              },
+              {
+                "targetStart": 83.0,
+                "sourceMinusTarget": -9.188437,
+                "correlation": 0.273085,
+                "alternativeCorrelation": 0.259494
+              },
+              {
+                "targetStart": 84.0,
+                "sourceMinusTarget": 46.627187,
+                "correlation": 0.261194,
+                "alternativeCorrelation": 0.250365
+              }
+            ]
+          },
+          "mv": {
+            "sha256": "204952cedfdb079f89ffda3ed3a094e59f387ad2cef2f3a3a3c67a8f9deed924",
+            "trustedBands": [
+              {
+                "gameStart": 8.0,
+                "gameEnd": 27.0,
+                "sourceMinusGame": -7.680937,
+                "count": 13,
+                "medianCorrelation": 0.765938
+              },
+              {
+                "gameStart": 39.0,
+                "gameEnd": 49.0,
+                "sourceMinusGame": -7.653594,
+                "count": 8,
+                "medianCorrelation": 0.775192
+              },
+              {
+                "gameStart": 93.0,
+                "gameEnd": 108.0,
+                "sourceMinusGame": -7.595937,
+                "count": 7,
+                "medianCorrelation": 0.75873
+              }
+            ],
+            "selectedWindows": [
+              {
+                "targetStart": 31.0,
+                "sourceMinusTarget": -7.665312,
+                "correlation": 0.593556,
+                "alternativeCorrelation": 0.514702
+              },
+              {
+                "targetStart": 32.0,
+                "sourceMinusTarget": -2.076875,
+                "correlation": 0.60758,
+                "alternativeCorrelation": 0.59782
+              },
+              {
+                "targetStart": 33.0,
+                "sourceMinusTarget": -2.07625,
+                "correlation": 0.615558,
+                "alternativeCorrelation": 0.595933
+              },
+              {
+                "targetStart": 34.0,
+                "sourceMinusTarget": -7.661875,
+                "correlation": 0.666603,
+                "alternativeCorrelation": 0.640383
+              },
+              {
+                "targetStart": 35.0,
+                "sourceMinusTarget": -7.66125,
+                "correlation": 0.649047,
+                "alternativeCorrelation": 0.553881
+              },
+              {
+                "targetStart": 36.0,
+                "sourceMinusTarget": -7.659688,
+                "correlation": 0.615729,
+                "alternativeCorrelation": 0.539087
+              },
+              {
+                "targetStart": 50.0,
+                "sourceMinusTarget": -7.64625,
+                "correlation": 0.587891,
+                "alternativeCorrelation": 0.472321
+              },
+              {
+                "targetStart": 51.0,
+                "sourceMinusTarget": -7.645313,
+                "correlation": 0.557851,
+                "alternativeCorrelation": 0.48353
+              },
+              {
+                "targetStart": 52.0,
+                "sourceMinusTarget": -7.644375,
+                "correlation": 0.555428,
+                "alternativeCorrelation": 0.52005
+              },
+              {
+                "targetStart": 53.0,
+                "sourceMinusTarget": -7.643125,
+                "correlation": 0.536314,
+                "alternativeCorrelation": 0.483805
+              },
+              {
+                "targetStart": 54.0,
+                "sourceMinusTarget": -7.642188,
+                "correlation": 0.564032,
+                "alternativeCorrelation": 0.524596
+              },
+              {
+                "targetStart": 55.0,
+                "sourceMinusTarget": -7.640937,
+                "correlation": 0.595724,
+                "alternativeCorrelation": 0.511605
+              },
+              {
+                "targetStart": 56.0,
+                "sourceMinusTarget": -7.640313,
+                "correlation": 0.584997,
+                "alternativeCorrelation": 0.537011
+              },
+              {
+                "targetStart": 57.0,
+                "sourceMinusTarget": -7.639062,
+                "correlation": 0.596432,
+                "alternativeCorrelation": 0.508976
+              },
+              {
+                "targetStart": 58.0,
+                "sourceMinusTarget": -7.63875,
+                "correlation": 0.544101,
+                "alternativeCorrelation": 0.388476
+              },
+              {
+                "targetStart": 59.0,
+                "sourceMinusTarget": -7.637187,
+                "correlation": 0.535865,
+                "alternativeCorrelation": 0.371953
+              },
+              {
+                "targetStart": 79.0,
+                "sourceMinusTarget": -7.616562,
+                "correlation": 0.520505,
+                "alternativeCorrelation": 0.387476
+              },
+              {
+                "targetStart": 80.0,
+                "sourceMinusTarget": -7.616562,
+                "correlation": 0.516481,
+                "alternativeCorrelation": 0.394266
+              },
+              {
+                "targetStart": 81.0,
+                "sourceMinusTarget": -7.614687,
+                "correlation": 0.469095,
+                "alternativeCorrelation": 0.373935
+              },
+              {
+                "targetStart": 82.0,
+                "sourceMinusTarget": -7.61375,
+                "correlation": 0.528558,
+                "alternativeCorrelation": 0.397196
+              },
+              {
+                "targetStart": 83.0,
+                "sourceMinusTarget": -7.613437,
+                "correlation": 0.493552,
+                "alternativeCorrelation": 0.399675
+              },
+              {
+                "targetStart": 84.0,
+                "sourceMinusTarget": -7.611875,
+                "correlation": 0.52212,
+                "alternativeCorrelation": 0.367714
+              }
+            ]
+          }
+        },
+        "priorEvidence": [
+          "reports/word-timing-search-2026-11-26-full-native-low-recordings.json"
+        ],
+        "inlineReview": {
+          "playbackRows": 36,
+          "lexicalCharactersOutsideWordUnits": 0,
+          "decision": "当前全部行的实词字形已落在原生逐字单元中。"
+        },
+        "decision": "四个历史尖峰均未复现。3DMV 和实装对照显示四句的字点已经贴近真实起声或略早。保留酷狗原生钟。",
+        "gameAssetbundle": "0038_02",
+        "gameVocalId": 36,
+        "gameAudioSha256": "a68199264466f9596c04db3ed0fee8944f212d1175b494e30db96ba27a697bad",
+        "gameAudioUrl": "https://assets-direct.unipjsk.com/ondemand/music/long/0038_02/0038_02.mp3"
+      },
+      "delayReviewStatus": "no_delay_confirmed"
+    }
+  ]
+}

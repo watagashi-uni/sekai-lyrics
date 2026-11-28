@@ -1,0 +1,1147 @@
+{
+  "date": "2026-11-28",
+  "scope": "针对历史局部偏晚疑点，比较实装上句尾与本次唱词的真正首音。",
+  "rowIndex": "zero-based",
+  "songs": [
+    {
+      "musicId": 652,
+      "title": "カレシのジュード",
+      "wordTimingSearch": false,
+      "delayReviewStatus": "clock_corrected",
+      "providers": {
+        "publisher": {
+          "queries": [
+            {
+              "query": "カレシのジュード syudou official 初音ミク off vocal カレシのジュード",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "8r-_K32fsSU",
+                  "title": "カレシのジュード",
+                  "artists": [
+                    "syudou",
+                    "初音ミク"
+                  ],
+                  "source_url": "https://www.youtube.com/watch?v=8r-_K32fsSU"
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "8r-_K32fsSU",
+              "title": "カレシのジュード",
+              "artists": [
+                "syudou",
+                "初音ミク"
+              ],
+              "source_url": "https://www.youtube.com/watch?v=8r-_K32fsSU",
+              "fetched": true,
+              "format": "WebM official audio",
+              "hasLyricWordUnits": false,
+              "decision": "same_recording_context_clock",
+              "rawEvidence": "reports/word-timing-search-2026-11-28-0652-in-context-lead-review.json",
+              "sha256": "db4240a22b217ba96b495760bb4e9168d6b746b917f5694b29eef96e02806ac0"
+            }
+          ]
+        },
+        "qqmusic": {
+          "queries": [],
+          "fetched": [],
+          "reviewedSavedRecords": [
+            {
+              "id": "327204996",
+              "title": "カレシのジュード (男朋友的狡辩)",
+              "artists": [
+                "syudou",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003OQKwF0y8P4T",
+              "format": "qrc",
+              "hasLyricWordUnits": true,
+              "fetchedFromArchive": true,
+              "rawSha256": "a4351270bb8346a4e20d2e7915128ebca7c3d7d86ad899d0f7cb27055a550072",
+              "rawEvidence": "yokohama:/data/watagashi/lyrics-alignment-trial/deliverables/qq-native-sources/sources/327204996/source.words.json",
+              "decision": "existing_native_units_with_confirmed_lead_corrected",
+              "reason": "同录音原始逐字重新读取；只对标出的既有首字和前句相邻尾字用已核实的游戏实唱界。其它仍保留已采用的原生时间。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "beforeSha256": "befc9e9cfa9836c859071038c1d38ebaa8922a63cf307e1a831a63c4d1e87fd0",
+        "afterSha256": "549060f041ee1051b1ade1422c475a5a1aa2a1c430657a42ff3e17f9ab704fef",
+        "gameVocalId": 1209,
+        "assetbundle": "vs_0652_01",
+        "clockEvidence": [
+          {
+            "reference": "author",
+            "coherentBands": [
+              {
+                "phase": -8.603,
+                "count": 127,
+                "range": [
+                  10.0,
+                  139.0
+                ],
+                "medianNcc": 0.935651
+              }
+            ]
+          }
+        ],
+        "audio": {
+          "game": {
+            "file": "vs_0652_01.mp3",
+            "sha256": "358b90bcc38e0fd14338cb8b8fec4ceebbc31c5631e65232ee47de04a19d7126",
+            "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0652_01/vs_0652_01.mp3",
+            "vocalId": 1209
+          },
+          "author": {
+            "file": "0652-publisher.webm",
+            "sha256": "db4240a22b217ba96b495760bb4e9168d6b746b917f5694b29eef96e02806ac0"
+          }
+        },
+        "tests": {
+          "4": {
+            "cue": 23.439,
+            "displayedLine": "ただ動かぬ物的証拠の前無意味",
+            "model": [
+              {
+                "row": 4,
+                "currentStart": 23.439,
+                "modelOnset": 22.66,
+                "displayMinusOnset": 0.779,
+                "modelConfidence": 0.87521,
+                "jobId": "0652-1209-vocaloid"
+              }
+            ],
+            "tests": [
+              {
+                "audio": "game",
+                "phase": 0,
+                "window": [
+                  21.668,
+                  26.247999999999998
+                ],
+                "meanLogScore": -1.32135827247903,
+                "freeDecode": "shakireto|retama|zen|zenbeidarandokanu|jun|tekitoukou|no|nonon",
+                "context": [
+                  {
+                    "row": 3,
+                    "on": 21.7805,
+                    "off": 23.1005,
+                    "phones": [
+                      [
+                        "e",
+                        22.6805,
+                        22.7405,
+                        0.698
+                      ],
+                      [
+                        "n",
+                        22.7405,
+                        22.8605,
+                        0.713
+                      ],
+                      [
+                        "d",
+                        22.8605,
+                        22.8805,
+                        0.0
+                      ],
+                      [
+                        "e",
+                        22.8805,
+                        23.1005,
+                        0.886
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 4,
+                    "on": 23.3605,
+                    "off": 26.0205,
+                    "phones": [
+                      [
+                        "t",
+                        23.3605,
+                        23.3805,
+                        0.187
+                      ],
+                      [
+                        "a",
+                        23.3805,
+                        23.4805,
+                        0.571
+                      ],
+                      [
+                        "d",
+                        23.4805,
+                        23.5005,
+                        0.225
+                      ],
+                      [
+                        "a",
+                        23.5005,
+                        23.6005,
+                        0.42
+                      ],
+                      [
+                        "u",
+                        23.6005,
+                        23.6205,
+                        0.011
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "game",
+                "phase": 0,
+                "window": [
+                  21.762999999999998,
+                  26.153
+                ],
+                "meanLogScore": -1.2580067416032155,
+                "freeDecode": "akiretoretoma|senzen|deykadando|dbaru|byu|tekishouko|no|nononono|n|",
+                "context": [
+                  {
+                    "row": 3,
+                    "on": 21.7755,
+                    "off": 23.1155,
+                    "phones": [
+                      [
+                        "e",
+                        22.6755,
+                        22.7355,
+                        0.599
+                      ],
+                      [
+                        "n",
+                        22.7355,
+                        22.8155,
+                        0.549
+                      ],
+                      [
+                        "d",
+                        22.8155,
+                        22.9555,
+                        0.734
+                      ],
+                      [
+                        "e",
+                        22.9555,
+                        23.1155,
+                        0.78
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 4,
+                    "on": 23.3555,
+                    "off": 26.0355,
+                    "phones": [
+                      [
+                        "t",
+                        23.3555,
+                        23.3755,
+                        0.186
+                      ],
+                      [
+                        "a",
+                        23.3755,
+                        23.4755,
+                        0.596
+                      ],
+                      [
+                        "d",
+                        23.4755,
+                        23.5155,
+                        0.438
+                      ],
+                      [
+                        "a",
+                        23.5155,
+                        23.5555,
+                        0.306
+                      ],
+                      [
+                        "u",
+                        23.5555,
+                        23.6355,
+                        0.295
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "author",
+                "phase": -8.602813,
+                "window": [
+                  21.668,
+                  26.247999999999998
+                ],
+                "meanLogScore": -1.305257702671122,
+                "freeDecode": "shakireto|re|dama|zen|zenbeidarandokarujun|tei|toukou|no|nonon",
+                "context": [
+                  {
+                    "row": 3,
+                    "on": 21.7405,
+                    "off": 23.1005,
+                    "phones": [
+                      [
+                        "e",
+                        22.6805,
+                        22.7405,
+                        0.694
+                      ],
+                      [
+                        "n",
+                        22.7405,
+                        22.8605,
+                        0.711
+                      ],
+                      [
+                        "d",
+                        22.8605,
+                        22.8805,
+                        0.0
+                      ],
+                      [
+                        "e",
+                        22.8805,
+                        23.1005,
+                        0.842
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 4,
+                    "on": 23.3605,
+                    "off": 26.0405,
+                    "phones": [
+                      [
+                        "t",
+                        23.3605,
+                        23.3805,
+                        0.193
+                      ],
+                      [
+                        "a",
+                        23.3805,
+                        23.4805,
+                        0.587
+                      ],
+                      [
+                        "d",
+                        23.4805,
+                        23.5005,
+                        0.217
+                      ],
+                      [
+                        "a",
+                        23.5005,
+                        23.6005,
+                        0.397
+                      ],
+                      [
+                        "u",
+                        23.6005,
+                        23.6205,
+                        0.011
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "author",
+                "phase": -8.602813,
+                "window": [
+                  21.762999999999998,
+                  26.153
+                ],
+                "meanLogScore": -1.2759942404211384,
+                "freeDecode": "akiretore|tama|zenzen|dekarando|toarubyu|tekisoukou|no|nonono|",
+                "context": [
+                  {
+                    "row": 3,
+                    "on": 21.7755,
+                    "off": 23.1155,
+                    "phones": [
+                      [
+                        "e",
+                        22.6755,
+                        22.7355,
+                        0.588
+                      ],
+                      [
+                        "n",
+                        22.7355,
+                        22.8155,
+                        0.544
+                      ],
+                      [
+                        "d",
+                        22.8155,
+                        22.9555,
+                        0.607
+                      ],
+                      [
+                        "e",
+                        22.9555,
+                        23.1155,
+                        0.777
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 4,
+                    "on": 23.3555,
+                    "off": 26.0355,
+                    "phones": [
+                      [
+                        "t",
+                        23.3555,
+                        23.3755,
+                        0.002
+                      ],
+                      [
+                        "a",
+                        23.3755,
+                        23.4755,
+                        0.595
+                      ],
+                      [
+                        "d",
+                        23.4755,
+                        23.4955,
+                        0.23
+                      ],
+                      [
+                        "a",
+                        23.4955,
+                        23.5955,
+                        0.392
+                      ],
+                      [
+                        "u",
+                        23.5955,
+                        23.6155,
+                        0.074
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "7": {
+            "cue": 32.287,
+            "displayedLine": "失笑大人は相反する",
+            "model": [
+              {
+                "row": 7,
+                "currentStart": 32.287,
+                "modelOnset": 31.626,
+                "displayMinusOnset": 0.661,
+                "modelConfidence": 0.85644,
+                "jobId": "0652-1209-vocaloid"
+              }
+            ],
+            "tests": [
+              {
+                "audio": "game",
+                "phase": 0,
+                "window": [
+                  28.945,
+                  35.171
+                ],
+                "meanLogScore": -1.270235619265167,
+                "freeDecode": "okomate|kimnau|no|no|shikata|da|naisis|shou|t|momer|aohou|du|ynai",
+                "context": [
+                  {
+                    "row": 6,
+                    "on": 28.9575,
+                    "off": 31.8975,
+                    "phones": [
+                      [
+                        "a",
+                        31.4175,
+                        31.5375,
+                        0.616
+                      ],
+                      [
+                        "n",
+                        31.5375,
+                        31.6575,
+                        0.666
+                      ],
+                      [
+                        "a",
+                        31.6575,
+                        31.7975,
+                        0.545
+                      ],
+                      [
+                        "i",
+                        31.7975,
+                        31.8975,
+                        0.378
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 7,
+                    "on": 32.2575,
+                    "off": 35.1775,
+                    "phones": [
+                      [
+                        "s",
+                        32.2575,
+                        32.3775,
+                        0.572
+                      ],
+                      [
+                        "h",
+                        32.3775,
+                        32.3975,
+                        0.343
+                      ],
+                      [
+                        "i",
+                        32.3975,
+                        32.5175,
+                        0.477
+                      ],
+                      [
+                        "s",
+                        32.5175,
+                        32.5575,
+                        0.371
+                      ],
+                      [
+                        "s",
+                        32.5775,
+                        32.7775,
+                        0.638
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "game",
+                "phase": 0,
+                "window": [
+                  29.04,
+                  35.076
+                ],
+                "meanLogScore": -1.209271025023983,
+                "freeDecode": "oumatekinau|no|ono|shikatata|naashishou|t|nmomoen|ao|des|ya",
+                "context": [
+                  {
+                    "row": 6,
+                    "on": 29.0525,
+                    "off": 31.8725,
+                    "phones": [
+                      [
+                        "a",
+                        31.4125,
+                        31.5325,
+                        0.527
+                      ],
+                      [
+                        "n",
+                        31.5325,
+                        31.6925,
+                        0.635
+                      ],
+                      [
+                        "a",
+                        31.6925,
+                        31.7925,
+                        0.485
+                      ],
+                      [
+                        "i",
+                        31.8525,
+                        31.8725,
+                        0.273
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 7,
+                    "on": 32.2725,
+                    "off": 35.0725,
+                    "phones": [
+                      [
+                        "s",
+                        32.2725,
+                        32.3525,
+                        0.571
+                      ],
+                      [
+                        "h",
+                        32.3525,
+                        32.4325,
+                        0.442
+                      ],
+                      [
+                        "i",
+                        32.4325,
+                        32.5325,
+                        0.542
+                      ],
+                      [
+                        "s",
+                        32.5325,
+                        32.5725,
+                        0.476
+                      ],
+                      [
+                        "s",
+                        32.5925,
+                        32.7925,
+                        0.658
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "author",
+                "phase": -8.602813,
+                "window": [
+                  28.945,
+                  35.171
+                ],
+                "meanLogScore": -1.2006675843448884,
+                "freeDecode": "okomate|kimau|no|no|shikata|dta|naeshis|shou|to|momen|an|du|ya",
+                "context": [
+                  {
+                    "row": 6,
+                    "on": 28.9575,
+                    "off": 31.8175,
+                    "phones": [
+                      [
+                        "a",
+                        31.4175,
+                        31.5375,
+                        0.528
+                      ],
+                      [
+                        "n",
+                        31.5375,
+                        31.6975,
+                        0.555
+                      ],
+                      [
+                        "a",
+                        31.6975,
+                        31.7975,
+                        0.337
+                      ],
+                      [
+                        "i",
+                        31.7975,
+                        31.8175,
+                        0.07
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 7,
+                    "on": 32.2575,
+                    "off": 35.1775,
+                    "phones": [
+                      [
+                        "s",
+                        32.2575,
+                        32.3775,
+                        0.541
+                      ],
+                      [
+                        "h",
+                        32.3775,
+                        32.4175,
+                        0.375
+                      ],
+                      [
+                        "i",
+                        32.4175,
+                        32.5175,
+                        0.463
+                      ],
+                      [
+                        "s",
+                        32.5175,
+                        32.5975,
+                        0.41
+                      ],
+                      [
+                        "s",
+                        32.6175,
+                        32.7775,
+                        0.641
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "author",
+                "phase": -8.602813,
+                "window": [
+                  29.04,
+                  35.076
+                ],
+                "meanLogScore": -1.1628830643785357,
+                "freeDecode": "omatekimau|nonoshikatata|nashishou|t|nmo|mon|ande|ya",
+                "context": [
+                  {
+                    "row": 6,
+                    "on": 29.0525,
+                    "off": 31.9125,
+                    "phones": [
+                      [
+                        "a",
+                        31.4125,
+                        31.5325,
+                        0.479
+                      ],
+                      [
+                        "n",
+                        31.5325,
+                        31.7125,
+                        0.686
+                      ],
+                      [
+                        "a",
+                        31.7125,
+                        31.8925,
+                        0.473
+                      ],
+                      [
+                        "i",
+                        31.8925,
+                        31.9125,
+                        0.164
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 7,
+                    "on": 32.2525,
+                    "off": 35.0725,
+                    "phones": [
+                      [
+                        "s",
+                        32.2525,
+                        32.3725,
+                        0.609
+                      ],
+                      [
+                        "h",
+                        32.3725,
+                        32.4325,
+                        0.409
+                      ],
+                      [
+                        "i",
+                        32.4325,
+                        32.5325,
+                        0.536
+                      ],
+                      [
+                        "s",
+                        32.5325,
+                        32.5725,
+                        0.467
+                      ],
+                      [
+                        "s",
+                        32.5925,
+                        32.7925,
+                        0.701
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "22": {
+            "cue": 64.926,
+            "displayedLine": "その全部が全部崩れる前の日々",
+            "model": [
+              {
+                "row": 22,
+                "currentStart": 64.926,
+                "modelOnset": 64.1,
+                "displayMinusOnset": 0.826,
+                "modelConfidence": 0.87343,
+                "jobId": "0652-1209-vocaloid"
+              }
+            ],
+            "tests": [
+              {
+                "audio": "game",
+                "phase": 0,
+                "window": [
+                  64.02000000000001,
+                  67.661
+                ],
+                "meanLogScore": -1.7457096146944477,
+                "freeDecode": "|jouchso|fei|paka|kintuiuku|sinini|ma|a|ti|go",
+                "context": [
+                  {
+                    "row": 21,
+                    "on": 64.0325,
+                    "off": 64.5125,
+                    "phones": [
+                      [
+                        "c",
+                        64.2525,
+                        64.3725,
+                        0.453
+                      ],
+                      [
+                        "h",
+                        64.3725,
+                        64.4525,
+                        0.38
+                      ],
+                      [
+                        "u",
+                        64.4525,
+                        64.4725,
+                        0.222
+                      ],
+                      [
+                        "u",
+                        64.4925,
+                        64.5125,
+                        0.241
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 22,
+                    "on": 64.7925,
+                    "off": 67.3125,
+                    "phones": [
+                      [
+                        "s",
+                        64.7925,
+                        64.8325,
+                        0.42
+                      ],
+                      [
+                        "o",
+                        64.8325,
+                        64.9125,
+                        0.484
+                      ],
+                      [
+                        "n",
+                        64.9125,
+                        64.9325,
+                        0.274
+                      ],
+                      [
+                        "o",
+                        64.9325,
+                        65.0125,
+                        0.363
+                      ],
+                      [
+                        "z",
+                        65.0125,
+                        65.0325,
+                        0.002
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "game",
+                "phase": 0,
+                "window": [
+                  64.11500000000001,
+                  67.566
+                ],
+                "meanLogScore": -1.828697674842768,
+                "freeDecode": "ichso|i|paia|nkoukunna|on|",
+                "context": [
+                  {
+                    "row": 21,
+                    "on": 64.1275,
+                    "off": 64.5075,
+                    "phones": [
+                      [
+                        "c",
+                        64.3075,
+                        64.3475,
+                        0.22
+                      ],
+                      [
+                        "h",
+                        64.3475,
+                        64.4475,
+                        0.272
+                      ],
+                      [
+                        "u",
+                        64.4475,
+                        64.4675,
+                        0.147
+                      ],
+                      [
+                        "u",
+                        64.4875,
+                        64.5075,
+                        0.18
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 22,
+                    "on": 64.8075,
+                    "off": 67.3475,
+                    "phones": [
+                      [
+                        "s",
+                        64.8075,
+                        64.8275,
+                        0.32
+                      ],
+                      [
+                        "o",
+                        64.8275,
+                        64.9275,
+                        0.385
+                      ],
+                      [
+                        "n",
+                        64.9275,
+                        64.9475,
+                        0.207
+                      ],
+                      [
+                        "o",
+                        64.9475,
+                        65.0475,
+                        0.299
+                      ],
+                      [
+                        "z",
+                        65.0475,
+                        65.0675,
+                        0.001
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "author",
+                "phase": -8.602813,
+                "window": [
+                  64.02000000000001,
+                  67.661
+                ],
+                "meanLogScore": -1.8070735173989396,
+                "freeDecode": "|jouonchuso|ipika|nintik|shinini|ma|a|hi|bobon",
+                "context": [
+                  {
+                    "row": 21,
+                    "on": 64.0325,
+                    "off": 64.4925,
+                    "phones": [
+                      [
+                        "c",
+                        64.2725,
+                        64.3725,
+                        0.394
+                      ],
+                      [
+                        "h",
+                        64.3725,
+                        64.4325,
+                        0.306
+                      ],
+                      [
+                        "u",
+                        64.4325,
+                        64.4525,
+                        0.276
+                      ],
+                      [
+                        "u",
+                        64.4725,
+                        64.4925,
+                        0.302
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 22,
+                    "on": 64.8125,
+                    "off": 67.3125,
+                    "phones": [
+                      [
+                        "s",
+                        64.8125,
+                        64.8525,
+                        0.394
+                      ],
+                      [
+                        "o",
+                        64.8525,
+                        64.9125,
+                        0.452
+                      ],
+                      [
+                        "n",
+                        64.9125,
+                        64.9325,
+                        0.28
+                      ],
+                      [
+                        "o",
+                        64.9325,
+                        65.0325,
+                        0.411
+                      ],
+                      [
+                        "z",
+                        65.0325,
+                        65.0525,
+                        0.002
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "audio": "author",
+                "phase": -8.602813,
+                "window": [
+                  64.11500000000001,
+                  67.566
+                ],
+                "meanLogScore": -1.7691564178744028,
+                "freeDecode": "ichuso|ipikika|nkoukusunna|fon|n",
+                "context": [
+                  {
+                    "row": 21,
+                    "on": 64.1275,
+                    "off": 64.5075,
+                    "phones": [
+                      [
+                        "c",
+                        64.2875,
+                        64.3275,
+                        0.274
+                      ],
+                      [
+                        "h",
+                        64.3275,
+                        64.4275,
+                        0.305
+                      ],
+                      [
+                        "u",
+                        64.4275,
+                        64.4675,
+                        0.275
+                      ],
+                      [
+                        "u",
+                        64.4875,
+                        64.5075,
+                        0.302
+                      ]
+                    ]
+                  },
+                  {
+                    "row": 22,
+                    "on": 64.8075,
+                    "off": 67.5675,
+                    "phones": [
+                      [
+                        "s",
+                        64.8075,
+                        64.8275,
+                        0.352
+                      ],
+                      [
+                        "o",
+                        64.8275,
+                        64.9075,
+                        0.427
+                      ],
+                      [
+                        "n",
+                        64.9075,
+                        64.9275,
+                        0.256
+                      ],
+                      [
+                        "o",
+                        64.9275,
+                        65.0275,
+                        0.381
+                      ],
+                      [
+                        "z",
+                        65.0275,
+                        65.0475,
+                        0.001
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "changed": [
+          {
+            "playbackRow": 22,
+            "bilingualRow": 16,
+            "wordRange": [
+              0,
+              1
+            ],
+            "before": 64.926,
+            "after": 64.8075,
+            "standaloneCueBefore": 64.926,
+            "standaloneCueAfter": 64.808,
+            "previousQrcRow": 25,
+            "previousQrcFirstUnit": {
+              "text": "そ",
+              "start_ms": 56323,
+              "duration_ms": 125,
+              "end_ms": 56448,
+              "end_is_explicit": true,
+              "gap_before_ms": null
+            },
+            "previousTail": {
+              "row": 21,
+              "bilingualRow": 15,
+              "before": 64.926,
+              "after": 64.8075
+            }
+          }
+        ],
+        "decision": "实装初音和作者同录音的上下句联合核验把前一句尾音与「その」分开。r22 首辅音约 64.79–64.81 秒，第一元音在 64.83–64.85；现轴 64.926 晚了约 0.12 秒。r4 和 r7 的模型较早值来自前句，现行词点仍接近。"
+      }
+    }
+  ]
+}
