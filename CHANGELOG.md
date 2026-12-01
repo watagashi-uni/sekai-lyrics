@@ -2,6 +2,12 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)。逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 在「说明与统计」标注生成时间和播放数据提交。
 
+## 2026-12-01
+
+- 新增《ラプラスショコラ》初音ミク版：日文按作者投稿说明，译文与注音取自 MoeSekai，QQ 原生逐字按单曲音频分两段映射到实装，41 行全部有逐字，副歌三处按实装人声微调起声。セカイver. 的分唱在 MoeSekai 与 Sekaipedia 均未找到，待补。[逐字核对](reports/word-timing-search-2026-12-01-0797.json)
+- 补上 9 个缺少分唱的セカイver.：《再会》取自 MoeSekai，《フラジール》《KING》的あんスタ联动版、《群青讃歌》剧场版和《ペンタトニック》五个团体版取自 Sekaipedia。联动客串的あんスタ成员以外部演唱者标名。[Sekaipedia](reports/sekaipedia-singer-search-2026-12-01.json) · [MoeSekai](reports/moesekai-singer-search-2026-12-01.json)
+- 补上 8 首セカイver. 里个别未标歌手的行：《drop pop candy》《チュルリラ・チュルリラ・ダッダッダ！》《リモコン》《PaⅢ.SENSATION》《ゴーストルール》《とびだせ！わんだぴょい》《エメラルド》《ヘレディティ》。《チュルリラ・チュルリラ・ダッダッダ！》另改正一行原先标错的歌手。《リモコン》第 28 行文字与来源不同，只补歌手，文字未改。[逐行依据](reports/sekaipedia-singer-search-2026-12-01.json)
+
 ## 2026-11-29
 
 - 19 首的日语正文里有被简繁转换改成中文字形的汉字，改回日语字形：《アンヘル》《ネクストネスト》《メルト》《円尾坂の仕立屋》等整句简体的行，以及「嚙→噛」「剝→剥」「繫→繋」「篭→籠」「噓→嘘」「搔→掻」「盜→盗」「腦→脳」「罪狀→罪状」「最后→最後」。译文不变，逐字时间与注音位置不变。歌曲特意使用的旧字形和中文保留（《天樂》、《いーあるふぁんくらぶ》的中文、《スーサイドパレヱド》的「乱聲」等）。[逐行记录](reports/word-timing-search-2026-11-29-kanji-forms.json)
