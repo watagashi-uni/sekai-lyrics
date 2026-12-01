@@ -9,7 +9,7 @@
 3. 保留原项目分唱及来源署名，必要时同步更新 `sources.json`。作词、作曲由播放器从游戏 master 读取，歌词 `credits` 仅维护译者等来源署名。作词、作曲和编曲字段均省略。
 4. LRC 歌曲的译文要逐行对应：`translationLrc` 的每一行使用所翻译原文行的时间标签，同一时间标签只有一行；一句译文跨几行原文时按原文行拆开，拆不开的整句放在第一行。`game.lrc`、`game.zh-CN.lrc` 与 `lyrics.json` 的 `lrc`、`translationLrc` 必须完全一致。
 5. 更新 `catalog.json` 的统计，重新生成覆盖报告。
-6. 更新罗马音：`uv run --no-project --with Janome==0.5.0 python scripts/add-romaji.py`（文字或注音改动后需要重跑；内容不变的文件不会被改写）。
+6. 更新罗马音：`uv run --no-project --with Janome==0.5.0 python scripts/add-romaji.py --only 797,562`，只填这次新增或修改过文字、注音的歌曲 ID。内容不变的文件保持原字节（行尾换行、缩进和已保存的 `cueStart` 都不动），不带 `--only` 处理整库，用于核对：应当是 0 个文件改动。改正文字形时，同步 `romaji.sekaipedia.json` 中同一行的文字，否则匹配不上，会退回自动生成。LRC 行首改动时，同步 `rubyLines`／`romajiLines` 的 `cueStart`。
 7. 执行 `node scripts/build-playback.mjs` 和 `node scripts/validate.mjs`。
 8. 发布：在维护服务器上用 `scripts/publish-cos.py` 增量上传（见下文）。
 

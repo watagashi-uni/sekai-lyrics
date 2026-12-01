@@ -2,7 +2,9 @@
 
 Run from the repository root (Janome is the only dependency, pinned to the version used upstream):
 
-    uv run --no-project --with Janome==0.5.0 python scripts/add-romaji.py
+    uv run --no-project --with Janome==0.5.0 python scripts/add-romaji.py --only 797,562
+
+`--only` takes the music ids that were added or changed; without it every song is processed.
 
 Each line's reading comes from its furigana where the line has some, and from Janome's
 dictionary for the rest. Particles は/へ/を are read wa/e/o, and spaces fall between words
@@ -14,10 +16,12 @@ The romaji is added as new keys only, so players that do not know them are unaff
   the same way as `rubyLines` (by the row's own timestamp and text, before word timing).
 Lines with nothing Japanese to read (English, symbols), and lines with a kanji the dictionary
 cannot read, get no romaji.
-Files whose content does not change are left byte for byte as they are.
+Files whose content does not change are left byte for byte as they are: existing cue times are
+kept, and neither a trailing newline nor indentation counts as content.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -273,8 +277,20 @@ def lrc_rows(lrc: str) -> list[tuple[float, str]]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description='Add romaji to the playback lyrics.')
+    parser.add_argument('--only', help='comma-separated music ids; other songs are left alone')
+    args = parser.parse_args()
+    folders = sorted(p for p in ROOT.iterdir() if p.name.isdigit())
+    if args.only is not None:
+        try:
+            only = {int(i) for i in args.only.split(',')}
+        except ValueError:
+            parser.error('--only needs music ids, e.g. --only 797,562')
+        if missing := only - {int(p.name) for p in folders}:
+            parser.error(f'no such song: {sorted(missing)}')
+        folders = [p for p in folders if int(p.name) in only]
     changed = lines = 0
-    for folder in sorted(p for p in ROOT.iterdir() if p.name.isdigit()):
+    for folder in folders:
         path = folder / 'lyrics.json'
         original = path.read_bytes()
         data = json.loads(original)
@@ -299,6 +315,8 @@ def main() -> int:
                     line.pop('romaji', None)
                     line.pop('romajiSource', None)
         else:
+            # Rows keep the cue time already stored: recomputing it only changes the last float digits.
+            stored = [(r['cueStart'], r['text']) for r in data.get('romajiLines') or []]
             ruby = {(r['cueStart'], r['text']): r['ruby'] for r in data.get('rubyLines') or []}
             entries = []
             seen = set()
@@ -309,15 +327,16 @@ def main() -> int:
                 cue = next((key for key in ruby if abs(key[0] - start) < 0.001 and key[1] == text), None)
                 value, source = choose(text, ruby.get(cue) if cue else None)
                 if value:
+                    start = next((c for c, t in stored if t == text and abs(c - start) < 0.001), start)
                     entries.append({'cueStart': start, 'text': text, 'romaji': value, 'source': source})
                     lines += 1
             if entries:
                 data['romajiLines'] = entries
             else:
                 data.pop('romajiLines', None)
-        output = json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode()
-        if output != original:
-            path.write_bytes(output)
+        if data != json.loads(original):
+            output = json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode()
+            path.write_bytes(output + (b'\n' if original.endswith(b'\n') else b''))
             changed += 1
     print(f'romaji on {lines} lines; {changed} files changed', file=sys.stderr)
     return 0

@@ -4,6 +4,8 @@
 
 ## 2026-12-01
 
+- 补上 56 行罗马音，涉及 10 首：《アンヘル》31 行、《ネクストネスト》12 行、《メルト》4 行、《円尾坂の仕立屋》3 行，《Hand in Hand》《39みゅーじっく！》《Q》《千年の独奏歌》《悪徳のジャッジメント》《ブラックジャック》各 1 行。11 月 29 日改正字形、去掉行内读音后没有重新生成。读音取自 Sekaipedia，《アンヘル》「業」读 karuma、「刃」读 yaiba、「灯」读 hi。另修正 540 第 10 行的 `shihaishichou shi` 为 `shihai shichau shi`，统一 280 两处「しがらみ噛み砕いて」的空格，460「目映い宝石のような世界だ」的注音和罗马音改挂到现在的行首。6 首人工罗马音输入的旧字形与正文对齐。时间、正文与译文不变。[逐行依据](reports/word-timing-search-2026-12-01-romaji.json)
+- `add-romaji.py` 增加 `--only`，并且不再改写内容未变的文件。
 - 新增《ラプラスショコラ》初音ミク版：日文按作者投稿说明，译文与注音取自 MoeSekai，QQ 原生逐字按单曲音频分两段映射到实装，41 行全部有逐字，副歌三处按实装人声微调起声。セカイver. 的分唱在 MoeSekai 与 Sekaipedia 均未找到，待补。[逐字核对](reports/word-timing-search-2026-12-01-0797.json)
 - 补上 9 个缺少分唱的セカイver.：《再会》取自 MoeSekai，《フラジール》《KING》的あんスタ联动版、《群青讃歌》剧场版和《ペンタトニック》五个团体版取自 Sekaipedia。联动客串的あんスタ成员以外部演唱者标名。[Sekaipedia](reports/sekaipedia-singer-search-2026-12-01.json) · [MoeSekai](reports/moesekai-singer-search-2026-12-01.json)
 - 补上 8 首セカイver. 里个别未标歌手的行：《drop pop candy》《チュルリラ・チュルリラ・ダッダッダ！》《リモコン》《PaⅢ.SENSATION》《ゴーストルール》《とびだせ！わんだぴょい》《エメラルド》《ヘレディティ》。《チュルリラ・チュルリラ・ダッダッダ！》另改正一行原先标错的歌手。《リモコン》第 28 行文字与来源不同，只补歌手，文字未改。[逐行依据](reports/sekaipedia-singer-search-2026-12-01.json)
