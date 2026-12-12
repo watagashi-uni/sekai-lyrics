@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "scope": "新上线《PERFECT GREEN。》（769，12-09）与《ダンサーインザバニー》（841，12-11）的歌词与时间轴来源检索。两首都没有可用的逐句或逐字时间来源，均未收录。",
+ "scope": "新上线《PERFECT GREEN。》（769，12-09）与《ダンサーインザバニー》（841，12-11）的歌词与时间轴来源检索。两首都没有可用的逐句或逐字时间来源，均未收录。 另查用户提供的两个 B 站视频的 CC 字幕。",
  "rowIndex": "zero_based",
  "masterDataVersion": "7.2.0.11",
  "songs": [
@@ -266,9 +266,42 @@
        "reason": "作者原版投稿，字幕轨与音频未拉取，待查；即使有字幕也须核对同录音与游戏剪辑。"
       }
      ]
+    },
+    "bilibili": {
+     "queries": [
+      {
+       "query": "BV1PcCBzuEur（用户提供）",
+       "url": "https://www.bilibili.com/video/BV1PcCBzuEur/",
+       "status": "ok"
+      }
+     ],
+     "fetched": [
+      {
+       "id": "BV1PcCBzuEur",
+       "cid": "44312823202",
+       "title": "【中文CC字幕】【Vivid BAD SQUAD × 鏡音リン】PERFECT GREEN。【2DMV／『世界计划 多彩舞台』主题原创曲】",
+       "uploader": "Project_SEKAI资讯站",
+       "durationSeconds": 269,
+       "upstream": "https://www.youtube.com/watch?v=EanYp2Kk-X0",
+       "rendition": "sekai 完整版 2DMV",
+       "subtitleTracks": [
+        {
+         "lan": "zh",
+         "id": "2170733714404171520",
+         "ai_type": 0,
+         "author": "Project_SEKAI资讯站"
+        }
+       ],
+       "pulled": false,
+       "format": "bilibili_cc_json",
+       "hasLyricWordUnits": false,
+       "decision": "blocked_login_required",
+       "reason": "页面列出人工中文 CC 字幕轨，但匿名请求 x/player/v2 与 x/player/wbi/v2 返回 need_login_subtitle=true，没有字幕地址。api.bilibili.com/x/web-interface/view 对本机返回 412。"
+      }
+     ]
     }
    },
-   "nextStep": "等平台上架带时间的歌词（QQ／酷狗／网易云），或检查作者 YouTube 投稿的字幕轨，再按游戏剪辑映射后收录。文字、译文与分唱可用 MoeSekai music_769 game 版。"
+   "nextStep": "用 B 站登录态取 BV1PcCBzuEur 的 CC 字幕（逐句，对应官方 2DMV EanYp2Kk-X0 的 SEKAI 版完整版），再按游戏剪辑映射；或等平台上架带时间的歌词。文字、译文与分唱可用 MoeSekai music_769 game 版。"
   },
   {
    "musicId": 841,
@@ -434,9 +467,34 @@
       }
      ],
      "fetched": []
+    },
+    "bilibili": {
+     "queries": [
+      {
+       "query": "BV1xGCxzGEGo（用户提供）",
+       "url": "https://www.bilibili.com/video/BV1xGCxzGEGo/",
+       "status": "ok"
+      }
+     ],
+     "fetched": [
+      {
+       "id": "BV1xGCxzGEGo",
+       "cid": "44358371633",
+       "title": "Dancer in the Bunny（ダンサーインザバニー）Wonderlands x Showtime × KAITO | 歌词分配 | 中字",
+       "uploader": "王光宗",
+       "durationSeconds": 110,
+       "rendition": "Game ver.（SEKAI 版）",
+       "subtitleTracks": [],
+       "pulled": true,
+       "format": null,
+       "hasLyricWordUnits": false,
+       "decision": "no_cc_track",
+       "reason": "页面状态与 x/player/v2 均无字幕轨，need_login_subtitle=false；标题的“中字”应为画面内硬字幕，不是 CC。"
+      }
+     ]
     }
    },
-   "nextStep": "等 MoeSekai 收录文字与译文、平台上架歌词或作者公开投稿后再查。"
+   "nextStep": "BV1xGCxzGEGo 只有画面硬字幕（游戏版剪辑、含分唱），可作文字与分唱线索但需要逐帧识别；或等 MoeSekai、平台歌词。"
   }
  ]
 }

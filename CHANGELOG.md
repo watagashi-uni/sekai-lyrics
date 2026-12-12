@@ -4,7 +4,7 @@
 
 ## 2026-12-13
 
-- 检索新上线的《PERFECT GREEN。》（769）和《ダンサーインザバニー》（841），两首暂不收录。769 在 MoeSekai 已有 SEKAI 版游戏剪辑的文字、译文和分唱，但 QQ 音乐只有曲目、没有歌词，酷狗、网易云、LRCLIB 和 AMLL 都没有带时间的歌词；841 在各平台和 MoeSekai 都还没有歌词。[检索记录](reports/word-timing-search/2026-12-13-0769-0841-new-songs.json)
+- 检索新上线的《PERFECT GREEN。》（769）和《ダンサーインザバニー》（841），两首暂不收录。769 在 MoeSekai 已有 SEKAI 版游戏剪辑的文字、译文和分唱，但 QQ 音乐只有曲目、没有歌词，酷狗、网易云、LRCLIB 和 AMLL 都没有带时间的歌词；841 在各平台和 MoeSekai 都还没有歌词。B 站 BV1PcCBzuEur（769）有人工中文 CC 字幕，但需要登录才能取得；BV1xGCxzGEGo（841）没有 CC 字幕轨，只有画面字幕。[检索记录](reports/word-timing-search/2026-12-13-0769-0841-new-songs.json)
 
 ## 2026-12-12
 
