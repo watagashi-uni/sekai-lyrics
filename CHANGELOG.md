@@ -2,6 +2,10 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)。逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 在「说明与统计」标注生成时间和播放数据提交。
 
+## 2026-12-13
+
+- 检索新上线的《PERFECT GREEN。》（769）和《ダンサーインザバニー》（841），两首暂不收录。769 在 MoeSekai 已有 SEKAI 版游戏剪辑的文字、译文和分唱，但 QQ 音乐只有曲目、没有歌词，酷狗、网易云、LRCLIB 和 AMLL 都没有带时间的歌词；841 在各平台和 MoeSekai 都还没有歌词。[检索记录](reports/word-timing-search/2026-12-13-0769-0841-new-songs.json)
+
 ## 2026-12-12
 
 - 整理 `reports/`：逐字补查批次移入 `reports/word-timing-search/`，分唱检索移入 `reports/singer-search/`，手动发布记录移入 `reports/cos-publish/`，根目录 `PROGRESS.md` 移为 `reports/review/start-calibration-2026-11-progress.md`。文件内容与歌词、播放数据不变，仓库内引用和两个生成脚本已同步；新旧路径对照见 [reports/README.md](reports/README.md)。

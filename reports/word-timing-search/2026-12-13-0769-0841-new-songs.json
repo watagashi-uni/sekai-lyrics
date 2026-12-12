@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-13",
+ "scope": "新上线《PERFECT GREEN。》（769，12-09）与《ダンサーインザバニー》（841，12-11）的歌词与时间轴来源检索。两首都没有可用的逐句或逐字时间来源，均未收录。",
+ "rowIndex": "zero_based",
+ "masterDataVersion": "7.2.0.11",
+ "songs": [
+  {
+   "musicId": 769,
+   "title": "PERFECT GREEN。",
+   "wordTimingSearch": true,
+   "status": "not_added_no_timing_source",
+   "gameRecordings": [
+    {
+     "vocalId": 1326,
+     "type": "original_song",
+     "assetbundle": "vs_0769_01",
+     "performers": [
+      "鏡音リン",
+      "可不",
+      "chorus：flower"
+     ]
+    },
+    {
+     "vocalId": 2142,
+     "type": "sekai",
+     "assetbundle": "se_0769_01",
+     "performers": [
+      "青柳冬弥",
+      "鏡音リン",
+      "小豆沢こはね",
+      "白石杏",
+      "東雲彰人"
+     ]
+    }
+   ],
+   "providers": {
+    "moesekai": {
+     "queries": [
+      {
+       "query": "musicId=769",
+       "url": "https://translation.exmeaning.com/files/translation/lyrics/music_769.json",
+       "status": "ok"
+      }
+     ],
+     "fetched": [
+      {
+       "id": "music_769@2",
+       "format": "public_lyrics_v3_json",
+       "pulled": true,
+       "sha256": "881dc64def3571fc388e0d68db5a2764631e3fe96abde2c7a75deedb1a5d9d32",
+       "updatedAt": "2026-12-10T14:19:10Z",
+       "renditions": [
+        "sekai"
+       ],
+       "availableVersions": [
+        "full",
+        "game"
+       ],
+       "gameLines": 16,
+       "fullLines": 53,
+       "hasLyricWordUnits": false,
+       "hasTiming": false,
+       "decision": "text_available_not_used_yet",
+       "reason": "有 SEKAI 版游戏剪辑文字、译文、注音和分唱（16 行），但没有时间；缺时间来源，暂不收录。没有虚拟歌手版。"
+      }
+     ]
+    },
+    "qqmusic": {
+     "queries": [
+      {
+       "query": "PERFECT GREEN A4。（client_search_cp）",
+       "status": "error",
+       "httpStatus": 500
+      },
+      {
+       "query": "PERFECT GREEN A4。（DoSearchForQQMusicDesktop）",
+       "status": "error",
+       "error": "desktop search not available from this client"
+      },
+      {
+       "query": "PERFECT GREEN（smartbox）",
+       "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+       "status": "ok",
+       "resultCount": 1,
+       "hits": [
+        {
+         "id": "754054825",
+         "mid": "0042SlKE16NKjQ",
+         "title": "PERFECT GREEN。",
+         "artists": [
+          "Vivid BAD SQUAD",
+          "镜音铃"
+         ]
+        }
+       ]
+      },
+      {
+       "query": "PERFECT GREEN。（smartbox）",
+       "status": "ok",
+       "resultCount": 1,
+       "hits": [
+        {
+         "id": "754054825"
+        }
+       ]
+      }
+     ],
+     "fetched": [
+      {
+       "id": "754054825",
+       "mid": "0042SlKE16NKjQ",
+       "title": "PERFECT GREEN。",
+       "artists": [
+        "Vivid BAD SQUAD",
+        "镜音铃"
+       ],
+       "durationSeconds": 268,
+       "source_url": "https://y.qq.com/n/ryqq/songDetail/0042SlKE16NKjQ",
+       "pulled": true,
+       "format": null,
+       "hasLyricWordUnits": false,
+       "requests": [
+        "GetPlayLyricInfo qrc=1/qrc=0：歌词为空",
+        "lyric_download.fcg：无 QRC 内容",
+        "fcg_query_lyric_new.fcg：retcode -1901"
+       ],
+       "decision": "no_lyrics",
+       "reason": "曲目存在（SEKAI 版完整版），但 QRC、LRC 均未返回歌词。"
+      }
+     ]
+    },
+    "kugou": {
+     "queries": [
+      {
+       "query": "PERFECT GREEN A4。（lyrics search）",
+       "status": "empty"
+      },
+      {
+       "query": "Vivid BAD SQUAD PERFECT GREEN（song search）",
+       "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+       "status": "ok",
+       "hits": [
+        {
+         "id": "37d4080c08a51081c0f35e4b5ac5eb41",
+         "title": "PERFECT GREEN。 (MV版)",
+         "artists": [
+          "Vivid BAD SQUAD",
+          "鏡音リン"
+         ],
+         "durationSeconds": 268
+        }
+       ]
+      },
+      {
+       "query": "hash=37d4080c08a51081c0f35e4b5ac5eb41 duration=268000（lyrics search）",
+       "status": "empty"
+      },
+      {
+       "query": "PERFECT GREEN。 duration=268000（lyrics search）",
+       "status": "empty"
+      },
+      {
+       "query": "A4。 PERFECT GREEN（song search）",
+       "status": "ok",
+       "note": "只命中 A4。其他歌曲，无本曲虚拟歌手版"
+      }
+     ],
+     "fetched": []
+    },
+    "netease": {
+     "queries": [
+      {
+       "query": "PERFECT GREEN",
+       "url": "https://music.163.com/api/cloudsearch/pc",
+       "status": "ok",
+       "note": "无同名本曲"
+      },
+      {
+       "query": "PERFECT GREEN。",
+       "status": "empty"
+      },
+      {
+       "query": "Vivid BAD SQUAD PERFECT GREEN",
+       "status": "ok",
+       "note": "只命中其他 VBS 歌曲"
+      },
+      {
+       "query": "A4。 PERFECT GREEN",
+       "status": "ok",
+       "note": "只命中 A4。其他歌曲"
+      },
+      {
+       "query": "PERFECT GREEN 鏡音リン",
+       "status": "ok",
+       "note": "无本曲"
+      }
+     ],
+     "fetched": []
+    },
+    "lrclib": {
+     "queries": [
+      {
+       "query": "track_name=PERFECT GREEN",
+       "status": "empty"
+      },
+      {
+       "query": "q=PERFECT GREEN",
+       "status": "ok",
+       "note": "只命中无关歌曲"
+      }
+     ],
+     "fetched": []
+    },
+    "amll_ttml_db": {
+     "queries": [
+      {
+       "query": "PERFECT GREEN / A4。（raw-lyrics-index.jsonl，main）",
+       "url": "https://raw.githubusercontent.com/amll-dev/amll-ttml-db/main/metadata/raw-lyrics-index.jsonl",
+       "status": "empty"
+      }
+     ],
+     "fetched": []
+    },
+    "typing_tube": {
+     "queries": [
+      {
+       "query": "PERFECT GREEN / PERFECT GREEN。 / A4。",
+       "url": "https://typing-tube.net/search",
+       "status": "unknown",
+       "note": "搜索页结果由前端动态加载，静态 HTML 中无条目，未能确认有无。"
+      }
+     ],
+     "fetched": []
+    },
+    "sekaipedia": {
+     "queries": [
+      {
+       "query": "wiki/PERFECT_GREEN.（经 备用服务器）",
+       "status": "error",
+       "httpStatus": 403,
+       "note": "Miraheze 人机验证页。"
+      }
+     ],
+     "fetched": []
+    },
+    "author_media": {
+     "queries": [
+      {
+       "query": "PERFECT GREEN。feat.可不・鏡音リン / A4。（网页搜索）",
+       "status": "ok",
+       "hits": [
+        {
+         "id": "UM5lmh1r-mk",
+         "url": "https://www.youtube.com/watch?v=UM5lmh1r-mk",
+         "title": "PERFECT GREEN。feat.可不・鏡音リン / A4。"
+        }
+       ]
+      }
+     ],
+     "fetched": [
+      {
+       "id": "UM5lmh1r-mk",
+       "pulled": false,
+       "hasLyricWordUnits": null,
+       "decision": "not_checked",
+       "reason": "作者原版投稿，字幕轨与音频未拉取，待查；即使有字幕也须核对同录音与游戏剪辑。"
+      }
+     ]
+    }
+   },
+   "nextStep": "等平台上架带时间的歌词（QQ／酷狗／网易云），或检查作者 YouTube 投稿的字幕轨，再按游戏剪辑映射后收录。文字、译文与分唱可用 MoeSekai music_769 game 版。"
+  },
+  {
+   "musicId": 841,
+   "title": "ダンサーインザバニー",
+   "wordTimingSearch": true,
+   "status": "not_added_no_text_source",
+   "gameRecordings": [
+    {
+     "vocalId": 1885,
+     "type": "original_song",
+     "assetbundle": "vs_0841_01",
+     "performers": [
+      "初音ミク"
+     ]
+    },
+    {
+     "vocalId": 2147,
+     "type": "sekai",
+     "assetbundle": "se_0841_01",
+     "performers": [
+      "神代類",
+      "KAITO",
+      "天馬司",
+      "鳳えむ",
+      "草薙寧々"
+     ]
+    }
+   ],
+   "providers": {
+    "moesekai": {
+     "queries": [
+      {
+       "query": "musicId=841",
+       "url": "https://translation.exmeaning.com/files/translation/lyrics/music_841.json",
+       "status": "empty",
+       "httpStatus": 404
+      }
+     ],
+     "fetched": []
+    },
+    "qqmusic": {
+     "queries": [
+      {
+       "query": "ダンサーインザバニー 宮守文学（client_search_cp）",
+       "status": "error",
+       "httpStatus": 500
+      },
+      {
+       "query": "ダンサーインザバニー（DoSearchForQQMusicDesktop）",
+       "status": "error",
+       "error": "desktop search not available from this client"
+      },
+      {
+       "query": "ダンサーインザバニー（smartbox）",
+       "status": "empty"
+      },
+      {
+       "query": "ダンサー イン ザ バニー（smartbox）",
+       "status": "empty"
+      }
+     ],
+     "fetched": []
+    },
+    "kugou": {
+     "queries": [
+      {
+       "query": "ダンサーインザバニー 宮守文学（lyrics search）",
+       "status": "empty"
+      },
+      {
+       "query": "宮守文学（song search）",
+       "status": "ok",
+       "note": "只命中作者其他歌曲"
+      },
+      {
+       "query": "ダンサーインザバニー ワンダーランズ×ショウタイム（song search）",
+       "status": "ok",
+       "note": "只命中其他 WxS 歌曲"
+      }
+     ],
+     "fetched": []
+    },
+    "netease": {
+     "queries": [
+      {
+       "query": "ダンサーインザバニー",
+       "status": "ok",
+       "note": "无本曲"
+      },
+      {
+       "query": "ダンサー イン ザ バニー",
+       "status": "ok",
+       "note": "无本曲"
+      },
+      {
+       "query": "宮守文学",
+       "status": "ok",
+       "note": "只命中作者其他歌曲"
+      },
+      {
+       "query": "ダンサーインザバニー ワンダーランズ×ショウタイム",
+       "status": "ok",
+       "note": "无本曲"
+      },
+      {
+       "query": "Dancer in the Bunny",
+       "status": "ok",
+       "note": "无本曲"
+      }
+     ],
+     "fetched": []
+    },
+    "lrclib": {
+     "queries": [
+      {
+       "query": "track_name=ダンサーインザバニー",
+       "status": "empty"
+      },
+      {
+       "query": "q=ダンサーインザバニー",
+       "status": "empty"
+      }
+     ],
+     "fetched": []
+    },
+    "amll_ttml_db": {
+     "queries": [
+      {
+       "query": "ダンサーインザバニー / 宮守文学（raw-lyrics-index.jsonl，main）",
+       "status": "empty"
+      }
+     ],
+     "fetched": []
+    },
+    "typing_tube": {
+     "queries": [
+      {
+       "query": "ダンサーインザバニー / 宮守文学",
+       "url": "https://typing-tube.net/search",
+       "status": "unknown",
+       "note": "搜索结果由前端动态加载，未能确认有无。"
+      }
+     ],
+     "fetched": []
+    },
+    "sekaipedia": {
+     "queries": [
+      {
+       "query": "wiki/Dancer_in_the_Bunny、wiki/ダンサーインザバニー（经 备用服务器）",
+       "status": "error",
+       "httpStatus": 403,
+       "note": "Miraheze 人机验证页。"
+      }
+     ],
+     "fetched": []
+    },
+    "web": {
+     "queries": [
+      {
+       "query": "ダンサーインザバニー 宮守文学 歌詞",
+       "status": "ok",
+       "note": "只有上线新闻，无歌词正文或作者投稿。"
+      }
+     ],
+     "fetched": []
+    }
+   },
+   "nextStep": "等 MoeSekai 收录文字与译文、平台上架歌词或作者公开投稿后再查。"
+  }
+ ]
+}
