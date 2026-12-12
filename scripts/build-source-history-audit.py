@@ -39,13 +39,17 @@ def playback_counts(play):
     )
 
 
+def batch_order(path):
+    """Folder, then name without .json: singer-search/ batches sort before word-timing-search/."""
+    return path.parent.name, path.stem
+
+
 def saved_batches():
     by_song = collections.defaultdict(list)
     paths = sorted([
-        *REPORTS.glob('word-timing-search-*.json'),
-        *REPORTS.glob('moesekai-singer-search-*.json'),
-        *REPORTS.glob('sekaipedia-singer-search-*.json'),
-    ], key=lambda path: path.stem)
+        *(REPORTS / 'word-timing-search').glob('*.json'),
+        *(REPORTS / 'singer-search').glob('*.json'),
+    ], key=batch_order)
     for path in paths:
         batch = read_json(path)
         for song in batch['songs']:
@@ -60,7 +64,7 @@ def saved_batches():
 def singer_status(batches, provider):
     latest = max(
         (batch for batch in batches if 'singerReview' in batch and provider in batch['providers']),
-        key=lambda batch: (batch['date'], Path(batch['evidence']).stem),
+        key=lambda batch: (batch['date'], *batch_order(Path(batch['evidence']))),
         default=None,
     )
     return latest['singerReview']['status'] if latest else ''

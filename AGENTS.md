@@ -34,7 +34,7 @@
 
 `scripts/collect-source-history.py` 在 维护服务器 上只读收集历史元数据，`scripts/build-source-history-audit.py` 将其与本地当前歌词汇总。调用示例见生成脚本的说明。维护服务器、远端路径和发布工具的本地备忘见 `private/README.md`（该目录不进 Git）。
 
-生成器会自动合并 `reports/word-timing-search-*.json` 中按歌曲记录的补查批次及维护决定。新增检索先写入批次文件，再重建四份清单。重建后检查新增记录、否决理由及证据链接均已带入。远端收集范围有限，审计日期和证据覆盖应以实际输入为准。
+生成器会自动合并 `reports/word-timing-search/*.json` 中按歌曲记录的补查批次及维护决定，以及 `reports/singer-search/*.json` 中的分唱检索。新的逐字补查批次命名为 `reports/word-timing-search/<日期>-<主题>.json`，分唱检索命名为 `reports/singer-search/<moesekai|sekaipedia>-<日期>.json`；其他报告的放置位置见 `reports/README.md`。新增检索先写入批次文件，再重建四份清单。重建后检查新增记录、否决理由及证据链接均已带入。远端收集范围有限，审计日期和证据覆盖应以实际输入为准。
 
 清单至少核对：歌曲 ID 唯一、总数与 `catalog.json` 一致、逐字覆盖与当前播放数据一致、跟进表与当前无逐字歌曲集合一致、QRC 候选可追溯到实际拉取证据。历史报告不必改写成新结论，但必须链接后续修正。
 
