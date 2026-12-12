@@ -1,6 +1,8 @@
-"""Read the 维护服务器 lyric archive and emit native timing evidence to stdout.
+"""Read the alignment archive and emit native timing evidence to stdout.
 
-Run on 维护服务器 with one of stage, cuts, selected-cuts, or provenance. Only
+Run on the maintenance server with one of stage, cuts, selected-cuts, or provenance;
+pass the archive root with --archive or $LYRICS_ARCHIVE. Paths in the output are
+written relative to it as `alignment-archive/...`. Only
 the relevant source/target line metadata, native units, and evidence pointers
 are emitted. The archive is read-only. No audio or provider requests are used.
 """
@@ -11,12 +13,13 @@ from functools import lru_cache
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import sys
 import unicodedata
 
 
-DEFAULT_ROOT = Path('alignment-archive')
+ARCHIVE_LABEL = 'alignment-archive'
 WORD_ARRAYS = {
     'game.words.json': ('rows', 'project_mapping_rows'),
     'source-game.words.json': ('rows',),
@@ -458,9 +461,12 @@ def capture_qq_records(archive, music_ids):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('component', choices=['stage', 'cuts', 'selected-cuts', 'provenance', 'qq-records'])
-    parser.add_argument('--archive', type=Path, default=DEFAULT_ROOT)
+    parser.add_argument('--archive', type=Path, default=os.environ.get('LYRICS_ARCHIVE'))
     parser.add_argument('--ids', type=int, nargs='+', default=[])
     args = parser.parse_args()
+    if not args.archive:
+        parser.error('pass --archive or set LYRICS_ARCHIVE')
+    root = str(args.archive.resolve())
     stage = args.archive.resolve() / 'round3/stage/song-lyrics-v3'
     if args.component == 'stage':
         songs = capture_stage(stage)
@@ -478,7 +484,8 @@ def main():
         if i:
             print(',', end='')
         print(f'{json.dumps(music_id)}:', end='')
-        json.dump(song, sys.stdout, ensure_ascii=False, separators=(',', ':'))
+        # Server paths are written relative to the archive root.
+        print(json.dumps(song, ensure_ascii=False, separators=(',', ':')).replace(root, ARCHIVE_LABEL), end='')
     print('}')
 
 

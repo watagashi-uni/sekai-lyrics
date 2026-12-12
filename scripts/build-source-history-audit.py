@@ -1,7 +1,13 @@
 """Merge current playback coverage, archived history, and saved search batches.
 
-ssh 维护服务器 python3 - < scripts/collect-source-history.py > /tmp/history.json
+Collect the history read-only on the maintenance server (LYRICS_ARCHIVE is the
+alignment archive root there; see private/README.md for the actual host and path):
+
+ssh <server> LYRICS_ARCHIVE=<archive> python3 - < scripts/collect-source-history.py > /tmp/history.json
 python3 scripts/build-source-history-audit.py /tmp/history.json
+
+searchBatches in the JSON ledger only point at the saved batch entries
+(reports/word-timing-search/, reports/singer-search/); the details stay there.
 """
 
 import collections
@@ -59,6 +65,11 @@ def saved_batches():
                 'evidence': str(path.relative_to(ROOT)),
             })
     return by_song
+
+
+def batch_ref(batch):
+    """Pointer to a saved batch entry; the entry itself stays in its evidence file."""
+    return {'date': batch['date'], 'evidence': batch['evidence'], 'providers': sorted(batch.get('providers', {}))}
 
 
 def singer_status(batches, provider):
@@ -154,7 +165,7 @@ def main(history_path):
             [history['nativeSnapshot']['created_at'][:10]]
             + [batch['date'] for batches in batches_by_song.values() for batch in batches]
         ),
-        'scope': 'Current catalog, archived 维护服务器 search evidence and saved provider search batches.',
+        'scope': 'Current catalog, archived search evidence and saved provider search batches.',
         'limitations': [
             'Missing evidence leaves the search status unknown.',
             'QRC search results may be unrelated works, covers, incompatible recordings, or rejected candidates.',
@@ -301,7 +312,7 @@ def main(history_path):
             'currentSources': sources,
             'historicalStage': stage,
             'qqSearch': archived,
-            'searchBatches': batches,
+            'searchBatches': [batch_ref(batch) for batch in batches],
             'neteaseSourceFiles': ne_files,
             'neteaseRecordedIds': sorted(ne_ids),
             'unlabelledSearchLogs': history['unlabelledSearchLogs'].get(mid, []),

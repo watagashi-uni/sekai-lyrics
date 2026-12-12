@@ -467,7 +467,7 @@ def main():
     repo = a.repo
     catalog = read_json(repo / "catalog.json")["songs"]
     g = GitRead(repo)
-    history = g.read("reports/start-calibration-2026-11.json", a.base)["songs"]
+    history = g.read("reports/archive/start-calibration-2026-11.json", a.base)["songs"]
     old_cat = {x["musicId"]: x for x in g.read("catalog.json", a.base)["songs"]}
     found = []
     consensus = archived_consensus(a.consensus_dir)
@@ -538,7 +538,7 @@ def main():
     report = {
         "date": a.date,
         "baselineCommit": a.base,
-        "historicalEvidence": "reports/start-calibration-2026-11.json",
+        "historicalEvidence": "reports/archive/start-calibration-2026-11.json",
         "upstreamComparison": {
             key: upstream_report[key]
             for key in (

@@ -32,7 +32,7 @@
 
 ## 生成清单的注意事项
 
-`scripts/collect-source-history.py` 在 维护服务器 上只读收集历史元数据，`scripts/build-source-history-audit.py` 将其与本地当前歌词汇总。调用示例见生成脚本的说明。维护服务器、远端路径和发布工具的本地备忘见 `private/README.md`（该目录不进 Git）。
+`scripts/collect-source-history.py` 在维护服务器上只读收集历史元数据，`scripts/build-source-history-audit.py` 将其与本地当前歌词汇总。调用示例见生成脚本的说明。`source-history-audit.json` 的 `searchBatches` 只保存指向批次文件的引用，详细内容留在批次文件中。
 
 生成器会自动合并 `reports/word-timing-search/*.json` 中按歌曲记录的补查批次及维护决定，以及 `reports/singer-search/*.json` 中的分唱检索。新的逐字补查批次命名为 `reports/word-timing-search/<日期>-<主题>.json`，分唱检索命名为 `reports/singer-search/<moesekai|sekaipedia>-<日期>.json`；其他报告的放置位置见 `reports/README.md`。新增检索先写入批次文件，再重建四份清单。重建后检查新增记录、否决理由及证据链接均已带入。远端收集范围有限，审计日期和证据覆盖应以实际输入为准。
 
@@ -44,5 +44,12 @@
 2. 不补造逐字时间，不按字数平均拆时间，不把重复句的时间套到另一遍副歌。
 3. 文字或注音改变时按维护文档重新生成罗马音（`add-romaji.py --only <ID>`，只跑新增或修改的歌曲）；同步 `catalog.json`、上述四份清单以及受影响的 README 统计。更新说明写入 `CHANGELOG.md`（按日期分节，新的在前），README 只保留当前统计和使用说明，不再追加更新段落。
 4. 执行 `node scripts/build-playback.mjs`、`node scripts/validate.mjs`；涉及演唱版本格式时执行 `node scripts/test-version-schema.mjs`。仅维护检索记录时核验清单，不必重建播放资源。
-5. `reports/lyrics-coverage.xlsx` 是独立历史快照，不能因更新 CSV／JSON 就声称 Excel 已更新。
-6. 获准发布 COS 时，在维护服务器上用 `scripts/publish-cos.py` 增量发布（先 `--dry-run` 核对改动范围，单曲用 `--only`），见 `docs/maintenance.md` 的“增量发布”。推送到 GitHub `main` 后，维护服务器 上的 `auto-publish.timer` 会在 10 分钟内自动构建并发布，因此推送 `main` 即等于发布 COS。脚本先上传新增哈希文件并回读校验，最后更新 `version.json`，不覆盖、不删除已有哈希资源。
+5. 获准发布 COS 时，在维护服务器上用 `scripts/publish-cos.py` 增量发布（先 `--dry-run` 核对改动范围，单曲用 `--only`），见 `docs/maintenance.md` 的“增量发布”。推送到 GitHub `main` 后，维护服务器会在 10 分钟内自动构建并发布，因此推送 `main` 即等于发布 COS。自动发布依赖 `scripts/build-playback.mjs`、`scripts/validate.mjs`、`scripts/publish-cos.py` 的位置与调用方式，不要随意移动或改名。脚本先上传新增哈希文件并回读校验，最后更新 `version.json`，不覆盖、不删除已有哈希资源。
+
+## 不进仓库的内容
+
+本仓库是公开仓库。不要提交凭据、Cookie、音频、模型，也不要写入服务器别名和主机名、服务器上的绝对路径、内网地址、部署方式（定时任务、服务单元、发布机目录）等内部信息；提交信息同样适用。
+
+- 服务器上对齐归档中的原始记录写成相对路径 `alignment-archive/...`；其他记录用“维护服务器”“备用服务器”等泛称。
+- 这些泛称与实际主机、路径的对应关系，以及发布、部署、登录等运维备忘，只写在本机 `private/README.md`（该目录在 `.gitignore` 中），部署文件在 `private/deploy/`。
+- 公开的游戏资源与 master 地址（如 `*.unipjsk.com`）可以照常引用。

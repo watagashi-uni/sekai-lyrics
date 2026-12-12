@@ -484,7 +484,7 @@ def archive_rows(capture, sources, archived, provenance, excluded):
                 'id': record, 'title': title, 'artists': artists or [],
                 'url': meta.get('source_url') or raw.get('url') or entry.get('url') or candidate.get('source_url'),
                 'format': native_format,
-                **({'rawEvidence': f"维护服务器:{raw['evidence']}", 'rawSha256': raw['sha256']} if raw else {}),
+                **({'rawEvidence': raw['evidence'], 'rawSha256': raw['sha256']} if raw else {}),
                 'proof': {k: meta[k] for k in (
                     'mode', 'rate', 'offset', 'validation', 'source_record_file', 'record_sha256',
                 ) if k in meta},
@@ -581,7 +581,7 @@ def project_qrc_clocks(targets, groups, records, remap, artifacts):
         record = records[rid]
         archive = f'qq-native-{rid}.json'
         clocks = artifacts.setdefault(archive, {
-            'path': f"维护服务器:{record['path']}", 'sha256': record['sha256'], 'anchoredClocks': [],
+            'path': record['path'], 'sha256': record['sha256'], 'anchoredClocks': [],
         })['anchoredClocks']
         for fit in fit_qrc_clock(points):
             clock_index = len(clocks)
@@ -921,7 +921,7 @@ def changes_for_song(song, capture, history, provenance, qq_records, report_path
     for filename in sorted(used_files):
         artifact = capture['artifacts'].get(filename, {})
         result['archiveFiles'][filename] = {
-            'path': artifact.get('path') or f"维护服务器:{capture['path']}/{filename}",
+            'path': artifact.get('path') or f"{capture['path']}/{filename}",
             'sha256': artifact.get('sha256'),
         }
         used_clocks = {
@@ -947,7 +947,7 @@ def changes_for_song(song, capture, history, provenance, qq_records, report_path
         )
         if not meta.get('rawEvidence') and meta['proof'].get('source_record_file'):
             filename = meta['proof']['source_record_file']
-            meta['rawEvidence'] = f"维护服务器:{capture['path']}/source-snapshot/provider-sources/{filename}"
+            meta['rawEvidence'] = f"{capture['path']}/source-snapshot/provider-sources/{filename}"
             meta['rawSha256'] = meta['proof'].get('record_sha256')
         if not meta.get('rawEvidence'):
             filename = added[0]['native'][0]['archive']
@@ -1018,7 +1018,7 @@ def main():
         summary['additionalUnits'] += sum(row['addedUnits'] for row in review.get('rows', []))
     args.report.write_text(
         '{"date":' + json.dumps(args.date)
-        + ',"scope":"复核 维护服务器 已拉取的游戏版原生逐字映射与当前歌词。此次批次未重新请求歌词平台。",'
+        + ',"scope":"复核维护服务器已拉取的游戏版原生逐字映射与当前歌词。此次批次未重新请求歌词平台。",'
         + '"rowIndex":"zero-based","summary":' + json.dumps(summary, ensure_ascii=False)
         + ',"songs":[\n' + ',\n'.join(json.dumps(s, ensure_ascii=False, separators=(',', ':')) for s in reviews)
         + '\n]}\n'

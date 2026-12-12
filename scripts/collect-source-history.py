@@ -1,10 +1,12 @@
-"""Run read-only on 维护服务器 to export compact search/provenance metadata.
+"""Run read-only on the maintenance server to export compact search/provenance metadata.
 No lyric text, audio, credentials, or provider network requests are exported.
+The archive root comes from $LYRICS_ARCHIVE or the first argument; paths in the
+output are relative to it (`alignment-archive/...`).
 See build-source-history-audit.py for invocation.
 """
-import json,os,re
+import json,os,re,sys
 from pathlib import Path
-root=Path('alignment-archive');out={'stage':{},'qq':{},'neteaseFiles':{},'unlabelledSearchLogs':{},'nativeSnapshot':{}}
+root=Path(os.environ.get('LYRICS_ARCHIVE') or sys.argv[1]);out={'stage':{},'qq':{},'neteaseFiles':{},'unlabelledSearchLogs':{},'nativeSnapshot':{}}
 def read(p):
  try:return json.loads(p.read_text())
  except:return None
@@ -40,4 +42,4 @@ for base,ds,fs in os.walk(root):
   if re.match(r'candidates(?:-\d+)?\.json$',name):
    p=Path(base)/name;d=read(p)
    if isinstance(d,dict):out['unlabelledSearchLogs'].setdefault(mid,[]).append({'path':str(p),'queries':d.get('query_attempts',d.get('query')),'candidateCount':len(d.get('candidates',[]))})
-print(json.dumps(out,ensure_ascii=False,separators=(',',':')))
+print(json.dumps(out,ensure_ascii=False,separators=(',',':')).replace(str(root),'alignment-archive'))

@@ -13,8 +13,9 @@ Run on the maintenance server after `node scripts/build-playback.mjs`:
     <python with boto3+brotli> scripts/publish-cos.py               # everything changed
     <python with boto3+brotli> scripts/publish-cos.py --only 1,226  # just these songs
 
-The COS client comes from sekai_zh.publish.client() (path: $SEKAI_ZH_ROOT, default
-sekai-zh); this script never reads or prints the credentials itself.
+The COS client comes from sekai_zh.publish.client(), imported from $SEKAI_ZH_ROOT or, by
+default, the project that owns the running virtualenv (<project>/.venv/bin/python); this
+script never reads or prints the credentials itself.
 """
 import argparse
 import hashlib
@@ -35,7 +36,7 @@ INDEX_CACHE = 'no-cache'
 
 
 def cos_client():
-    sys.path.insert(0, os.environ.get('SEKAI_ZH_ROOT', 'sekai-zh'))
+    sys.path.insert(0, os.environ.get('SEKAI_ZH_ROOT') or str(Path(sys.prefix).parent))
     from sekai_zh.publish import client
     return client()
 

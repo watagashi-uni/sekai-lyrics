@@ -7,9 +7,9 @@ Project SEKAI 游戏音频用的同步歌词成品，包含日文、已有的中
 - **歌词文本与中文译文**：大多来自 [pjsk.moe](https://pjsk.moe/) 的歌词项目（下文称“原项目”），包括日文歌词、中文译文及译者署名、分唱标记和注音。原项目的上游资料如 Sekaipedia 记录在各歌曲的 `sources.json` 中。
 - **时间轴**：取自 QQ音乐、网易云音乐、酷狗音乐、LRCLIB 等音乐平台的逐字／逐句歌词，按算法与游戏音频比对，匹配游戏版的剪辑、裁切和时间偏移；少量歌曲经人工、官方 MV 或视频字幕对照。
 
-每首歌的具体来源见 `sources.json`、`lyrics.json` 和 Excel。
+每首歌的具体来源见 `sources.json` 和 `lyrics.json`。
 
-下表反映当前仓库中的播放数据。逐次修正见 [更新记录](CHANGELOG.md)，Excel 的生成时间和对应播放提交见工作簿的「说明与统计」。
+下表反映当前仓库中的播放数据。逐次修正见 [更新记录](CHANGELOG.md)。
 
 | 项目 | 数量 |
 | --- | ---: |
@@ -32,19 +32,18 @@ Project SEKAI 游戏音频用的同步歌词成品，包含日文、已有的中
 
 ## 下载与目录
 
-- [Excel 覆盖清单](reports/lyrics-coverage.xlsx)按游戏发布时间排列，列出逐字与逐句行数、译者、来源链接和记录 ID。
 - [来源与检索历史清单](reports/source-history-audit.csv)汇总当前时间轴来源、QQ 搜索与拉取结果、网易云记录编号、MoeSekai 和 Sekaipedia 分唱核查及证据路径。[详细证据](reports/source-history-audit.json)、[无逐字跟进表](reports/word-timing-followup.csv)、[已保存 QQ QRC 候选](reports/qq-word-candidates.csv)。
 - [歌曲目录](catalog.json)：歌曲 ID、标题、播放版本、时长、逐字覆盖及来源摘要。
 - [`lyrics/`](lyrics/)：按音乐 ID 分目录的歌词成品。
 - [`playback/`](playback/)：可直接用于静态托管、按内容哈希命名的播放资源。
-- [本次合并报告](reports/merge-report.json)：罗马音、时间轴改动、版本来源统计及尚未解决的项目；逐行明细链接见报告。
+- [2026-11 合并报告](reports/archive/merge-report.json)（[说明](docs/merge-2026-11.md)）：罗马音、时间轴改动、版本来源统计及尚未解决的项目；逐行明细链接见报告。
 - [更新记录](CHANGELOG.md)：合并后的歌词、注音、分唱与时间轴修正，新的在前。
-- [无逐字歌曲句尾校准记录](reports/review/end-calibration-2026-11.md)：2026-11 按游戏人声轨校准不在 sekai_lyrics `timed/` 中的 515 首歌，含方法与置信门槛、逐首汇总、修改明细和待复核清单；逐行改前／改后与依据见[校准报告](reports/end-calibration-2026-11.json)。
-- [句首校准记录](reports/review/start-calibration-2026-11.md)：2026-11 沿用句尾校准方法、按人声起声校准 `catalog.json` 中 706 首（16 首当时已人工复核的歌除外）的句首，含规则、逐首汇总、修改明细和待复核清单；逐行依据见[校准报告](reports/start-calibration-2026-11.json)，分批进度见[进度表](reports/review/start-calibration-2026-11-progress.md)。
+- [无逐字歌曲句尾校准记录](reports/review/end-calibration-2026-11.md)：2026-11 按游戏人声轨校准不在 sekai_lyrics `timed/` 中的 515 首歌，含方法与置信门槛、逐首汇总、修改明细和待复核清单；逐行改前／改后与依据见[校准报告](reports/archive/end-calibration-2026-11.json)。
+- [句首校准记录](reports/review/start-calibration-2026-11.md)：2026-11 沿用句尾校准方法、按人声起声校准 `catalog.json` 中 706 首（16 首当时已人工复核的歌除外）的句首，含规则、逐首汇总、修改明细和待复核清单；逐行依据见[校准报告](reports/archive/start-calibration-2026-11.json)，分批进度见[进度表](reports/review/start-calibration-2026-11-progress.md)。
 - [整首偏移待复核清单](reports/review/whole-song-offset-review-2026-11.md)：句尾校准中因整体映射偏移整首待复核的歌曲、216 的映射修正方法与核对位置、各首偏移初测与初步归类，以及已按此方法修正的歌曲。
 - [格式说明](docs/format.md)、[播放接入](docs/playback.md)、[来源与使用说明](docs/sources.md)、[更新步骤](docs/maintenance.md)。
 
-Excel 的 master 快照包含 741 首：722 首有播放歌词，16 首纯音乐无需歌词，另有 3 首串烧不在当前歌词包内。纯音乐清单见 [instrumental.json](reports/instrumental.json)。本仓库不包含音频或视频。
+纯音乐清单见 [instrumental.json](reports/instrumental.json)。本仓库不包含音频或视频。
 
 仓库结构：
 
@@ -55,7 +54,6 @@ playback/      # 由 lyrics/ 生成的播放资源；推送 main 后自动发布
 reports/       # 来源清单、检索批次、校准与复核记录，见 reports/README.md
 scripts/       # 生成、校验、导入与发布脚本
 docs/          # 格式、播放接入、来源与维护说明
-deploy/        # 维护服务器 上自动发布用的脚本与 systemd 单元
 CHANGELOG.md   # 更新记录
 AGENTS.md      # 维护规则
 ```

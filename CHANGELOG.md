@@ -4,6 +4,7 @@
 
 ## 2026-12-13
 
+- 整理工作区，播放数据（`lyrics/*/lyrics.json`、独立 LRC、`game.bilingual.json` 与 `playback/`）逐字节不变：删除早期自用的 Excel 覆盖清单及其生成脚本、2026-11 合并时期的一次性脚本和 `deploy/`；`reports/` 根部的历史快照移入 `reports/archive/`，合并时期的说明移到 [docs/merge-2026-11.md](docs/merge-2026-11.md)；`source-history-audit.json` 的 `searchBatches` 改为只存批次引用（约 36 MB → 8.5 MB）。
 - 《ミューテーション》（837）补入中文译文，共 11 行，译者署名 Claude Opus 5.5。按作者原词逐行翻译；目前没有人工译文来源，游戏上线后如有人工译文再比对。注音仍未加。
 - 提前收录《ミューテーション》（837，12-14 上线，虚拟歌手版）共 11 行，全部带逐字。文字按作者 もくろ 在 YouTube（cWWrWLTQyE8）说明栏公开的歌词；逐字时间取自酷狗 UGC 的 KRC 841373198，按作者原曲音源与实装音频的波形对齐：前段减 9.000 秒，游戏 82.2 秒后接到原曲尾段，末句长音「ら」的终点取全曲末句。还没有中文译文和注音（B 站官方投稿只有 AI 字幕，未采用）；「失くして」的罗马音人工改为 nakushite。第 6、11 行首字比实装起声早 0.3–0.4 秒，保留来源时间，待上线后复核。QQ 音乐、网易云（只有署名、无 YRC）、LRCLIB、AMLL、MoeSekai 均无歌词。[检索与对齐记录](reports/word-timing-search/2026-12-13-0837-mutation.json)
 - 收录《PERFECT GREEN。》（769）的游戏版歌词，共 12 行逐句。文字、译文（虐酱）、注音和分唱取自 MoeSekai 的 SEKAI 版游戏剪辑；时间取自 B 站 BV1PcCBzuEur 的人工日文 CC 字幕，按官方 2DMV 与实装音频的波形对齐加 7.038 秒。开头两句「(Kick Back…)」和末句「ルララ～」没有时间来源，暂不收录。
@@ -36,20 +37,20 @@
 - 《ストラタでまちあわせ》撤下误放在前奏的重复句，把首句校到 34.463 秒。《嬢王》补上「不遇」和「跳梁跋扈」的注音。[首句核对](reports/word-timing-search/2026-11-28-0738-intro-cue.json) · [注音核对](reports/word-timing-search/2026-11-28-0465-reading.json)
 - 复核 15 首部分逐字曲目。《生命性シンドロウム》和《彗惺》有六行实际主唱，《ジェヘナ》另有一行英语说唱采样。此次补查未取得这些位置可采用的同录音词界。[逐句保留分类](reports/word-timing-search/2026-11-28-sung-residual-classification.json)
 - 按当前播放文件重建 Excel。725 首中有 598 首每行都有逐字、15 首为部分行、112 首仅逐句；在歌曲清单注明部分行保留逐句的数量和依据。[Excel 覆盖清单](reports/lyrics-coverage.xlsx)
-- 复核 22 首的实装局部延迟候选。《パメラ》补回四处 ah，《トリコロージュ》补回「の」。《ぼかろころしあむ》的「微四倍」提前约 0.49 秒，并校准《カナデトモスソラ》《ノンブレス・オブリージュ》《妄想感傷代償連盟》和《あちこちデートさん》中确认错位的词界。[延迟复核](reports/lyric-delay-screen-2026-11-28.json) · [仍用逐句显示的行及依据](reports/word-timing-search/2026-11-28-current-line-only-review.json)
+- 复核 22 首的实装局部延迟候选。《パメラ》补回四处 ah，《トリコロージュ》补回「の」。《ぼかろころしあむ》的「微四倍」提前约 0.49 秒，并校准《カナデトモスソラ》《ノンブレス・オブリージュ》《妄想感傷代償連盟》和《あちこちデートさん》中确认错位的词界。[延迟复核](reports/archive/lyric-delay-screen-2026-11-28.json) · [仍用逐句显示的行及依据](reports/word-timing-search/2026-11-28-current-line-only-review.json)
 - 《ULTRA C》用镜音リン、レン同录音卡拉的逐字扫色补回 Ha 和 Ah，按实装校准接下来的两行。[核验记录](reports/word-timing-search/2026-11-28-0471-local-audio-review.json)
-- 按上下句复核实装延迟。《CR詠ZY》一处句首提前约 0.76 秒，《ドーナツホール 2024》校准 5 处，《モア！ジャンプ！モア！》《カレシのジュード》和《㋰責任集合体》也调整了能确认的首音。[延迟复核](reports/lyric-delay-screen-2026-11-28.json)
+- 按上下句复核实装延迟。《CR詠ZY》一处句首提前约 0.76 秒，《ドーナツホール 2024》校准 5 处，《モア！ジャンプ！モア！》《カレシのジュード》和《㋰責任集合体》也调整了能确认的首音。[延迟复核](reports/archive/lyric-delay-screen-2026-11-28.json)
 - 《脳漿炸裂ガール》补回四处呼声和两遍应答。《踊れオーケストラ》补入「楽しい」前的两个「た」。《サイバーパンクデッドボーイ》补入 16 个逐字单元，「意味わかんねぇ」从正确唱次的首字开始高亮。[脳漿炸裂ガール](reports/word-timing-search/2026-11-28-0229-inline-vocal-cues.json) · [踊れオーケストラ](reports/word-timing-search/2026-11-28-0240-native-lead-syllables-delay.json) · [サイバーパンクデッドボーイ](reports/word-timing-search/2026-11-28-0452-context-delay-review.json)
 - 《ゴーストルール》用同录音原唱卡拉字幕补回四次 Hey 和五次「セイ」，并校准这些呼声前后的正文。[逐次唱段复核](reports/word-timing-search/2026-11-28-0199-raw-hey-say.json)
 
 - 《ジグソーパズル》用实装和同录音的声乐谱校准两句，补回「の模様」「ジグザグザグ」等保留唱词。《スロウライト》用作者原唱和伴奏复核，补回「鏡」及末遍 Fly。[ジグソーパズル](reports/word-timing-search/2026-11-28-0796-intraline-score-delay.json) · [スロウライト](reports/word-timing-search/2026-11-28-0826-physical-lead-words.json)
-- 《Ribbon》按实装、同录音发行和作者分轨校准 17 行，句首提前约 0.26–0.81 秒。复核《Brand New Day》《イガク》《とうほう☆ワンダーランド》和《レグルス（REMIX）》的候选，沿用现有逐字。[Ribbon](reports/word-timing-search/2026-11-28-0717-direct-vocal-delay.json) · [延迟筛查](reports/lyric-delay-screen-2026-11-28.json)
+- 《Ribbon》按实装、同录音发行和作者分轨校准 17 行，句首提前约 0.26–0.81 秒。复核《Brand New Day》《イガク》《とうほう☆ワンダーランド》和《レグルス（REMIX）》的候选，沿用现有逐字。[Ribbon](reports/word-timing-search/2026-11-28-0717-direct-vocal-delay.json) · [延迟筛查](reports/archive/lyric-delay-screen-2026-11-28.json)
 - 《アンヘル》校准两段连唱的 7 个句首及两个相邻尾字，其中三次「無い」分别对应各自的实际发声。[アンヘル](reports/word-timing-search/2026-11-28-0562-direct-audio-delay.json)
 
 - 《QUEEN》用 GUMI 同录音卡拉字幕补齐 6 次「パパパパ」的 24 个逐字点。《Q》补回剪口后仍唱出的「ぱ」。《おこちゃま戦争》补入两段对白中的 9 个逐字点。[QUEEN](reports/word-timing-search/2026-11-28-native-0506-queen-adlibs.json) · [Q](reports/word-timing-search/2026-11-28-0539-0202-inline-voice-review.json) · [おこちゃま戦争](reports/word-timing-search/2026-11-28-0307-retained-short-phrases.json)
 - 《妄想感傷代償連盟》按同录音分色字幕补回剪口前的「あぁ」。尾段拟声继续保留原显示。[两段唱次核验](reports/word-timing-search/2026-11-28-native-0194-ah-adlibs.json)
 - 《威風堂々》核对六个实装音轨，裁去两行双语字幕中仅完整版保留的歌词，同步译文与注音。[剪口核验](reports/word-timing-search/2026-11-28-native-0095-kept-splice-words.json)
-- 延迟筛查补用明确匹配的游戏音源包，纳入缺少演唱版本编号的《イガク》和《アンヘル》。[延迟筛查](reports/lyric-delay-screen-2026-11-28.json)
+- 延迟筛查补用明确匹配的游戏音源包，纳入缺少演唱版本编号的《イガク》和《アンヘル》。[延迟筛查](reports/archive/lyric-delay-screen-2026-11-28.json)
 
 - 复核上一轮剩余的 7 首延迟候选。《Miku》《ミライ》《スノーマン》《悪徳のジャッジメント》《番凩》校准实装可确认的字词，《Flyer!》补回原生逐字中的 Wow，《ハジメテノオト》沿用剪口保留的首字时间。[Miku、ミライ、Flyer!](reports/word-timing-search/2026-11-28-0153-0180-0182-context-delays.json) · [スノーマン、悪徳のジャッジメント](reports/word-timing-search/2026-11-28-0343-0348-residual-delay.json) · [番凩](reports/word-timing-search/2026-11-28-0403-connected-vocal-anchors.json) · [ハジメテノオト](reports/word-timing-search/2026-11-28-0470-game-cut-phase-exception.json)
 - 《いーあるふぁんくらぶ》按原生逐字和实装人声补回开场地名及「你好漢語」。《おこちゃま戦争》用双声部卡拉字幕还原重叠的对白词点。《ちがう!!!》补上两处能与实装对应的喊声。[いーあるふぁんくらぶ](reports/word-timing-search/2026-11-28-native-0174-published-vocal-stems.json) · [おこちゃま戦争](reports/word-timing-search/2026-11-28-0307-simultaneous-dialogue-wipes.json) · [ちがう!!!](reports/word-timing-search/2026-11-28-0475-shout-and-backing-wipes.json)
@@ -90,7 +91,7 @@
 - 《スター》的「どこまでも行こう！」采用读音「ゆこう」，同步注音和罗马音。[复核记录](reports/word-timing-search/2026-11-28-0570-reading.json)
 - 按实装人声校准《ヒビカセ》《少女A》的分段逐字轴。两首均修复了剪口残句，《少女A》使用同录音网易云 YRC 及核对过的 QQ 单元。[ヒビカセ](reports/word-timing-search/2026-11-28-0109-native-remap.json) · [少女A](reports/word-timing-search/2026-11-28-0666-native-delay-repair.json)
 - 为《KING》《ダイジョブですか？》《PaⅢ.SENSATION》《トレジャーガーデン》《レム》及另外三首补回逐字。清理已证实被剪掉的显示残行，保留同一实装的各次唱段。[尾句](reports/word-timing-search/2026-11-28-native-0138-0487-outros.json) · [剪辑](reports/word-timing-search/2026-11-28-native-0137-0195-0583-cuts.json) · [拟声](reports/word-timing-search/2026-11-28-native-0686-0765-stems-and-karaoke.json) · [早段](reports/word-timing-search/2026-11-28-native-0295-0271-nico-openings.json) · [重叠与尾声](reports/word-timing-search/2026-11-28-native-0387-0444-physical-occurrences.json)
-- 对 725 首播放歌词做第一轮延迟筛查，汇总历史人声起点及同演唱对照。实装复核确认《ヒビカセ》《少女A》《クイーンオブハート》有偏晚的段落。[全库筛查](reports/lyric-delay-screen-2026-11-28.json)
+- 对 725 首播放歌词做第一轮延迟筛查，汇总历史人声起点及同演唱对照。实装复核确认《ヒビカセ》《少女A》《クイーンオブハート》有偏晚的段落。[全库筛查](reports/archive/lyric-delay-screen-2026-11-28.json)
 - 《ネトゲ廃人シュプレヒコール》按初音ミク与团体实装的各次起声重新校准。《熱風》和《イレヴンス》按同录音发行校准逐字时间，另核对跨剪口的唱次。[ネトゲ廃人シュプレヒコール](reports/word-timing-search/2026-11-28-0298-phrase-lag.json) · [熱風、イレヴンス](reports/word-timing-search/2026-11-28-0489-0539-phrase-lag.json)
 - 按初音ミク实装和同唱单曲校准《再会》，三段共用词轴提前 0.24625 秒。第一处剪辑后的首字按实装人声单独校准。[时间轴证据](reports/word-timing-search/2026-11-28-0830-qrc-clock.json)
 
@@ -205,7 +206,7 @@
 
 ## 2026-11-26
 
-- 复核有完整逐字来源、游戏版仍有逐句行的歌曲，先为 67 首补入 629 行、6,951 个原生单元。其中 19 首现已每行有逐字。补入依据为选定游戏录音的波形／声谱剪辑图、原作者录音对照，以及当前剪辑内的同读法、分句和保留片段。逐曲记录了仍需核查的行。[范围与基准清单](reports/native-word-timing-cohort-2026-11-26.json) · [原录音查找](reports/word-timing-search/2026-11-26-full-native-audio-lookup.json) · [早段同录音批次](reports/word-timing-search/2026-11-26-complete-source-audio-early.json) · [后段同录音批次](reports/word-timing-search/2026-11-26-native-audio-late.json)
+- 复核有完整逐字来源、游戏版仍有逐句行的歌曲，先为 67 首补入 629 行、6,951 个原生单元。其中 19 首现已每行有逐字。补入依据为选定游戏录音的波形／声谱剪辑图、原作者录音对照，以及当前剪辑内的同读法、分句和保留片段。逐曲记录了仍需核查的行。[范围与基准清单](reports/archive/native-word-timing-cohort-2026-11-26.json) · [原录音查找](reports/word-timing-search/2026-11-26-full-native-audio-lookup.json) · [早段同录音批次](reports/word-timing-search/2026-11-26-complete-source-audio-early.json) · [后段同录音批次](reports/word-timing-search/2026-11-26-native-audio-late.json)
 - 继续核查漏段，另为 118 首补入 584 行、6,765 个原生单元，其中 37 首首次有逐字。通过已采用单元核对原始 QRC 时钟，通过游戏剪辑及人声证据核对原本只有逐句的歌曲。另从独立增强 LRC 补回同一演唱位置的原生时间。[游戏版原生归档](reports/word-timing-search/2026-11-26-remaining-native.json) · [增强 LRC](reports/word-timing-search/2026-11-26-remaining-standalone.json) · [无逐字复核 0400 前](reports/word-timing-search/2026-11-26-remaining-zero-early.json) · [无逐字复核 0400 起](reports/word-timing-search/2026-11-26-zero-word-archive-02-late.json)
 - 复用已保存的游戏版原生时间，为 159 首歌补入 490 行、4,942 个逐字／逐词单元。括号和颜文字照常显示，有来源时间的部分单独高亮。剪接处只保留能映射到游戏录音的单元，同一时间标签下的重复句依实际出现次序对应。[逐行归档复核](reports/word-timing-search/2026-11-26-native-archive.json) · [增强 LRC 复核](reports/word-timing-search/2026-11-26-standalone-review.json)
 - 其中 8 首此前只有逐句时间。《セカイ》的 24 行均已补入逐字，其他歌曲按已核对的唱段补入。录音或剪辑证据不足的候选保留在跟进表。[无逐字歌曲复核](reports/word-timing-search/2026-11-26-zero-word-archive.json)
@@ -248,7 +249,7 @@
 - 整首待复核 21 首：新发现 千本桜（110）、群青讃歌（141）、からくりピエロ（147）、NEO（366）、偽物人間40号（571），中位 +0.52～+0.89 秒；试点的 44；[整首偏移待复核清单](reports/review/whole-song-offset-review-2026-11.md)中尚未修正的 14 首；以及 802（默认双语 JSON 与播放行不一一对应）。新发现的 5 首已补入该清单，清单另列出可信行太少、未判定的 4 首，星屑ユートピア（261）前三行的逐字错位，以及逐字行同向偏移 0.3–0.5 秒的 62 首。
 - 第 19 批（44b2773）把 ホワイトハッピー（651）末行未改动的句尾按方案取整写成 136.167 秒，超出音频时长，播放资源构建中断、`version.json` 未更新，批处理脚本却没有停下。403a5e9 恢复原值并重建播放资源；此后写入时未变动的起止保持原值，任一检查失败即停止。其余已写入的 LRC 歌曲逐行比对过，没有同类取整。
 
-来源清单四份文件需按 维护服务器 上的历史输入重建，本次未重建；新生成的播放文件未发布到 COS。分批进度见[进度表](reports/review/start-calibration-2026-11-progress.md)，规则、逐首汇总和待复核清单见[句首校准记录](reports/review/start-calibration-2026-11.md)，逐行依据见[校准报告](reports/start-calibration-2026-11.json)。
+来源清单四份文件需按 维护服务器 上的历史输入重建，本次未重建；新生成的播放文件未发布到 COS。分批进度见[进度表](reports/review/start-calibration-2026-11-progress.md)，规则、逐首汇总和待复核清单见[句首校准记录](reports/review/start-calibration-2026-11.md)，逐行依据见[校准报告](reports/archive/start-calibration-2026-11.json)。
 
 ## 2026-11-16
 
@@ -282,7 +283,7 @@
 - 10 ハッピーシンセサイザ（中位 +0.57 秒）、44 Hand in Hand（+0.54 秒）命中整体偏移测试，整首待复核；1、26、47 的逐字行有 0.30–0.38 秒的同向偏移，低于阈值，未改，已在记录中标注。
 - 两个对齐器都不在置信区间的无逐字行列为待复核（明细见记录）。
 
-来源清单四份文件需按 维护服务器 上的历史输入重建，本次未重建。规则、逐首汇总和待复核清单见[句首校准记录](reports/review/start-calibration-2026-11.md)，逐行依据见[校准报告](reports/start-calibration-2026-11.json)。
+来源清单四份文件需按 维护服务器 上的历史输入重建，本次未重建。规则、逐首汇总和待复核清单见[句首校准记录](reports/review/start-calibration-2026-11.md)，逐行依据见[校准报告](reports/archive/start-calibration-2026-11.json)。
 
 ### ナンセンス文学（158）、Packaged（604）、ダーリン（773）时间轴映射修正
 
@@ -359,7 +360,7 @@
 - 人工复核（不作为通用规则，依据写在报告中）：365、553、578、579、791 共 6 行保留原起点；363 末行、578 第 12 行列待复核；645、802 整首待复核。
 - 校准中发现、未修改的文字问题：78「世またまた、やらかしたよ」多一个「世」；298 独立 `game.lrc` 第 15 行缺「文化的ライ」（双语 JSON 和演唱都有）；363 UNDERWATER 只有 6 行歌词，人声轨在 47.6–75.5、87.6–122.6 秒仍在演唱；802 改为双语默认版后 `lyrics.json`（旧 LRC 20 行）与 `game.bilingual.json`（17 行，句尾不同）不再一一对应，「暗い夜が怖くたって」「君が君でいられるように叫ぶんだ」在游戏录音里没有演唱，需先确定默认时间轴。其中 78、298 已于当日修正（见上）。
 
-方法、置信门槛、规则修订和逐行待复核原因见[句尾校准记录](reports/review/end-calibration-2026-11.md)（原 `PROGRESS.md`），逐行改前／改后与依据见 [校准报告](reports/end-calibration-2026-11.json)，各曲 `sources.json` 另记一条 `game_audio_review` 时间轴来源。
+方法、置信门槛、规则修订和逐行待复核原因见[句尾校准记录](reports/review/end-calibration-2026-11.md)（原 `PROGRESS.md`），逐行改前／改后与依据见 [校准报告](reports/archive/end-calibration-2026-11.json)，各曲 `sources.json` 另记一条 `game_audio_review` 时间轴来源。
 
 ### ヤンキーボーイ・ヤンキーガール（586）拆行起点
 
@@ -392,7 +393,7 @@
 
 原项目早期的 v3 数据把译者（`translationCredits`）和上游来源（`provenance`）直接记在各演唱版本下，v1 数据记在顶层的 `attribution`／`attributions`；导入时只读了 v4 的 `translationEditions`，因此 63 首的 `lyrics.json` 缺译者署名或来源，播放端的“歌词来源与译者”不显示。现按导入时的原项目快照补回：58 首补译者（均为雪莹ちゃん，现有译文与快照逐行一致）及来源链接，41、409、420、803、824 补来源链接，各曲 `sources.json` 补上对应的“歌词文字/分唱”条目。803 是 v1 数据，按 MoeSekai 当前版本（revision 4）补来源。515、562 的译文是已保存的第三方译文，原项目没有对应数据，保持不变。歌词文字、时间轴、注音和分唱均不变。
 
-`一億年恋してる`（795）原译文来源不明、没有署名，改用 MoeSekai 当前发布的译文（revision 1，译者雪莹ちゃん），文字来源为萌娘百科（CC BY-NC-SA 3.0）。日文、时间标签和分句保持不变，播放 LRC 合并行的译文用全角空格连接；来源快照存于 `moesekai.source.json`。逐曲补回内容和 795 的逐行改动见 [补录记录](reports/credits-restore-2026-11-15.json)。Excel 仍为历史快照。
+`一億年恋してる`（795）原译文来源不明、没有署名，改用 MoeSekai 当前发布的译文（revision 1，译者雪莹ちゃん），文字来源为萌娘百科（CC BY-NC-SA 3.0）。日文、时间标签和分句保持不变，播放 LRC 合并行的译文用全角空格连接；来源快照存于 `moesekai.source.json`。逐曲补回内容和 795 的逐行改动见 [补录记录](reports/archive/credits-restore-2026-11-15.json)。Excel 仍为历史快照。
 
 ### `エンヴィーベイビー`（402）注音修正
 
@@ -408,7 +409,7 @@
 
 ### 无逐字歌曲的句尾校准（进行中）
 
-对不在 shinonomeenana/sekai_lyrics `timed/` 中的歌曲，按游戏默认版本人声轨批量校准句尾（必要时校正起点），逐字单元不改。方法、置信门槛和逐首进度见[句尾校准记录](reports/review/end-calibration-2026-11.md)（原 `PROGRESS.md`），逐行明细见 [校准报告](reports/end-calibration-2026-11.json)。截至 19:39 已写入 392／515 首，先前 2 首下载失败的已重试写入。2026-11-16 全部写完，见当日「无逐字歌曲的句尾校准（完成）」。
+对不在 shinonomeenana/sekai_lyrics `timed/` 中的歌曲，按游戏默认版本人声轨批量校准句尾（必要时校正起点），逐字单元不改。方法、置信门槛和逐首进度见[句尾校准记录](reports/review/end-calibration-2026-11.md)（原 `PROGRESS.md`），逐行明细见 [校准报告](reports/archive/end-calibration-2026-11.json)。截至 19:39 已写入 392／515 首，先前 2 首下载失败的已重试写入。2026-11-16 全部写完，见当日「无逐字歌曲的句尾校准（完成）」。
 
 ## 2026-11-14
 
@@ -418,11 +419,11 @@
 
 ### `アブノーマリティ･ダンシンガール`（766）时间轴修正
 
-从 维护服务器 找回原轴来源（网易云 3446352760，录音偏移 +7.4205 秒）。原 24 行 LRC 导致 39 行正文中 15 对共用区间；现改用经游戏版人声轨复核的 39 行候选轴，并将间奏前一句收尾修正至 73.70 秒。文字、译文、注音和分唱保持原样。来源、候选比较及逐行改动见 [复核报告](reports/abnormality-timing-review.json)。
+从 维护服务器 找回原轴来源（网易云 3446352760，录音偏移 +7.4205 秒）。原 24 行 LRC 导致 39 行正文中 15 对共用区间；现改用经游戏版人声轨复核的 39 行候选轴，并将间奏前一句收尾修正至 73.70 秒。文字、译文、注音和分唱保持原样。来源、候选比较及逐行改动见 [复核报告](reports/archive/abnormality-timing-review.json)。
 
 ### MoeSekai 文本更新
 
-782、783、810、825、826、828 的歌词和中文译文改用 MoeSekai 当前发布版本，并补齐注音和对应演唱版本的分唱，译者署名为雪莹ちゃん。6 首改用双语 JSON，原有 192 个时间标签、参考音频和时长全部保留；分句差异按原区间合并或拆分，未有时间标签的上游行不补造时间。来源快照保存在各曲 `moesekai.source.json`，逐行对应及 7 条未映射上游行见 [迁移报告](reports/moesekai-six-import.json)。Excel 仍为旧快照。后续音频核对已将 782 的快速重复句补于 **00:57.100–01:04.200**，带原项目译文、注音与分唱；其余 6 条按用户指定沿用网易云时间轴，不另补行。详见 [7 行音频复核](reports/moesekai-seven-audio-review.json)。
+782、783、810、825、826、828 的歌词和中文译文改用 MoeSekai 当前发布版本，并补齐注音和对应演唱版本的分唱，译者署名为雪莹ちゃん。6 首改用双语 JSON，原有 192 个时间标签、参考音频和时长全部保留；分句差异按原区间合并或拆分，未有时间标签的上游行不补造时间。来源快照保存在各曲 `moesekai.source.json`，逐行对应及 7 条未映射上游行见 [迁移报告](reports/archive/moesekai-six-import.json)。Excel 仍为旧快照。后续音频核对已将 782 的快速重复句补于 **00:57.100–01:04.200**，带原项目译文、注音与分唱；其余 6 条按用户指定沿用网易云时间轴，不另补行。详见 [7 行音频复核](reports/archive/moesekai-seven-audio-review.json)。
 
 ### `とびだせ！わんだぴょい`（660）歌词修正
 
@@ -436,7 +437,7 @@
 - 默认本来就是セカイver.、补上分唱并改为双语 JSON：`アスノヨゾラ哨戒班`（18）、`ペンタトニック`（585，最后一句「12345 今は未だ泣いてる君かも」的行尾原来只到前半句，延至 98.824 s）；
 - 默认版本保留原项目分唱，セカイver. 作为附加版本补上：`劣等上等`（26）、`青く駆けろ！`（93）、`いーあるふぁんくらぶ`（174）、`グッバイ宣言`（198）、`25時の情熱`（409）、`SToRY`（574）、`とうほう☆ワンダーランド`（623，セカイver. 把「いこう！幻想とうほう☆ワンダーランド」一句唱成「僕ら「ワンダーランズ×ショウタイム」さ！」，经人声轨确认后显示版本歌词）、`旅に帰る`（742）。
 
-原逐字轴和注音按出现顺序迁移，只有游戏歌词中没有的 QQ 残行单元未迁入；罗马音按现有流程重新导入、生成。逐首依据见 [复核记录](reports/sekai-singers-review-2026-11-14.json) 和各曲 `sources.json`。README 统计包含此次修正。
+原逐字轴和注音按出现顺序迁移，只有游戏歌词中没有的 QQ 残行单元未迁入；罗马音按现有流程重新导入、生成。逐首依据见 [复核记录](reports/archive/sekai-singers-review-2026-11-14.json) 和各曲 `sources.json`。README 统计包含此次修正。
 
 ### `ヴィラン`（170）分唱补充
 
@@ -448,12 +449,12 @@
 
 ### 时间轴复核：559、761、277、623、756
 
-`おどりゃんせ`（559）与 `星を探して♭♭`（761）按游戏セカイver.音频的人声轨逐句重定起止，分别修正 21／29 行和 17／19 行；`フォニイ`（277）按默认エイプリルフールver.音频修正 35／36 行，原先两句共用一个区间的 8 对行已分开，三方来源核对确认没有缺句。`とうほう☆ワンダーランド`（623）的 QQ 逐字轴映射到游戏音频时偏移取错，41 行连同逐字单元和三个 LRC 文件整体早约 1.1 秒，现统一后移 1.12 秒（按参考项目的多对齐器与网易云投票、人声轨逐字复核确定；首字和末句按人声轨单独修正）；其中一句两版实际唱的是第一次副歌的「セカイがぱぁっと広がるよ」（经试听确认），原写作最后一次副歌的「笑顔がぱぁっと弾けるよ」，已改正，译文与注音取自 MoeSekai。`Gimme more!`（756）按游戏セカイver.人声轨校准 21 行，主要是句尾：多句在仍在演唱时就结束，两句共用一个过短区间，末句拖进结尾静音；最后一段副歌的应答成对行保持原值。原句尾多直接取下一句起点，有的跨过间奏或延到音频结尾；另有几句起点落在上一句的拖音里。逐行改前／改后与依据见 [音频复核记录](reports/audio-timing-review-2026-11-14.json)。
+`おどりゃんせ`（559）与 `星を探して♭♭`（761）按游戏セカイver.音频的人声轨逐句重定起止，分别修正 21／29 行和 17／19 行；`フォニイ`（277）按默认エイプリルフールver.音频修正 35／36 行，原先两句共用一个区间的 8 对行已分开，三方来源核对确认没有缺句。`とうほう☆ワンダーランド`（623）的 QQ 逐字轴映射到游戏音频时偏移取错，41 行连同逐字单元和三个 LRC 文件整体早约 1.1 秒，现统一后移 1.12 秒（按参考项目的多对齐器与网易云投票、人声轨逐字复核确定；首字和末句按人声轨单独修正）；其中一句两版实际唱的是第一次副歌的「セカイがぱぁっと広がるよ」（经试听确认），原写作最后一次副歌的「笑顔がぱぁっと弾けるよ」，已改正，译文与注音取自 MoeSekai。`Gimme more!`（756）按游戏セカイver.人声轨校准 21 行，主要是句尾：多句在仍在演唱时就结束，两句共用一个过短区间，末句拖进结尾静音；最后一段副歌的应答成对行保持原值。原句尾多直接取下一句起点，有的跨过间奏或延到音频结尾；另有几句起点落在上一句的拖音里。逐行改前／改后与依据见 [音频复核记录](reports/archive/audio-timing-review-2026-11-14.json)。
 
 ### `初音ミクの激唱`（131／388）换源
 
-`初音ミクの激唱` 的 131／388 两版改用 Typing Tube 30166 的 2018 Remake 逐句轴，经作者公开视频与游戏音频的波形比对映射；维护者确认旧 QQ 逐字高亮效果极差并换源，修正当て字读音及短版开头误带入的歌词。详情见 [来源复核记录](reports/gekishou-source-review.json)。README 统计包含此次修正，原合并报告和 Excel 仍保留各自的快照。
+`初音ミクの激唱` 的 131／388 两版改用 Typing Tube 30166 的 2018 Remake 逐句轴，经作者公开视频与游戏音频的波形比对映射；维护者确认旧 QQ 逐字高亮效果极差并换源，修正当て字读音及短版开头误带入的歌词。详情见 [来源复核记录](reports/archive/gekishou-source-review.json)。README 统计包含此次修正，原合并报告和 Excel 仍保留各自的快照。
 
 ## 2026-11-14 合并更新
 
-本批歌词数据合并更新，统计见 README。罗马音、时间轴改动、版本来源统计及尚未解决的项目见[合并报告](reports/merge-report.json)。
+本批歌词数据合并更新，统计见 README。罗马音、时间轴改动、版本来源统计及尚未解决的项目见[合并报告](reports/archive/merge-report.json)。
