@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "scope": "新上线《PERFECT GREEN。》（769，12-09）与《ダンサーインザバニー》（841，12-11）的歌词与时间轴来源检索。两首都没有可用的逐句或逐字时间来源，均未收录。 另查用户提供的两个 B 站视频的 CC 字幕。",
+ "scope": "新上线《PERFECT GREEN。》（769，12-09）与《ダンサーインザバニー》（841，12-11）的歌词与时间轴来源检索及收录。平台均无带时间的歌词；769 用 MoeSekai 文字与 B 站人工 CC 字幕逐句时间，841 用 B 站游戏版视频的画面字幕。两首均无逐字。",
  "rowIndex": "zero_based",
  "masterDataVersion": "7.2.0.11",
  "songs": [
@@ -8,7 +8,7 @@
    "musicId": 769,
    "title": "PERFECT GREEN。",
    "wordTimingSearch": true,
-   "status": "not_added_no_timing_source",
+   "status": "added_line_timing",
    "gameRecordings": [
     {
      "vocalId": 1326,
@@ -60,8 +60,8 @@
        "fullLines": 53,
        "hasLyricWordUnits": false,
        "hasTiming": false,
-       "decision": "text_available_not_used_yet",
-       "reason": "有 SEKAI 版游戏剪辑文字、译文、注音和分唱（16 行），但没有时间；缺时间来源，暂不收录。没有虚拟歌手版。"
+       "decision": "adopted_text_translation_ruby_singers",
+       "reason": "采用 SEKAI 版 game 剪辑第 2–14 行；第 6、7 行合为一行。"
       }
      ]
     },
@@ -306,27 +306,178 @@
        "pulled": true,
        "format": "bilibili_cc_json",
        "hasLyricWordUnits": false,
-       "decision": "line_timing_candidate_pending_clock",
-       "reason": "登录后取得日、中两条人工 CC 字幕。日文第 0–15 条对应游戏剪辑第 2–14 行；开头两行 (Kick Back…) 和末行「ルララ～」字幕里没有。需要 2DMV 音频与 se_0769_01 对齐定时钟，但 B 站媒体 CDN 对本机与 维护服务器 都返回 403／567，未取得音频。",
+       "decision": "adopted_line_timing",
+       "reason": "日文 CC 第 0–15 条用作游戏剪辑第 2–14 行的逐句时间。",
        "credential": "维护服务器 master-mirror 使用的 biliup 登录 Cookie（经用户同意，只在 维护服务器 内存中使用，未复制）",
        "hasTiming": true,
        "timingGranularity": "逐句，0.1 秒级，按 2DMV（SEKAI 版完整版 269 秒）时钟",
-       "mediaPulled": false,
-       "mediaHttpStatus": [
-        403,
-        567
-       ]
+       "mediaPulled": true,
+       "mediaHttpStatus": null,
+       "mediaVia": "家宽节点上的 yt-dlp 2026.12.06（本机与 维护服务器 被 B 站媒体 CDN 拒绝）",
+       "audioSha256": "3bdebeb5d47ca462db17977d56294dde76aaaa3b9085dc02ff734a8570646c2b",
+       "audioDurationSeconds": 268.632
       }
      ]
     }
    },
-   "nextStep": "取得 2DMV 音频（B 站或 YouTube EanYp2Kk-X0）与实装 se_0769_01 做波形对齐，把 BV1PcCBzuEur 日文 CC 字幕换算为游戏时间，再逐句对实装起声复核；开头两行与末行另找依据。"
+   "archiveReview": {
+    "gameRecording": {
+     "vocalId": 2142,
+     "assetbundle": "se_0769_01",
+     "decodedDurationSeconds": 104.525828,
+     "note": "默认用 SEKAI 版；vs_0769_01 与之同剪辑（0 偏移相关峰），未建附加版本，虚拟歌手版无分唱来源。"
+    },
+    "clock": {
+     "reference": "BV1PcCBzuEur 音频（官方 2DMV EanYp2Kk-X0）",
+     "method": "4 秒窗口、2 秒步长归一化互相关，4 kHz 单声道",
+     "sourceMinusGame": -7.038,
+     "gameSeconds": [
+      14,
+      100
+     ],
+     "correlation": "0.85–0.95",
+     "intro": "游戏 6–12 秒对应 MV +0.582 秒、16–20 秒对应 MV −14.657 秒：实装前奏比 MV 长，重复一段前奏。"
+    },
+    "onsetCheck": "htdemucs（4.0.1，维护服务器 CPU）分离实装人声，画出 10 ms 能量包络与字幕时间对照：s0、s2–s6、s14 落在起声或换气低谷；s7–s13 处人声连续，无法单独确认。未据此修改时间。",
+    "cueMap": [
+     {
+      "row": 0,
+      "cues": [
+       0,
+       1
+      ],
+      "gameLines": [
+       2
+      ]
+     },
+     {
+      "row": 1,
+      "cues": [
+       2
+      ],
+      "gameLines": [
+       3
+      ]
+     },
+     {
+      "row": 2,
+      "cues": [
+       3
+      ],
+      "gameLines": [
+       4
+      ]
+     },
+     {
+      "row": 3,
+      "cues": [
+       4
+      ],
+      "gameLines": [
+       5
+      ]
+     },
+     {
+      "row": 4,
+      "cues": [
+       5,
+       6
+      ],
+      "gameLines": [
+       6,
+       7
+      ]
+     },
+     {
+      "row": 5,
+      "cues": [
+       7,
+       8
+      ],
+      "gameLines": [
+       8
+      ]
+     },
+     {
+      "row": 6,
+      "cues": [
+       9
+      ],
+      "gameLines": [
+       9
+      ]
+     },
+     {
+      "row": 7,
+      "cues": [
+       10
+      ],
+      "gameLines": [
+       10
+      ]
+     },
+     {
+      "row": 8,
+      "cues": [
+       11
+      ],
+      "gameLines": [
+       11
+      ]
+     },
+     {
+      "row": 9,
+      "cues": [
+       12
+      ],
+      "gameLines": [
+       12
+      ]
+     },
+     {
+      "row": 10,
+      "cues": [
+       13
+      ],
+      "gameLines": [
+       13
+      ]
+     },
+     {
+      "row": 11,
+      "cues": [
+       14,
+       15
+      ],
+      "gameLines": [
+       14
+      ]
+     }
+    ],
+    "notAdded": [
+     {
+      "gameLine": 0,
+      "text": "(Kick Back, Kick Back, Kick Back...)",
+      "reason": "字幕没有此句，无时间来源"
+     },
+     {
+      "gameLine": 1,
+      "text": "(Kick Back, Kick Back, Kick Back...)",
+      "reason": "同上"
+     },
+     {
+      "gameLine": 15,
+      "text": "ルララ～",
+      "reason": "字幕在 MV 80.6–101.2 秒间没有条目"
+     }
+    ]
+   }
   },
   {
    "musicId": 841,
    "title": "ダンサーインザバニー",
    "wordTimingSearch": true,
-   "status": "not_added_no_text_source",
+   "status": "added_line_timing",
    "gameRecordings": [
     {
      "vocalId": 1885,
@@ -501,25 +652,251 @@
        "cid": "44358371633",
        "title": "Dancer in the Bunny（ダンサーインザバニー）Wonderlands x Showtime × KAITO | 歌词分配 | 中字",
        "uploader": "王光宗",
-       "durationSeconds": 110,
+       "durationSeconds": 109.417,
        "rendition": "Game ver.（SEKAI 版）",
        "subtitleTracks": [],
        "pulled": true,
-       "format": null,
+       "format": "hardcoded_subtitle_frames",
        "hasLyricWordUnits": false,
-       "decision": "no_cc_track",
-       "reason": "页面状态与 x/player/v2 均无字幕轨，need_login_subtitle=false；标题的“中字”应为画面内硬字幕，不是 CC。",
+       "decision": "adopted_text_translation_romaji_singers_line_timing",
+       "reason": "各处都没有公开歌词，采用视频画面字幕；译者未注明，按上传者署名。",
        "loggedInCheck": "用同一登录 Cookie 复查，仍无字幕轨。",
-       "mediaPulled": false,
-       "mediaHttpStatus": [
-        403,
-        567
-       ]
+       "mediaPulled": true,
+       "mediaHttpStatus": null,
+       "mediaVia": "家宽节点上的 yt-dlp 2026.12.06，1080p avc（30080）+ 音频 30280",
+       "mediaSha256": "1e99468fe3cd036b20736edf67034912ad80862d2c01fc808b99e1af79c37fab",
+       "hasTiming": true
       }
      ]
     }
    },
-   "nextStep": "下载 BV1xGCxzGEGo 视频，按画面字幕变化时间切出每句，目视读取文字与分唱颜色，再与实装 se_0841_01 对齐。B 站媒体 CDN 对本机与 维护服务器 均拒绝（403／567），需要换可下载的网络。"
+   "archiveReview": {
+    "gameRecording": {
+     "vocalId": 2147,
+     "assetbundle": "se_0841_01",
+     "decodedDurationSeconds": 121.079751,
+     "note": "默认用 SEKAI 版；未建虚拟歌手版附加版本。"
+    },
+    "clock": {
+     "reference": "BV1xGCxzGEGo 音轨",
+     "sourceMinusGame": -8.8,
+     "gameSeconds": [
+      14,
+      114
+     ],
+     "correlation": "≈1.000"
+    },
+    "cueDetection": "字幕区（1920×420，y=580）缩至 480×105，按与背景色差 >90 判定文字像素，相邻帧文字像素异或超过 max(60, 15%) 记为切换，3 帧内合并。得 42 次切换、36 段，取出现后 0.05 秒为句首、下次切换为句尾。",
+    "singerEvidence": "画面上方五张角色卡（えむ、KAITO、類、司、寧々）高亮并显示名字者为演唱者，字色与之一致；黄绿到橄榄渐变时五张全亮，记为全员；多色渐变记为同时高亮者合唱。#26、#29 末尾「ラッタッタッタッタ」分别按 81.6 秒、89.4 秒的卡片判断为寧々、KAITO+寧々。",
+    "onsetCheck": "htdemucs 分离人声能量包络与切换时间对照，句首多在起声或换气低谷 0.1 秒内；「PA PA PA PA LA」在分离人声中几乎无能量（可能被分到伴奏），按画面时间收录。",
+    "rows": [
+     {
+      "row": 0,
+      "segments": [
+       0
+      ]
+     },
+     {
+      "row": 1,
+      "segments": [
+       1
+      ]
+     },
+     {
+      "row": 2,
+      "segments": [
+       2
+      ]
+     },
+     {
+      "row": 3,
+      "segments": [
+       3
+      ]
+     },
+     {
+      "row": 4,
+      "segments": [
+       4
+      ]
+     },
+     {
+      "row": 5,
+      "segments": [
+       5
+      ]
+     },
+     {
+      "row": 6,
+      "segments": [
+       6
+      ]
+     },
+     {
+      "row": 7,
+      "segments": [
+       7
+      ]
+     },
+     {
+      "row": 8,
+      "segments": [
+       8
+      ]
+     },
+     {
+      "row": 9,
+      "segments": [
+       9
+      ]
+     },
+     {
+      "row": 10,
+      "segments": [
+       10
+      ]
+     },
+     {
+      "row": 11,
+      "segments": [
+       11
+      ]
+     },
+     {
+      "row": 12,
+      "segments": [
+       12
+      ]
+     },
+     {
+      "row": 13,
+      "segments": [
+       13
+      ]
+     },
+     {
+      "row": 14,
+      "segments": [
+       14
+      ]
+     },
+     {
+      "row": 15,
+      "segments": [
+       15
+      ]
+     },
+     {
+      "row": 16,
+      "segments": [
+       16
+      ]
+     },
+     {
+      "row": 17,
+      "segments": [
+       17
+      ]
+     },
+     {
+      "row": 18,
+      "segments": [
+       18
+      ]
+     },
+     {
+      "row": 19,
+      "segments": [
+       19
+      ]
+     },
+     {
+      "row": 20,
+      "segments": [
+       20
+      ]
+     },
+     {
+      "row": 21,
+      "segments": [
+       21
+      ]
+     },
+     {
+      "row": 22,
+      "segments": [
+       22,
+       23,
+       24
+      ]
+     },
+     {
+      "row": 23,
+      "segments": [
+       25
+      ]
+     },
+     {
+      "row": 24,
+      "segments": [
+       26
+      ]
+     },
+     {
+      "row": 25,
+      "segments": [
+       27
+      ]
+     },
+     {
+      "row": 26,
+      "segments": [
+       28
+      ]
+     },
+     {
+      "row": 27,
+      "segments": [
+       29
+      ]
+     },
+     {
+      "row": 28,
+      "segments": [
+       30
+      ]
+     },
+     {
+      "row": 29,
+      "segments": [
+       31
+      ]
+     },
+     {
+      "row": 30,
+      "segments": [
+       32
+      ]
+     },
+     {
+      "row": 31,
+      "segments": [
+       33
+      ]
+     },
+     {
+      "row": 32,
+      "segments": [
+       34
+      ]
+     }
+    ],
+    "textNotes": [
+     "画面「behind the scencs」（罗马音行同）按 scenes 收录",
+     "第 33 行画面有司的小字「(yeah)」，未收录",
+     "#35 片尾标题卡不收录"
+    ]
+   }
   }
  ]
 }
