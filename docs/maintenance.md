@@ -58,7 +58,7 @@ yokohama 上的 `sekai-lyrics-publish.timer` 每 10 分钟用 `git ls-remote` �
 
 歌曲当て字等复核结果写入 `readings.reviewed.json`，记录来源并按完整文字匹配；它优先于上游注音和罗马音。131／388 的替换证据、旧行分组及源视频到游戏音频的偏移见 `reports/gekishou-source-review.json`。这两版只有逐句时间，不能重新套用已停用的 QQ 逐字轴。回归检查：`uv run --no-project --with Janome==0.5.0 python scripts/test-reviewed-readings.py`，验证间奏清空、两版时间关系，以及旧来源重新导入时修正不会丢失。
 
-只复核文字、注音而未检索逐字的批次（`reports/word-timing-search-*.json`）在歌曲项中写 `"wordTimingSearch": false`，来源清单不会把它算作逐字补查，也不改变无逐字歌曲的建议下一步。
+只复核文字、注音而未检索逐字的批次（`reports/word-timing-search/*.json`）在歌曲项中写 `"wordTimingSearch": false`，来源清单不会把它算作逐字补查，也不改变无逐字歌曲的建议下一步。
 
 ## 从已有游戏版映射补逐字
 
@@ -135,7 +135,7 @@ uv run --no-project --with lxml python scripts/import-sekaipedia-singers.py \
   --master-version "$master_version"
 
 uv run --no-project --with lxml python scripts/import-sekaipedia-singers.py \
-  "$capture_dir" "$master_dir" "reports/sekaipedia-singer-search-$batch_date.json" \
+  "$capture_dir" "$master_dir" "reports/singer-search/sekaipedia-$batch_date.json" \
   --master-version "$master_version" --date "$batch_date" --write
 
 python3 scripts/update-catalog.py
@@ -145,7 +145,7 @@ node scripts/validate.mjs
 node scripts/test-version-schema.mjs
 ```
 
-将示例中的 `master_version` 换成实际输入的版本。试跑可用 `--ids 119 303 802` 指定歌曲。同一天的后续批次可在报告名里依次追加 `-02`、`-03` 等后缀，保留旧报告对应的来源链接。导入会在各曲 `sources.json` 记录页面修订、分页、`vocalId` 和已采用的零基播放行。重建来源清单所需的历史输入按 `scripts/build-source-history-audit.py` 开头的命令从 yokohama 收集。逐曲证据和采用结果见[首次分唱核查](../reports/sekaipedia-singer-search-2026-11-15.json)。
+将示例中的 `master_version` 换成实际输入的版本。试跑可用 `--ids 119 303 802` 指定歌曲。同一天的后续批次可在报告名里依次追加 `-02`、`-03` 等后缀，保留旧报告对应的来源链接。导入会在各曲 `sources.json` 记录页面修订、分页、`vocalId` 和已采用的零基播放行。重建来源清单所需的历史输入按 `scripts/build-source-history-audit.py` 开头的命令从 yokohama 收集。逐曲证据和采用结果见[首次分唱核查](../reports/singer-search/sekaipedia-2026-11-15.json)。
 
 ## 本次合并的可重跑工具
 

@@ -63,8 +63,8 @@ def finish_table(sheet):
 def partial_line_notes():
     notes = {}
     reports = [
-        *REPORTS.glob('word-timing-search-*-current-line-only-review.json'),
-        *REPORTS.glob('word-timing-search-*-sung-residual-classification.json'),
+        *(REPORTS / 'word-timing-search').glob('*-current-line-only-review.json'),
+        *(REPORTS / 'word-timing-search').glob('*-sung-residual-classification.json'),
     ]
     for file in sorted(reports):
         for song in read_json(file)['songs']:
