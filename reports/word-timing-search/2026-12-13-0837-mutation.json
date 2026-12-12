@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-13",
+  "scope": "《ミューテーション》（837，12-14 上线，第36回プロセカNEXT）上线前收录：作者说明歌词，酷狗 UGC 逐字 KRC，按作者音源映射实装剪辑。无译文。",
+  "rowIndex": "zero_based",
+  "masterDataVersion": "7.2.0.11",
+  "songs": [
+    {
+      "musicId": 837,
+      "title": "ミューテーション",
+      "wordTimingSearch": true,
+      "status": "added_word_timing",
+      "gameRecordings": [
+        {
+          "vocalId": 1881,
+          "type": "original_song",
+          "assetbundle": "vs_0837_01",
+          "performers": [
+            "初音ミク"
+          ]
+        }
+      ],
+      "providers": {
+        "moesekai": {
+          "queries": [
+            {
+              "query": "musicId=837",
+              "url": "https://translation.exmeaning.com/files/translation/lyrics/music_837.json",
+              "status": "empty",
+              "httpStatus": 404,
+              "note": "游戏 12-14 上线前，尚无条目。"
+            }
+          ],
+          "fetched": []
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "ミューテーション（smartbox）",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty"
+            },
+            {
+              "query": "ミューテーション もくろ（smartbox）",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty"
+            },
+            {
+              "query": "Mutation もくろ（smartbox）",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty"
+            }
+          ],
+          "fetched": []
+        },
+        "netease": {
+          "queries": [
+            {
+              "query": "ミューテーション",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "3426140460",
+                  "title": "ミューテーション",
+                  "artists": [
+                    "もくろ"
+                  ],
+                  "durationSeconds": 216.17
+                }
+              ],
+              "note": "其余为 S!N、ＯＹＫＴ 等同名他曲"
+            },
+            {
+              "query": "ミューテーション もくろ",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "3426140460"
+                }
+              ]
+            },
+            {
+              "query": "Mutation もくろ",
+              "status": "ok",
+              "note": "无本曲"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "3426140460",
+              "title": "ミューテーション",
+              "artists": [
+                "もくろ"
+              ],
+              "source_url": "https://music.163.com/song?id=3426140460",
+              "format": "lrc",
+              "pulled": true,
+              "yrcPayloadReturned": false,
+              "hasLyricWordUnits": false,
+              "requests": [
+                "/api/song/lyric/v1 yv=0 与 yv=1：lrc 只有「作词／作曲 もくろ」两行署名，无 yrc、tlyric 字段",
+                "/api/song/lyric lv=1 kv=1 tv=-1：lrc 为空"
+              ],
+              "decision": "no_lyrics",
+              "reason": "曲目存在（原曲 216 秒），无歌词正文、无 YRC。外链音频 /song/media/outer/url 跳转 404，未取得音频。"
+            }
+          ]
+        },
+        "kugou": {
+          "queries": [
+            {
+              "query": "ミューテーション（song search）",
+              "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "63d5416324d545ed0d0a72daa032f4d5",
+                  "title": "ミューテーション",
+                  "artists": [
+                    "もくろ"
+                  ],
+                  "durationSeconds": 216
+                }
+              ],
+              "note": "另有げきぶつ、ＯＹＫＴ、S!N 同名他曲"
+            },
+            {
+              "query": "hash=63d5416324d545ed0d0a72daa032f4d5 duration=216000（lyrics search）",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "841373198",
+                  "title": "ミューテーション",
+                  "artists": [
+                    "もくろ   feat.初音ミク"
+                  ],
+                  "durationSeconds": 216
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "841373198",
+              "title": "ミューテーション",
+              "artists": [
+                "もくろ   feat.初音ミク"
+              ],
+              "source_url": "https://lyrics.kugou.com/",
+              "productFrom": "ugc",
+              "contributor": "亿杯奶cha（2026/11/02）",
+              "krctype": 1,
+              "score": 60,
+              "pulled": true,
+              "format": "krc",
+              "sha256": "436b67b803f2d2bb417f9c5cd6e53c678c9460bf63d4659ed958891fec83fa5b",
+              "hasLyricWordUnits": true,
+              "lines": 45,
+              "wordUnits": 393,
+              "translationLanguages": [],
+              "decision": "adopted_line_and_word_timing",
+              "reason": "逐字 KRC，每个汉字／假名一个单元，无译文。全曲文字与作者说明一致。按作者 YouTube 音频（与原曲同一录音）映射到实装剪辑，采用 KRC 第 0–17 行与第 44 行末字的结束时间。"
+            }
+          ]
+        },
+        "lrclib": {
+          "queries": [
+            {
+              "query": "q=ミューテーション",
+              "status": "empty"
+            },
+            {
+              "query": "q=Mutation mokuro",
+              "status": "empty"
+            },
+            {
+              "query": "track_name=ミューテーション artist_name=もくろ",
+              "status": "empty"
+            }
+          ],
+          "fetched": []
+        },
+        "amll_ttml_db": {
+          "queries": [
+            {
+              "query": "ミューテーション / もくろ / mokuro（raw-lyrics-index.jsonl，main，3503 行）",
+              "url": "https://raw.githubusercontent.com/amll-dev/amll-ttml-db/main/metadata/raw-lyrics-index.jsonl",
+              "status": "empty"
+            }
+          ],
+          "fetched": []
+        },
+        "author_media": {
+          "queries": [
+            {
+              "query": "ytsearch8:もくろ ミューテーション（家宽节点上 yt-dlp 2026.12.06）",
+              "status": "ok",
+              "hits": [
+                {
+                  "id": "cWWrWLTQyE8",
+                  "url": "https://www.youtube.com/watch?v=cWWrWLTQyE8",
+                  "title": "ミューテーション / 初音ミク",
+                  "channel": "もくろ",
+                  "durationSeconds": 220
+                },
+                {
+                  "id": "IvU7y72DWeQ",
+                  "url": "https://www.youtube.com/watch?v=IvU7y72DWeQ",
+                  "title": "ミューテーション",
+                  "channel": "mokurock - Topic",
+                  "durationSeconds": 217
+                },
+                {
+                  "id": "OxETOiJX90M",
+                  "title": "【歌ってみた】 ミューテーション /  もくろ【おろん】",
+                  "note": "翻唱，未用"
+                }
+              ]
+            },
+            {
+              "query": "网页搜索「もくろ ミューテーション feat.初音ミク」",
+              "status": "empty"
+            },
+            {
+              "query": "nicosearch5:ミューテーション もくろ（yt-dlp）",
+              "status": "empty",
+              "note": "yt-dlp 的 Niconico 搜索无返回；B 站转载注明原投稿为 sm46699595。"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "cWWrWLTQyE8",
+              "pulled": true,
+              "format": "youtube_description_and_audio",
+              "mediaSha256": "47885c1e352485c7f02efad00836753d3d85cc0b39af113cf424a792e6055e63",
+              "hasLyricWordUnits": false,
+              "decision": "adopted_text",
+              "reason": "作者 MV（第36回プロセカNEXT应募曲）。说明栏全文歌词，按其分行与全角空格取实装唱段。音频与实装相关 0.99 以上，用于核对剪辑。"
+            },
+            {
+              "id": "IvU7y72DWeQ",
+              "pulled": true,
+              "format": "audio",
+              "mediaSha256": "19550eac2b3503be7ba34a791b07b8a546b537c9ef34b118669b5c16fb74c8c0",
+              "hasLyricWordUnits": false,
+              "decision": "clock_reference",
+              "reason": "YouTube Music 音源（216.181 秒，与网易云、酷狗原曲时长一致），KRC 时钟参照：原曲 = 游戏 − 9.000 秒（游戏 10–80 秒），游戏 82.2 秒起 = 原曲 + 101.638 秒（尾奏）。"
+            }
+          ]
+        },
+        "bilibili": {
+          "queries": [
+            {
+              "query": "ミューテーション もくろ",
+              "url": "https://api.bilibili.com/x/web-interface/search/type",
+              "status": "ok",
+              "note": ""
+            },
+            {
+              "query": "ミューテーション 初音ミク",
+              "url": "https://api.bilibili.com/x/web-interface/search/type",
+              "status": "ok",
+              "note": ""
+            },
+            {
+              "query": "Mutation もくろ 中文",
+              "url": "https://api.bilibili.com/x/web-interface/search/type",
+              "status": "error",
+              "note": "HTTPError: HTTP Error 412: Precondition Failed"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "BV1Mf8e6dENb",
+              "cid": "41215461161",
+              "title": "【官方投稿】ミューテーション / 初音ミク",
+              "uploader": "もくろ",
+              "durationSeconds": 220,
+              "pulled": true,
+              "format": "bilibili_cc",
+              "subtitleTracks": [
+                {
+                  "lan": "ai-zh",
+                  "aiType": 0,
+                  "cues": 3018,
+                  "sha256": "281f5e122d533e554134d9679cb10e8b3c4909732c90ca83ed0aac1eaf05a8dd"
+                }
+              ],
+              "hasLyricWordUnits": false,
+              "decision": "rejected_machine_translation",
+              "reason": "作者官方投稿；只有 B 站自动生成的 AI 中文字幕（机器翻译），不作译文。简介歌词与 YouTube 说明相同。"
+            },
+            {
+              "id": "BV1Sc8q6AEni",
+              "cid": "41128495837",
+              "title": "【初音ミク】Mutation【もくろ】",
+              "uploader": "青杉折扇",
+              "pulled": true,
+              "format": "bilibili_cc",
+              "subtitleTracks": [],
+              "decision": "no_translation",
+              "reason": "转载，无 CC 字幕；简介歌词「先が見えない」与作者「先の見えない」不同（不在实装唱段）。"
+            },
+            {
+              "id": "BV1ng8k6hEvg",
+              "cid": "41143701360",
+              "title": "【初音ミク】ミューテーション【もくろ】",
+              "uploader": "百合咲奈奈",
+              "pulled": true,
+              "format": "bilibili_cc",
+              "subtitleTracks": [],
+              "decision": "no_translation",
+              "reason": "转载，无 CC 字幕。"
+            }
+          ]
+        }
+      },
+      "archiveReview": {
+        "gameRecording": {
+          "vocalId": 1881,
+          "assetbundle": "vs_0837_01",
+          "decodedDurationSeconds": 116.058481,
+          "note": "游戏 12-14 上线，只有虚拟歌手版。"
+        },
+        "clock": {
+          "reference": "IvU7y72DWeQ 音频（YouTube Music 原曲）",
+          "method": "4 秒窗口、2 秒步长归一化互相关；剪口用 50 ms 窗口逐点相关",
+          "segments": [
+            {
+              "gameSeconds": [
+                10,
+                82.15
+              ],
+              "sourceMinusGame": -9.0,
+              "correlation": "0.99–1.00"
+            },
+            {
+              "gameSeconds": [
+                82.2,
+                110
+              ],
+              "sourceMinusGame": 101.638,
+              "correlation": "0.97–0.99"
+            }
+          ],
+          "authorMv": "cWWrWLTQyE8 = 原曲 + 1.687 秒（−10.687 / +99.951 两段同形）",
+          "cut": "游戏 82.2 秒处从原曲 73.2 秒接到 183.84 秒（最后一句「どこまでも迷っていいから」的长音「ら」跨剪口，接上全曲末句的同一长音）。"
+        },
+        "rowMap": [
+          {
+            "line": 0,
+            "krcRows": [
+              0,
+              1
+            ]
+          },
+          {
+            "line": 1,
+            "krcRows": [
+              2,
+              3
+            ]
+          },
+          {
+            "line": 2,
+            "krcRows": [
+              4,
+              5
+            ]
+          },
+          {
+            "line": 3,
+            "krcRows": [
+              6
+            ]
+          },
+          {
+            "line": 4,
+            "krcRows": [
+              7,
+              8
+            ]
+          },
+          {
+            "line": 5,
+            "krcRows": [
+              9
+            ]
+          },
+          {
+            "line": 6,
+            "krcRows": [
+              10,
+              11
+            ]
+          },
+          {
+            "line": 7,
+            "krcRows": [
+              12,
+              13
+            ]
+          },
+          {
+            "line": 8,
+            "krcRows": [
+              14,
+              15
+            ]
+          },
+          {
+            "line": 9,
+            "krcRows": [
+              16
+            ]
+          },
+          {
+            "line": 10,
+            "krcRows": [
+              17
+            ]
+          }
+        ],
+        "spliceNote": "第 10 行末字「ら」起点取 KRC 第 17 行（游戏 81.713 秒），终点取第 44 行同字终点映射后的 83.963 秒。",
+        "onsetCheck": "htdemucs（4.0.1，维护服务器 CPU）分离实装人声，逐句画 10 ms 包络对照：多数句首与起声相差 0.15 秒内。第 5 行「今」比起声早约 0.4 秒、第 10 行「ど」早约 0.33 秒（KRC 首字含前导），第 0 行晚约 0.13 秒。未改 KRC 时间，列为待复核。",
+        "notAdded": [
+          {
+            "text": "中文译文",
+            "reason": "无人工译文来源；B 站仅 AI 字幕。"
+          },
+          {
+            "text": "注音",
+            "reason": "作者未公开读音，未加注音。"
+          }
+        ]
+      },
+      "nextStep": "已有逐字；待游戏上线后复核 MoeSekai／Sekaipedia 的文字、译文与注音，以及第 0、5、10 行句首。"
+    }
+  ]
+}
