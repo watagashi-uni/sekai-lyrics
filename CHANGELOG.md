@@ -2,6 +2,10 @@
 
 记录歌词、译文、注音、分唱和时间轴的修正，新的在前。当前统计见 [README](README.md)。逐曲来源见各曲 `sources.json` 与 [来源与检索历史清单](reports/source-history-audit.csv)。[Excel 覆盖清单](reports/lyrics-coverage.xlsx) 在「说明与统计」标注生成时间和播放数据提交。
 
+## 2026-12-21
+
+- 收录《キラー（REMIX）》（778，初音ミク），共 48 行双语歌词、392 个逐字／逐词单元。日文、雪莹ちゃん的译文、注音和罗马音取自原版《キラー》（474）的完整版，按混音剪辑补入桥段和重复采样。未取得可用的平台滚动歌词，时间按游戏人声的音素与频谱标注。两遍副歌分别对齐，波形核对了 8 次完整的「キラーチューン」唱句。短喊声与切片处的边界为估计值，零碎的循环音节未单独列行。[检索与对齐记录](reports/word-timing-search/2026-12-21-0778-killer-remix.json)
+
 ## 2026-12-13
 
 - 整理工作区，播放数据（`lyrics/*/lyrics.json`、独立 LRC、`game.bilingual.json` 与 `playback/`）逐字节不变：删除早期自用的 Excel 覆盖清单及其生成脚本、2026-11 合并时期的一次性脚本和 `deploy/`；`reports/` 根部的历史快照移入 `reports/archive/`，合并时期的说明移到 [docs/merge-2026-11.md](docs/merge-2026-11.md)；`source-history-audit.json` 的 `searchBatches` 改为只存批次引用（约 36 MB → 8.5 MB）。
