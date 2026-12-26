@@ -1,0 +1,1306 @@
+{
+  "date": "2026-12-26",
+  "masterDataVersion": "7.2.0.40",
+  "scope": "日服两首新曲。核对原文、译文、注音、演唱者和游戏唱段，按各自实装人声标注时间。",
+  "rowIndex": "zero_based",
+  "songs": [
+    {
+      "musicId": 827,
+      "title": "まるで二重振り子のセカイ！",
+      "wordTimingSearch": true,
+      "gameRecordings": [
+        {
+          "vocalId": 1871,
+          "type": "original_song",
+          "assetbundle": "vs_0827_01",
+          "performers": [
+            "初音ミク"
+          ],
+          "publishedAt": 1798264800000
+        }
+      ],
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP 7.2.0.40 musics / musicVocals / gameCharacters，musicId=827，vocalId=1871。按资源名读取长版和 MASTER 谱面。",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "title": "まるで二重振り子のセカイ！",
+              "artists": [
+                "初音ミク"
+              ],
+              "pulled": true,
+              "access": "local_game_library",
+              "hasLyricWordUnits": false,
+              "id": "vs_0827_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0827_01/vs_0827_01.mp3",
+              "format": "MP3",
+              "sha256": "e7e008ce8d8640a9548cc2611edf31a7e4f1747360b54e4c211fce51c2658a96",
+              "decision": "adopted_acoustic_timing",
+              "reason": "本地游戏资源库的日服实装录音。时间从解码起点算起，保留前置空白。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！",
+              "artists": [
+                "初音ミク"
+              ],
+              "pulled": true,
+              "access": "local_game_library",
+              "hasLyricWordUnits": false,
+              "id": "0827_01/master",
+              "source_url": "https://assets.unipjsk.com/startapp/music/music_score/0827_01/master",
+              "format": "SUS",
+              "sha256": "9a5dced400a1a9deefa657cf9c3cc8363984d9815c014a2f1de48b508c9fbc32",
+              "decision": "tempo_check",
+              "reason": "核对 273.15 → 240 → 273.15 的速度变化。谱面只用于对照段落与节奏，未据此分配词点。"
+            }
+          ]
+        },
+        "moesekai": {
+          "queries": [
+            {
+              "query": "music_827.json",
+              "status": "empty",
+              "note": "本地 MoeSekai 缓存未命中。"
+            },
+            {
+              "query": "musicId=827",
+              "url": "https://translation.exmeaning.com/files/translation/lyrics/music_827.json",
+              "status": "empty",
+              "httpStatus": 404,
+              "note": "该曲 JSON 本次返回 404，未取得原项目条目。"
+            }
+          ],
+          "fetched": []
+        },
+        "sekaipedia": {
+          "queries": [
+            {
+              "query": "List of songs",
+              "url": "https://www.sekaipedia.org/wiki/List_of_songs",
+              "status": "http_error",
+              "httpStatus": 403,
+              "note": "HTTP 403，未能读取页面。不能据此判定页面或歌词是否存在。"
+            },
+            {
+              "query": "Marude_Nijuu_Furiko_no_Sekai!",
+              "url": "https://www.sekaipedia.org/wiki/Marude_Nijuu_Furiko_no_Sekai!",
+              "status": "http_error",
+              "httpStatus": 403,
+              "note": "HTTP 403，未能读取页面。不能据此判定页面或歌词是否存在。"
+            }
+          ],
+          "fetched": []
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "二重振り子 霧四面体",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "まるで二重振り子のセカイ",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "霧四面体",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [],
+          "note": "Smartbox 单曲栏为空，未取得可拉取的歌曲 ID。未拉取 QQ 歌词。"
+        },
+        "netease": {
+          "queries": [
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "ok",
+              "httpStatus": 200,
+              "limit": 20,
+              "returned": 1,
+              "hits": [
+                {
+                  "id": "3367282623",
+                  "title": "まるで二重振り子のセカイ！ (feat. 初音ミク)",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ],
+                  "durationSeconds": 138.375
+                }
+              ]
+            },
+            {
+              "query": "二重振り子 霧四面体",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "ok",
+              "httpStatus": 200,
+              "limit": 20,
+              "returned": 1,
+              "hits": [
+                {
+                  "id": "3367282623",
+                  "title": "まるで二重振り子のセカイ！ (feat. 初音ミク)",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ],
+                  "durationSeconds": 138.375
+                }
+              ]
+            },
+            {
+              "query": "まるで二重振り子のセカイ",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "ok",
+              "httpStatus": 200,
+              "limit": 20,
+              "returned": 1,
+              "hits": [
+                {
+                  "id": "3367282623",
+                  "title": "まるで二重振り子のセカイ！ (feat. 初音ミク)",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ],
+                  "durationSeconds": 138.375
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "3367282623",
+              "title": "まるで二重振り子のセカイ！ (feat. 初音ミク)",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "durationSeconds": 138.375,
+              "source_url": "https://music.163.com/song?id=3367282623",
+              "pulled": true,
+              "format": "lrc",
+              "requests": [
+                {
+                  "query": "id=3367282623 lv=-1 tv=-1 kv=-1 rv=-1",
+                  "url": "https://music.163.com/api/song/lyric",
+                  "status": "ok",
+                  "httpStatus": 200,
+                  "sha256": "70e6deca5f3d974c20948e40033371f8e7a754aca199ded55f89f4c7be95e613",
+                  "code": 200,
+                  "lrcVersion": 3,
+                  "translationVersion": 4,
+                  "lyricLines": 39,
+                  "translationLines": 39
+                },
+                {
+                  "query": "id=3367282623 yv=0 lv=1 kv=1 tv=1 rv=1 ytv=1 yrv=1",
+                  "url": "https://music.163.com/api/song/lyric/v1",
+                  "status": "ok",
+                  "httpStatus": 200,
+                  "sha256": "70e6deca5f3d974c20948e40033371f8e7a754aca199ded55f89f4c7be95e613",
+                  "code": 200,
+                  "lrcVersion": 3,
+                  "translationVersion": 4,
+                  "lyricLines": 39,
+                  "translationLines": 39,
+                  "yrcPayloadReturned": false
+                },
+                {
+                  "query": "id=3367282623 yv=1 lv=1 kv=1 tv=1 rv=1 ytv=1 yrv=1",
+                  "url": "https://music.163.com/api/song/lyric/v1",
+                  "status": "ok",
+                  "httpStatus": 200,
+                  "sha256": "70e6deca5f3d974c20948e40033371f8e7a754aca199ded55f89f4c7be95e613",
+                  "code": 200,
+                  "lrcVersion": 3,
+                  "translationVersion": 4,
+                  "lyricLines": 39,
+                  "translationLines": 39,
+                  "yrcPayloadReturned": false
+                }
+              ],
+              "hasLyricWordUnits": false,
+              "yrcPayloadReturned": false,
+              "lyricContributor": "北极冫水",
+              "translationContributor": "Eternal_QAQ_",
+              "decision": "adopted_translation_and_checked_lines",
+              "reason": "原文 39 行与作者及 KARENT 完全一致。按同一 LRC 时间标签取 Eternal_QAQ_ 的 tlyric，按游戏人声重定时。两次 v1 请求均未返回 YRC，klyric 为空。LRC 用于定位唱段，未将发行版时间直接用作游戏时间。"
+            }
+          ]
+        },
+        "kugou": {
+          "queries": [
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "https://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "network_error",
+              "error": "SSLError",
+              "note": "歌曲检索 TLS 连接失败，随后改查 HTTP 入口。"
+            },
+            {
+              "query": "二重振り子 霧四面体",
+              "url": "https://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "network_error",
+              "error": "SSLError",
+              "note": "歌曲检索 TLS 连接失败，随后改查 HTTP 入口。"
+            },
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "ok",
+              "httpStatus": 200,
+              "returned": 1,
+              "hits": [
+                {
+                  "id": "9ecce1794b5630bcd2694648471a2a77",
+                  "title": "まるで二重振り子のセカイ！",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ],
+                  "durationSeconds": 138,
+                  "pulled": false,
+                  "reason": "仅使用歌曲哈希继续查歌词。"
+                }
+              ]
+            },
+            {
+              "query": "二重振り子 霧四面体",
+              "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "ok",
+              "httpStatus": 200,
+              "returned": 1,
+              "hits": [
+                {
+                  "id": "9ecce1794b5630bcd2694648471a2a77",
+                  "title": "まるで二重振り子のセカイ！",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ],
+                  "durationSeconds": 138,
+                  "pulled": false,
+                  "reason": "仅使用歌曲哈希继续查歌词。"
+                }
+              ]
+            },
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 0,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "二重振り子 霧四面体",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 0,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "まるで二重振り子のセカイ",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 0,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 138000,
+              "trackHash": "9ecce1794b5630bcd2694648471a2a77",
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "霧四面体 - まるで二重振り子のセカイ！",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 138000,
+              "trackHash": "9ecce1794b5630bcd2694648471a2a77",
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [],
+          "note": "歌词搜索未返回普通、UGC 或 AI 候选，未取得 KRC。歌曲检索中的哈希为目录元数据，未请求平台音频。"
+        },
+        "lrclib": {
+          "queries": [
+            {
+              "query": "まるで二重振り子のセカイ！",
+              "url": "https://lrclib.net/api/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "二重振り子 霧四面体",
+              "url": "https://lrclib.net/api/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "track_name=まるで二重振り子のセカイ！ artist_name=霧四面体",
+              "url": "https://lrclib.net/api/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": []
+        },
+        "amll_ttml_db": {
+          "queries": [
+            {
+              "query": "振り子のセカイ / 霧四面体",
+              "url": "https://raw.githubusercontent.com/amll-dev/amll-ttml-db/main/metadata/raw-lyrics-index.jsonl",
+              "status": "empty",
+              "httpStatus": 200,
+              "sha256": "cf4b6fda4978c22a7488e29202195518af1a2e26ae1623afa10a9d26c76e8d17",
+              "note": "main 索引 3540 行，未找到匹配条目。"
+            }
+          ],
+          "fetched": []
+        },
+        "web": {
+          "queries": [
+            {
+              "query": "\"まるで二重振り子のセカイ！\" 霧四面体 歌詞 作者 初音ミク",
+              "status": "ok",
+              "group": "并列检索，候选见 searchHits"
+            },
+            {
+              "query": "\"まるで二重振り子のセカイ\" 中文翻译 初音ミク",
+              "status": "ok",
+              "group": "并列检索，候选见 searchHits"
+            },
+            {
+              "query": "site:sekaipedia.org \"まるで二重振り子のセカイ！\" 827",
+              "status": "empty",
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [],
+          "searchHits": [
+            {
+              "title": "まるで二重振り子のセカイ！ / 初音ミク",
+              "url": "https://www.youtube.com/watch?v=cgtz26WQaoY",
+              "id": "cgtz26WQaoY",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！ | プロジェクトセカイ攻略Wiki",
+              "url": "https://pjsekai.com/?743f0f97ff=",
+              "id": "743f0f97ff",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！ - 初音ミク Wiki - atwiki（アットウィキ）",
+              "url": "https://w.atwiki.jp/hmiku/pages/71147.html",
+              "id": "71147",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": true,
+              "note": "已取文字页面，见本批次 text 下的记录。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！-  霧四面体 / 初音ミク【中文翻譯】",
+              "url": "https://www.youtube.com/watch?v=1SLXK2kOG04",
+              "id": "1SLXK2kOG04",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！ / 霧四面体 | KARENT",
+              "url": "https://karent.jp/album/5565",
+              "id": "5565",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": true,
+              "note": "已取文字页面，见本批次 text 下的记录。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！ (feat. 初音ミク)",
+              "url": "https://s.awa.fm/track/96f44f23ed17e038ed09",
+              "id": "96f44f23ed17e038ed09",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "Project SEKAI 新曲公告",
+              "url": "https://www.sega.jp/topics/detail/261126_3/",
+              "id": "261126_3",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "歌詞 まるで二重振り子のセカイ！ - タイピングチューブ",
+              "url": "https://typing-tube.net/movie/show/70426",
+              "id": "70426",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": true,
+              "note": "已取文字页面，见本批次 text 下的记录。"
+            },
+            {
+              "title": "まるで二重振り子のセカイ！ - 霧四面体 feat. 初音ミク V6 (Original) - Vocaloid Database",
+              "url": "https://vocadb.net/Al/54000",
+              "id": "54000",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "霧四面体 feat. 初音ミクのまるで二重振り子のセカイ！からの楽曲まるで二重振り子のセカイ！をAmazon Musicで",
+              "url": "https://music.amazon.co.jp/tracks/B0GW87FSKN",
+              "id": "B0GW87FSKN",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "Ouça まるで二重振り子のセカイ！ – Single de 霧四面体, Hatsune Miku | Spotify",
+              "url": "https://open.spotify.com/intl-pt/album/2vYz6dKokO6Q3QgK5rVSUB",
+              "id": "2vYz6dKokO6Q3QgK5rVSUB",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            }
+          ]
+        },
+        "text": {
+          "queries": [
+            {
+              "query": "初音ミク Wiki 71147",
+              "url": "https://w.atwiki.jp/hmiku/pages/71147.html",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "71147",
+                  "title": "まるで二重振り子のセカイ！",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ]
+                }
+              ]
+            },
+            {
+              "query": "星の瓶詰め 520019296",
+              "url": "https://4coronagraph.seesaa.net/article/520019296.html",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "520019296",
+                  "title": "まるで二重振り子のセカイ！",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ]
+                }
+              ]
+            },
+            {
+              "query": "KARENT 5565",
+              "url": "https://karent.jp/album/5565",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "5565",
+                  "title": "まるで二重振り子のセカイ！",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ]
+                }
+              ]
+            },
+            {
+              "query": "Typing Tube 70426",
+              "url": "https://typing-tube.net/movie/show/70426",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "70426",
+                  "title": "まるで二重振り子のセカイ！",
+                  "artists": [
+                    "霧四面体",
+                    "初音ミク"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "71147",
+              "title": "まるで二重振り子のセカイ！",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "provider": "初音ミク Wiki",
+              "source_url": "https://w.atwiki.jp/hmiku/pages/71147.html",
+              "sha256": "c1abe37ffd8b249165a0f5b297568da4cd4f51629370e234eedaa4ac9f28a3b4",
+              "format": "HTML",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "source_lookup",
+              "reason": "定位霧四面体的作者文章。"
+            },
+            {
+              "id": "520019296",
+              "title": "まるで二重振り子のセカイ！",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "provider": "星の瓶詰め",
+              "source_url": "https://4coronagraph.seesaa.net/article/520019296.html",
+              "sha256": "131a7f98b843821fc754e10b0066b7e91dbd4233b095c93be69908550834cebc",
+              "format": "HTML",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "adopted_text",
+              "reason": "作者霧四面体文章中「歌詞」下 39 行，含分句、空格及标点。"
+            },
+            {
+              "id": "5565",
+              "title": "まるで二重振り子のセカイ！",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "provider": "KARENT",
+              "source_url": "https://karent.jp/album/5565",
+              "sha256": "75b152df40cd7ffa4d84329320069752f58e919eb9e917c5005dd108e34fcff8",
+              "format": "HTML",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "verified_text",
+              "reason": "专辑页歌曲 01 的 39 行与作者原词一致。"
+            },
+            {
+              "id": "70426",
+              "title": "まるで二重振り子のセカイ！",
+              "artists": [
+                "霧四面体",
+                "初音ミク"
+              ],
+              "provider": "Typing Tube",
+              "source_url": "https://typing-tube.net/movie/show/70426",
+              "sha256": "9ff2587b25d3fb5a0c6e02af781f3e30df007919ae0981c2695a9ab12ea01fe8",
+              "format": "HTML",
+              "pulled": true,
+              "hasLyricWordUnits": null,
+              "decision": "no_timing_in_page",
+              "reason": "只读取网页，可确认曲名和作者，未在页面取得可用歌词词点。"
+            }
+          ]
+        }
+      },
+      "status": "added_acoustic_word_timing",
+      "adopted": {
+        "timing": "游戏实装人声、音素与频谱复核",
+        "platformWordTiming": false,
+        "lines": 39,
+        "wordTimedLines": 39,
+        "wordUnits": 351,
+        "translationCredits": {
+          "translation": "Eternal_QAQ_"
+        },
+        "evidence": "reports/evidence/0827-2026-12-26-vocal-alignment.json",
+        "playbackSha256": "562da362c2725ee526ce5fef7faf92a6f3d0d7b673e1aea5dab0333a3f697cb8"
+      },
+      "nextStep": "已有实装人声标注。如取得同录音原生逐字，优先复核高速连唱和高音段。"
+    },
+    {
+      "musicId": 856,
+      "title": "BOSS",
+      "wordTimingSearch": true,
+      "gameRecordings": [
+        {
+          "vocalId": 1900,
+          "type": "original_song",
+          "assetbundle": "vs_0856_01",
+          "performers": [
+            "KAITO"
+          ],
+          "publishedAt": 1798524000000
+        }
+      ],
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP 7.2.0.40 musics / musicVocals / gameCharacters，musicId=856，vocalId=1900。按资源名读取长版和 MASTER 谱面。",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "title": "BOSS",
+              "artists": [
+                "KAITO"
+              ],
+              "pulled": true,
+              "access": "local_game_library",
+              "hasLyricWordUnits": false,
+              "id": "vs_0856_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0856_01/vs_0856_01.mp3",
+              "format": "MP3",
+              "sha256": "998732df7956b020c597300d75777fdb9bcb39c54425570e669c00831920f649",
+              "decision": "adopted_acoustic_timing",
+              "reason": "本地游戏资源库的日服实装录音。时间从解码起点算起，保留前置空白。"
+            },
+            {
+              "title": "BOSS",
+              "artists": [
+                "KAITO"
+              ],
+              "pulled": true,
+              "access": "local_game_library",
+              "hasLyricWordUnits": false,
+              "id": "0856_01/master",
+              "source_url": "https://assets.unipjsk.com/startapp/music/music_score/0856_01/master",
+              "format": "SUS",
+              "sha256": "61a5b8d971156bced017c3c37af0b190ca66a1b4c866b88450038e14620a4cb9",
+              "decision": "tempo_check",
+              "reason": "核对 BPM 150。谱面只用于对照段落与节奏，未据此分配词点。"
+            }
+          ]
+        },
+        "moesekai": {
+          "queries": [
+            {
+              "query": "music_856.json",
+              "status": "empty",
+              "note": "本地 MoeSekai 缓存未命中。"
+            },
+            {
+              "query": "musicId=856",
+              "url": "https://translation.exmeaning.com/files/translation/lyrics/music_856.json",
+              "status": "empty",
+              "httpStatus": 404,
+              "note": "该曲 JSON 本次返回 404，未取得原项目条目。"
+            }
+          ],
+          "fetched": []
+        },
+        "sekaipedia": {
+          "queries": [
+            {
+              "query": "List of songs",
+              "url": "https://www.sekaipedia.org/wiki/List_of_songs",
+              "status": "http_error",
+              "httpStatus": 403,
+              "note": "HTTP 403，未能读取页面。不能据此判定页面或歌词是否存在。"
+            },
+            {
+              "query": "BOSS",
+              "url": "https://www.sekaipedia.org/wiki/BOSS",
+              "status": "http_error",
+              "httpStatus": 403,
+              "note": "HTTP 403，未能读取页面。不能据此判定页面或歌词是否存在。"
+            }
+          ],
+          "fetched": []
+        },
+        "qqmusic": {
+          "queries": [
+            {
+              "query": "BOSS NIL",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS KAITO",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS NIL KAITO",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "NIL KAITO",
+              "url": "https://c.y.qq.com/splcloud/fcgi-bin/smartbox_new.fcg",
+              "status": "empty",
+              "httpStatus": 200,
+              "count": 0,
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [],
+          "note": "Smartbox 单曲栏为空，未取得可拉取的歌曲 ID。未拉取 QQ 歌词。"
+        },
+        "netease": {
+          "queries": [
+            {
+              "query": "BOSS NIL",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "ok",
+              "httpStatus": 200,
+              "limit": 20,
+              "returned": 20,
+              "hits": [
+                {
+                  "id": "2692580614",
+                  "title": "BOSS",
+                  "artists": [
+                    "NiL"
+                  ],
+                  "durationSeconds": 206.4
+                },
+                {
+                  "id": "545350352",
+                  "title": "BOSS",
+                  "artists": [
+                    "NCT U"
+                  ],
+                  "pulled": false,
+                  "reason": "同名他曲，非 NIL / KAITO 录音。"
+                }
+              ],
+              "note": "其余为其他作品或其他歌手的同名曲，未拉取。"
+            },
+            {
+              "query": "BOSS KAITO",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "ok",
+              "httpStatus": 200,
+              "limit": 20,
+              "returned": 20,
+              "hits": [
+                {
+                  "id": "2692580614",
+                  "title": "BOSS",
+                  "artists": [
+                    "NiL"
+                  ],
+                  "durationSeconds": 206.4
+                },
+                {
+                  "id": "545350352",
+                  "title": "BOSS",
+                  "artists": [
+                    "NCT U"
+                  ],
+                  "pulled": false,
+                  "reason": "同名他曲，非 NIL / KAITO 录音。"
+                }
+              ],
+              "note": "其余为其他作品或其他歌手的同名曲，未拉取。"
+            },
+            {
+              "query": "BOSS NIL KAITO",
+              "url": "https://music.163.com/api/cloudsearch/pc",
+              "status": "empty",
+              "httpStatus": 200,
+              "limit": 20,
+              "returned": 0,
+              "hits": [],
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "2692580614",
+              "title": "BOSS",
+              "artists": [
+                "NiL"
+              ],
+              "durationSeconds": 206.4,
+              "source_url": "https://music.163.com/song?id=2692580614",
+              "pulled": true,
+              "format": "lrc",
+              "requests": [
+                {
+                  "query": "id=2692580614 lv=-1 tv=-1 kv=-1 rv=-1",
+                  "url": "https://music.163.com/api/song/lyric",
+                  "status": "ok",
+                  "httpStatus": 200,
+                  "sha256": "36d2fa33d7536ffab60e5f8c2941ca6c4ab8097acb8234164ffeda5f035b95e5",
+                  "code": 200,
+                  "lrcVersion": 4,
+                  "translationVersion": 2,
+                  "lyricLines": 42,
+                  "translationLines": 42,
+                  "creditRowsExcluded": 2
+                },
+                {
+                  "query": "id=2692580614 yv=0 lv=1 kv=1 tv=1 rv=1 ytv=1 yrv=1",
+                  "url": "https://music.163.com/api/song/lyric/v1",
+                  "status": "ok",
+                  "httpStatus": 200,
+                  "sha256": "20eb25c6ce892ad4f86fae74cd62c9473c672fb88b1571c62e351d4a52ee0655",
+                  "code": 200,
+                  "lrcVersion": 4,
+                  "translationVersion": 2,
+                  "lyricLines": 42,
+                  "translationLines": 42,
+                  "yrcPayloadReturned": false
+                },
+                {
+                  "query": "id=2692580614 yv=1 lv=1 kv=1 tv=1 rv=1 ytv=1 yrv=1",
+                  "url": "https://music.163.com/api/song/lyric/v1",
+                  "status": "ok",
+                  "httpStatus": 200,
+                  "sha256": "20eb25c6ce892ad4f86fae74cd62c9473c672fb88b1571c62e351d4a52ee0655",
+                  "code": 200,
+                  "lrcVersion": 4,
+                  "translationVersion": 2,
+                  "lyricLines": 42,
+                  "translationLines": 42,
+                  "yrcPayloadReturned": false
+                }
+              ],
+              "hasLyricWordUnits": false,
+              "yrcPayloadReturned": false,
+              "lyricContributor": "Drowntus",
+              "translationContributor": null,
+              "decision": "checked_text_and_sections",
+              "reason": "逐句与作者说明转载核对，保留非空歌词第 0–14、38–41 行。普通译文未附译者，部分行省译或照录英文，本次另译。罗马音的「瞳」与实装不符。两次 v1 请求均未返回 YRC，klyric 为空。LRC 用于定位唱段，未将发行版时间直接用作游戏时间。"
+            }
+          ]
+        },
+        "kugou": {
+          "queries": [
+            {
+              "query": "BOSS NIL",
+              "url": "https://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "network_error",
+              "error": "SSLError",
+              "note": "歌曲检索 TLS 连接失败，随后改查 HTTP 入口。"
+            },
+            {
+              "query": "BOSS KAITO",
+              "url": "https://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "network_error",
+              "error": "SSLError",
+              "note": "歌曲检索 TLS 连接失败，随后改查 HTTP 入口。"
+            },
+            {
+              "query": "BOSS NIL",
+              "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "empty",
+              "httpStatus": 200,
+              "returned": 0,
+              "hits": [],
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS KAITO",
+              "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "ok",
+              "httpStatus": 200,
+              "returned": 20,
+              "hits": [
+                {
+                  "id": "c27ed8dc92e3011262f44027c11d5e9b",
+                  "title": "BOSS",
+                  "artists": [
+                    "NCT U"
+                  ],
+                  "durationSeconds": 210,
+                  "pulled": false,
+                  "reason": "同名他曲，歌手不符。"
+                },
+                {
+                  "id": "db68b51b9a904d7090cdb4eb08f8cdf1",
+                  "title": "BOSS",
+                  "artists": [
+                    "卓沅"
+                  ],
+                  "durationSeconds": 169,
+                  "pulled": false,
+                  "reason": "同名他曲，歌手不符。"
+                }
+              ],
+              "note": "其余为其他作品。"
+            },
+            {
+              "query": "BOSS NiL",
+              "url": "http://mobilecdn.kugou.com/api/v3/search/song",
+              "status": "empty",
+              "httpStatus": 200,
+              "returned": 0,
+              "hits": [],
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS NIL",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 0,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS KAITO",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 0,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS NIL KAITO",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 0,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "NIL - BOSS",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 206400,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 206400,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "NiL BOSS",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 206400,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS (feat. KAITO)",
+              "url": "https://lyrics.kugou.com/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "durationMs": 206400,
+              "trackHash": null,
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [],
+          "note": "歌词搜索未返回普通、UGC 或 AI 候选，未取得 KRC。歌曲检索中的哈希为目录元数据，未请求平台音频。"
+        },
+        "lrclib": {
+          "queries": [
+            {
+              "query": "BOSS NIL",
+              "url": "https://lrclib.net/api/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "note": "本次查询未返回候选。"
+            },
+            {
+              "query": "BOSS KAITO",
+              "url": "https://lrclib.net/api/search",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "36258903",
+                  "title": "JINSEI [人生,Our Life] / Miku, Rin, Len, Luka, MEIKO, KAITO \"Boss Rush\" by gcmstyle (Ann-MeltsP)",
+                  "artists": [
+                    "gcmstyle(アンメルツP) / Ann-MeltsP and 黎(クロイ)"
+                  ],
+                  "url": "https://lrclib.net/api/get/36258903",
+                  "pulled": true,
+                  "format": "lrc",
+                  "hasLyricWordUnits": false,
+                  "reason": "搜索响应自带逐句歌词，曲目为《人生》，非 NIL 的《BOSS》。"
+                }
+              ]
+            },
+            {
+              "query": "track_name=BOSS artist_name=NIL",
+              "url": "https://lrclib.net/api/search",
+              "status": "empty",
+              "httpStatus": 200,
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "36258903",
+              "title": "JINSEI [人生,Our Life] / Miku, Rin, Len, Luka, MEIKO, KAITO \"Boss Rush\" by gcmstyle (Ann-MeltsP)",
+              "artists": [
+                "gcmstyle(アンメルツP) / Ann-MeltsP and 黎(クロイ)"
+              ],
+              "url": "https://lrclib.net/api/get/36258903",
+              "pulled": true,
+              "format": "lrc",
+              "hasLyricWordUnits": false,
+              "reason": "搜索响应自带逐句歌词，曲目为《人生》，非 NIL 的《BOSS》。",
+              "decision": "different_song",
+              "access": "search_response"
+            }
+          ]
+        },
+        "amll_ttml_db": {
+          "queries": [
+            {
+              "query": "BOSS + (KAITO 或 NIL)，忽略大小写",
+              "url": "https://raw.githubusercontent.com/amll-dev/amll-ttml-db/main/metadata/raw-lyrics-index.jsonl",
+              "status": "empty",
+              "httpStatus": 200,
+              "sha256": "cf4b6fda4978c22a7488e29202195518af1a2e26ae1623afa10a9d26c76e8d17",
+              "note": "main 索引 3540 行，未找到匹配条目。"
+            }
+          ],
+          "fetched": []
+        },
+        "web": {
+          "queries": [
+            {
+              "query": "\"BOSS\" NIL KAITO 歌詞 作者 プロセカ",
+              "status": "ok",
+              "group": "并列检索，候选见 searchHits"
+            },
+            {
+              "query": "\"BOSS\" NIL KAITO 中文翻译",
+              "status": "ok",
+              "group": "并列检索，候选见 searchHits"
+            },
+            {
+              "query": "site:sekaipedia.org \"BOSS\" 856 KAITO NIL sekaipedia",
+              "status": "empty",
+              "note": "本次查询未返回候选。"
+            }
+          ],
+          "fetched": [],
+          "searchHits": [
+            {
+              "title": "BOSS/KAITO",
+              "url": "https://www.youtube.com/watch?v=IQsWxIdNGRI",
+              "id": "IQsWxIdNGRI",
+              "artists": [
+                "NIL",
+                "KAITO"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            },
+            {
+              "title": "BOSS - 初音ミク Wiki - atwiki（アットウィキ）",
+              "url": "https://w.atwiki.jp/hmiku/pages/74321.html",
+              "id": "74321",
+              "artists": [
+                "NIL",
+                "KAITO"
+              ],
+              "pulled": true,
+              "note": "已取文字页面，见本批次 text 下的记录。"
+            },
+            {
+              "title": "BOSS 歌詞 NIL feat. KAITO ふりがな付 - うたてん",
+              "url": "https://utaten.com/lyric/mi25030342/",
+              "id": "mi25030342",
+              "artists": [
+                "NIL",
+                "KAITO"
+              ],
+              "pulled": true,
+              "note": "已取文字页面，见本批次 text 下的记录。"
+            },
+            {
+              "title": "Project SEKAI 新曲公告",
+              "url": "https://www.gamespark.jp/release/prtimes/20261224/338724.html",
+              "id": "338724",
+              "artists": [
+                "NIL",
+                "KAITO"
+              ],
+              "pulled": false,
+              "note": "仅核对检索摘要，未另取正文、视频或录音。"
+            }
+          ]
+        },
+        "text": {
+          "queries": [
+            {
+              "query": "初音ミク Wiki 74321",
+              "url": "https://w.atwiki.jp/hmiku/pages/74321.html",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "74321",
+                  "title": "BOSS",
+                  "artists": [
+                    "NIL",
+                    "KAITO"
+                  ]
+                }
+              ]
+            },
+            {
+              "query": "UtaTen mi25030342",
+              "url": "https://utaten.com/lyric/mi25030342/",
+              "status": "ok",
+              "httpStatus": 200,
+              "hits": [
+                {
+                  "id": "mi25030342",
+                  "title": "BOSS",
+                  "artists": [
+                    "NIL",
+                    "KAITO"
+                  ]
+                }
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "74321",
+              "title": "BOSS",
+              "artists": [
+                "NIL",
+                "KAITO"
+              ],
+              "provider": "初音ミク Wiki",
+              "source_url": "https://w.atwiki.jp/hmiku/pages/74321.html",
+              "sha256": "30a0fb1f96ab96d2f51a90870b65b9a7cf221041de7e52e9e46274c6372def3a",
+              "format": "HTML",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "adopted_text",
+              "reason": "注明转录自 NIL 的视频说明。选用实装对应唱段，排除解释行，核对网易云 42 行原文。"
+            },
+            {
+              "id": "mi25030342",
+              "title": "BOSS",
+              "artists": [
+                "NIL",
+                "KAITO"
+              ],
+              "provider": "UtaTen",
+              "source_url": "https://utaten.com/lyric/mi25030342/",
+              "sha256": "a2e62d48af858988e200f958d99b24fe10d74c03f8aafe411918b50e8c9febcd",
+              "format": "HTML",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "decision": "adopted_ruby",
+              "reason": "仅取实装唱段的日文读音，复核「瞳」读作「め」。"
+            }
+          ]
+        }
+      },
+      "status": "added_acoustic_word_timing",
+      "adopted": {
+        "timing": "游戏实装人声、音素与频谱复核",
+        "platformWordTiming": false,
+        "lines": 19,
+        "wordTimedLines": 19,
+        "wordUnits": 141,
+        "translationCredits": {
+          "translation": "OpenAI Codex（AI 翻译）"
+        },
+        "evidence": "reports/evidence/0856-2026-12-26-vocal-alignment.json",
+        "playbackSha256": "84c281bd5d26cd5aeda1389dd5f113ff2af2fde4272c0231f155807ecda1bda8"
+      },
+      "nextStep": "已有实装人声标注。可用同录音原生逐字复核英语弱读，并在原项目补入译文后比对。"
+    }
+  ]
+}
