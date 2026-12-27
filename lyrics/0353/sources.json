@@ -401,14 +401,23 @@
       "assetbundle": "se_0353_01",
       "rows": [
         0,
+        14
+      ],
+      "note": "同版录音与游戏音频已做独立核对，同一行两次唱法跨游戏剪接，逐个对应原始位置。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json",
+      "previousPlaybackRows": [
+        0,
         14,
         28
       ],
-      "note": "同版录音与游戏音频已做独立核对，同一行两次唱法跨游戏剪接，逐个对应原始位置。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json"
+      "retiredWordTimingRows": [
+        28
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "446063258",
       "url": "https://y.qq.com/n/ryqq/songDetail/001Cjyp30DtUNt",
@@ -420,7 +429,13 @@
         27
       ],
       "note": "同版录音与游戏音频已做独立核对，同一行两次唱法跨游戏剪接，逐个对应原始位置。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "retiredWordTimingRows": [
+        27
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同源行内补齐）",
@@ -462,6 +477,53 @@
       "license": null,
       "evidence": "reports/word-timing-search/2026-12-01-romaji.json",
       "note": "2026-12-01 人工罗马音输入的旧字形改与正文一致，或固定复核读音；见逐行记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0353_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0353_01/se_0353_01.mp3",
+      "license": null,
+      "vocalId": 861,
+      "assetbundle": "se_0353_01",
+      "audioSha256": "65653fc92cc3130ffdbe19c724eb642b626ca27eb485c60736337939e0e48d57",
+      "date": "2026-12-28",
+      "playbackRows": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "retimedRows": [
+        26,
+        27,
+        28
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-23.json",
+      "note": "同一段演唱在现有播放数据里出现了两份全长歌词，只在前一份保留首字、后一份保留其余字。依实装和独立稿实际两段分句，恢复两组各自的歌词、译文、注音及时间，两种其他分唱均保留原歌唱者。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ae3969e65a139990130314dee453c56fcc5689c7",
+        "retiredWordTimingRows": [
+          26,
+          27,
+          28
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "446063258",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "playbackRows": [
+        27,
+        28
+      ],
+      "note": "第 32、33 及 60、61 条复核切句。独立稿和实装使用一致的句序，实际字点取自当前音频。"
     }
   ]
 }

@@ -117,7 +117,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "580084841",
       "url": "https://y.qq.com/n/ryqq/songDetail/0027fP3V0GyRkR",
@@ -130,7 +130,13 @@
       "rows": [
         25
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "retiredWordTimingRows": [
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -199,6 +205,36 @@
       "wordUnits": 10,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0367-first-overlapping-reply.json",
       "note": "同录音的 ASS 将尾段第一遍应答单独标于 2:21.210，与上一句长音重叠。译回游戏后约 147.833 秒；原唱的独立「ゆっくり」音符轨也在这一拍附近。重新绑定此前落在中间空档的显示行，保留上一句及后两遍的原生词点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0367_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0367_01/se_0367_01.mp3",
+      "license": null,
+      "vocalId": 899,
+      "assetbundle": "se_0367_01",
+      "audioSha256": "e8e6be631b188a31fca47f79aaea01487c52a139b394fa5376603e66365bf4af",
+      "date": "2026-12-28",
+      "playbackRows": [
+        24,
+        25
+      ],
+      "retimedRows": [
+        24,
+        25
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-23.json",
+      "note": "旧轴把前句词尾和后一句挤在了一起，后一行首字早于实唱。核对这一组实唱的末尾动词和下一句主语，并按实际尾音收束。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ae3969e65a139990130314dee453c56fcc5689c7",
+        "retiredWordTimingRows": [
+          24,
+          25
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

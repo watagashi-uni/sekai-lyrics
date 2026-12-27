@@ -97,12 +97,24 @@
         17,
         24,
         27,
-        28,
         31,
         40
       ],
       "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-publisher-lyric-variants.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-publisher-lyric-variants.json",
+      "previousPlaybackRows": [
+        17,
+        24,
+        27,
+        28,
+        31,
+        40
+      ],
+      "retiredWordTimingRows": [
+        28
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同源行内补齐）",
@@ -162,6 +174,46 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0373_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0373_01/se_0373_01.mp3",
+      "license": null,
+      "vocalId": 1046,
+      "assetbundle": "se_0373_01",
+      "audioSha256": "3be7c09e01963ab24653d9bd67580acfc32761173adb355d2ea802141ed98e29",
+      "date": "2026-12-28",
+      "playbackRows": [
+        27,
+        28
+      ],
+      "retimedRows": [
+        28
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-23.json",
+      "note": "一行多出了与前后音不符的り，紧邻汉字的注音也有缺漏。以独立稿和实唱复核并恢复两句分开的显示区间。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ae3969e65a139990130314dee453c56fcc5689c7",
+        "retiredWordTimingRows": [
+          28
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "444059255",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "playbackRows": [
+        28
+      ],
+      "note": "第 31 条用于核对原词，当前人声提供音节时段。"
     }
   ]
 }

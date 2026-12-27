@@ -78,12 +78,21 @@
       "vocalId": 1400,
       "assetbundle": "se_0372_01",
       "rows": [
+        3
+      ],
+      "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json",
+      "previousPlaybackRows": [
         1,
         3,
         15
       ],
-      "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json"
+      "retiredWordTimingRows": [
+        1,
+        15
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -108,6 +117,107 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0372_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0372_01/se_0372_01.mp3",
+      "license": null,
+      "vocalId": 1400,
+      "assetbundle": "se_0372_01",
+      "audioSha256": "9d7c7730318c17183ef551c6a6f64d444572397f672081cf5af90e9d3e18e90c",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "retimedRows": [
+        1,
+        15
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-23.json",
+      "note": "两处正文混入注音，第一处的相邻汉字读音也错位，第二处漏了句首实唱。按声音和独立稿订正这两句，余下 17 行据 186 个实唱位置校准原轴，后移 294 毫秒。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ae3969e65a139990130314dee453c56fcc5689c7",
+        "retiredWordTimingRows": [
+          1,
+          15
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原生逐字时间校准",
+      "provider": "QQ音乐",
+      "recordId": "583425361",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18
+      ],
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "gameCorrectionMs": 294,
+      "note": "原有单元的相对位置及内部停顿不动，按本段实唱的中位差校准原映射。"
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "583425361",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "playbackRows": [
+        1,
+        15
+      ],
+      "note": "第 4、33 条核对原始字形及词序，时点依游戏各处实际发声重新测量。"
+    },
+    {
+      "usage": "重复注音及译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0372-text-and-reading",
+      "date": "2026-12-28",
+      "playbackRows": [
+        1,
+        15
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "note": "按原实装的语义消除第 1 行旧译中重复的动词。第 15 行保留原译。"
     }
   ]
 }

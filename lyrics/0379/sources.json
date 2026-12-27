@@ -101,7 +101,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "433060737",
       "url": "https://y.qq.com/n/ryqq/songDetail/004YhKSm3yWzb6",
@@ -113,7 +113,13 @@
         4
       ],
       "note": "原生源时钟按当前同一唱段的多个起止点分别校准。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "retiredWordTimingRows": [
+        4
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原唱卡拉 OK 高亮起点）",
@@ -147,6 +153,33 @@
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-zunda-karaoke.json",
       "note": "同原唱录音的游戏时间为视频 PTS 加 7.968438 秒。根据画面实际高亮取词组的出现时点。原生资料在此作为起点使用，结束时间不作推算。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0379_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0379_01/vs_0379_01.mp3",
+      "license": null,
+      "vocalId": 917,
+      "assetbundle": "vs_0379_01",
+      "audioSha256": "c0e28439b666666061021f9442a58f8532544352321de446afc43f28cf18d7db",
+      "date": "2026-12-28",
+      "playbackRows": [
+        4
+      ],
+      "retimedRows": [
+        4
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-23.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-23.json",
+      "note": "第一组应答在原逐字记录中只有开头的短呼准确落到本处，余下的七音按这次游戏录音的连续起声补上。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ae3969e65a139990130314dee453c56fcc5689c7",
+        "retiredWordTimingRows": [
+          4
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
