@@ -3,6 +3,7 @@
 Run: uv run --no-project --with Janome==0.5.0 python scripts/test-reviewed-readings.py
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -22,26 +23,87 @@ def write(path, value):
 
 short = read(ROOT / 'lyrics/0131/lyrics.json')
 full = read(ROOT / 'lyrics/0388/lyrics.json')
-assert not full.get('wordLines') and all(not r.get('words') for r in short['lines'])
-assert short['lines'][0]['start'] == 38.46
-assert short['lines'][-1]['end'] == 156.46
 assert short['credits']['translation'] == '雪莹ちゃん'
 assert full['credits']['translation'] == '2884omgpy'
-assert len(short['lines']) == 23 and len(full['lineTimings']) == 30
-for s, f in zip(short['lines'], full['lineTimings'][7:]):
+
+# Preserve the historical line-only review independently of the live vocal timing.
+history = read(ROOT / 'reports/archive/gekishou-source-review.json')
+original_short = history['songs']['131']['groups']
+original_full = history['songs']['388']['groups']
+assert original_short[0]['start'] == 38.46
+assert original_short[-1]['end'] == 156.46
+assert original_full[1]['end'] == 66.06 and original_full[2]['start'] == 75.76
+assert original_full[6]['end'] == 123.86 and original_full[7]['start'] == 177.66
+assert len(original_short) == len(short['lines']) == 23
+assert len(original_full) == len(full['wordLines']) == 30
+assert not full.get('lineTimings')
+
+
+def same_recording(s, f):
+    for key in ('start', 'end'):
+        assert round(f[key] * 1000) - round(s[key] * 1000) == 139200
+
+
+for s, f in zip(original_short, original_full[7:]):
+    same_recording(s, f)
+for s, f in zip(short['lines'], full['wordLines'][7:]):
     assert s['text'] == f['text']
-    assert abs(f['start'] - s['start'] - 139.2) < 1e-6
-    assert abs(f['end'] - s['end'] - 139.2) < 1e-6
-assert full['lineTimings'][1]['end'] == 66.06
-assert full['lineTimings'][2]['start'] == 75.76
-assert full['lineTimings'][6]['end'] == 123.86
-assert full['lineTimings'][7]['start'] == 177.66
+    same_recording(s, f)
+    assert len(s['words']) == len(f['words']) > 0
+    for a, b in zip(s['words'], f['words']):
+        assert (a['from'], a['to']) == (b['from'], b['to'])
+        same_recording(a, b)
+
+assert short['lines'][0]['start'] == 38.64
+assert short['lines'][-1]['end'] == 154.25
+assert full['wordLines'][2]['start'] == 75.865
+assert full['wordLines'][7]['start'] == 177.84
+for mid, rows in [('0131', short['lines']), ('0388', full['wordLines'])]:
+    bilingual = read(ROOT / 'lyrics' / mid / 'game.bilingual.json')['lines']
+    assert len(bilingual) == len(rows)
+    for row, displayed in zip(rows, bilingual):
+        assert row['start'] == row['words'][0]['start'] == displayed['start']
+        assert row['end'] == row['words'][-1]['end'] == displayed['end']
+        assert row['words'] == displayed['words']
+    sources = read(ROOT / 'lyrics' / mid / 'sources.json')['sources']
+    retired = [s for s in sources if str(s.get('recordId')) == '1162274']
+    assert retired and all(s['usage'].startswith('历史') for s in retired)
+
+for key in ('lrc', 'translationLrc'):
+    clear = re.findall(r'^\[(\d+):(\d+)\.(\d{3})\]$', full[key], flags=re.MULTILINE)
+    clear_ms = [int(m) * 60000 + int(s) * 1000 + int(ms) for m, s, ms in clear]
+    assert clear_ms == [65785, 123900, 293450]
+    assert clear_ms == [round(full['wordLines'][j]['end'] * 1000) for j in (1, 6, 29)]
 
 with tempfile.TemporaryDirectory(prefix='reviewed-readings-') as directory:
     fixture = Path(directory)
     (fixture / 'scripts').mkdir()
     for name in ['add-furigana.mjs', 'add-romaji.py', 'merge_common.py']:
         shutil.copy2(ROOT / 'scripts' / name, fixture / 'scripts' / name)
+    # A romaji-only review must leave both stored readings intact across a minute boundary.
+    sample = fixture / 'lyrics' / '0000'
+    sample.mkdir(parents=True)
+    ruby = [
+        {'cueStart': t, 'text': '今', 'ruby': [{'from': 0, 'to': 1, 'reading': reading}]}
+        for t, reading in [(114.23, 'いま'), (114.231, 'こん')]
+    ]
+    mountain = {'from': 0, 'to': 1, 'reading': 'やま'}
+    river = {'from': 1, 'to': 2, 'reading': 'かわ'}
+    write(sample / 'lyrics.json', {
+        'musicId': 0, 'format': 'lrc', 'duration': 120,
+        'lrc': '[01:54.230]今\n[01:54.231]今\n[01:56.204]山川\n',
+        'rubyLines': ruby + [
+            {'cueStart': 116.204, 'text': '山川', 'ruby': [mountain]},
+            {'cueStart': 116.20400000000001, 'text': '山川', 'ruby': [river]},
+        ],
+    })
+    write(sample / 'game.bilingual.json', {'lines': []})
+    write(sample / 'readings.reviewed.json', {'lines': [{'text': '今', 'romaji': 'ima'}]})
+    subprocess.run(['node', str(fixture / 'scripts/add-furigana.mjs'), '--only', '0'], check=True)
+    generated = read(sample / 'lyrics.json')['rubyLines']
+    assert generated[:2] == ruby
+    assert len(generated) == 3 and generated[2]['ruby'] == [mountain, river]
+    shutil.rmtree(sample)
     expected = {}
     for mid in ['0131', '0388']:
         folder = fixture / 'lyrics' / mid

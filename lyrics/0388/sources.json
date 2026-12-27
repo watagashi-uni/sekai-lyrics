@@ -19,12 +19,14 @@
       "note": "2018 重制版译文，按日文文字与行时间对应，署名 2884omgpy。"
     },
     {
-      "usage": "游戏时间轴核对",
+      "usage": "历史游戏时间轴核对",
       "provider": "作者发布原曲",
       "recordId": "MFEaIgMkR_0",
       "url": "https://www.youtube.com/watch?v=MFEaIgMkR_0",
       "license": null,
-      "note": "作者 2018 重制版与游戏完整版同轨，另核对短版到长版的重叠段。"
+      "note": "作者 2018 重制版与游戏完整版同轨，另核对短版到长版的重叠段。",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "ふりがな",
@@ -45,12 +47,14 @@
       "note": "APPEND/Full Version (upstream page override); exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐句时间轴",
+      "usage": "历史逐句时间轴",
       "provider": "Typing Tube",
       "recordId": "30166",
       "url": "https://typing-tube.net/movie/show/30166",
       "license": null,
-      "note": "2018 Remake；官方视频时间 +8.36 秒映射到本游戏音频。没有逐字时间。详见 reports/archive/gekishou-source-review.json。"
+      "note": "2018 Remake；官方视频时间 +8.36 秒映射到本游戏音频。没有逐字时间。详见 reports/archive/gekishou-source-review.json。",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "当て字读音复核",
@@ -58,6 +62,62 @@
       "url": "https://utaten.com/lyric/jb51012507/",
       "license": null,
       "note": "仅修正仓库既有歌词的读音；整段当て字作为一个 ruby span。readings.reviewed.json 保证重跑不被普通词典读音覆盖。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0388_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0388_01/vs_0388_01.mp3",
+      "license": null,
+      "vocalId": 926,
+      "vocalType": "virtual_singer",
+      "artists": [
+        "初音ミク"
+      ],
+      "audioSha256": "daa081b90c4b5c57641265d9ea2f6c7ffe4cf5c04ca66927f2c3223bc463017a",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-vocals-11.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。 两个独立剪辑的共同唱段由实装波形互相关核验，长版 0388 比短版 0131 晚 139.2 秒。沿用专用读音，QQ 1162274 继续停用。 双语文件按本曲已有的独立日文、中文译文与复核注音生成，未添加分唱。",
+      "matchingMusicId": 131,
+      "matchingVocalId": 241,
+      "matchingAudioSha256": "b83442ff76b6cd9ee8c48cd4a29fa44c38870100a613b22afec894d6ef81eb54",
+      "matchingRows": [
+        7,
+        29
+      ]
     }
   ]
 }

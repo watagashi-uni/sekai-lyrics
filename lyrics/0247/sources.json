@@ -27,28 +27,117 @@
       "note": "renditions/vocaloid/version"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "已验证参考音源（平台未注明）",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "已保存来源标签，未记录可直接引用的链接"
+      "note": "已保存来源标签，未记录可直接引用的链接",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句尾校准：按默认音频 vs_0247_01（vocalId 618）的 htdemucs 人声轨，用 sekai_lyrics 的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票，句尾吸附人声静音）校准 12 行（LRC lineTimings）；15 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/end-calibration-2026-11.md）。时间含前置空白。逐行依据见 reports/archive/end-calibration-2026-11.json"
+      "note": "2026-11 句尾校准：按默认音频 vs_0247_01（vocalId 618）的 htdemucs 人声轨，用 sekai_lyrics 的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票，句尾吸附人声静音）校准 12 行（LRC lineTimings）；15 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/end-calibration-2026-11.md）。时间含前置空白。逐行依据见 reports/archive/end-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 vs_0247_01（vocalId 618）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；15 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 vs_0247_01（vocalId 618）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；15 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0247_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0247_01/vs_0247_01.mp3",
+      "license": null,
+      "vocalId": 618,
+      "vocalType": "original_song",
+      "artists": [
+        "GUMI"
+      ],
+      "audioSha256": "2d5db541426f2d66417fa2d20f857bc3e4d9d6cdf9e6468cb65d079f631535ca",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-vocals-11.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+    },
+    {
+      "usage": "补齐双语稿原唱词及同文译文",
+      "provider": "project_lyrics_review",
+      "recordId": "vs_0247_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0247_01/vs_0247_01.mp3",
+      "license": null,
+      "date": "2026-12-28",
+      "playbackRows": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "input": "lyrics/0247/game.lrc",
+      "evidence": "reports/evidence/2026-12-28-game-vocals-11.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "note": "复核游戏版第 18 至 29 行的六轮呼声。原独立稿在六轮之间保留文字，原双语稿只有末轮。按实装补齐前五轮，译文沿用歌曲本身相同文字的已有译文，每次唱词分别定位。"
+    },
+    {
+      "usage": "历史逐句时间轴（撤下的来源行）",
+      "provider": "网易云音乐",
+      "recordId": "500684396",
+      "url": "https://music.163.com/song?id=500684396",
+      "license": null,
+      "note": "旧 LRC 第 10 行的 COPY THAT,COPYCAT 属于被剪掉的一段，实装 44.504 秒从原曲 42.464 跳至 184.384。当前 44.48 秒前为上一行尾音，之后有明显静音，45.34 秒起已是下一句。后面的多次呼声逐次核对。",
+      "evidence": "reports/word-timing-search/2026-12-28-game-vocals-11.json",
+      "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0247/source-snapshot/source.lrc"
     }
   ]
 }

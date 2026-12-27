@@ -167,7 +167,10 @@ for (const folder of (await readdir(root)).filter(name => /^\d+$/.test(name))) {
     if (error.code === 'ENOENT') return null
     throw error
   })
-  const reviewed = new Map((reviewedFile ? JSON.parse(reviewedFile).lines : []).map(line => [line.text, line.ruby]))
+  // A review can supply romaji without overriding furigana.
+  const reviewed = new Map((reviewedFile ? JSON.parse(reviewedFile).lines : [])
+    .filter(line => Array.isArray(line.ruby))
+    .map(line => [line.text, line.ruby]))
   const source = await readFile(path.join(dir, 'game.bilingual.json'), 'utf8').catch(error => {
     if (error.code === 'ENOENT') return null
     throw error
@@ -194,13 +197,18 @@ for (const folder of (await readdir(root)).filter(name => /^\d+$/.test(name))) {
   const data = JSON.parse(original)
   let count = 0
   const lines = data.format === 'lrc' ? parseLrc(data.lrc, data.duration) : data.lines
-  // LRC readings are saved per cue and text, so a line whose text changed starts afresh.
-  const savedLrc = new Map((data.rubyLines || []).map(row => [`${row.cueStart}\n${row.text}`, row.ruby]))
   const rubyLines = []
   for (const line of lines) {
-    const saved = rebuild ? [] : savedRuby(data.format === 'lrc' ? savedLrc.get(`${line.start}\n${line.text}`) : line.ruby, line.text)
+    // Adding minutes can change the last binary digits (60 + 54.23 vs 114.23).
+    // Preserve the stored cue and require the same text, even for repeated lyrics.
+    const matches = data.format === 'lrc' ? (data.rubyLines || []).filter(row =>
+      row.text === line.text && Math.abs(row.cueStart - line.start) < 1e-9) : []
+    const stored = matches.find(row => row.cueStart === line.start) ?? matches[0]
+    const saved = rebuild ? [] : savedRuby(data.format === 'lrc' ? stored?.ruby : line.ruby, line.text)
     const ruby = reviewed.has(line.text) ? structuredClone(reviewed.get(line.text)) : saved.map(span => ({ ...span }))
     const fallback = reviewed.has(line.text) ? [] : [
+      // Some old exports have two rows for the same instant, each with partial readings.
+      ...(!rebuild && matches.length > 1 ? matches.flatMap(row => savedRuby(row.ruby, line.text)) : []),
       ...project(line, display),
       ...project(line, canonical),
       ...exactProjectRuby(line, readings),
@@ -211,7 +219,7 @@ for (const folder of (await readdir(root)).filter(name => /^\d+$/.test(name))) {
     }
     ruby.sort((a, b) => a.from - b.from)
     if (!ruby.length) continue
-    if (data.format === 'lrc') rubyLines.push({ cueStart: line.start, text: line.text, ruby })
+    if (data.format === 'lrc') rubyLines.push({ cueStart: stored?.cueStart ?? line.start, text: line.text, ruby })
     else line.ruby = ruby
     count++
     totals.readings += ruby.length
