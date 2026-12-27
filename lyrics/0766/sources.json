@@ -61,12 +61,124 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐句时间轴",
+      "usage": "历史逐句时间轴",
       "provider": "shinonomeenana/sekai_lyrics + game_audio_review",
       "url": "https://github.com/shinonomeenana/sekai_lyrics",
       "revision": "9c7d8dc9b519d2b3b6fcdb8f512b759dcd65a01b",
       "file": "timed/0766.json",
-      "note": "采用39行游戏版自动对齐候选，加8.1818秒还原游戏音频起点；htdemucs人声、独立Whisper识别与波形复核。第18行句尾由80.4898修正为73.70秒。保留全部原文、译文、注音、分唱；无逐字轴。详见 reports/archive/abnormality-timing-review.json。"
+      "note": "采用39行游戏版自动对齐候选，加8.1818秒还原游戏音频起点；htdemucs人声、独立Whisper识别与波形复核。第18行句尾由80.4898修正为73.70秒。保留全部原文、译文、注音、分唱；无逐字轴。详见 reports/archive/abnormality-timing-review.json。",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-05.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0766_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0766_01/se_0766_01.mp3",
+      "license": null,
+      "vocalId": 2088,
+      "vocalType": "sekai",
+      "artists": [
+        "鏡音リン",
+        "星乃一歌",
+        "天馬咲希",
+        "望月穂波",
+        "日野森志歩"
+      ],
+      "audioSha256": "f304eb45f8a6a74e0307a276dd7dc12148faf401cebfea109e15fe66ad42119a",
+      "date": "2026-12-27",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-05.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-05.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+    },
+    {
+      "usage": "数字读音复核",
+      "provider": "game_vocal_review",
+      "recordId": "se_0766_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0766_01/se_0766_01.mp3",
+      "license": null,
+      "vocalId": 2088,
+      "audioSha256": "f304eb45f8a6a74e0307a276dd7dc12148faf401cebfea109e15fe66ad42119a",
+      "date": "2026-12-27",
+      "playbackRows": [
+        18,
+        19
+      ],
+      "file": "lyrics/0766/readings.reviewed.json",
+      "evidence": "reports/evidence/2026-12-27-game-vocals-05.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-05.json",
+      "note": "「1人」按实际的 /hi to ri/ 连读，补入数字与汉字共同的范围。「0時」的数字按 /re i/ 注音。沿用原先罗马音。"
+    },
+    {
+      "usage": "共用游戏剪辑音素复核",
+      "provider": "game_vocal_review",
+      "recordId": "vs_0766_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0766_01/vs_0766_01.mp3",
+      "license": null,
+      "vocalId": 1323,
+      "audioSha256": "5c037b13cefa15edd90ebd373beffa04d2cfb9231949ca68111ead7077657e75",
+      "artists": [
+        "flower"
+      ],
+      "date": "2026-12-27",
+      "intervalsSec": [
+        [
+          51.8,
+          54.5
+        ],
+        [
+          113.7,
+          116.8
+        ],
+        [
+          130.3,
+          133.8
+        ]
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-05.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-05.json",
+      "note": "仅首个片段的 /w t sh o/ 可与参考录音互证，后两段缺乏可靠的音素峰，不据此改动参考演唱时间。"
     }
   ]
 }
