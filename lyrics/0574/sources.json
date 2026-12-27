@@ -88,20 +88,24 @@
       "note": "2026-11-14：セカイver.（vocalId 1568，se_0574_01）原来没有任何分唱，现作为附加版本补上。逐行分唱取自对方 raw_lyrics/0574.json 的 characterIds：对方 20 行与默认版本的 20 行逐行对应，其中 20 行文字一致（忽略空白），按行直接对应，不做行内拆分，不推测；附加版本沿用默认时间轴。时间轴核对：两版时长 105.2100／105.2100 s；全曲混音按 4 秒窗互相关，相关≥0.3 的 23 窗最佳偏移中位 +0.000 s（22 窗在 ±0.01 s 内；相关低于 0.3 的窗两版混音差别大，不计）；两版人声分离轨逐行包络互相关（相关≥0.5 的 20／20 行）最佳偏移中位 -0.010 s，20 行在 ±0.05 s 内。游戏音频取自 sekai_3dmv_dl 仓库 music_dl/acb，按 sekai_lyrics tools/audio_source.py 选精确人声 cue（stream 1）解码；其中 vs_0574_01、se_0574_01 本地原先没有，于 2026-11-14 按仓库 7.1.0.60 官方 iOS 目录补下（music/long/<asset>，校验 HTTP 长度与解密后的 UnityFS 头）。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句尾校准：按默认音频 vs_0574_01（vocalId 1131）的 htdemucs 人声轨，用 sekai_lyrics 的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票，句尾吸附人声静音）校准 1 行（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/end-calibration-2026-11.md）。时间含前置空白。逐行依据见 reports/archive/end-calibration-2026-11.json"
+      "note": "2026-11 句尾校准：按默认音频 vs_0574_01（vocalId 1131）的 htdemucs 人声轨，用 sekai_lyrics 的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票，句尾吸附人声静音）校准 1 行（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/end-calibration-2026-11.md）。时间含前置空白。逐行依据见 reports/archive/end-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-03.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 vs_0574_01（vocalId 1131）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 3 行起点、1 行句尾随下一句起点（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 vs_0574_01（vocalId 1131）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 3 行起点、1 行句尾随下一句起点（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-03.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "歌词分唱",
@@ -122,6 +126,73 @@
         18
       ],
       "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0574_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0574_01/vs_0574_01.mp3",
+      "license": null,
+      "vocalId": 1131,
+      "vocalType": "original_song",
+      "artists": [
+        "初音ミク",
+        "鏡音リン",
+        "巡音ルカ",
+        "MEIKO"
+      ],
+      "audioSha256": "67bdb8462c5e8d0e21eafe7b6eab3741382d8aa755216793fabdd0c4a7efcb99",
+      "date": "2026-12-27",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-03.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-03.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+    },
+    {
+      "usage": "共用游戏剪辑音素复核",
+      "provider": "game_vocal_review",
+      "recordId": "se_0574_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0574_01/se_0574_01.mp3",
+      "license": null,
+      "vocalId": 1568,
+      "audioSha256": "83650a98c14aa3f3c1608a8e1edf7e895a962d77b0fb4604794735fe35f201db",
+      "artists": [
+        "星乃一歌",
+        "天馬咲希",
+        "望月穂波",
+        "日野森志歩"
+      ],
+      "date": "2026-12-27",
+      "intervalsSec": [
+        [
+          81.15,
+          92.75
+        ]
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-03.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-03.json",
+      "note": "只复核共用游戏剪辑中指定位置的音素次序。采用时间仍以参考演唱为准，不更改分唱。"
     }
   ]
 }
