@@ -48,7 +48,12 @@
       "recordId": "423564266",
       "url": "https://y.qq.com/n/ryqq/songDetail/000ynY2p1tTEA2",
       "license": null,
-      "note": "qrc"
+      "note": "qrc",
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "时间轴",
@@ -56,7 +61,12 @@
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 0015_01（vocalId 17）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 0015_01（vocalId 17）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "罗马音",
@@ -190,7 +200,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-fragment-formatting.json"
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "423564266",
       "url": "https://y.qq.com/n/ryqq/songDetail/000ynY2p1tTEA2",
@@ -202,7 +212,13 @@
       ],
       "assetbundle": "0015_01",
       "note": "与当前默认演唱及音频时长一致的已存游戏版映射。按存档的逐字原生时间及输出文字对应，保留实际存在的单元和剪辑位置。显示字形为经确认的同读音时，对应原生完整词块。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生剪接唱次补齐）",
@@ -233,6 +249,26 @@
         8
       ],
       "note": "セカイ游戏版分页漏了这两句，取完整版分唱；实装人声在 53.6–60.8 秒持续演唱。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "0015_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/0015_01/0015_01.mp3",
+      "license": null,
+      "vocalId": 17,
+      "assetbundle": "0015_01",
+      "audioSha256": "b25a1245480730e0be7e2e491eb1940c2a849a654dc2ff60a2637e1c9be3b9ba",
+      "date": "2026-12-28",
+      "playbackRows": [
+        12
+      ],
+      "retimedRows": [
+        12
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-14.json",
+      "note": "两处独立稿的助词和游戏稿异写，复核当前游戏发音，双语稿分唱不变。按现有游戏文字补齐两声，并核对本句内其余起点。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
     }
   ]
 }

@@ -72,7 +72,15 @@
       "recordId": "340853046",
       "url": "https://y.qq.com/n/ryqq/songDetail/000rbfPh2azMdO",
       "license": null,
-      "note": "qrc"
+      "note": "qrc",
+      "retiredWordTimingRows": [
+        0,
+        5,
+        36,
+        37
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "时间轴",
@@ -80,7 +88,15 @@
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 0036_02（vocalId 34）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；3 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 0036_02（vocalId 34）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；3 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "retiredWordTimingRows": [
+        0,
+        5,
+        36,
+        37
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "罗马音",
@@ -102,6 +118,15 @@
       "vocalId": 34,
       "assetbundle": "0036_02",
       "rows": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "note": "同一正式发行的酷狗 KRC 103593006 与游戏录音经检查，并按 28 条同发行逐句校时。只采用各次实唱独立的原生拟声单元。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-low-native-seventh-miracle.json",
+      "previousPlaybackRows": [
         0,
         1,
         2,
@@ -112,8 +137,40 @@
         36,
         37
       ],
-      "note": "同一正式发行的酷狗 KRC 103593006 与游戏录音经检查，并按 28 条同发行逐句校时。只采用各次实唱独立的原生拟声单元。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-low-native-seventh-miracle.json"
+      "retiredWordTimingRows": [
+        0,
+        5,
+        36,
+        37
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "0036_02",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/0036_02/0036_02.mp3",
+      "license": null,
+      "vocalId": 34,
+      "assetbundle": "0036_02",
+      "audioSha256": "59b63ad48ca4004cfa86b956e1352f69ee21527e28862fd4f79109c4fbb0b053",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        5,
+        36,
+        37
+      ],
+      "retimedRows": [
+        0,
+        5,
+        36,
+        37
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-14.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-14.json",
+      "note": "开头和尾声的拟声均有明确的擦音入口。根据实装的声谱、促音和连续短发声逐处复核。起首或句末跨出旧单元的文字按本次唱段补全，拗音和长音随主音节。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
     }
   ]
 }
