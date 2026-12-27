@@ -35,20 +35,24 @@
       "note": "renditions/vocaloid/version"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "已验证参考音源（平台未注明）",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "已保存来源标签，未记录可直接引用的链接"
+      "note": "已保存来源标签，未记录可直接引用的链接",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-09.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 0044_01（vocalId 40）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；44 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 0044_01（vocalId 40）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；44 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-09.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "罗马音",
@@ -61,7 +65,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐句结束时间",
+      "usage": "历史逐句结束时间",
       "provider": "shinonomeenana/sekai_lyrics",
       "url": "https://github.com/shinonomeenana/sekai_lyrics",
       "license": null,
@@ -87,7 +91,9 @@
             97.96
           ]
         }
-      ]
+      ],
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-09.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -107,6 +113,106 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "evidence": "reports/word-timing-search/2026-12-01-romaji.json",
       "note": "2026-12-01 补上正文改正汉字后缺失的罗马音。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "0044_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/0044_01/0044_01.mp3",
+      "license": null,
+      "vocalId": 40,
+      "vocalType": "original_song",
+      "artists": [
+        "初音ミク"
+      ],
+      "audioSha256": "4d6ee05c367757e0b864913db739d9f16110e48a416acea05901a3155b692914",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-vocals-09.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-09.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+    },
+    {
+      "usage": "文字、读音与实装唱段核对",
+      "provider": "game_vocal_review",
+      "recordId": "0044_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/0044_01/0044_01.mp3",
+      "license": null,
+      "vocalId": 40,
+      "audioSha256": "4d6ee05c367757e0b864913db739d9f16110e48a416acea05901a3155b692914",
+      "date": "2026-12-28",
+      "playbackRows": [
+        1,
+        15,
+        18,
+        33,
+        36,
+        37,
+        43
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-vocals-09.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-09.json",
+      "note": "原双语稿漏了独立稿的第 36、37 行。按实际发声补入，行 36 沿用本曲其他同文译法，行 37 由本项目据日文补译。原译文署名不变。显示稿的同音写法统一到独立稿，补入对应注音。",
+      "file": "lyrics/0044/readings.reviewed.json"
+    },
+    {
+      "usage": "补译",
+      "provider": "project_translation",
+      "recordId": "0044-game-37",
+      "url": null,
+      "license": null,
+      "playbackRows": [
+        37
+      ],
+      "date": "2026-12-28",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-09.json",
+      "evidence": "reports/evidence/2026-12-28-game-vocals-09.json",
+      "note": "本次据项目已收的「強い気持ちは」补译为「这份强烈的心意」，与下一行合读。仅此行由项目补译。"
     }
   ]
 }
