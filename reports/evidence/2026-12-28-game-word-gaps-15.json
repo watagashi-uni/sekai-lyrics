@@ -1,0 +1,7803 @@
+{
+  "date": "2026-12-28",
+  "baseCommit": "683e7c297215f7528314b0e571765d9bf2c66d90",
+  "rowIndex": "zero_based",
+  "snapshot": "reports/word-timing-search/2026-12-28-game-incomplete-text.json",
+  "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-15.json",
+  "timeOrigin": "selected_game_recording_start_including_pre_roll",
+  "scope": "逐一核对未亮范围与实际发声。音频测点为毫秒精度的声学估计，尽量保留可验证的原生时间和原始空隙。多音连读不能可靠拆开时合为一个单元。同歌词的不同歌手共用时间。",
+  "unitColumns": [
+    "fromUtf16",
+    "toUtf16",
+    "startMs",
+    "endMs"
+  ],
+  "method": "以游戏混音、中置与侧向人声估计、频谱和音素识别作交叉检查。每一遍按该处原声独立定位。声学记录只列出部分置信度达到 0.4 的无提示峰，可能有误识别。其时间包含变速还原及原始游戏偏移，只辅助定位。词点按实际录音复核，未用平均切分。",
+  "peakColumns": [
+    "phoneOrLetter",
+    "ms"
+  ],
+  "songs": [
+    {
+      "musicId": 26,
+      "title": "劣等上等",
+      "vocalId": 27,
+      "assetbundle": "0026_01",
+      "inputSha256": "c4cba882dd65072fe2ce423ea0d1967cc30f862f2c7d773820596a28af75fb72",
+      "previousHashes": {
+        "lyrics.json": "5b8853d1f833ca4bef666aa1eb840d244a38dbea5682debdc7e0a6f6b6eb4d1b",
+        "game.lrc": "d4c8e7f0ecfde2997c3670ac055720f63936c97c00cdf1f954ea0789f706f455",
+        "game.enhanced.lrc": "3fd79349c62d23a3dda6b6fe8045bb585ab682f84bb53ac52c2ebbb47a02451f",
+        "game.zh-CN.lrc": "7415b638688ae602e5c448077b03ffc96002c797d346d202202283d77809f07e",
+        "game.bilingual.json": "0bf4bc0e7be4cf4641368d1cb79e937ad1b4acbf8844391c91a1215689ecfc58",
+        "sources.json": "2b4f81aff7449313a8a5710b2fe9696dee485bd454181743a6d401dd0e33a873"
+      },
+      "productHashes": {
+        "lyrics.json": "e2069d406992ae6b9aa419299afc829cf41ecee7bc57be239ca6ef9f212878f2",
+        "game.lrc": "1977223e8b880a26f54274d924483fc7737ee8df7f1e7329f1ee180271889a71",
+        "game.enhanced.lrc": "7a826048cfbb78023e57fecbcb14986e3ffa38fd26e448f21a217973dd0a2827",
+        "game.zh-CN.lrc": "7415b638688ae602e5c448077b03ffc96002c797d346d202202283d77809f07e",
+        "game.bilingual.json": "1dcc5d93aabd77e60f72e8fc4379dddd277e883ddda3936d3cc8068e504986e1",
+        "sources.json": "91b6784f5ab11f1b6c88d0c7a1ed2b82145a2e8beec35f9e248bf6c511d92ebf"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": null,
+          "rows": [
+            11
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "giga_author_stems",
+          "recordId": null,
+          "rows": [
+            11
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            11
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "provider": "game_audio_review",
+          "recordId": "0026-remap-2026-11-16",
+          "rows": [
+            11
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "provider": "QQ音乐",
+          "recordId": "357876360",
+          "rows": [
+            11
+          ]
+        }
+      ],
+      "review": "句后有另一位歌手的短应答。对照游戏混音、侧声道和两份人声估计，保留原日语的词时，补齐独立日文稿少写的括注。",
+      "before": {
+        "playbackLines": 29,
+        "wordTimedLines": 29,
+        "wordUnits": 272
+      },
+      "after": {
+        "playbackLines": 29,
+        "wordTimedLines": 29,
+        "wordUnits": 274
+      },
+      "rows": [
+        {
+          "row": 11,
+          "decision": "acoustic",
+          "reason": "先行长音在 38.30 秒附近中断，短送气后在 38.46 秒附近转入后半，声音至 38.94 秒附近回落。切分是声学估计，原稿英文不取自自由听写。",
+          "textSha256": "8f09946043db7f2b618de51eb85d7bc48fad64f1de77fac8ac79bca2aba229f2",
+          "previousDisplay": [
+            35.683678,
+            38.268801
+          ],
+          "displaySeconds": [
+            35.683678,
+            38.935
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              35684,
+              36164
+            ],
+            [
+              1,
+              2,
+              36164,
+              36340
+            ],
+            [
+              2,
+              3,
+              36340,
+              36552
+            ],
+            [
+              3,
+              4,
+              36552,
+              36688
+            ],
+            [
+              4,
+              5,
+              36688,
+              36992
+            ],
+            [
+              5,
+              6,
+              36992,
+              37124
+            ],
+            [
+              6,
+              7,
+              37124,
+              37260
+            ],
+            [
+              7,
+              8,
+              37260,
+              37392
+            ],
+            [
+              8,
+              9,
+              37392,
+              37495
+            ],
+            [
+              9,
+              10,
+              37495,
+              37598
+            ],
+            [
+              10,
+              11,
+              37598,
+              37752
+            ],
+            [
+              11,
+              12,
+              37752,
+              37814
+            ],
+            [
+              12,
+              13,
+              37814,
+              37978
+            ],
+            [
+              13,
+              14,
+              37978,
+              38028
+            ],
+            [
+              14,
+              15,
+              38028,
+              38269
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              35684,
+              36164
+            ],
+            [
+              1,
+              2,
+              36164,
+              36340
+            ],
+            [
+              2,
+              3,
+              36340,
+              36552
+            ],
+            [
+              3,
+              4,
+              36552,
+              36688
+            ],
+            [
+              4,
+              5,
+              36688,
+              36992
+            ],
+            [
+              5,
+              6,
+              36992,
+              37124
+            ],
+            [
+              6,
+              7,
+              37124,
+              37260
+            ],
+            [
+              7,
+              8,
+              37260,
+              37392
+            ],
+            [
+              8,
+              9,
+              37392,
+              37495
+            ],
+            [
+              9,
+              10,
+              37495,
+              37598
+            ],
+            [
+              10,
+              11,
+              37598,
+              37752
+            ],
+            [
+              11,
+              12,
+              37752,
+              37814
+            ],
+            [
+              12,
+              13,
+              37814,
+              37978
+            ],
+            [
+              13,
+              14,
+              37978,
+              38028
+            ],
+            [
+              14,
+              15,
+              38028,
+              38269
+            ],
+            [
+              17,
+              21,
+              38325,
+              38475
+            ],
+            [
+              22,
+              28,
+              38475,
+              38935
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              17,
+              21,
+              38325,
+              38475
+            ],
+            [
+              22,
+              28,
+              38475,
+              38935
+            ]
+          ],
+          "previousRanges": [
+            [
+              15,
+              29
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            34.745,
+            40.979
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.76,
+          "peaks": [
+            [
+              "k",
+              35876
+            ],
+            [
+              "a",
+              35906
+            ],
+            [
+              "m",
+              36256
+            ],
+            [
+              "i",
+              36286
+            ],
+            [
+              "k",
+              36438
+            ],
+            [
+              "e",
+              36454
+            ],
+            [
+              "b",
+              36621
+            ],
+            [
+              "u",
+              36636
+            ],
+            [
+              "k",
+              37001
+            ],
+            [
+              "a",
+              37031
+            ],
+            [
+              "o",
+              39083
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            34.745,
+            40.979
+          ],
+          "model": "Wav2Vec2",
+          "voice": "dem",
+          "rate": 0.81,
+          "peaks": [
+            [
+              "A",
+              36172
+            ],
+            [
+              "R",
+              36188
+            ],
+            [
+              "M",
+              36253
+            ],
+            [
+              "I",
+              36301
+            ],
+            [
+              "N",
+              36318
+            ],
+            [
+              "G",
+              36350
+            ],
+            [
+              "|",
+              36399
+            ],
+            [
+              "I",
+              36528
+            ],
+            [
+              "|",
+              36609
+            ],
+            [
+              "G",
+              36642
+            ],
+            [
+              "O",
+              36706
+            ],
+            [
+              "|",
+              36787
+            ],
+            [
+              "L",
+              36836
+            ],
+            [
+              "U",
+              36917
+            ],
+            [
+              "C",
+              36933
+            ],
+            [
+              "K",
+              36982
+            ],
+            [
+              "A",
+              37111
+            ],
+            [
+              "|",
+              37516
+            ],
+            [
+              "M",
+              37581
+            ],
+            [
+              "A",
+              37727
+            ],
+            [
+              "|",
+              37889
+            ],
+            [
+              "E",
+              38132
+            ],
+            [
+              "R",
+              38213
+            ],
+            [
+              "|",
+              38278
+            ],
+            [
+              "H",
+              38634
+            ],
+            [
+              "E",
+              38683
+            ],
+            [
+              "|",
+              38780
+            ],
+            [
+              "N",
+              38861
+            ],
+            [
+              "A",
+              38942
+            ],
+            [
+              "T",
+              39023
+            ],
+            [
+              "U",
+              39072
+            ],
+            [
+              "R",
+              39088
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            34.745,
+            40.979
+          ],
+          "model": "Wav2Vec2",
+          "voice": "demside",
+          "rate": 0.77,
+          "peaks": [
+            [
+              "H",
+              36134
+            ],
+            [
+              "|",
+              36457
+            ],
+            [
+              "I",
+              36550
+            ],
+            [
+              "M",
+              36565
+            ],
+            [
+              "|",
+              36642
+            ],
+            [
+              "H",
+              37012
+            ],
+            [
+              "Y",
+              37335
+            ],
+            [
+              "|",
+              37474
+            ],
+            [
+              "L",
+              37597
+            ],
+            [
+              "O",
+              37751
+            ],
+            [
+              "|",
+              37889
+            ],
+            [
+              "E",
+              38090
+            ],
+            [
+              "R",
+              38120
+            ],
+            [
+              "B",
+              38367
+            ],
+            [
+              "|",
+              38521
+            ],
+            [
+              "|",
+              38783
+            ],
+            [
+              "N",
+              38844
+            ],
+            [
+              "T",
+              38983
+            ],
+            [
+              "|",
+              39060
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            34.745,
+            40.979
+          ],
+          "model": "Wav2Vec2",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "N",
+              36229
+            ],
+            [
+              "N",
+              37812
+            ],
+            [
+              "E",
+              38139
+            ],
+            [
+              "E",
+              38173
+            ],
+            [
+              "R",
+              38225
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            34.745,
+            40.979
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.82,
+          "peaks": [
+            [
+              "a",
+              35708
+            ],
+            [
+              "k",
+              35872
+            ],
+            [
+              "a",
+              35905
+            ],
+            [
+              "m",
+              36250
+            ],
+            [
+              "i",
+              36282
+            ],
+            [
+              "k",
+              36446
+            ],
+            [
+              "e",
+              36479
+            ],
+            [
+              "b",
+              36627
+            ],
+            [
+              "u",
+              36660
+            ],
+            [
+              "k",
+              36807
+            ],
+            [
+              "a",
+              36840
+            ],
+            [
+              "k",
+              36988
+            ],
+            [
+              "a",
+              37020
+            ],
+            [
+              "r",
+              37201
+            ],
+            [
+              "i",
+              37234
+            ],
+            [
+              "d",
+              37398
+            ],
+            [
+              "e",
+              37430
+            ],
+            [
+              "m",
+              37578
+            ],
+            [
+              "a",
+              37611
+            ],
+            [
+              "N",
+              37791
+            ],
+            [
+              "e",
+              37972
+            ],
+            [
+              "k",
+              39070
+            ],
+            [
+              "o",
+              39103
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            35.889,
+            40.979
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "a",
+              35894
+            ],
+            [
+              "m",
+              36255
+            ],
+            [
+              "i",
+              36273
+            ],
+            [
+              "k",
+              36445
+            ],
+            [
+              "e",
+              36479
+            ],
+            [
+              "b",
+              36617
+            ],
+            [
+              "u",
+              36651
+            ],
+            [
+              "k",
+              36806
+            ],
+            [
+              "a",
+              36840
+            ],
+            [
+              "k",
+              36995
+            ],
+            [
+              "a",
+              37029
+            ],
+            [
+              "r",
+              37201
+            ],
+            [
+              "i",
+              37236
+            ],
+            [
+              "d",
+              37408
+            ],
+            [
+              "a",
+              37425
+            ],
+            [
+              "m",
+              37580
+            ],
+            [
+              "a",
+              37614
+            ],
+            [
+              "N",
+              37803
+            ],
+            [
+              "e",
+              37975
+            ],
+            [
+              "h",
+              39059
+            ],
+            [
+              "o",
+              39093
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            37.6,
+            39.26
+          ],
+          "model": "Wav2Vec2",
+          "voice": "bs",
+          "rate": 0.7,
+          "peaks": [
+            [
+              "O",
+              37731
+            ],
+            [
+              "N",
+              37773
+            ],
+            [
+              "E",
+              38109
+            ],
+            [
+              "R",
+              38165
+            ],
+            [
+              "|",
+              38305
+            ],
+            [
+              "E",
+              38557
+            ],
+            [
+              "|",
+              38893
+            ],
+            [
+              "C",
+              39047
+            ],
+            [
+              "A",
+              39117
+            ],
+            [
+              "L",
+              39131
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            37.6,
+            39.26
+          ],
+          "model": "Wav2Vec2",
+          "voice": "bs",
+          "rate": 0.87,
+          "peaks": [
+            [
+              "A",
+              37703
+            ],
+            [
+              "M",
+              37772
+            ],
+            [
+              "|",
+              37877
+            ],
+            [
+              "E",
+              38138
+            ],
+            [
+              "R",
+              38207
+            ],
+            [
+              "|",
+              38294
+            ],
+            [
+              "H",
+              38660
+            ],
+            [
+              "E",
+              38712
+            ],
+            [
+              "|",
+              38781
+            ],
+            [
+              "L",
+              38834
+            ],
+            [
+              "O",
+              38868
+            ],
+            [
+              "O",
+              38955
+            ],
+            [
+              "K",
+              38990
+            ],
+            [
+              "S",
+              39025
+            ],
+            [
+              "|",
+              39060
+            ],
+            [
+              "A",
+              39129
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            37.83,
+            39.47
+          ],
+          "model": "Wav2Vec2",
+          "voice": "right",
+          "rate": 0.84,
+          "peaks": [
+            [
+              "D",
+              37881
+            ],
+            [
+              "R",
+              37999
+            ],
+            [
+              "|",
+              38318
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            37.83,
+            39.47
+          ],
+          "model": "Wav2Vec2",
+          "voice": "side",
+          "rate": 0.7,
+          "peaks": [
+            [
+              "E",
+              38087
+            ],
+            [
+              "R",
+              38143
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 11,
+          "originalJapaneseRows": [
+            9
+          ],
+          "originalTranslationRows": [
+            11
+          ],
+          "cue": "[00:35.684]",
+          "priorJapanese": [
+            "高みの見物ばかりじゃつまんねぇ"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 77,
+      "title": "ワーワーワールド",
+      "vocalId": 108,
+      "assetbundle": "se_0077_01",
+      "inputSha256": "88db173faa6d5d5f0df7435e4c3cb592549562b8d4841d266f9e9a7bd45f7614",
+      "previousHashes": {
+        "lyrics.json": "04ada65a29f574ba7378ea5015a3fe3753a30d218c33228c474b77f863539beb",
+        "game.lrc": "46cb5d3ad9487033f2552046000f3bbc789aabf4f14d4c74f647d0a45cbd24f7",
+        "game.enhanced.lrc": "de31de7e37d817df052a747381061204b30b894484749e9e9304ef0cb2c76ebb",
+        "game.zh-CN.lrc": "83bc6e7c8abbd6d0587ec6808968ccdcb8e925f2b5c510f9eaeb2264ab0fdb77",
+        "game.bilingual.json": "26e8d5bbcea3402b56c71ecb96bfe2ce9000c37257d2e04057a1bf8c974d75d7",
+        "sources.json": "d37c25899d90614ba01e98cb39794a37257318005d056bbf8f8341f3f197fab5"
+      },
+      "productHashes": {
+        "lyrics.json": "aee9b993678ce4f3b7c4b802516973f532f473ca8d8b9954904132ac0d7a0a6f",
+        "game.lrc": "2b8ed6f9df1fe07fccae5228bf86724c591a6310f23e5c11ebad2a9bc05460c7",
+        "game.enhanced.lrc": "91d56d6cf8a9c1feddc26d617f2e846996c2f76737fdb8ffae7b53dad0ec0dfe",
+        "game.zh-CN.lrc": "03ccd65b1b0958c95ad10c7a11ae30b14a9e6ccc1f6dd61ffd439309779f0ff9",
+        "game.bilingual.json": "84bffebeb4e7faca996f622f5cdd76e75382b65aa93f4d0ee071ec6747b95550",
+        "sources.json": "739eaa540ba885d739e55a799b6625797bd954db9457c26d76eca1e80fe80591"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 8,
+          "provider": "QQ音乐",
+          "recordId": "335599043",
+          "rows": [
+            25
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "provider": "已验证参考音源（平台未注明）",
+          "recordId": null,
+          "rows": [
+            25
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            25
+          ]
+        },
+        {
+          "sourceIndex": 12,
+          "provider": "QQ音乐",
+          "recordId": "335599043",
+          "rows": [
+            25
+          ]
+        }
+      ],
+      "review": "此前 QRC 映射在第一次交叉剪辑处只留下一个瞬时点。当前游戏稿尾行在切换后的混音另有连续的三次短声，以实装此次声音为准。独立 LRC 原有的其他来源尾段没有作为额外行导入游戏稿，也未用其中的计数和最后一组口号替代这次发声。",
+      "before": {
+        "playbackLines": 26,
+        "wordTimedLines": 26,
+        "wordUnits": 262
+      },
+      "after": {
+        "playbackLines": 26,
+        "wordTimedLines": 26,
+        "wordUnits": 264
+      },
+      "rows": [
+        {
+          "row": 25,
+          "decision": "acoustic",
+          "reason": "第一处 105.10 秒为旧时间映射。分离人声的清晰短呼从 105.35 秒附近开始，第二次转换在 105.74 至 105.77 秒，第三次在 106.12 秒附近，约 106.57 秒停止。声道差分也确认了这次延续。",
+          "textSha256": "55a1ef76fc6b01e30eaaa5287b02402ee3e380cbd0bcbc000008305ad2f66d24",
+          "previousDisplay": [
+            105.104361,
+            105.37325
+          ],
+          "displaySeconds": [
+            105.355,
+            106.575
+          ],
+          "previousUnits": [
+            [
+              0,
+              3,
+              105104,
+              105104
+            ]
+          ],
+          "units": [
+            [
+              0,
+              3,
+              105355,
+              105735
+            ],
+            [
+              4,
+              7,
+              105735,
+              106110
+            ],
+            [
+              8,
+              13,
+              106110,
+              106575
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              0,
+              3,
+              105104,
+              105104
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              0,
+              3,
+              105355,
+              105735
+            ],
+            [
+              4,
+              7,
+              105735,
+              106110
+            ],
+            [
+              8,
+              13,
+              106110,
+              106575
+            ]
+          ],
+          "previousRanges": [
+            [
+              3,
+              15
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            102.724,
+            108.083
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "w",
+              105765
+            ],
+            [
+              "w",
+              106124
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            102.724,
+            108.083
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "w",
+              105739
+            ],
+            [
+              "a",
+              105774
+            ],
+            [
+              "w",
+              106135
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            102.74,
+            106.76
+          ],
+          "model": "Wav2Vec2",
+          "voice": "dem",
+          "rate": 0.75,
+          "peaks": [
+            [
+              "O",
+              105584
+            ],
+            [
+              "W",
+              105599
+            ],
+            [
+              "|",
+              105704
+            ],
+            [
+              "O",
+              105989
+            ],
+            [
+              "W",
+              106004
+            ],
+            [
+              "|",
+              106094
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            104.48,
+            115.4
+          ],
+          "model": "Wav2Vec2",
+          "voice": "dem",
+          "rate": 0.72,
+          "peaks": [
+            [
+              "N",
+              105115
+            ],
+            [
+              "D",
+              105144
+            ],
+            [
+              "|",
+              105187
+            ],
+            [
+              "N",
+              105375
+            ],
+            [
+              "O",
+              105576
+            ],
+            [
+              "W",
+              105591
+            ],
+            [
+              "|",
+              105691
+            ],
+            [
+              "M",
+              105763
+            ],
+            [
+              "O",
+              105965
+            ],
+            [
+              "W",
+              105979
+            ],
+            [
+              "|",
+              106080
+            ],
+            [
+              "M",
+              106138
+            ],
+            [
+              "A",
+              106411
+            ],
+            [
+              "R",
+              106455
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            104.95,
+            112.5
+          ],
+          "model": "Wav2Vec2",
+          "voice": "bs",
+          "rate": 0.76,
+          "peaks": [
+            [
+              "|",
+              105276
+            ],
+            [
+              "N",
+              105382
+            ],
+            [
+              "O",
+              105580
+            ],
+            [
+              "W",
+              105595
+            ],
+            [
+              "|",
+              105671
+            ],
+            [
+              "W",
+              105944
+            ],
+            [
+              "|",
+              106051
+            ],
+            [
+              "W",
+              106127
+            ],
+            [
+              "A",
+              106400
+            ],
+            [
+              "|",
+              106568
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            104.95,
+            112.5
+          ],
+          "model": "Wav2Vec2",
+          "voice": "residual",
+          "rate": 0.8,
+          "peaks": [
+            [
+              "|",
+              105308
+            ],
+            [
+              "P",
+              105388
+            ],
+            [
+              "O",
+              105580
+            ],
+            [
+              "|",
+              105724
+            ],
+            [
+              "O",
+              105884
+            ],
+            [
+              "|",
+              106092
+            ],
+            [
+              "L",
+              106140
+            ],
+            [
+              "A",
+              106252
+            ],
+            [
+              "E",
+              106428
+            ],
+            [
+              "R",
+              106444
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            104.95,
+            112.5
+          ],
+          "model": "HuBERT",
+          "voice": "residual",
+          "rate": 0.76,
+          "peaks": [
+            [
+              "w",
+              106142
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            104.95,
+            112.5
+          ],
+          "model": "HuBERT",
+          "voice": "vother",
+          "rate": 0.81,
+          "peaks": [
+            [
+              "a",
+              105405
+            ],
+            [
+              "w",
+              105761
+            ],
+            [
+              "a",
+              105794
+            ],
+            [
+              "g",
+              106118
+            ],
+            [
+              "o",
+              106150
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 25,
+          "originalJapaneseRows": [
+            28
+          ],
+          "originalTranslationRows": [
+            25
+          ],
+          "cue": "[01:45.355]",
+          "priorJapanese": [
+            "wah wah world!!"
+          ]
+        }
+      ],
+      "otherEvidence": [
+        "旧末段 QRC 波形映射见 reports/word-timing-search/2026-11-27-low-native-0077-group-full-qrc.json。混音、BS-RoFormer 与 HTDemucs 对照。使用原有游戏稿的文字和三位歌手分唱。"
+      ]
+    },
+    {
+      "musicId": 83,
+      "title": "Gimme×Gimme",
+      "vocalId": 77,
+      "assetbundle": "0083_01",
+      "inputSha256": "5281ca7613213f1106b8b8e67db9d0b486ff74343cc868bf2a2ce03645d81002",
+      "previousHashes": {
+        "lyrics.json": "32b9962b87a87507bfdaf5f33d6b2bed329de0e9f0232a9f9a0cf3e081889ed5",
+        "game.lrc": "44cbf950948142752f06fed8c2b506a3d453832a0a0fe3258d3c4388db1f2eb0",
+        "game.enhanced.lrc": "ecdc8dcfad06d194170338374549f0b6cdcb3e3dd8ec2870155cc6d24d5cc097",
+        "game.zh-CN.lrc": "ba76d02ae304eaf2c9f8513377fffd4ea81b06bdde0877c3f46343e2cf78e4c9",
+        "game.bilingual.json": "ca0722e9126bd8f829458a36b10d1cb6748dc4d278af041b1fd8c7197e05ce90",
+        "sources.json": "1408aef6a869a709ad9517c6f7b735e0d147618fb59d6ca6347cc2efc3cd0d8c",
+        "readings.reviewed.json": "02fb642c01aa762c99bfdc53c23e3db09e64e34ec93d6a2bd30eb662fa56642e"
+      },
+      "productHashes": {
+        "lyrics.json": "a366af9f234446a94cde2b37ce4eb960d690b4c7ea3d7b3c0596b1862fe43bc7",
+        "game.lrc": "c63d1d8bc5e827730f5fefde5877bff31319bb7a9ab3d169f9cef660179f887d",
+        "game.enhanced.lrc": "07dcf7a67fb0feed6c1ca2fa15168df204d3ff568abdd5dc92a8e4ef49e71cb3",
+        "game.zh-CN.lrc": "ba76d02ae304eaf2c9f8513377fffd4ea81b06bdde0877c3f46343e2cf78e4c9",
+        "game.bilingual.json": "7e0cc6bfcca36310c197a73fd9e243e028d463f42581ee2c250906e95e81fa3f",
+        "sources.json": "e71abfa0b119e6a562bcab503c48ef5f864438998392ea0d333a6e326b2b9e75",
+        "readings.reviewed.json": "02fb642c01aa762c99bfdc53c23e3db09e64e34ec93d6a2bd30eb662fa56642e"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "335528695",
+          "rows": [
+            39
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "QQ音乐",
+          "recordId": "127539365",
+          "rows": [
+            39
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            39
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            39
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "QQ音乐",
+          "recordId": "335528695",
+          "rows": [
+            39
+          ]
+        }
+      ],
+      "review": "第二次应答不能沿用前面的另一次口号。此次在主唱结束、停顿及效果转场之后直接定位第二声，按一口气合读。独立 LRC 采用双语稿的呼声。",
+      "before": {
+        "playbackLines": 44,
+        "wordTimedLines": 44,
+        "wordUnits": 348
+      },
+      "after": {
+        "playbackLines": 44,
+        "wordTimedLines": 44,
+        "wordUnits": 349
+      },
+      "rows": [
+        {
+          "row": 39,
+          "decision": "acoustic",
+          "reason": "主唱在 127.16 秒附近结束，随后另有一声起于 127.80 秒左右。两份分离音都出现独立短音，英语音素在 127.87 与 128.03 秒附近分别出现开口元音，按短声收束，不拖到下一句。",
+          "textSha256": "8ee6328e4a614308114c8b46cb6cee4761f54d2764fb3de68857d07ac96589ce",
+          "previousDisplay": [
+            125.131,
+            127.631
+          ],
+          "displaySeconds": [
+            125.131,
+            128.335
+          ],
+          "previousUnits": [
+            [
+              0,
+              4,
+              125308,
+              125812
+            ],
+            [
+              5,
+              6,
+              125812,
+              126076
+            ],
+            [
+              6,
+              7,
+              126076,
+              126388
+            ],
+            [
+              7,
+              8,
+              126388,
+              126644
+            ],
+            [
+              8,
+              9,
+              126644,
+              126901
+            ]
+          ],
+          "units": [
+            [
+              0,
+              4,
+              125308,
+              125812
+            ],
+            [
+              5,
+              6,
+              125812,
+              126076
+            ],
+            [
+              6,
+              7,
+              126076,
+              126388
+            ],
+            [
+              7,
+              8,
+              126388,
+              126644
+            ],
+            [
+              8,
+              9,
+              126644,
+              126901
+            ],
+            [
+              11,
+              14,
+              127800,
+              128335
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              11,
+              14,
+              127800,
+              128335
+            ]
+          ],
+          "previousRanges": [
+            [
+              9,
+              16
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            124.193,
+            129.341
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "k",
+              124988
+            ],
+            [
+              "U",
+              125019
+            ],
+            [
+              "i",
+              125190
+            ],
+            [
+              "i",
+              125580
+            ],
+            [
+              "t",
+              126033
+            ],
+            [
+              "e",
+              126064
+            ],
+            [
+              "s",
+              126704
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            124.193,
+            129.341
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "n",
+              124903
+            ],
+            [
+              "a",
+              124921
+            ],
+            [
+              "k",
+              124989
+            ],
+            [
+              "U",
+              125024
+            ],
+            [
+              "ch",
+              125179
+            ],
+            [
+              "i",
+              125196
+            ],
+            [
+              "o",
+              125333
+            ],
+            [
+              "k",
+              125557
+            ],
+            [
+              "i",
+              125574
+            ],
+            [
+              "t",
+              126021
+            ],
+            [
+              "e",
+              126056
+            ],
+            [
+              "s",
+              126709
+            ],
+            [
+              "a",
+              126744
+            ],
+            [
+              "i",
+              126916
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            125.0,
+            132.68
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.77,
+          "peaks": [
+            [
+              "U",
+              125018
+            ],
+            [
+              "k",
+              125172
+            ],
+            [
+              "i",
+              125188
+            ],
+            [
+              "k",
+              125557
+            ],
+            [
+              "i",
+              125573
+            ],
+            [
+              "t",
+              126035
+            ],
+            [
+              "e",
+              126065
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            125.0,
+            132.68
+          ],
+          "model": "Wav2Vec2",
+          "voice": "dem",
+          "rate": 0.74,
+          "peaks": [
+            [
+              "O",
+              125027
+            ],
+            [
+              "O",
+              125086
+            ],
+            [
+              "T",
+              125160
+            ],
+            [
+              "Y",
+              125234
+            ],
+            [
+              "|",
+              125293
+            ],
+            [
+              "L",
+              125323
+            ],
+            [
+              "O",
+              125412
+            ],
+            [
+              "U",
+              125708
+            ],
+            [
+              "S",
+              125900
+            ],
+            [
+              "|",
+              125930
+            ],
+            [
+              "S",
+              126699
+            ],
+            [
+              "I",
+              126862
+            ],
+            [
+              "N",
+              126980
+            ],
+            [
+              "|",
+              127128
+            ],
+            [
+              "A",
+              127868
+            ],
+            [
+              "H",
+              127942
+            ],
+            [
+              "|",
+              128342
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            125.0,
+            132.68
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.74,
+          "peaks": [
+            [
+              "u",
+              125012
+            ],
+            [
+              "k",
+              125175
+            ],
+            [
+              "i",
+              125190
+            ],
+            [
+              "o",
+              125323
+            ],
+            [
+              "k",
+              125560
+            ],
+            [
+              "i",
+              125574
+            ],
+            [
+              "t",
+              126033
+            ],
+            [
+              "e",
+              126048
+            ],
+            [
+              "s",
+              126714
+            ],
+            [
+              "a",
+              126744
+            ],
+            [
+              "i",
+              126906
+            ],
+            [
+              "e",
+              127025
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            126.16,
+            129.0
+          ],
+          "model": "HuBERT",
+          "voice": "bs",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "s",
+              126705
+            ],
+            [
+              "r",
+              127001
+            ],
+            [
+              "e",
+              127033
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            126.16,
+            129.0
+          ],
+          "model": "Wav2Vec2",
+          "voice": "bs",
+          "rate": 0.72,
+          "peaks": [
+            [
+              "|",
+              126248
+            ],
+            [
+              "N",
+              126565
+            ],
+            [
+              "S",
+              126680
+            ],
+            [
+              "I",
+              126867
+            ],
+            [
+              "E",
+              127083
+            ],
+            [
+              "H",
+              127127
+            ],
+            [
+              "|",
+              127184
+            ],
+            [
+              "O",
+              128034
+            ],
+            [
+              "H",
+              128250
+            ],
+            [
+              "|",
+              128322
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 39,
+          "originalJapaneseRows": [
+            41
+          ],
+          "originalTranslationRows": [
+            39
+          ],
+          "cue": "[02:05.131]",
+          "priorJapanese": [
+            "Kiss で塞いで"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 87,
+      "title": "恋愛裁判",
+      "vocalId": 189,
+      "assetbundle": "se_0087_01",
+      "inputSha256": "19aff9d3fdb38a8c15d252baa7815c8b76356648280ead7064bf1e6694d93b3b",
+      "previousHashes": {
+        "lyrics.json": "0c5c0cbd611ddb1b52b856d91138f1940dd7765391b6634ac41b928006de7311",
+        "game.lrc": "7fa31a02a04dd9ea49c7a092f763691a20156a09b6590ec076e66f7625db995c",
+        "game.enhanced.lrc": "37054e62e7515586db55834bc557b3ed1a4ccee05ad651f42ab0228dd5605cdb",
+        "game.zh-CN.lrc": "44097a82a15d8b73ed42b13a2eb2c6a45659bd6903ad83adaeca26e37bb76704",
+        "game.bilingual.json": "4d5c271f56783805e728353d4f8b286d0e186a6e621d9e3100effe7ba991a4ad",
+        "sources.json": "efc0b266be2aa5df2dbbc29fdaabdc23e5423ea4cd1876ce2ef50ed2fb826030",
+        "readings.reviewed.json": "7c731adc028a44d23217875161dd04f0aa35deac0fef743bf5a3da074dd78ef2"
+      },
+      "productHashes": {
+        "lyrics.json": "40b7eca795e8e627278cd340c1a93eb8f992b08b9fbc7edf9602a4f365a01172",
+        "game.lrc": "dbbc9d56261172fd424472ff634a05c9f9b3234d65c9b92945463559fdd4f05c",
+        "game.enhanced.lrc": "4db3e79b9370089811902ff29d474742aa6e54509e28f9a7c00b379b7821b5c7",
+        "game.zh-CN.lrc": "9a858cd0c77a5cefc973f6a0071b0f43eb7f49334e30bd759fe41b9ac5a455c7",
+        "game.bilingual.json": "fa779fccdb998dac02a063ef67dea4a87b2c9c65b391f7ff26907b1d279cf730",
+        "sources.json": "864e8916dc98c5244c0fca12a4e695d51e96c6306c176c150030b6b9935b4db1",
+        "readings.reviewed.json": "82f34f16e1d5c160a2227648ea492160698407617cce7e70604fb194cc722ceb"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 8,
+          "provider": "QQ音乐",
+          "recordId": "344210722",
+          "rows": [
+            16,
+            25
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "QQ音乐",
+          "recordId": "344210722",
+          "rows": [
+            16,
+            25
+          ]
+        }
+      ],
+      "review": "游戏原稿在有罪后括注ギルティ，实际每次只发一遍。将读音放回汉字，修正前一个词残缺的读音和自动罗马音。双语文件底稿仍保留原有字形，显示使用修正后的正文。",
+      "before": {
+        "playbackLines": 26,
+        "wordTimedLines": 26,
+        "wordUnits": 239
+      },
+      "after": {
+        "playbackLines": 26,
+        "wordTimedLines": 26,
+        "wordUnits": 239
+      },
+      "rows": [
+        {
+          "row": 16,
+          "decision": "acoustic",
+          "reason": "第一处在 89.14 秒附近出现 /gi/，随后 /ru/ 与 /ti/，同一元音延至约 91.12 秒。括注是读法，两字合为一个词。",
+          "textSha256": "4a65710140304f9602a088a23fe706e4242451010b4cce3404d9c0f51559c8e4",
+          "previousDisplay": [
+            88.302558,
+            91.132893
+          ],
+          "displaySeconds": [
+            88.46,
+            91.12
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              88493,
+              88821
+            ],
+            [
+              1,
+              2,
+              88821,
+              88943
+            ],
+            [
+              4,
+              6,
+              89067,
+              89638
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              88460,
+              88910
+            ],
+            [
+              1,
+              2,
+              88910,
+              89130
+            ],
+            [
+              3,
+              5,
+              89130,
+              91120
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              0,
+              1,
+              88493,
+              88821
+            ],
+            [
+              1,
+              2,
+              88821,
+              88943
+            ],
+            [
+              4,
+              6,
+              89067,
+              89638
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              0,
+              1,
+              88460,
+              88910
+            ],
+            [
+              1,
+              2,
+              88910,
+              89130
+            ],
+            [
+              3,
+              5,
+              89130,
+              91120
+            ]
+          ],
+          "previousText": "僕は「 有罪 (ギルティ)」",
+          "newText": "僕は「有罪」",
+          "previousRanges": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "row": 25,
+          "decision": "acoustic",
+          "reason": "末次在 133.91、134.04 与 134.24 秒分别出现三个音节，最后的元音延至约 135.88 秒。括注是读法，两字合为一个词。",
+          "textSha256": "8d209aa8e07ff694481f6f632dee4c75ac270294be692a831e257174b72dc0e9",
+          "previousDisplay": [
+            132.45639,
+            135.506751
+          ],
+          "displaySeconds": [
+            132.585,
+            135.875
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              132642,
+              132827
+            ],
+            [
+              1,
+              2,
+              132827,
+              133012
+            ],
+            [
+              3,
+              4,
+              133198,
+              133593
+            ],
+            [
+              4,
+              5,
+              133593,
+              133750
+            ],
+            [
+              7,
+              9,
+              133907,
+              134288
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              132585,
+              132825
+            ],
+            [
+              1,
+              2,
+              132825,
+              133235
+            ],
+            [
+              3,
+              4,
+              133235,
+              133685
+            ],
+            [
+              4,
+              5,
+              133685,
+              133900
+            ],
+            [
+              6,
+              8,
+              133900,
+              135875
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              0,
+              1,
+              132642,
+              132827
+            ],
+            [
+              1,
+              2,
+              132827,
+              133012
+            ],
+            [
+              3,
+              4,
+              133198,
+              133593
+            ],
+            [
+              4,
+              5,
+              133593,
+              133750
+            ],
+            [
+              7,
+              9,
+              133907,
+              134288
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              0,
+              1,
+              132585,
+              132825
+            ],
+            [
+              1,
+              2,
+              132825,
+              133235
+            ],
+            [
+              3,
+              4,
+              133235,
+              133685
+            ],
+            [
+              4,
+              5,
+              133685,
+              133900
+            ],
+            [
+              6,
+              8,
+              133900,
+              135875
+            ]
+          ],
+          "previousText": "そう、君も「 有罪 (ギルティ)」",
+          "newText": "そう、君も「有罪」",
+          "previousRanges": [
+            [
+              9,
+              17
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            131.518,
+            138.217
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "a",
+              132375
+            ],
+            [
+              "o",
+              132609
+            ],
+            [
+              "k",
+              133249
+            ],
+            [
+              "i",
+              133280
+            ],
+            [
+              "b",
+              133498
+            ],
+            [
+              "i",
+              133514
+            ],
+            [
+              "m",
+              133701
+            ],
+            [
+              "o",
+              133717
+            ],
+            [
+              "k",
+              133919
+            ],
+            [
+              "i",
+              133935
+            ],
+            [
+              "r",
+              134044
+            ],
+            [
+              "u",
+              134075
+            ],
+            [
+              "t",
+              134247
+            ],
+            [
+              "i",
+              134263
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            131.518,
+            138.217
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "m",
+              132366
+            ],
+            [
+              "a",
+              132383
+            ],
+            [
+              "t",
+              132590
+            ],
+            [
+              "o",
+              132607
+            ],
+            [
+              "k",
+              133243
+            ],
+            [
+              "i",
+              133278
+            ],
+            [
+              "m",
+              133501
+            ],
+            [
+              "i",
+              133518
+            ],
+            [
+              "m",
+              133708
+            ],
+            [
+              "o",
+              133725
+            ],
+            [
+              "k",
+              133914
+            ],
+            [
+              "i",
+              133931
+            ],
+            [
+              "r",
+              134052
+            ],
+            [
+              "u",
+              134069
+            ],
+            [
+              "k",
+              134241
+            ],
+            [
+              "i",
+              134258
+            ],
+            [
+              "i",
+              134464
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            132.0,
+            136.8
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.81,
+          "peaks": [
+            [
+              "m",
+              132358
+            ],
+            [
+              "o",
+              132617
+            ],
+            [
+              "k",
+              133249
+            ],
+            [
+              "i",
+              133281
+            ],
+            [
+              "m",
+              133492
+            ],
+            [
+              "i",
+              133508
+            ],
+            [
+              "m",
+              133702
+            ],
+            [
+              "o",
+              133718
+            ],
+            [
+              "k",
+              133913
+            ],
+            [
+              "i",
+              133929
+            ],
+            [
+              "r",
+              134042
+            ],
+            [
+              "u",
+              134059
+            ],
+            [
+              "t",
+              134237
+            ],
+            [
+              "i",
+              134431
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            87.258,
+            93.843
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "b",
+              88474
+            ],
+            [
+              "o",
+              88505
+            ],
+            [
+              "k",
+              88692
+            ],
+            [
+              "u",
+              88708
+            ],
+            [
+              "w",
+              88926
+            ],
+            [
+              "a",
+              88957
+            ],
+            [
+              "g",
+              89145
+            ],
+            [
+              "i",
+              89176
+            ],
+            [
+              "r",
+              89285
+            ],
+            [
+              "u",
+              89301
+            ],
+            [
+              "t",
+              89472
+            ],
+            [
+              "i",
+              89488
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            87.258,
+            93.843
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "b",
+              88484
+            ],
+            [
+              "o",
+              88502
+            ],
+            [
+              "k",
+              88691
+            ],
+            [
+              "u",
+              88708
+            ],
+            [
+              "w",
+              88932
+            ],
+            [
+              "a",
+              88949
+            ],
+            [
+              "i",
+              89172
+            ],
+            [
+              "r",
+              89276
+            ],
+            [
+              "u",
+              89293
+            ],
+            [
+              "t",
+              89465
+            ],
+            [
+              "i",
+              89499
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            87.6,
+            91.98
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "b",
+              88473
+            ],
+            [
+              "o",
+              88504
+            ],
+            [
+              "k",
+              88691
+            ],
+            [
+              "u",
+              88707
+            ],
+            [
+              "w",
+              88925
+            ],
+            [
+              "a",
+              88956
+            ],
+            [
+              "g",
+              89143
+            ],
+            [
+              "i",
+              89159
+            ],
+            [
+              "r",
+              89284
+            ],
+            [
+              "u",
+              89299
+            ],
+            [
+              "t",
+              89471
+            ],
+            [
+              "i",
+              89487
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            87.6,
+            91.98
+          ],
+          "model": "HuBERT",
+          "voice": "demside",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "b",
+              88482
+            ],
+            [
+              "o",
+              88500
+            ],
+            [
+              "k",
+              88689
+            ],
+            [
+              "u",
+              88723
+            ],
+            [
+              "w",
+              88930
+            ],
+            [
+              "a",
+              88964
+            ],
+            [
+              "g",
+              89153
+            ],
+            [
+              "i",
+              89170
+            ],
+            [
+              "r",
+              89274
+            ],
+            [
+              "u",
+              89291
+            ],
+            [
+              "t",
+              89480
+            ],
+            [
+              "i",
+              89497
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 16,
+          "originalJapaneseRows": [
+            19
+          ],
+          "originalTranslationRows": [
+            16
+          ],
+          "cue": "[01:28.460]",
+          "priorJapanese": [
+            "僕は「有罪」"
+          ]
+        },
+        {
+          "row": 25,
+          "originalJapaneseRows": [
+            28
+          ],
+          "originalTranslationRows": [
+            25
+          ],
+          "cue": "[02:12.585]",
+          "priorJapanese": [
+            "そう 君も「有罪」"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 88,
+      "title": "チュルリラ・チュルリラ・ダッダッダ！",
+      "vocalId": 195,
+      "assetbundle": "an_0088_01",
+      "inputSha256": "9b680af2aeccba53af2e8a5d6f7903b9ff5ebe677567bceda6971fd674ae7d44",
+      "previousHashes": {
+        "lyrics.json": "dcf4424f2826085ae3fca9173760c4604cab2c92e3d233a53f38a7f1fd8d97d3",
+        "game.lrc": "07827ac6fe2354aa81a2909fb08879c22d04cf6391eb44eced792d3ef79dc606",
+        "game.enhanced.lrc": "cd937d75e59a9bfe81dc66c8a4d4ae8f19b8ba201aef8d46dcf9071d55ee8154",
+        "game.zh-CN.lrc": "3a859dea5fc1052711656ec048922cb3f0e746ee3fd7b25daf098ad63450e562",
+        "game.bilingual.json": "ec17d09adbc27f1d5ae99436b6ba517160a7ab2a75713d0504114b1f2c6d70f4",
+        "sources.json": "74392ddf67a38c22bca012fd072d8b72789edc6bcf909dd8aa21eac0614d0b76"
+      },
+      "productHashes": {
+        "lyrics.json": "e8a3e289db032442f8a4cab3457a7aea0e3351810fa1dca84d3a23df2e031198",
+        "game.lrc": "4b4f931dd52bd3a75ce3f74c1027c5dc2cc11ae08b8b496e8596643306ad108d",
+        "game.enhanced.lrc": "3520226f793eb15b4e69f47a4f2812de9479b51edf80ed8eec0cebbe5cdda668",
+        "game.zh-CN.lrc": "3613af10fae71d5de012c636901cea8c81d0bf64df14805724e6e2b197086ae1",
+        "game.bilingual.json": "9d758be17e15a9ca90fc758f5b642454d06eebf555e9c8f79c63f0b8aa5c32a9",
+        "sources.json": "56e43a49f8a4b3e5567df72ce935d99871959e8764fc521c20d1288855c35778"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "已验证参考音源（平台未注明）",
+          "recordId": null,
+          "rows": [
+            11,
+            12,
+            14,
+            16
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            11,
+            12,
+            14,
+            16
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "provider": "QQ音乐",
+          "recordId": "570385427",
+          "rows": [
+            11,
+            12,
+            14,
+            16
+          ]
+        }
+      ],
+      "review": "保留主句的原词点，补最后一声断唱和三处括号呼声。各段按其自身起声、低音和回落定位，有交叠的声部不顺延。附加版本按原分唱使用同一组时间。",
+      "before": {
+        "playbackLines": 28,
+        "wordTimedLines": 28,
+        "wordUnits": 412
+      },
+      "after": {
+        "playbackLines": 28,
+        "wordTimedLines": 28,
+        "wordUnits": 416
+      },
+      "rows": [
+        {
+          "row": 11,
+          "decision": "acoustic",
+          "reason": "末三声在 67.98、68.24、68.52 秒附近分别入音，补上最后一次。",
+          "textSha256": "bbb6a4901592dd5a85272f62e026d805d31b93f5fb72439ac2ccf2679ad00aa7",
+          "previousDisplay": [
+            66.768,
+            68.767
+          ],
+          "displaySeconds": [
+            66.768,
+            68.767
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              66768,
+              66835
+            ],
+            [
+              1,
+              2,
+              66835,
+              66902
+            ],
+            [
+              2,
+              3,
+              66903,
+              67051
+            ],
+            [
+              3,
+              4,
+              67051,
+              67180
+            ],
+            [
+              4,
+              5,
+              67180,
+              67334
+            ],
+            [
+              6,
+              7,
+              67334,
+              67406
+            ],
+            [
+              7,
+              8,
+              67406,
+              67478
+            ],
+            [
+              8,
+              9,
+              67478,
+              67612
+            ],
+            [
+              9,
+              10,
+              67612,
+              67761
+            ],
+            [
+              10,
+              11,
+              67761,
+              67950
+            ],
+            [
+              12,
+              13,
+              67950,
+              68052
+            ],
+            [
+              13,
+              14,
+              68052,
+              68154
+            ],
+            [
+              14,
+              15,
+              68154,
+              68283
+            ],
+            [
+              15,
+              16,
+              68283,
+              68412
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              66768,
+              66835
+            ],
+            [
+              1,
+              2,
+              66835,
+              66902
+            ],
+            [
+              2,
+              3,
+              66903,
+              67051
+            ],
+            [
+              3,
+              4,
+              67051,
+              67180
+            ],
+            [
+              4,
+              5,
+              67180,
+              67334
+            ],
+            [
+              6,
+              7,
+              67334,
+              67406
+            ],
+            [
+              7,
+              8,
+              67406,
+              67478
+            ],
+            [
+              8,
+              9,
+              67478,
+              67612
+            ],
+            [
+              9,
+              10,
+              67612,
+              67761
+            ],
+            [
+              10,
+              11,
+              67761,
+              67950
+            ],
+            [
+              12,
+              13,
+              67950,
+              68052
+            ],
+            [
+              13,
+              14,
+              68052,
+              68154
+            ],
+            [
+              14,
+              15,
+              68154,
+              68283
+            ],
+            [
+              15,
+              16,
+              68283,
+              68412
+            ],
+            [
+              16,
+              17,
+              68500,
+              68710
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              16,
+              17,
+              68500,
+              68710
+            ]
+          ],
+          "previousRanges": [
+            [
+              16,
+              18
+            ]
+          ]
+        },
+        {
+          "row": 12,
+          "decision": "acoustic",
+          "reason": "首轮在 77.48 秒附近出现 /h/ 及低频的新起声，和下一行起音接近。",
+          "textSha256": "8634b6bac5bda6f12cdbf3b3de90b951def6d870be2366cfa0ce26bd360ee0f0",
+          "previousDisplay": [
+            73.343,
+            77.78
+          ],
+          "displaySeconds": [
+            73.343,
+            77.78
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              73479,
+              73621
+            ],
+            [
+              1,
+              2,
+              73621,
+              73763
+            ],
+            [
+              3,
+              4,
+              73905,
+              74083
+            ],
+            [
+              4,
+              5,
+              74084,
+              74262
+            ],
+            [
+              6,
+              7,
+              74441,
+              74699
+            ],
+            [
+              7,
+              8,
+              74699,
+              75043
+            ],
+            [
+              8,
+              9,
+              75043,
+              75296
+            ],
+            [
+              10,
+              11,
+              75576,
+              76090
+            ],
+            [
+              11,
+              12,
+              76090,
+              76364
+            ],
+            [
+              12,
+              13,
+              76364,
+              76671
+            ],
+            [
+              13,
+              14,
+              76671,
+              76810
+            ],
+            [
+              14,
+              15,
+              76811,
+              76903
+            ],
+            [
+              15,
+              16,
+              76903,
+              77057
+            ],
+            [
+              16,
+              17,
+              77057,
+              77211
+            ],
+            [
+              17,
+              18,
+              77211,
+              77443
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              73479,
+              73621
+            ],
+            [
+              1,
+              2,
+              73621,
+              73763
+            ],
+            [
+              3,
+              4,
+              73905,
+              74083
+            ],
+            [
+              4,
+              5,
+              74084,
+              74262
+            ],
+            [
+              6,
+              7,
+              74441,
+              74699
+            ],
+            [
+              7,
+              8,
+              74699,
+              75043
+            ],
+            [
+              8,
+              9,
+              75043,
+              75296
+            ],
+            [
+              10,
+              11,
+              75576,
+              76090
+            ],
+            [
+              11,
+              12,
+              76090,
+              76364
+            ],
+            [
+              12,
+              13,
+              76364,
+              76671
+            ],
+            [
+              13,
+              14,
+              76671,
+              76810
+            ],
+            [
+              14,
+              15,
+              76811,
+              76903
+            ],
+            [
+              15,
+              16,
+              76903,
+              77057
+            ],
+            [
+              16,
+              17,
+              77057,
+              77211
+            ],
+            [
+              17,
+              18,
+              77211,
+              77443
+            ],
+            [
+              21,
+              23,
+              77475,
+              77710
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              21,
+              23,
+              77475,
+              77710
+            ]
+          ],
+          "previousRanges": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "row": 14,
+          "decision": "acoustic",
+          "reason": "第二轮约 86.21 秒起声。混音可辨 86.26 秒附近 /a/ 与 86.38 秒附近 /i/ 的过渡。",
+          "textSha256": "8634b6bac5bda6f12cdbf3b3de90b951def6d870be2366cfa0ce26bd360ee0f0",
+          "previousDisplay": [
+            81.984,
+            86.421
+          ],
+          "displaySeconds": [
+            81.984,
+            86.43
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              82142,
+              82332
+            ],
+            [
+              1,
+              2,
+              82332,
+              82522
+            ],
+            [
+              3,
+              4,
+              82713,
+              82883
+            ],
+            [
+              4,
+              5,
+              82883,
+              83053
+            ],
+            [
+              6,
+              7,
+              83224,
+              83507
+            ],
+            [
+              7,
+              8,
+              83507,
+              83791
+            ],
+            [
+              8,
+              9,
+              83791,
+              84001
+            ],
+            [
+              10,
+              11,
+              84269,
+              84836
+            ],
+            [
+              11,
+              12,
+              84836,
+              85173
+            ],
+            [
+              12,
+              13,
+              85173,
+              85436
+            ],
+            [
+              13,
+              14,
+              85436,
+              85567
+            ],
+            [
+              14,
+              15,
+              85567,
+              85698
+            ],
+            [
+              15,
+              16,
+              85698,
+              85878
+            ],
+            [
+              16,
+              17,
+              85878,
+              86007
+            ],
+            [
+              17,
+              18,
+              86007,
+              86208
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              82142,
+              82332
+            ],
+            [
+              1,
+              2,
+              82332,
+              82522
+            ],
+            [
+              3,
+              4,
+              82713,
+              82883
+            ],
+            [
+              4,
+              5,
+              82883,
+              83053
+            ],
+            [
+              6,
+              7,
+              83224,
+              83507
+            ],
+            [
+              7,
+              8,
+              83507,
+              83791
+            ],
+            [
+              8,
+              9,
+              83791,
+              84001
+            ],
+            [
+              10,
+              11,
+              84269,
+              84836
+            ],
+            [
+              11,
+              12,
+              84836,
+              85173
+            ],
+            [
+              12,
+              13,
+              85173,
+              85436
+            ],
+            [
+              13,
+              14,
+              85436,
+              85567
+            ],
+            [
+              14,
+              15,
+              85567,
+              85698
+            ],
+            [
+              15,
+              16,
+              85698,
+              85878
+            ],
+            [
+              16,
+              17,
+              85878,
+              86007
+            ],
+            [
+              17,
+              18,
+              86007,
+              86208
+            ],
+            [
+              21,
+              23,
+              86208,
+              86430
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              21,
+              23,
+              86208,
+              86430
+            ]
+          ],
+          "previousRanges": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "row": 16,
+          "decision": "acoustic",
+          "reason": "最后一次断音 92.71 秒结束，随后 92.77 至 92.98 秒低声应答与下一演唱入口交错。",
+          "textSha256": "a68af2d088863918190bc582f740b38748610c6bcfdea3c5ab31263e7ddda3ca",
+          "previousDisplay": [
+            90.704,
+            92.719
+          ],
+          "displaySeconds": [
+            90.704,
+            92.985
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              90789,
+              90865
+            ],
+            [
+              1,
+              2,
+              90865,
+              90941
+            ],
+            [
+              2,
+              3,
+              90942,
+              91081
+            ],
+            [
+              3,
+              4,
+              91081,
+              91249
+            ],
+            [
+              4,
+              5,
+              91249,
+              91418
+            ],
+            [
+              6,
+              7,
+              91418,
+              91495
+            ],
+            [
+              7,
+              8,
+              91495,
+              91572
+            ],
+            [
+              8,
+              9,
+              91573,
+              91738
+            ],
+            [
+              9,
+              10,
+              91738,
+              91876
+            ],
+            [
+              10,
+              11,
+              91876,
+              92065
+            ],
+            [
+              12,
+              13,
+              92065,
+              92171
+            ],
+            [
+              13,
+              14,
+              92171,
+              92277
+            ],
+            [
+              14,
+              15,
+              92278,
+              92398
+            ],
+            [
+              15,
+              16,
+              92398,
+              92518
+            ],
+            [
+              16,
+              17,
+              92518,
+              92702
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              90789,
+              90865
+            ],
+            [
+              1,
+              2,
+              90865,
+              90941
+            ],
+            [
+              2,
+              3,
+              90942,
+              91081
+            ],
+            [
+              3,
+              4,
+              91081,
+              91249
+            ],
+            [
+              4,
+              5,
+              91249,
+              91418
+            ],
+            [
+              6,
+              7,
+              91418,
+              91495
+            ],
+            [
+              7,
+              8,
+              91495,
+              91572
+            ],
+            [
+              8,
+              9,
+              91573,
+              91738
+            ],
+            [
+              9,
+              10,
+              91738,
+              91876
+            ],
+            [
+              10,
+              11,
+              91876,
+              92065
+            ],
+            [
+              12,
+              13,
+              92065,
+              92171
+            ],
+            [
+              13,
+              14,
+              92171,
+              92277
+            ],
+            [
+              14,
+              15,
+              92278,
+              92398
+            ],
+            [
+              15,
+              16,
+              92398,
+              92518
+            ],
+            [
+              16,
+              17,
+              92518,
+              92702
+            ],
+            [
+              20,
+              22,
+              92765,
+              92985
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              20,
+              22,
+              92765,
+              92985
+            ]
+          ],
+          "previousRanges": [
+            [
+              17,
+              23
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            65.83,
+            70.477
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "ch",
+              66890
+            ],
+            [
+              "r",
+              67171
+            ],
+            [
+              "i",
+              67186
+            ],
+            [
+              "u",
+              67467
+            ],
+            [
+              "i",
+              67717
+            ],
+            [
+              "r",
+              67888
+            ],
+            [
+              "u",
+              67904
+            ],
+            [
+              "d",
+              67982
+            ],
+            [
+              "a",
+              67997
+            ],
+            [
+              "t",
+              68247
+            ],
+            [
+              "o",
+              68263
+            ],
+            [
+              "t",
+              68512
+            ],
+            [
+              "o",
+              68528
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            65.83,
+            70.477
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "j",
+              66884
+            ],
+            [
+              "u",
+              66902
+            ],
+            [
+              "i",
+              67194
+            ],
+            [
+              "u",
+              67349
+            ],
+            [
+              "u",
+              67469
+            ],
+            [
+              "i",
+              67744
+            ],
+            [
+              "r",
+              67882
+            ],
+            [
+              "u",
+              67899
+            ],
+            [
+              "d",
+              67985
+            ],
+            [
+              "a",
+              68002
+            ],
+            [
+              "t",
+              68243
+            ],
+            [
+              "o",
+              68260
+            ],
+            [
+              "t",
+              68518
+            ],
+            [
+              "o",
+              68536
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            72.405,
+            79.49
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "ch",
+              73418
+            ],
+            [
+              "a",
+              73449
+            ],
+            [
+              "s",
+              73964
+            ],
+            [
+              "a",
+              73995
+            ],
+            [
+              "m",
+              74526
+            ],
+            [
+              "i",
+              74557
+            ],
+            [
+              "k",
+              74806
+            ],
+            [
+              "o",
+              74822
+            ],
+            [
+              "k",
+              74962
+            ],
+            [
+              "u",
+              74978
+            ],
+            [
+              "d",
+              75056
+            ],
+            [
+              "a",
+              75087
+            ],
+            [
+              "s",
+              75602
+            ],
+            [
+              "e",
+              75618
+            ],
+            [
+              "N",
+              75898
+            ],
+            [
+              "s",
+              76148
+            ],
+            [
+              "e",
+              76164
+            ],
+            [
+              "e",
+              76335
+            ],
+            [
+              "n",
+              76429
+            ],
+            [
+              "i",
+              76460
+            ],
+            [
+              "m",
+              76725
+            ],
+            [
+              "i",
+              76741
+            ],
+            [
+              "t",
+              76975
+            ],
+            [
+              "e",
+              76990
+            ],
+            [
+              "y",
+              77115
+            ],
+            [
+              "a",
+              77146
+            ],
+            [
+              "r",
+              77224
+            ],
+            [
+              "o",
+              77256
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            72.405,
+            79.49
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "ch",
+              73425
+            ],
+            [
+              "a",
+              73442
+            ],
+            [
+              "a",
+              73993
+            ],
+            [
+              "m",
+              74526
+            ],
+            [
+              "i",
+              74560
+            ],
+            [
+              "k",
+              74801
+            ],
+            [
+              "o",
+              74818
+            ],
+            [
+              "k",
+              74956
+            ],
+            [
+              "u",
+              74990
+            ],
+            [
+              "d",
+              75059
+            ],
+            [
+              "a",
+              75076
+            ],
+            [
+              "z",
+              75609
+            ],
+            [
+              "e",
+              75627
+            ],
+            [
+              "N",
+              75902
+            ],
+            [
+              "t",
+              76143
+            ],
+            [
+              "e",
+              76160
+            ],
+            [
+              "n",
+              76435
+            ],
+            [
+              "i",
+              76452
+            ],
+            [
+              "m",
+              76710
+            ],
+            [
+              "i",
+              76745
+            ],
+            [
+              "t",
+              76968
+            ],
+            [
+              "e",
+              77003
+            ],
+            [
+              "y",
+              77123
+            ],
+            [
+              "a",
+              77157
+            ],
+            [
+              "r",
+              77226
+            ],
+            [
+              "o",
+              77261
+            ],
+            [
+              "h",
+              77501
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            76.9,
+            78.75
+          ],
+          "model": "HuBERT",
+          "voice": "demside",
+          "rate": 0.84,
+          "peaks": [
+            [
+              "sh",
+              77791
+            ],
+            [
+              "a",
+              77825
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            81.046,
+            88.131
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "a",
+              82184
+            ],
+            [
+              "a",
+              82745
+            ],
+            [
+              "m",
+              83245
+            ],
+            [
+              "i",
+              83276
+            ],
+            [
+              "k",
+              83510
+            ],
+            [
+              "o",
+              83541
+            ],
+            [
+              "k",
+              83681
+            ],
+            [
+              "u",
+              83713
+            ],
+            [
+              "d",
+              83791
+            ],
+            [
+              "z",
+              84337
+            ],
+            [
+              "e",
+              84352
+            ],
+            [
+              "N",
+              84633
+            ],
+            [
+              "t",
+              84883
+            ],
+            [
+              "e",
+              84898
+            ],
+            [
+              "n",
+              85163
+            ],
+            [
+              "i",
+              85179
+            ],
+            [
+              "i",
+              85444
+            ],
+            [
+              "cl",
+              85616
+            ],
+            [
+              "t",
+              85694
+            ],
+            [
+              "e",
+              85725
+            ],
+            [
+              "y",
+              85834
+            ],
+            [
+              "a",
+              85881
+            ],
+            [
+              "r",
+              85959
+            ],
+            [
+              "o",
+              85990
+            ],
+            [
+              "o",
+              86099
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            81.046,
+            88.131
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "a",
+              82186
+            ],
+            [
+              "s",
+              82702
+            ],
+            [
+              "a",
+              82737
+            ],
+            [
+              "m",
+              83253
+            ],
+            [
+              "i",
+              83270
+            ],
+            [
+              "cl",
+              83425
+            ],
+            [
+              "k",
+              83511
+            ],
+            [
+              "o",
+              83545
+            ],
+            [
+              "k",
+              83683
+            ],
+            [
+              "u",
+              83700
+            ],
+            [
+              "d",
+              83786
+            ],
+            [
+              "a",
+              83803
+            ],
+            [
+              "z",
+              84336
+            ],
+            [
+              "e",
+              84354
+            ],
+            [
+              "N",
+              84629
+            ],
+            [
+              "t",
+              84887
+            ],
+            [
+              "e",
+              84904
+            ],
+            [
+              "i",
+              85059
+            ],
+            [
+              "n",
+              85162
+            ],
+            [
+              "i",
+              85196
+            ],
+            [
+              "i",
+              85454
+            ],
+            [
+              "cl",
+              85609
+            ],
+            [
+              "t",
+              85695
+            ],
+            [
+              "e",
+              85730
+            ],
+            [
+              "y",
+              85833
+            ],
+            [
+              "a",
+              85867
+            ],
+            [
+              "r",
+              85970
+            ],
+            [
+              "o",
+              85988
+            ],
+            [
+              "a",
+              86263
+            ],
+            [
+              "i",
+              86383
+            ],
+            [
+              "a",
+              86538
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            85.42,
+            86.96
+          ],
+          "model": "HuBERT",
+          "voice": "demside",
+          "rate": 0.83,
+          "peaks": [
+            [
+              "a",
+              86539
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.766,
+            94.429
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "r",
+              91075
+            ],
+            [
+              "g",
+              91325
+            ],
+            [
+              "a",
+              91341
+            ],
+            [
+              "ch",
+              91419
+            ],
+            [
+              "r",
+              91606
+            ],
+            [
+              "u",
+              91637
+            ],
+            [
+              "i",
+              91731
+            ],
+            [
+              "a",
+              91887
+            ],
+            [
+              "t",
+              92245
+            ],
+            [
+              "a",
+              92277
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.766,
+            94.429
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "j",
+              90889
+            ],
+            [
+              "u",
+              90906
+            ],
+            [
+              "r",
+              91078
+            ],
+            [
+              "r",
+              91164
+            ],
+            [
+              "i",
+              91182
+            ],
+            [
+              "i",
+              91268
+            ],
+            [
+              "a",
+              91354
+            ],
+            [
+              "j",
+              91422
+            ],
+            [
+              "u",
+              91440
+            ],
+            [
+              "r",
+              91612
+            ],
+            [
+              "o",
+              91629
+            ],
+            [
+              "r",
+              91698
+            ],
+            [
+              "i",
+              91715
+            ],
+            [
+              "i",
+              91818
+            ],
+            [
+              "g",
+              91870
+            ],
+            [
+              "a",
+              91887
+            ],
+            [
+              "a",
+              92007
+            ],
+            [
+              "cl",
+              92162
+            ],
+            [
+              "t",
+              92248
+            ],
+            [
+              "a",
+              92282
+            ],
+            [
+              "cl",
+              92437
+            ],
+            [
+              "t",
+              92506
+            ],
+            [
+              "a",
+              92540
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            91.36,
+            94.19
+          ],
+          "model": "HuBERT",
+          "voice": "demside",
+          "rate": 0.76,
+          "peaks": [
+            [
+              "s",
+              93099
+            ],
+            [
+              "u",
+              93130
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 11,
+          "originalJapaneseRows": [
+            18
+          ],
+          "originalTranslationRows": [
+            11
+          ],
+          "cue": "[01:06.768]",
+          "priorJapanese": [
+            "チュルリラ　チュルリラ　ダッダッダ！"
+          ]
+        },
+        {
+          "row": 12,
+          "originalJapaneseRows": [
+            19,
+            20
+          ],
+          "originalTranslationRows": [
+            12
+          ],
+          "cue": "[01:13.343]",
+          "priorJapanese": [
+            "さァさァ、密告だ",
+            "先生に言ってやろ！"
+          ]
+        },
+        {
+          "row": 14,
+          "originalJapaneseRows": [
+            23,
+            24
+          ],
+          "originalTranslationRows": [
+            14
+          ],
+          "cue": "[01:21.984]",
+          "priorJapanese": [
+            "さァさァ、密告だ",
+            "先生に言ってやろ！"
+          ]
+        },
+        {
+          "row": 16,
+          "originalJapaneseRows": [
+            27
+          ],
+          "originalTranslationRows": [
+            16
+          ],
+          "cue": "[01:30.704]",
+          "priorJapanese": [
+            "チュルリラ　チュルリラ　ダッダッダ！"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 90,
+      "title": "限りなく灰色へ",
+      "vocalId": 208,
+      "assetbundle": "se_0090_01",
+      "inputSha256": "d6a1a5356f323fbad28bb527548928328231ab2891b31a217e2823cc7c13f552",
+      "previousHashes": {
+        "lyrics.json": "e70c7e84ab4f73617133559754154570fa2476070fe83cf0793462566c4e16b6",
+        "game.lrc": "f730961cf41592cd47c1975841491b6b633879569ed5f1a84e8de9e44a2b8d22",
+        "game.enhanced.lrc": "45e29fc180b9b758b8a93e7ca01795afc0ecd4c4bf3025f599d8867c5e54aa6d",
+        "game.zh-CN.lrc": "d21e4031f8e21875eb65a86c986078efb9967fa967d0208b7b96fbb2dae5a359",
+        "game.bilingual.json": "ef2491be83b1f9b0d12e74794f2b80add14a32172cdb6c9a7eda52a36426620e",
+        "sources.json": "1e8b3553feb3e01379bf42eb989b82b9e9db0b90f0495da027608bd8bab40f99",
+        "readings.reviewed.json": "1c771da3dcbfeba1dee797321371bd8510819fd240cbc087bfd1c0927d92519e"
+      },
+      "productHashes": {
+        "lyrics.json": "2500ad7eab6efc546cb6f19c185eba8a34c21187020dd02b04768d969824411e",
+        "game.lrc": "9325d67f143aa18b2f660b0e95e4097b133f3a5dd03b94f76542646f9b8a46ac",
+        "game.enhanced.lrc": "c0abaa59d76295d7605cc01ebcfca824f1e287155b41650ac0b196d487c45497",
+        "game.zh-CN.lrc": "7356491497ddd51c0a47f3e6f1392cb6dd8d9a58f040a19edd0eeb884966e3f5",
+        "game.bilingual.json": "c016dbcb144c0c5c52c272c3250e69f91cdcc1a673d93e651ca83f0d362e70de",
+        "sources.json": "cd1331efc020a65db39333db1ecc8d76f9f5a2b92e2067d44b15dff05833263c",
+        "readings.reviewed.json": "1c771da3dcbfeba1dee797321371bd8510819fd240cbc087bfd1c0927d92519e"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "338966121",
+          "rows": [
+            23
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "已验证参考音源（平台未注明）",
+          "recordId": null,
+          "rows": [
+            23
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            23
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "QQ音乐",
+          "recordId": "338966121",
+          "rows": [
+            23
+          ]
+        }
+      ],
+      "review": "日文独立稿以片假名记录英语重复呼声，游戏稿写作四个英语短词。分别以各自的辅音和转音定位，保留句首感叹词。",
+      "before": {
+        "playbackLines": 26,
+        "wordTimedLines": 26,
+        "wordUnits": 301
+      },
+      "after": {
+        "playbackLines": 26,
+        "wordTimedLines": 26,
+        "wordUnits": 305
+      },
+      "rows": [
+        {
+          "row": 23,
+          "decision": "acoustic",
+          "reason": "两种语速下主唱在 96.98 秒附近有 /ko/。97.89、98.16、98.44、98.72 秒附近分别出现独立的 /b/ 及后续元音。最后一声与下一行有很短重叠。",
+          "textSha256": "1dc0462fb05947ce99088ec4632d194ea65d2438a47f42e6dd63c2ca70e507ce",
+          "previousDisplay": [
+            94.640933,
+            99.072917
+          ],
+          "displaySeconds": [
+            94.640933,
+            99.07
+          ],
+          "previousUnits": [
+            [
+              1,
+              4,
+              94641,
+              96034
+            ],
+            [
+              7,
+              8,
+              96625,
+              96697
+            ],
+            [
+              8,
+              9,
+              96697,
+              96769
+            ],
+            [
+              9,
+              10,
+              96769,
+              96906
+            ],
+            [
+              10,
+              11,
+              96968,
+              97120
+            ],
+            [
+              11,
+              12,
+              97120,
+              97280
+            ],
+            [
+              12,
+              13,
+              97280,
+              97456
+            ],
+            [
+              13,
+              14,
+              97456,
+              97576
+            ]
+          ],
+          "units": [
+            [
+              1,
+              4,
+              94641,
+              96034
+            ],
+            [
+              7,
+              8,
+              96965,
+              97145
+            ],
+            [
+              8,
+              9,
+              97145,
+              97220
+            ],
+            [
+              9,
+              10,
+              97220,
+              97330
+            ],
+            [
+              10,
+              11,
+              97330,
+              97495
+            ],
+            [
+              11,
+              12,
+              97495,
+              97610
+            ],
+            [
+              12,
+              13,
+              97610,
+              97770
+            ],
+            [
+              13,
+              14,
+              97770,
+              97880
+            ],
+            [
+              15,
+              18,
+              97880,
+              98150
+            ],
+            [
+              19,
+              22,
+              98150,
+              98430
+            ],
+            [
+              23,
+              26,
+              98430,
+              98700
+            ],
+            [
+              27,
+              30,
+              98700,
+              99070
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              7,
+              8,
+              96625,
+              96697
+            ],
+            [
+              8,
+              9,
+              96697,
+              96769
+            ],
+            [
+              9,
+              10,
+              96769,
+              96906
+            ],
+            [
+              10,
+              11,
+              96968,
+              97120
+            ],
+            [
+              11,
+              12,
+              97120,
+              97280
+            ],
+            [
+              12,
+              13,
+              97280,
+              97456
+            ],
+            [
+              13,
+              14,
+              97456,
+              97576
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              7,
+              8,
+              96965,
+              97145
+            ],
+            [
+              8,
+              9,
+              97145,
+              97220
+            ],
+            [
+              9,
+              10,
+              97220,
+              97330
+            ],
+            [
+              10,
+              11,
+              97330,
+              97495
+            ],
+            [
+              11,
+              12,
+              97495,
+              97610
+            ],
+            [
+              12,
+              13,
+              97610,
+              97770
+            ],
+            [
+              13,
+              14,
+              97770,
+              97880
+            ],
+            [
+              15,
+              18,
+              97880,
+              98150
+            ],
+            [
+              19,
+              22,
+              98150,
+              98430
+            ],
+            [
+              23,
+              26,
+              98430,
+              98700
+            ],
+            [
+              27,
+              30,
+              98700,
+              99070
+            ]
+          ],
+          "previousRanges": [
+            [
+              14,
+              30
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            93.703,
+            101.783
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "k",
+              96978
+            ],
+            [
+              "o",
+              97009
+            ],
+            [
+              "N",
+              97165
+            ],
+            [
+              "n",
+              97228
+            ],
+            [
+              "a",
+              97259
+            ],
+            [
+              "s",
+              97337
+            ],
+            [
+              "e",
+              97368
+            ],
+            [
+              "k",
+              97508
+            ],
+            [
+              "a",
+              97524
+            ],
+            [
+              "i",
+              97633
+            ],
+            [
+              "i",
+              98086
+            ],
+            [
+              "b",
+              98164
+            ],
+            [
+              "a",
+              98195
+            ],
+            [
+              "i",
+              98351
+            ],
+            [
+              "b",
+              98444
+            ],
+            [
+              "a",
+              98460
+            ],
+            [
+              "i",
+              98632
+            ],
+            [
+              "b",
+              98725
+            ],
+            [
+              "a",
+              98741
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            93.703,
+            101.783
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "k",
+              96976
+            ],
+            [
+              "o",
+              97011
+            ],
+            [
+              "N",
+              97165
+            ],
+            [
+              "n",
+              97234
+            ],
+            [
+              "a",
+              97251
+            ],
+            [
+              "s",
+              97337
+            ],
+            [
+              "e",
+              97372
+            ],
+            [
+              "k",
+              97509
+            ],
+            [
+              "a",
+              97527
+            ],
+            [
+              "i",
+              97613
+            ],
+            [
+              "i",
+              97716
+            ],
+            [
+              "t",
+              97785
+            ],
+            [
+              "o",
+              97819
+            ],
+            [
+              "b",
+              97888
+            ],
+            [
+              "a",
+              97922
+            ],
+            [
+              "i",
+              98077
+            ],
+            [
+              "b",
+              98163
+            ],
+            [
+              "a",
+              98197
+            ],
+            [
+              "i",
+              98352
+            ],
+            [
+              "b",
+              98438
+            ],
+            [
+              "i",
+              98627
+            ],
+            [
+              "b",
+              98713
+            ],
+            [
+              "a",
+              98748
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 23,
+          "originalJapaneseRows": [
+            23,
+            24
+          ],
+          "originalTranslationRows": [
+            23
+          ],
+          "cue": "[01:34.641]",
+          "priorJapanese": [
+            "Wow",
+            "こんなセカイとバイバイバイバイ"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 92,
+      "title": "乙女解剖",
+      "vocalId": 163,
+      "assetbundle": "se_0092_01",
+      "inputSha256": "e55da3678c55f1c70701b57a8115b167660fd207bde18791289bb1f3945f9bce",
+      "previousHashes": {
+        "lyrics.json": "1ac56fd59eec7b3d0421518810b21f8e115c00bab8d6f4060c56b78df99957fe",
+        "game.lrc": "760536185602befd85cb9af45f87e724eb63f5a7f2e7fd7390b3ceae4493dec2",
+        "game.enhanced.lrc": "629776f936354935c6b9580223566475b439c528b95fa45af43a737c5760c2be",
+        "game.zh-CN.lrc": "82bb7e07605c97e60fbef81ff6a3dc31f53479425135140737a38a4aaeba17c6",
+        "game.bilingual.json": "aca2146f72c9a2281331ef9d580e68d4345b0da386bed45cabee6d3c9cec1ad7",
+        "sources.json": "1e4e1911c3ece7585a5348194ebce7bb7221b0e21147c671b967d81533d01d32",
+        "readings.reviewed.json": "7f336f137edab7c07ac65c79b1c435005fda02fcc2d1cb9e054133dfc37c8be3"
+      },
+      "productHashes": {
+        "lyrics.json": "e9f3445400d516f5a526a77f32944f387f616d373682ae5ec5d979edb9fd99ef",
+        "game.lrc": "362cb99b1f08c4627d6280c180675a95e5a18de6c05351fbf3e89eb3f0a349d9",
+        "game.enhanced.lrc": "db1b9d1f0dc92c84dc62b29d2b5c8f0075d6dcdc4c644d9556251b89ef84d491",
+        "game.zh-CN.lrc": "bd396f2265257cd864c4c61149f60c2cb87b0901308236bfb170236278606b84",
+        "game.bilingual.json": "270c51a4a9262b68882cc2b97af6aab0b30a74cf2c9adecd9a3af7522e0d8855",
+        "sources.json": "b649ad9ac076abecb2e85664ab10996d05b52ec64eb4521fddfe50f50cf6b16c",
+        "readings.reviewed.json": "7f336f137edab7c07ac65c79b1c435005fda02fcc2d1cb9e054133dfc37c8be3"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "349800143",
+          "rows": [
+            24
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "provider": "QQ音乐",
+          "recordId": "349800143",
+          "rows": [
+            24
+          ]
+        }
+      ],
+      "review": "独立稿在两条提示重复写了解字，游戏稿开头的乙女则没有亮。按同一处真实人声合并为一行，逐个换音复核。",
+      "before": {
+        "playbackLines": 29,
+        "wordTimedLines": 29,
+        "wordUnits": 299
+      },
+      "after": {
+        "playbackLines": 29,
+        "wordTimedLines": 29,
+        "wordUnits": 301
+      },
+      "rows": [
+        {
+          "row": 24,
+          "decision": "acoustic",
+          "reason": "开口元音约 91.65 秒开始。随后 91.88、92.10、92.31 和 92.77 秒附近可辨 /to/、/me/、/ka/ 与 /bo/，末音 /yo/ 在 94.33 秒附近。",
+          "textSha256": "84f71a6ed01890bee2f8d5cf42a6b6017f0bac7066b177619c1cd86136f77623",
+          "previousDisplay": [
+            91.51,
+            94.67
+          ],
+          "displaySeconds": [
+            91.64,
+            94.67
+          ],
+          "previousUnits": [
+            [
+              2,
+              3,
+              92304,
+              92532
+            ],
+            [
+              3,
+              4,
+              92732,
+              93044
+            ],
+            [
+              4,
+              5,
+              93044,
+              93316
+            ],
+            [
+              5,
+              6,
+              93388,
+              93573
+            ],
+            [
+              6,
+              7,
+              93573,
+              93742
+            ],
+            [
+              7,
+              8,
+              93901,
+              94065
+            ],
+            [
+              8,
+              9,
+              94065,
+              94229
+            ],
+            [
+              9,
+              10,
+              94229,
+              94405
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              91640,
+              92080
+            ],
+            [
+              1,
+              2,
+              92080,
+              92305
+            ],
+            [
+              2,
+              3,
+              92305,
+              92740
+            ],
+            [
+              3,
+              4,
+              92740,
+              93205
+            ],
+            [
+              4,
+              5,
+              93205,
+              93440
+            ],
+            [
+              5,
+              6,
+              93440,
+              93630
+            ],
+            [
+              6,
+              7,
+              93630,
+              93875
+            ],
+            [
+              7,
+              8,
+              93875,
+              94050
+            ],
+            [
+              8,
+              9,
+              94050,
+              94310
+            ],
+            [
+              9,
+              10,
+              94310,
+              94670
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              2,
+              3,
+              92304,
+              92532
+            ],
+            [
+              3,
+              4,
+              92732,
+              93044
+            ],
+            [
+              4,
+              5,
+              93044,
+              93316
+            ],
+            [
+              5,
+              6,
+              93388,
+              93573
+            ],
+            [
+              6,
+              7,
+              93573,
+              93742
+            ],
+            [
+              7,
+              8,
+              93901,
+              94065
+            ],
+            [
+              8,
+              9,
+              94065,
+              94229
+            ],
+            [
+              9,
+              10,
+              94229,
+              94405
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              0,
+              1,
+              91640,
+              92080
+            ],
+            [
+              1,
+              2,
+              92080,
+              92305
+            ],
+            [
+              2,
+              3,
+              92305,
+              92740
+            ],
+            [
+              3,
+              4,
+              92740,
+              93205
+            ],
+            [
+              4,
+              5,
+              93205,
+              93440
+            ],
+            [
+              5,
+              6,
+              93440,
+              93630
+            ],
+            [
+              6,
+              7,
+              93630,
+              93875
+            ],
+            [
+              7,
+              8,
+              93875,
+              94050
+            ],
+            [
+              8,
+              9,
+              94050,
+              94310
+            ],
+            [
+              9,
+              10,
+              94310,
+              94670
+            ]
+          ],
+          "previousRanges": [
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            89.79,
+            95.608
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "h",
+              91661
+            ],
+            [
+              "o",
+              91677
+            ],
+            [
+              "t",
+              91879
+            ],
+            [
+              "o",
+              91895
+            ],
+            [
+              "m",
+              92098
+            ],
+            [
+              "e",
+              92113
+            ],
+            [
+              "k",
+              92316
+            ],
+            [
+              "a",
+              92332
+            ],
+            [
+              "i",
+              92613
+            ],
+            [
+              "m",
+              92769
+            ],
+            [
+              "o",
+              92800
+            ],
+            [
+              "d",
+              93221
+            ],
+            [
+              "e",
+              93252
+            ],
+            [
+              "a",
+              93455
+            ],
+            [
+              "s",
+              93642
+            ],
+            [
+              "o",
+              93673
+            ],
+            [
+              "b",
+              93892
+            ],
+            [
+              "o",
+              93907
+            ],
+            [
+              "y",
+              94329
+            ],
+            [
+              "o",
+              94360
+            ],
+            [
+              "d",
+              94781
+            ],
+            [
+              "o",
+              94797
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.79,
+            95.608
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "h",
+              91653
+            ],
+            [
+              "o",
+              91670
+            ],
+            [
+              "t",
+              91876
+            ],
+            [
+              "o",
+              91894
+            ],
+            [
+              "m",
+              92100
+            ],
+            [
+              "e",
+              92117
+            ],
+            [
+              "k",
+              92306
+            ],
+            [
+              "a",
+              92341
+            ],
+            [
+              "i",
+              92599
+            ],
+            [
+              "b",
+              92771
+            ],
+            [
+              "o",
+              92805
+            ],
+            [
+              "d",
+              93218
+            ],
+            [
+              "e",
+              93252
+            ],
+            [
+              "a",
+              93459
+            ],
+            [
+              "s",
+              93648
+            ],
+            [
+              "o",
+              93682
+            ],
+            [
+              "b",
+              93889
+            ],
+            [
+              "o",
+              93906
+            ],
+            [
+              "y",
+              94336
+            ],
+            [
+              "o",
+              94353
+            ],
+            [
+              "d",
+              94783
+            ],
+            [
+              "o",
+              94800
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 24,
+          "originalJapaneseRows": [
+            27,
+            28
+          ],
+          "originalTranslationRows": [
+            24
+          ],
+          "cue": "[01:31.640]",
+          "priorJapanese": [
+            "乙女解",
+            "解剖であそぼうよ"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 96,
+      "title": "from Y to Y",
+      "vocalId": 236,
+      "assetbundle": "an_0096_01",
+      "inputSha256": "4d089eb78668a22761688f04b25c96378c2342fa20db1476f98b82efbe2e5dfb",
+      "previousHashes": {
+        "lyrics.json": "255042a0028aba996308a89f417ccdf3507b69de7fcfdf1d9146a7ec5e94b026",
+        "game.lrc": "7efd9031b59a1ce8f092e934339e8a72a890f1475f594f96725bd6ebb524caac",
+        "game.enhanced.lrc": "41b6581b2b6bb604fb8a1c065ae0ddb0fe108e8ae4872fae30e8a6c4bd9511a6",
+        "game.zh-CN.lrc": "b7da3ff315ada763de997a4eb5554d0730b8ccca3c02ce7b49e2d4624669c7c5",
+        "game.bilingual.json": "a98316b18ee34e9cc1ac900a48753f76a5328c54bfdfb0aca7ec85e7a58ca8ef",
+        "sources.json": "1e12d161f22d0d287896c7f3dcabd2fafb222f139fae9153b0d962c09c96d5b7"
+      },
+      "productHashes": {
+        "lyrics.json": "bb7965239ddaf52eeab00a3e0ed6428512289115ff6f0013a9a1331e74b37941",
+        "game.lrc": "7efd9031b59a1ce8f092e934339e8a72a890f1475f594f96725bd6ebb524caac",
+        "game.enhanced.lrc": "8343649e72fc54e0837d079c23648d879a3cd2af4fbfbcb4bd1a9b8cb332b4d5",
+        "game.zh-CN.lrc": "b7da3ff315ada763de997a4eb5554d0730b8ccca3c02ce7b49e2d4624669c7c5",
+        "game.bilingual.json": "8618e6ce408183d52d63212966641f447c567a138b038127f3e91bc2cf72e8c9",
+        "sources.json": "ceb86065611780313006bc885e810b29186b4ad1938131a2e6003ce4f9be7af7"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 8,
+          "provider": "QQ音乐",
+          "recordId": "570385532",
+          "rows": [
+            8
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "provider": "已验证参考音源（平台未注明）",
+          "recordId": null,
+          "rows": [
+            8
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            8
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            8
+          ]
+        },
+        {
+          "sourceIndex": 19,
+          "provider": "QQ音乐",
+          "recordId": "570385532",
+          "rows": [
+            8
+          ]
+        },
+        {
+          "sourceIndex": 20,
+          "provider": "ニコニコ動画 / ニコカラ",
+          "recordId": "sm12368349",
+          "rows": [
+            8
+          ]
+        }
+      ],
+      "review": "保留游戏稿内已经标过的五次愿望唱词。句尾另有一个独立元音，从其起声到衰减标成一个单位。",
+      "before": {
+        "playbackLines": 25,
+        "wordTimedLines": 25,
+        "wordUnits": 258
+      },
+      "after": {
+        "playbackLines": 25,
+        "wordTimedLines": 25,
+        "wordUnits": 259
+      },
+      "rows": [
+        {
+          "row": 8,
+          "decision": "acoustic",
+          "reason": "前声在约 72.81 秒回落。独立开口元音在两轨 74.53 秒附近出现，音量自 74.50 秒开始上升，至 75.26 秒附近收束。",
+          "textSha256": "bd4362ca71d4c137bb2cce238977e52a706995560987b1543da87d65e6b3d772",
+          "previousDisplay": [
+            64.294193,
+            75.35
+          ],
+          "displaySeconds": [
+            64.294193,
+            75.35
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              64294,
+              64608
+            ],
+            [
+              1,
+              2,
+              64608,
+              65211
+            ],
+            [
+              2,
+              3,
+              65211,
+              65783
+            ],
+            [
+              3,
+              4,
+              65783,
+              66101
+            ],
+            [
+              4,
+              5,
+              66101,
+              66410
+            ],
+            [
+              5,
+              6,
+              66710,
+              67287
+            ],
+            [
+              6,
+              7,
+              67287,
+              67598
+            ],
+            [
+              9,
+              11,
+              68020,
+              68987
+            ],
+            [
+              13,
+              14,
+              69169,
+              69774
+            ],
+            [
+              14,
+              15,
+              69774,
+              70048
+            ],
+            [
+              17,
+              19,
+              70487,
+              71420
+            ],
+            [
+              21,
+              22,
+              71621,
+              72223
+            ],
+            [
+              22,
+              23,
+              72223,
+              72730
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              64294,
+              64608
+            ],
+            [
+              1,
+              2,
+              64608,
+              65211
+            ],
+            [
+              2,
+              3,
+              65211,
+              65783
+            ],
+            [
+              3,
+              4,
+              65783,
+              66101
+            ],
+            [
+              4,
+              5,
+              66101,
+              66410
+            ],
+            [
+              5,
+              6,
+              66710,
+              67287
+            ],
+            [
+              6,
+              7,
+              67287,
+              67598
+            ],
+            [
+              9,
+              11,
+              68020,
+              68987
+            ],
+            [
+              13,
+              14,
+              69169,
+              69774
+            ],
+            [
+              14,
+              15,
+              69774,
+              70048
+            ],
+            [
+              17,
+              19,
+              70487,
+              71420
+            ],
+            [
+              21,
+              22,
+              71621,
+              72223
+            ],
+            [
+              22,
+              23,
+              72223,
+              72730
+            ],
+            [
+              24,
+              26,
+              74500,
+              75260
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              24,
+              26,
+              74500,
+              75260
+            ]
+          ],
+          "previousRanges": [
+            [
+              23,
+              26
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            69.0,
+            76.9
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.88,
+          "peaks": [
+            [
+              "n",
+              69625
+            ],
+            [
+              "e",
+              69660
+            ],
+            [
+              "g",
+              69924
+            ],
+            [
+              "a",
+              69941
+            ],
+            [
+              "n",
+              70857
+            ],
+            [
+              "e",
+              70892
+            ],
+            [
+              "g",
+              71138
+            ],
+            [
+              "n",
+              72071
+            ],
+            [
+              "e",
+              72106
+            ],
+            [
+              "g",
+              72370
+            ],
+            [
+              "a",
+              72405
+            ],
+            [
+              "a",
+              74535
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            71.35,
+            77.06
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "e",
+              72098
+            ],
+            [
+              "a",
+              74531
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            71.35,
+            77.06
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "d",
+              72060
+            ],
+            [
+              "e",
+              72095
+            ],
+            [
+              "g",
+              72370
+            ],
+            [
+              "a",
+              72404
+            ],
+            [
+              "a",
+              74537
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 8,
+          "originalJapaneseRows": [
+            9
+          ],
+          "originalTranslationRows": [
+            8
+          ],
+          "cue": "[01:04.294]",
+          "priorJapanese": [
+            "取り戻せぬ願い (願い) 願い (願い) 願い ah"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 104,
+      "title": "サンドリヨン 10th Anniversary",
+      "vocalId": 152,
+      "assetbundle": "vs_0104_01",
+      "inputSha256": "0ce5c546e971886b818655444e6df0ffca7b799262d408f522f47c59622d24b1",
+      "previousHashes": {
+        "lyrics.json": "e666d771e5774f43b68663ac0c5450827d7becaa5ea435214d8aa67178b0ce40",
+        "game.lrc": "a82fcfd98daa07c85bf3bec53b1eb4f6c6393635fe9d17db38dbcfac9a2791ab",
+        "game.enhanced.lrc": "d802e1a275e747f2c38a653e9b2142c5cdcc82a49c1cb1c9029534207563c550",
+        "game.zh-CN.lrc": "cd2d9de499e0756388251ea34c05049a482d3429e674de725fb1a32c392ca35d",
+        "game.bilingual.json": "a3c93ce9bae1721b362601119ab7bd3ef77436724873b25d8f6bc8fed23a3af6",
+        "sources.json": "f7739b064438acd04fe763b63040b621df9813840e2d7efcce59c72b673768be",
+        "readings.reviewed.json": "8ea50e79ce976659cab6b1966eed4232373ae095b442a6755a5b9737a7c9dae7"
+      },
+      "productHashes": {
+        "lyrics.json": "e4b3ecd0c01462cadab7070ec37db5dffa22aedc94e0dd3c05f5f264d56b750c",
+        "game.lrc": "df2fb81f69e4f41934f67bfef99029c506719039892acb47a4eff9c92cdcf49d",
+        "game.enhanced.lrc": "89c49acca6062a609fd693568c2f15847b165bdc3b02419191f86f1bb79388d3",
+        "game.zh-CN.lrc": "b5d1c2822863ee966592ad533182afa4cde002014980d9e00a8efc062d2a3f54",
+        "game.bilingual.json": "6e63b37399ef4beb2eccb525752140b14134bdd25c1a9926fd2fbce68d4cd82e",
+        "sources.json": "b897881b113cfdf51a27ab96ae02bb9026881cc7561e748b29f9fd3738799123",
+        "readings.reviewed.json": "8ea50e79ce976659cab6b1966eed4232373ae095b442a6755a5b9737a7c9dae7"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "252115980",
+          "rows": [
+            10,
+            11
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "official_score_and_audio",
+          "recordId": "Cendrillon_10th_offvocal",
+          "rows": [
+            10,
+            11
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            10,
+            11
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            10,
+            11
+          ]
+        }
+      ],
+      "review": "独立稿和实装均能确认两处特殊读音。保留现有注音，按完整词组标明开头的みなしご和结尾的せらふ。最后的延音终止于实际衰减处。",
+      "before": {
+        "playbackLines": 12,
+        "wordTimedLines": 12,
+        "wordUnits": 118
+      },
+      "after": {
+        "playbackLines": 12,
+        "wordTimedLines": 12,
+        "wordUnits": 120
+      },
+      "rows": [
+        {
+          "row": 10,
+          "decision": "acoustic",
+          "reason": "原混音和分离音在 93.93、94.30、94.68、95.14 秒附近有四次辅音。该词合读，接下来的 /tsu/ 约 95.52 秒开始。",
+          "textSha256": "ca2400d5cc82f59b0f1bc87ea7beda7755073cab9f036cc121e376c3c51f9e50",
+          "previousDisplay": [
+            93.951,
+            100.231
+          ],
+          "displaySeconds": [
+            93.905,
+            100.231
+          ],
+          "previousUnits": [
+            [
+              3,
+              4,
+              95578,
+              96192
+            ],
+            [
+              4,
+              5,
+              96192,
+              96424
+            ],
+            [
+              5,
+              6,
+              96424,
+              97056
+            ],
+            [
+              7,
+              8,
+              97264,
+              97560
+            ],
+            [
+              8,
+              9,
+              97560,
+              97832
+            ],
+            [
+              9,
+              10,
+              97832,
+              98040
+            ],
+            [
+              10,
+              11,
+              98040,
+              98841
+            ],
+            [
+              11,
+              12,
+              98841,
+              99049
+            ],
+            [
+              12,
+              13,
+              99049,
+              99433
+            ],
+            [
+              13,
+              14,
+              99433,
+              99585
+            ],
+            [
+              14,
+              15,
+              99585,
+              100113
+            ]
+          ],
+          "units": [
+            [
+              0,
+              2,
+              93905,
+              95505
+            ],
+            [
+              3,
+              4,
+              95578,
+              96192
+            ],
+            [
+              4,
+              5,
+              96192,
+              96424
+            ],
+            [
+              5,
+              6,
+              96424,
+              97056
+            ],
+            [
+              7,
+              8,
+              97264,
+              97560
+            ],
+            [
+              8,
+              9,
+              97560,
+              97832
+            ],
+            [
+              9,
+              10,
+              97832,
+              98040
+            ],
+            [
+              10,
+              11,
+              98040,
+              98841
+            ],
+            [
+              11,
+              12,
+              98841,
+              99049
+            ],
+            [
+              12,
+              13,
+              99049,
+              99433
+            ],
+            [
+              13,
+              14,
+              99433,
+              99585
+            ],
+            [
+              14,
+              15,
+              99585,
+              100113
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              0,
+              2,
+              93905,
+              95505
+            ]
+          ],
+          "previousRanges": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "row": 11,
+          "decision": "acoustic",
+          "reason": "106.13 秒附近鼻音转入 /mu/，106.73 秒附近接 /se/ 并出现元音过渡，约 110.15 秒后大幅衰减。长音不拆给三个字。",
+          "textSha256": "69d8eeb23073aed9e4f1a678cff61949c27986837e74c586c0d8b6b1bc453b4b",
+          "previousDisplay": [
+            100.231,
+            111.45
+          ],
+          "displaySeconds": [
+            100.231,
+            110.165
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              100305,
+              101098
+            ],
+            [
+              1,
+              2,
+              101098,
+              101305
+            ],
+            [
+              2,
+              3,
+              101305,
+              101729
+            ],
+            [
+              3,
+              4,
+              101729,
+              102721
+            ],
+            [
+              4,
+              5,
+              102721,
+              102937
+            ],
+            [
+              5,
+              6,
+              102937,
+              103361
+            ],
+            [
+              6,
+              7,
+              103361,
+              103761
+            ],
+            [
+              7,
+              8,
+              103761,
+              104234
+            ],
+            [
+              9,
+              10,
+              104379,
+              104658
+            ],
+            [
+              10,
+              11,
+              104658,
+              104930
+            ],
+            [
+              11,
+              12,
+              104930,
+              106203
+            ],
+            [
+              12,
+              13,
+              106203,
+              106811
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              100305,
+              101098
+            ],
+            [
+              1,
+              2,
+              101098,
+              101305
+            ],
+            [
+              2,
+              3,
+              101305,
+              101729
+            ],
+            [
+              3,
+              4,
+              101729,
+              102721
+            ],
+            [
+              4,
+              5,
+              102721,
+              102937
+            ],
+            [
+              5,
+              6,
+              102937,
+              103361
+            ],
+            [
+              6,
+              7,
+              103361,
+              103761
+            ],
+            [
+              7,
+              8,
+              103761,
+              104234
+            ],
+            [
+              9,
+              10,
+              104379,
+              104658
+            ],
+            [
+              10,
+              11,
+              104658,
+              104930
+            ],
+            [
+              11,
+              12,
+              104930,
+              106203
+            ],
+            [
+              12,
+              13,
+              106203,
+              106715
+            ],
+            [
+              13,
+              16,
+              106715,
+              110165
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              12,
+              13,
+              106203,
+              106811
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              12,
+              13,
+              106203,
+              106715
+            ],
+            [
+              13,
+              16,
+              106715,
+              110165
+            ]
+          ],
+          "previousRanges": [
+            [
+              13,
+              16
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            105.431,
+            113.16
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "sh",
+              106726
+            ],
+            [
+              "n",
+              106864
+            ],
+            [
+              "a",
+              106898
+            ],
+            [
+              "i",
+              107019
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            92.231,
+            101.169
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "n",
+              93930
+            ],
+            [
+              "i",
+              93962
+            ],
+            [
+              "n",
+              94305
+            ],
+            [
+              "a",
+              94336
+            ],
+            [
+              "sh",
+              94679
+            ],
+            [
+              "i",
+              94695
+            ],
+            [
+              "g",
+              95147
+            ],
+            [
+              "o",
+              95163
+            ],
+            [
+              "s",
+              95522
+            ],
+            [
+              "i",
+              95537
+            ],
+            [
+              "r",
+              95849
+            ],
+            [
+              "o",
+              95865
+            ],
+            [
+              "u",
+              96161
+            ],
+            [
+              "sh",
+              96317
+            ],
+            [
+              "i",
+              96348
+            ],
+            [
+              "n",
+              96770
+            ],
+            [
+              "o",
+              96801
+            ],
+            [
+              "e",
+              97191
+            ],
+            [
+              "m",
+              97472
+            ],
+            [
+              "i",
+              97487
+            ],
+            [
+              "k",
+              97768
+            ],
+            [
+              "a",
+              97799
+            ],
+            [
+              "m",
+              97986
+            ],
+            [
+              "e",
+              98002
+            ],
+            [
+              "j",
+              98798
+            ],
+            [
+              "i",
+              98829
+            ],
+            [
+              "g",
+              99219
+            ],
+            [
+              "a",
+              99234
+            ],
+            [
+              "i",
+              99422
+            ],
+            [
+              "e",
+              99562
+            ],
+            [
+              "i",
+              100248
+            ],
+            [
+              "s",
+              100420
+            ],
+            [
+              "u",
+              100436
+            ],
+            [
+              "w",
+              100701
+            ],
+            [
+              "a",
+              100748
+            ],
+            [
+              "n",
+              101044
+            ],
+            [
+              "i",
+              101060
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            92.231,
+            101.169
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "m",
+              93922
+            ],
+            [
+              "i",
+              93939
+            ],
+            [
+              "n",
+              94300
+            ],
+            [
+              "a",
+              94335
+            ],
+            [
+              "sh",
+              94679
+            ],
+            [
+              "i",
+              94696
+            ],
+            [
+              "n",
+              95143
+            ],
+            [
+              "o",
+              95160
+            ],
+            [
+              "s",
+              95521
+            ],
+            [
+              "u",
+              95539
+            ],
+            [
+              "r",
+              95848
+            ],
+            [
+              "o",
+              95865
+            ],
+            [
+              "u",
+              96175
+            ],
+            [
+              "sh",
+              96330
+            ],
+            [
+              "i",
+              96347
+            ],
+            [
+              "n",
+              96760
+            ],
+            [
+              "o",
+              96777
+            ],
+            [
+              "e",
+              97207
+            ],
+            [
+              "m",
+              97465
+            ],
+            [
+              "i",
+              97499
+            ],
+            [
+              "k",
+              97775
+            ],
+            [
+              "a",
+              97792
+            ],
+            [
+              "m",
+              97981
+            ],
+            [
+              "e",
+              98015
+            ],
+            [
+              "k",
+              98807
+            ],
+            [
+              "i",
+              98824
+            ],
+            [
+              "a",
+              99254
+            ],
+            [
+              "i",
+              99426
+            ],
+            [
+              "e",
+              99546
+            ],
+            [
+              "i",
+              100251
+            ],
+            [
+              "u",
+              100441
+            ],
+            [
+              "w",
+              100750
+            ],
+            [
+              "n",
+              101043
+            ],
+            [
+              "i",
+              101077
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            93.48,
+            111.59
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.93,
+          "peaks": [
+            [
+              "m",
+              93912
+            ],
+            [
+              "i",
+              93949
+            ],
+            [
+              "n",
+              94303
+            ],
+            [
+              "a",
+              94340
+            ],
+            [
+              "sh",
+              94675
+            ],
+            [
+              "i",
+              94712
+            ],
+            [
+              "g",
+              95140
+            ],
+            [
+              "o",
+              95158
+            ],
+            [
+              "s",
+              95512
+            ],
+            [
+              "u",
+              95549
+            ],
+            [
+              "d",
+              95847
+            ],
+            [
+              "o",
+              95865
+            ],
+            [
+              "u",
+              96163
+            ],
+            [
+              "sh",
+              96330
+            ],
+            [
+              "i",
+              96349
+            ],
+            [
+              "n",
+              96758
+            ],
+            [
+              "o",
+              96795
+            ],
+            [
+              "e",
+              97204
+            ],
+            [
+              "m",
+              97465
+            ],
+            [
+              "i",
+              97483
+            ],
+            [
+              "t",
+              97762
+            ],
+            [
+              "a",
+              97800
+            ],
+            [
+              "m",
+              97986
+            ],
+            [
+              "e",
+              98004
+            ],
+            [
+              "g",
+              98804
+            ],
+            [
+              "i",
+              98823
+            ],
+            [
+              "e",
+              98990
+            ],
+            [
+              "g",
+              99213
+            ],
+            [
+              "a",
+              99232
+            ],
+            [
+              "i",
+              99418
+            ],
+            [
+              "t",
+              99511
+            ],
+            [
+              "e",
+              99548
+            ],
+            [
+              "i",
+              100255
+            ],
+            [
+              "ts",
+              100404
+            ],
+            [
+              "s",
+              100422
+            ],
+            [
+              "u",
+              100441
+            ],
+            [
+              "w",
+              100683
+            ],
+            [
+              "a",
+              100738
+            ],
+            [
+              "n",
+              101036
+            ],
+            [
+              "i",
+              101055
+            ],
+            [
+              "n",
+              101259
+            ],
+            [
+              "o",
+              101278
+            ],
+            [
+              "r",
+              101650
+            ],
+            [
+              "i",
+              101687
+            ],
+            [
+              "ts",
+              102040
+            ],
+            [
+              "U",
+              102059
+            ],
+            [
+              "k",
+              102357
+            ],
+            [
+              "u",
+              102375
+            ],
+            [
+              "sh",
+              102654
+            ],
+            [
+              "i",
+              102673
+            ],
+            [
+              "n",
+              102877
+            ],
+            [
+              "i",
+              102915
+            ],
+            [
+              "s",
+              103287
+            ],
+            [
+              "o",
+              103305
+            ],
+            [
+              "e",
+              103752
+            ],
+            [
+              "h",
+              104291
+            ],
+            [
+              "a",
+              104310
+            ],
+            [
+              "n",
+              104403
+            ],
+            [
+              "e",
+              104440
+            ],
+            [
+              "g",
+              104533
+            ],
+            [
+              "a",
+              104551
+            ],
+            [
+              "s",
+              104905
+            ],
+            [
+              "U",
+              104923
+            ],
+            [
+              "s",
+              105295
+            ],
+            [
+              "u",
+              105333
+            ],
+            [
+              "n",
+              106132
+            ],
+            [
+              "u",
+              106170
+            ],
+            [
+              "s",
+              106728
+            ],
+            [
+              "e",
+              106746
+            ],
+            [
+              "u",
+              107025
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            93.48,
+            111.59
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.71,
+          "peaks": [
+            [
+              "m",
+              94307
+            ],
+            [
+              "o",
+              94335
+            ],
+            [
+              "sh",
+              94676
+            ],
+            [
+              "i",
+              94690
+            ],
+            [
+              "n",
+              95131
+            ],
+            [
+              "o",
+              95159
+            ],
+            [
+              "s",
+              95514
+            ],
+            [
+              "u",
+              95528
+            ],
+            [
+              "n",
+              95855
+            ],
+            [
+              "o",
+              95869
+            ],
+            [
+              "u",
+              96167
+            ],
+            [
+              "sh",
+              96323
+            ],
+            [
+              "i",
+              96338
+            ],
+            [
+              "n",
+              96764
+            ],
+            [
+              "o",
+              96778
+            ],
+            [
+              "m",
+              97474
+            ],
+            [
+              "i",
+              97502
+            ],
+            [
+              "k",
+              97772
+            ],
+            [
+              "a",
+              97786
+            ],
+            [
+              "m",
+              97985
+            ],
+            [
+              "e",
+              98013
+            ],
+            [
+              "i",
+              98823
+            ],
+            [
+              "a",
+              99249
+            ],
+            [
+              "i",
+              99419
+            ],
+            [
+              "d",
+              99518
+            ],
+            [
+              "i",
+              100243
+            ],
+            [
+              "s",
+              100413
+            ],
+            [
+              "u",
+              100441
+            ],
+            [
+              "w",
+              100725
+            ],
+            [
+              "a",
+              100768
+            ],
+            [
+              "n",
+              101052
+            ],
+            [
+              "i",
+              101066
+            ],
+            [
+              "m",
+              101237
+            ],
+            [
+              "o",
+              101265
+            ],
+            [
+              "i",
+              101677
+            ],
+            [
+              "ts",
+              102046
+            ],
+            [
+              "u",
+              102060
+            ],
+            [
+              "k",
+              102344
+            ],
+            [
+              "u",
+              102358
+            ],
+            [
+              "r",
+              102444
+            ],
+            [
+              "u",
+              102472
+            ],
+            [
+              "sh",
+              102657
+            ],
+            [
+              "i",
+              102671
+            ],
+            [
+              "m",
+              102870
+            ],
+            [
+              "i",
+              102898
+            ],
+            [
+              "s",
+              103281
+            ],
+            [
+              "o",
+              103296
+            ],
+            [
+              "t",
+              104275
+            ],
+            [
+              "a",
+              104304
+            ],
+            [
+              "r",
+              104517
+            ],
+            [
+              "e",
+              104545
+            ],
+            [
+              "ts",
+              104900
+            ],
+            [
+              "u",
+              104914
+            ],
+            [
+              "ts",
+              105298
+            ],
+            [
+              "u",
+              105312
+            ],
+            [
+              "m",
+              106136
+            ],
+            [
+              "u",
+              106164
+            ],
+            [
+              "s",
+              106732
+            ],
+            [
+              "e",
+              106760
+            ],
+            [
+              "a",
+              106888
+            ],
+            [
+              "r",
+              106988
+            ],
+            [
+              "i",
+              107016
+            ]
+          ]
+        }
+      ],
+      "standaloneRows": [
+        {
+          "row": 10,
+          "originalJapaneseRows": [
+            11
+          ],
+          "originalTranslationRows": [
+            10
+          ],
+          "cue": "[01:33.905]",
+          "priorJapanese": [
+            "孤児 集う城 笑み仮面に描いて"
+          ]
+        },
+        {
+          "row": 11,
+          "originalJapaneseRows": [
+            12
+          ],
+          "originalTranslationRows": [
+            11
+          ],
+          "cue": "[01:40.231]",
+          "priorJapanese": [
+            "偽りの慈しみさえ 羽で包む熾天使"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    },
+    {
+      "musicId": 108,
+      "title": "愛されなくても君がいる",
+      "vocalId": 156,
+      "assetbundle": "vs_0108_01",
+      "inputSha256": "00d8dee907cb09a830366fcedb589112b6f1d4171c17ed84c9378d2e2bb77018",
+      "previousHashes": {
+        "lyrics.json": "557b3e2a52153a1d536bf05b0f3736d8c74e95d5873e645d6a8c815e87b1a184",
+        "game.lrc": "5a6c4fbbd768916424041d7feecc99177a9ece9c47f5bcf26b57e96e4f4397e6",
+        "game.enhanced.lrc": "522d5a21a42a21a08160c65037d4872c62ffeb798361742e163742fb0db92484",
+        "game.zh-CN.lrc": "5913fbadcbeb6f79c1e0605b3448678036b7abf94576d3f492f578245fff3a00",
+        "game.bilingual.json": "e4ebe54b21fe30cb27f291479b0fc9a8184ee5d7217f9f7106bbfc178b198d63",
+        "sources.json": "caf2904684b75b52bfc7275892a4f841bc642c5b9c8562bd45851f219462b25e"
+      },
+      "productHashes": {
+        "lyrics.json": "1b31f2dd6f3281a3f7c4cd613479e8a50df6e701f16fc933b07ed23cce3a1ee4",
+        "game.lrc": "26b9a01f6a3f1e3f65f25a26170b20d9f6889cdddc84be17032d72940779c9b7",
+        "game.enhanced.lrc": "78f1ef9318767bf8bf980c95039eaa3adf9242b78b6ea857075957710ca5d55b",
+        "game.zh-CN.lrc": "0fc33d786fc90567decafc14e9f537d8048e34a35b6ca19662fa352bc5b306fa",
+        "game.bilingual.json": "06dab85ea0eceebb77f9bb038a190da350af565fd7a1b26e5f25a1e1ae9b178b",
+        "sources.json": "23f00a3f9d6c52dd8d3ab967ff96ba7d7bc6972909d4033d1adb22c51c092001"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 4,
+          "provider": "QQ音乐",
+          "recordId": "276174374",
+          "rows": [
+            15,
+            16
+          ]
+        },
+        {
+          "sourceIndex": 5,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            15,
+            16
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": [
+            15,
+            16
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "provider": "QQ音乐",
+          "recordId": "276174374",
+          "rows": [
+            15,
+            16
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "provider": "Mattsuran",
+          "recordId": "63szqvysn1m5ug7",
+          "rows": [
+            15,
+            16
+          ]
+        }
+      ],
+      "review": "末段实装有两轮独立和声。原先把第一轮五个呼声分到两行，第二轮没有高亮。将原首轮五个时点原样归回第 15 行，再按之后单独录得的第二轮五个气口标记第 16 行。",
+      "before": {
+        "playbackLines": 17,
+        "wordTimedLines": 17,
+        "wordUnits": 210
+      },
+      "after": {
+        "playbackLines": 17,
+        "wordTimedLines": 17,
+        "wordUnits": 215
+      },
+      "rows": [
+        {
+          "row": 15,
+          "decision": "move_verified_anchors",
+          "reason": "五个单元按既有的 112.168、115.368、118.568、122.168、122.968 秒附近的同一唱次时点归回本行。原时间精度保持。",
+          "textSha256": "52d003910d12c82f798dedc87362491df07c48ea5953fda8f6d55eeb3fcd02b3",
+          "previousDisplay": [
+            112.167917,
+            114.967917
+          ],
+          "displaySeconds": [
+            112.167917,
+            123.967917
+          ],
+          "previousUnits": [
+            [
+              1,
+              5,
+              112168,
+              114968
+            ]
+          ],
+          "units": [
+            [
+              1,
+              5,
+              112168,
+              114968
+            ],
+            [
+              6,
+              10,
+              115368,
+              118168
+            ],
+            [
+              11,
+              15,
+              118568,
+              121768
+            ],
+            [
+              16,
+              20,
+              122168,
+              122968
+            ],
+            [
+              21,
+              25,
+              122968,
+              123968
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              6,
+              10,
+              115368,
+              118168
+            ],
+            [
+              11,
+              15,
+              118568,
+              121768
+            ],
+            [
+              16,
+              20,
+              122168,
+              122968
+            ],
+            [
+              21,
+              25,
+              122968,
+              123968
+            ]
+          ],
+          "previousRanges": [
+            [
+              5,
+              26
+            ]
+          ]
+        },
+        {
+          "row": 16,
+          "decision": "acoustic",
+          "reason": "独立测得第二组前三次长呼、两次短呼与各自间隔。在分离人声约 −25 dB 的能量段复核，最后两次相隔约 0.10 秒，不套用前一轮时点。",
+          "textSha256": "52d003910d12c82f798dedc87362491df07c48ea5953fda8f6d55eeb3fcd02b3",
+          "previousDisplay": [
+            115.367917,
+            123.967917
+          ],
+          "displaySeconds": [
+            124.96,
+            136.72
+          ],
+          "previousUnits": [
+            [
+              1,
+              5,
+              115368,
+              118168
+            ],
+            [
+              6,
+              10,
+              118568,
+              121768
+            ],
+            [
+              16,
+              20,
+              122168,
+              122968
+            ],
+            [
+              21,
+              25,
+              122968,
+              123968
+            ]
+          ],
+          "units": [
+            [
+              1,
+              5,
+              124960,
+              127950
+            ],
+            [
+              6,
+              10,
+              128170,
+              131185
+            ],
+            [
+              11,
+              15,
+              131370,
+              134570
+            ],
+            [
+              16,
+              20,
+              134960,
+              135685
+            ],
+            [
+              21,
+              25,
+              135785,
+              136720
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              1,
+              5,
+              115368,
+              118168
+            ],
+            [
+              6,
+              10,
+              118568,
+              121768
+            ],
+            [
+              16,
+              20,
+              122168,
+              122968
+            ],
+            [
+              21,
+              25,
+              122968,
+              123968
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              1,
+              5,
+              124960,
+              127950
+            ],
+            [
+              6,
+              10,
+              128170,
+              131185
+            ],
+            [
+              11,
+              15,
+              131370,
+              134570
+            ],
+            [
+              16,
+              20,
+              134960,
+              135685
+            ],
+            [
+              21,
+              25,
+              135785,
+              136720
+            ]
+          ],
+          "previousRanges": [
+            [
+              10,
+              16
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [],
+      "standaloneRows": [
+        {
+          "row": 15,
+          "originalJapaneseRows": [
+            15
+          ],
+          "originalTranslationRows": [
+            15
+          ],
+          "cue": "[01:52.168]",
+          "priorJapanese": [
+            "(woah woah woah woah-woah)"
+          ]
+        },
+        {
+          "row": 16,
+          "originalJapaneseRows": [
+            16
+          ],
+          "originalTranslationRows": [
+            16
+          ],
+          "cue": "[02:04.960]",
+          "priorJapanese": [
+            "(woah woah woah woah-woah)"
+          ]
+        }
+      ],
+      "otherEvidence": []
+    }
+  ]
+}

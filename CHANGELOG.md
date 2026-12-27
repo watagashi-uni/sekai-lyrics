@@ -4,6 +4,7 @@
 
 ## 2026-12-28
 
+- 第 15 批核对 《劣等上等》、《ワーワーワールド》、《Gimme×Gimme》、《恋愛裁判》、《チュルリラ・チュルリラ・ダッダッダ！》、《限りなく灰色へ》、《乙女解剖》、《from Y to Y》、《サンドリヨン 10th Anniversary》、《愛されなくても君がいる》 的行内缺字与实唱，更新 10 首共 16 行。《恋愛裁判》将两处括号读音还原成注音。《愛されなくても君がいる》末段两轮和声分别计时。[新旧时间](reports/evidence/2026-12-28-game-word-gaps-15.json) · [来源与取舍](reports/word-timing-search/2026-12-28-game-word-gaps-15.json)
 - 第 14 批核对 《Tell Your World》、《ヒバナ -Reloaded-》、《タイムマシン》、《ビバハピ》、《drop pop candy》、《脱法ロック》、《ドクター＝ファンクビート》、《ミラクルペイント》、《Ready Steady》、《ジャックポットサッドガール》 的行内缺字与实唱，更新 10 首共 25 行。《Tell Your World》另补双语稿漏掉的一行和本次补译，保留原注音与罗马音。[新旧时间](reports/evidence/2026-12-28-game-word-gaps-14.json) · [来源与取舍](reports/word-timing-search/2026-12-28-game-word-gaps-14.json)
 - 按游戏实唱复核《ネクストネスト》《いーあるふぁんくらぶ》《ジェヘナ》《Be The MUSIC!》《アンヘル》《初音狂奏曲第01番「彗惺」》的拟声、应答、叠唱与拖音，补入 13 行原先只有逐句的歌词。另补《プシ》被下一行盖住的句尾和《アイ・メイカー！》剪接后的实唱，重校《去り人達のワルツ》的 15 行人声并撤下已剪去的末句。保留不能分辨的声部和非演唱提示。[实测词点与旧轴](reports/evidence/2026-12-28-partial-game-vocals.json) · [核对记录](reports/word-timing-search/2026-12-28-partial-game-vocals.json)
 - 逐行复查此次补入逐字的 114 首，按《Help me, ERINNNNNN!!》游戏录音恢复 53 至 63 秒间漏掉的四行应援，共 37 个逐字单元。沿用[原游戏稿的分唱与译文](reports/singer-search/sekaipedia-2026-12-28.json)，补正注音和罗马音，原有 34 行的文字与时间不变。[应答时间及行号](reports/evidence/2026-12-28-game-chant-0502.json) · [游戏稿与空段核对](reports/word-timing-search/2026-12-28-game-text-audit.json)

@@ -72,7 +72,12 @@
       "recordId": "335599043",
       "url": null,
       "license": null,
-      "note": null
+      "note": null,
+      "retiredWordTimingRows": [
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "时间轴",
@@ -80,7 +85,12 @@
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "已保存来源标签，未记录可直接引用的链接"
+      "note": "已保存来源标签，未记录可直接引用的链接",
+      "retiredWordTimingRows": [
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "时间轴",
@@ -88,7 +98,12 @@
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 se_0077_01（vocalId 108）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 2 行起点、1 行句尾随下一句起点（双语行起止）；5 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 se_0077_01（vocalId 108）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 2 行起点、1 行句尾随下一句起点（双语行起止）；5 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "retiredWordTimingRows": [
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "罗马音",
@@ -120,8 +135,7 @@
         7,
         8,
         9,
-        10,
-        25
+        10
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-low-native-0077-group-full-qrc.json",
       "clockTransforms": [
@@ -134,7 +148,46 @@
           "offsetSeconds": -85.81132937408108
         }
       ],
-      "note": "正式发行初音ミク／花里みのり／小豆沢こはね组合版与实装 108 在两保留段强波形匹配；沿用既用 QRC 335599043 各段原生毫秒时钟。末一处 Wah 进入交叉剪辑，第一声只取被保留的原生起点。独立 LRC 结尾计数及最后一组口号使用末段各自原生单元。"
+      "note": "正式发行初音ミク／花里みのり／小豆沢こはね组合版与实装 108 在两保留段强波形匹配；沿用既用 QRC 335599043 各段原生毫秒时钟。末一处 Wah 进入交叉剪辑，第一声只取被保留的原生起点。独立 LRC 结尾计数及最后一组口号使用末段各自原生单元。",
+      "previousPlaybackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        25
+      ],
+      "retiredWordTimingRows": [
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0077_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0077_01/se_0077_01.mp3",
+      "license": null,
+      "vocalId": 108,
+      "assetbundle": "se_0077_01",
+      "audioSha256": "88db173faa6d5d5f0df7435e4c3cb592549562b8d4841d266f9e9a7bd45f7614",
+      "date": "2026-12-28",
+      "playbackRows": [
+        25
+      ],
+      "retimedRows": [
+        25
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-15.json",
+      "note": "此前 QRC 映射在第一次交叉剪辑处只留下一个瞬时点。当前游戏稿尾行在切换后的混音另有连续的三次短声，以实装此次声音为准。独立 LRC 原有的其他来源尾段没有作为额外行导入游戏稿，也未用其中的计数和最后一组口号替代这次发声。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
     }
   ]
 }

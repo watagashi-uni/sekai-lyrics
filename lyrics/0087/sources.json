@@ -72,7 +72,13 @@
       "recordId": "344210722",
       "url": "https://y.qq.com/n/ryqq/songDetail/002oOJVQ2k2VcV",
       "license": null,
-      "note": "qrc"
+      "note": "qrc",
+      "retiredWordTimingRows": [
+        16,
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "罗马音",
@@ -85,7 +91,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "344210722",
       "url": "https://y.qq.com/n/ryqq/songDetail/002oOJVQ2k2VcV",
@@ -99,7 +105,14 @@
         16,
         25
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "retiredWordTimingRows": [
+        16,
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -109,6 +122,40 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0087_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0087_01/se_0087_01.mp3",
+      "license": null,
+      "vocalId": 189,
+      "assetbundle": "se_0087_01",
+      "audioSha256": "19aff9d3fdb38a8c15d252baa7815c8b76356648280ead7064bf1e6694d93b3b",
+      "date": "2026-12-28",
+      "playbackRows": [
+        16,
+        25
+      ],
+      "retimedRows": [
+        16,
+        25
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-15.json",
+      "note": "游戏原稿在有罪后括注ギルティ，实际每次只发一遍。将读音放回汉字，修正前一个词残缺的读音和自动罗马音。双语文件底稿仍保留原有字形，显示使用修正后的正文。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
+    },
+    {
+      "usage": "有罪的特殊读音及对应罗马音",
+      "provider": "project_lyrics_review",
+      "recordId": "0087-game-16-25",
+      "playbackRows": [
+        16,
+        25
+      ],
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "note": "按双语稿括注及录音核对。独立稿只写原汉字，按同一发音保留一个高亮单元。"
     }
   ]
 }

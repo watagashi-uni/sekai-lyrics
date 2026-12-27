@@ -48,7 +48,12 @@
       "recordId": "349800143",
       "url": "https://y.qq.com/n/ryqq/songDetail/000Z9aCu1DASGu",
       "license": null,
-      "note": "qrc"
+      "note": "qrc",
+      "retiredWordTimingRows": [
+        24
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "罗马音",
@@ -221,7 +226,7 @@
       "note": "6-second windows every 4 seconds; >=90% consistent within 20ms, score>=0.65, median>=0.8, max supported gap 8s, bounded tails. Line-only; no inherited words or segments. Lyrics licenses/translation credits remain those of default version."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "349800143",
       "url": "https://y.qq.com/n/ryqq/songDetail/000Z9aCu1DASGu",
@@ -234,7 +239,13 @@
       "rows": [
         24
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "retiredWordTimingRows": [
+        24
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -244,6 +255,26 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0092_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0092_01/se_0092_01.mp3",
+      "license": null,
+      "vocalId": 163,
+      "assetbundle": "se_0092_01",
+      "audioSha256": "e55da3678c55f1c70701b57a8115b167660fd207bde18791289bb1f3945f9bce",
+      "date": "2026-12-28",
+      "playbackRows": [
+        24
+      ],
+      "retimedRows": [
+        24
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-15.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-15.json",
+      "note": "独立稿在两条提示重复写了解字，游戏稿开头的乙女则没有亮。按同一处真实人声合并为一行，逐个换音复核。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
     }
   ]
 }
