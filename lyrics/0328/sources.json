@@ -102,14 +102,22 @@
       "vocalId": 816,
       "assetbundle": "vs_0328_01",
       "rows": [
+        22
+      ],
+      "note": "同一个游戏版短剪的原生 QRC 由已采用的同词端点固定 +8.838 秒；由公开作者完整音源和相同邻句确认片段身份。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-resolved-cut-order.json",
+      "previousPlaybackRows": [
         22,
         23
       ],
-      "note": "同一个游戏版短剪的原生 QRC 由已采用的同词端点固定 +8.838 秒；由公开作者完整音源和相同邻句确认片段身份。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-resolved-cut-order.json"
+      "retiredWordTimingRows": [
+        23
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "449986118",
       "url": "https://y.qq.com/n/ryqq/songDetail/004L8pO34OGiHM",
@@ -121,7 +129,13 @@
         24
       ],
       "note": "服务器同游戏唱段的原始 QRC 将两条游戏显示合为同一原生行。源中六组按发生顺序分配。前四组已在第 23 行；剩余两组由第 24 行接续，独立增强 LRC 已完整保有十二个原生端点范围。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-split-repeat-continuation.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-split-repeat-continuation.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "retiredWordTimingRows": [
+        24
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同源行内补齐）",
@@ -152,6 +166,50 @@
       "wordUnits": 2,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-symbol-cues.json",
       "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0328_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0328_01/vs_0328_01.mp3",
+      "license": null,
+      "vocalId": 816,
+      "assetbundle": "vs_0328_01",
+      "audioSha256": "ee9d6ad94bbabc5fc0d05a54795e7c134d801256e83fdba9e3080b36a743958e",
+      "date": "2026-12-28",
+      "playbackRows": [
+        23,
+        24,
+        30
+      ],
+      "retimedRows": [
+        23,
+        24
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-22.json",
+      "note": "分行稿把同一句重复提示写成了八次。逐个核对发音和独立原生记录，两处合计六次。保留两行和原演唱者，按四次、两次重新标注。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "884c85b83f3b280f5eeed76c7d02b786245dfb0a",
+        "retiredWordTimingRows": [
+          23,
+          24
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词用字、词序或原生逐字补充",
+      "provider": "QQ音乐",
+      "recordId": "449986118",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "playbackRows": [
+        23,
+        24
+      ],
+      "note": "第 26 条提供重复次数，逐次核对游戏人声，不复制前一组位置。"
     }
   ]
 }

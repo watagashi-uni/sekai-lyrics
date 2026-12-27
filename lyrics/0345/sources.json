@@ -85,7 +85,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "489662593",
       "url": "https://y.qq.com/n/ryqq/songDetail/004Ndw9c1My2kd",
@@ -97,7 +97,56 @@
       ],
       "assetbundle": "se_0345_01",
       "note": "与当前默认演唱及音频时长一致的已存游戏版映射。按存档的逐字原生时间及输出文字对应，保留实际存在的单元和剪辑位置。显示字形为经确认的同读音时，对应原生完整词块。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "retiredWordTimingRows": [
+        27
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0345_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0345_01/se_0345_01.mp3",
+      "license": null,
+      "vocalId": 847,
+      "assetbundle": "se_0345_01",
+      "audioSha256": "40b9db73ff8a202683e4382d2c04b3f6964d816ccd51dabd020940c62eba9544",
+      "date": "2026-12-28",
+      "playbackRows": [
+        27,
+        28
+      ],
+      "retimedRows": [
+        27
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-22.json",
+      "note": "末句之前多写了一个长音假名，按实唱校正。游戏档案中结尾的独唱在旧播放文件中整行缺失，实际在短停后清楚保留，补入原文、译文、分唱及逐字。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "newPlaybackRows": [
+        28
+      ],
+      "previousTimingScope": {
+        "previousCommit": "884c85b83f3b280f5eeed76c7d02b786245dfb0a",
+        "retiredWordTimingRows": [
+          27
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "末行日文、中文及分唱",
+      "provider": "Sekaipedia",
+      "recordId": "game-000029",
+      "version": "sekai/game",
+      "playbackRows": [
+        28
+      ],
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "note": "以项目存档的原行、译文和歌唱者为准。留出与前句之间的停顿。"
     }
   ]
 }

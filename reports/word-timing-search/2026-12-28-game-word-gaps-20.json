@@ -1374,6 +1374,13 @@
         "qqArchive": {
           "queries": [
             {
+              "query": "103715816 既有 QRC 存档 同次拟声与前后假名",
+              "status": "ok",
+              "candidateIds": [
+                "103715816"
+              ]
+            },
+            {
               "query": "105571793 既有 QRC 存档 另一份原生记录的剪辑位置",
               "status": "archive_record_not_found",
               "candidateIds": [
@@ -1381,7 +1388,32 @@
               ]
             }
           ],
-          "fetched": [],
+          "fetched": [
+            {
+              "id": "103715816",
+              "title": "腐れ外道とチョコレゐト (该死的异端与巧克力)",
+              "artists": [
+                "ピノキオピー",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003e3BvW0KKa4i",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/103715816/source.words.json",
+              "sha256": "f2f482280213dcc1389605c941076f3de0654b246f22ccb1fc3c693d39faa662",
+              "vocalId": 622,
+              "checkedRows": [
+                14,
+                17,
+                37
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "前段原稿有促音及同音字差异，以实际游戏人声复核。第 37 行只用来分辨剪接位置，不能借用整句。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json"
+            }
+          ],
           "reviewedSavedRecords": [
             {
               "id": "105571793",
@@ -1423,6 +1455,11 @@
           "wordTimedLines": 25,
           "wordUnits": 421
         }
+      },
+      "reviewCorrection": {
+        "date": "2026-12-28",
+        "detail": "此处检查了两份 QQ 存档。原汇总只留下第二份检索结果，现补回第一份编号、存档依据和复核结论。未改动播放器数据。",
+        "restoredId": "103715816"
       }
     },
     {

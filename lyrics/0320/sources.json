@@ -203,10 +203,18 @@
       "assetbundle": null,
       "selectedJobId": "0320-789-sekai",
       "rows": [
+        6
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "previousPlaybackRows": [
         6,
         17
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "retiredWordTimingRows": [
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（实装同录音卡拉 OK 字幕）",
@@ -225,6 +233,33 @@
       "wordUnits": 7,
       "note": "从已确认同录音对应的实装原唱版投影。按每遍实际出现的字幕色彩切换与帧时间采用独立单元。",
       "evidence": "reports/word-timing-search/2026-11-27-mid-native-cuts-and-karaoke.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0320_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0320_01/se_0320_01.mp3",
+      "license": null,
+      "vocalId": 789,
+      "assetbundle": "se_0320_01",
+      "audioSha256": "72846bcaf02d50b729acb80bb92b46bb6db79e203929f8184eda46b8002db6fd",
+      "date": "2026-12-28",
+      "playbackRows": [
+        17
+      ],
+      "retimedRows": [
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-22.json",
+      "note": "这次同文出现在剪接后，原轴缺开口元音，后面部分词点也偏早。沿本次人声补起声并校正这句。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "884c85b83f3b280f5eeed76c7d02b786245dfb0a",
+        "retiredWordTimingRows": [
+          17
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

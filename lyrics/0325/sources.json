@@ -240,11 +240,27 @@
         14,
         15,
         16,
-        18,
         20
       ],
       "note": "原作者完整曲与游戏剪辑有可重放的声谱映射。第三次原生副歌独立使用其原录音时间，所有采用单元均在可验证的剪辑内。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-actual-cut-clocks.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-actual-cut-clocks.json",
+      "previousPlaybackRows": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        14,
+        15,
+        16,
+        18,
+        20
+      ],
+      "retiredWordTimingRows": [
+        18
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同源行内补齐）",
@@ -298,6 +314,65 @@
       "wordUnits": 22,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0325-monaka-voice-score.json",
       "note": "两个副歌各用该次主唱项目及实装、同录音正式发行分离声乐，修正旧过早词位，保留第6行从首个 yeah 起的旧词点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0325_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0325_01/vs_0325_01.mp3",
+      "license": null,
+      "vocalId": 803,
+      "assetbundle": "vs_0325_01",
+      "audioSha256": "68542eef9383a16cea4a0cfd66ad017eb1618c6015d949a2aeebe5923106b756",
+      "date": "2026-12-28",
+      "playbackRows": [
+        2,
+        9,
+        17,
+        18,
+        19,
+        20
+      ],
+      "retimedRows": [
+        18
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-22.json",
+      "note": "补回一处助词、伴唱应答、临近结尾的短句和促音。第二次副歌在游戏中另接三条短句，旧中文及双语稿沿用了前次唱词，已据当前独立稿和实唱逐句改正。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "884c85b83f3b280f5eeed76c7d02b786245dfb0a",
+        "retiredWordTimingRows": [
+          18
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词用字、词序或原生逐字补充",
+      "provider": "QQ音乐",
+      "recordId": "601100631",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "playbackRows": [
+        17,
+        19,
+        20
+      ],
+      "note": "第 78、80 条核对短声次数。第 82 条第三个单元恢复原生时段，按游戏稿写作促音。"
+    },
+    {
+      "usage": "第二次副歌的短句及对应翻译",
+      "provider": "project_lyrics_review",
+      "recordId": "0325-game-17-19",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "playbackRows": [
+        17,
+        18,
+        19
+      ],
+      "note": "保留现有独立稿。第二遍按实唱恢复三句在双语稿中的分别显示，补译中间短句并核对应答次数。"
     }
   ]
 }

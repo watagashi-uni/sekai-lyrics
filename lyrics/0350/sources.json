@@ -94,11 +94,57 @@
       "vocalId": 854,
       "assetbundle": "vs_0350_01",
       "rows": [
+        0
+      ],
+      "note": "正式发行和实际游戏版原生波形切段已核验，源 YRC 保留了原 QRC 记录遗漏的两处序段对白。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json",
+      "previousPlaybackRows": [
         0,
         23
       ],
-      "note": "正式发行和实际游戏版原生波形切段已核验，源 YRC 保留了原 QRC 记录遗漏的两处序段对白。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json"
+      "retiredWordTimingRows": [
+        23
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0350_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0350_01/vs_0350_01.mp3",
+      "license": null,
+      "vocalId": 854,
+      "assetbundle": "vs_0350_01",
+      "audioSha256": "0dac235d7c39e25739edf707914e913b3ce72405e847b953aa041b3e721df249",
+      "date": "2026-12-28",
+      "playbackRows": [
+        23
+      ],
+      "retimedRows": [
+        23
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-22.json",
+      "note": "末段是独立对白。当前实唱读王子様，旧双语底稿的呼名与此处不同。按录音标回称呼、主语及其余词音，修正中文称呼，保留旧底稿用于核对。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "884c85b83f3b280f5eeed76c7d02b786245dfb0a",
+        "retiredWordTimingRows": [
+          23
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "末句对白称呼、注音与中文修订",
+      "provider": "project_lyrics_review",
+      "recordId": "0350-ending-spoken-line",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "playbackRows": [
+        23
+      ],
+      "note": "按独立稿及实装声音修正中文称呼和对应日文展示层。"
     }
   ]
 }

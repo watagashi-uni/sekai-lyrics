@@ -141,7 +141,7 @@
       "note": "合并相邻原生唱段；与现有罗马音吻合的「ありがとう」映射到现有显示。第一遍在剪接处只保留「届」的实际相交部分。"
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "429617164",
       "url": "https://y.qq.com/n/ryqq/songDetail/000Sejcr3egfzV",
@@ -152,7 +152,13 @@
         14
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-audio-display-review.json",
-      "note": "补回原作者录音及游戏摘录声学核对已确认的一个 yeah。括号内重复显示没有独立的时间。"
+      "note": "补回原作者录音及游戏摘录声学核对已确认的一个 yeah。括号内重复显示没有独立的时间。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "retiredWordTimingRows": [
+        14
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -192,6 +198,57 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0351_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0351_01/se_0351_01.mp3",
+      "license": null,
+      "vocalId": 857,
+      "assetbundle": "se_0351_01",
+      "audioSha256": "5984f7774a562e3418c1033ccb37c20371559be64123b698f8d6b36609b8626d",
+      "date": "2026-12-28",
+      "playbackRows": [
+        2,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "retimedRows": [
+        14
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-22.json",
+      "note": "依两份原生词序与实唱校正三处错字，补回第一遍副歌在剪接处实际唱完的五音。尾部两个分行原来在一个动词中间切断，把首字和它的同一份时间移到下一行，与译文、注音和分唱对齐。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "884c85b83f3b280f5eeed76c7d02b786245dfb0a",
+        "retiredWordTimingRows": [
+          14
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词用字、词序或原生逐字补充",
+      "provider": "QQ音乐",
+      "recordId": "449421406",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-22.json",
+      "playbackRows": [
+        2,
+        9,
+        13,
+        16,
+        17
+      ],
+      "note": "第 7 条的た为 47429 至 47658 毫秒，沿用相邻映射。第 20、46、48 条核对词序。第 16 行原最后一字的单元保留位置，仅改归属行。"
     }
   ]
 }
