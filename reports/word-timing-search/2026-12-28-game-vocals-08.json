@@ -1,0 +1,874 @@
+{
+  "date": "2026-12-28",
+  "scope": "未带逐字的游戏版歌词第 8 批。按实装人声标注逐字与句界，仅使用本地游戏录音与已有歌词资料。未新增音乐平台逐字接口请求。",
+  "rowIndex": "zero_based",
+  "analysis": "reports/evidence/2026-12-28-game-vocals-08.json",
+  "songs": [
+    {
+      "musicId": 567,
+      "title": "結ンデ開イテ羅刹ト骸",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=567，vocalId=1124，按 vs_0567_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0567_01",
+              "title": "結ンデ開イテ羅刹ト骸",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1124,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0567_01/vs_0567_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "2056f1acd59fdc727ac55d18dd333acb533cf987db5fc5db9ca63d976a94a71a",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=567，复核旧时间来源 0567-1124-vocaloid 的游戏剪辑映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "游戏版对齐归档",
+              "id": "0567-1124-vocaloid",
+              "title": "結ンデ開イテ羅刹ト骸",
+              "artists": [
+                "初音ミク"
+              ],
+              "format": "JSON",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0567/source-snapshot/job-result.json",
+              "sha256": "59e5636400e35b267f1624a4012614316511d3becad3403c60803480fd9f9484",
+              "alignment": "vocal_asr_anchored_ctc",
+              "decision": "reference_only",
+              "reason": "查询旧任务的逐句定位方式。此处未取到可用的剪口记录，本轮以实装歌声、频谱及项目已有文本核对。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "51e5d5cf91dd741b29ce37d123ccae3ff81f455b4f234e3c9653ae3072e4ba76",
+        "wordTimedLines": 20,
+        "wordUnits": 191,
+        "platformWordTiming": false,
+        "playbackLines": 20,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "复核四处拖腔之间的起音，90.85 秒附近的短辅音属于前行尾字，后一行从 91.2 秒附近的换音起。两处数唱按各自的实际声段分开。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 794,
+      "title": "デロスサントス",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=794，vocalId=1351，按 vs_0794_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0794_01",
+              "title": "デロスサントス",
+              "artists": [
+                "重音テト"
+              ],
+              "vocalId": 1351,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0794_01/vs_0794_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "7570410643016649f05bec40f08e5c2922cf76f2b2f791c506e4b6da17c32461",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=794，按旧句轴的实装剪口查询保存的来源行和波形映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "3407855362",
+              "title": "デロスサントス",
+              "artists": [
+                "重音テト"
+              ],
+              "artistScope": "game_reference",
+              "format": "LRC",
+              "source_url": "https://music.163.com/song?id=3407855362",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0794/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0794/source-snapshot/cut-map.json",
+              "mapSha256": "78df160d532781225e45f99e5f69b8a7c324a28c08a32d9fdf9b9ac3d59bebd3",
+              "alignment": "spectral",
+              "cuts": [
+                {
+                  "target_time": 34.664,
+                  "source_before": 34.944,
+                  "source_after": 52.424,
+                  "removed_source_seconds": 17.48
+                },
+                {
+                  "target_time": 52.864,
+                  "source_before": 70.624,
+                  "source_after": 88.064,
+                  "removed_source_seconds": 17.44
+                },
+                {
+                  "target_time": 69.704,
+                  "source_before": 104.904,
+                  "source_after": 122.344,
+                  "removed_source_seconds": 17.44
+                },
+                {
+                  "target_time": 105.784,
+                  "source_before": 158.424,
+                  "source_after": 175.904,
+                  "removed_source_seconds": 17.48
+                }
+              ],
+              "decision": "exclude_cut_residue",
+              "reason": "69.704 秒处由原曲约 104.9 秒跳到 122.34 秒。原曲 117.286 秒对应内容落在剪掉的部分，实装该处为长呼声，游戏双语原稿没有这一句。保留其前后的实际唱段。",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0794/source-snapshot/source.lrc",
+              "sha256": "8123e56f447aa897853e8350735d960ee0615a672ec9a2820d9763046eeff09d",
+              "sourceCueSeconds": [
+                117.286
+              ]
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "42370783ab925a851c6dac2abf7c1d1aa55567cbf72505bfe79f199585b8d2ba",
+        "wordTimedLines": 21,
+        "wordUnits": 325,
+        "platformWordTiming": false,
+        "playbackLines": 21,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "根据实装及归档剪口撤下原独立稿一行。按双语原文排除混入的「在」，核实人名拼写与数字的注音范围。104.17 秒处为「る」的长音，避免尾字落到下一行。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。",
+      "removedLrcRows": [
+        {
+          "originalRow": 12,
+          "cueStart": 69.704,
+          "text": "てな感じで僕ら適当な希望を出しては　彼を困らせている！"
+        }
+      ]
+    },
+    {
+      "musicId": 825,
+      "title": "ディスコティックブルー",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=825，vocalId=1869，按 vs_0825_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0825_01",
+              "title": "ディスコティックブルー",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1869,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0825_01/vs_0825_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "7209c385ee6bd4d4dece3be75ff8995e2bb9ca748efc6dcfab7ffdc74e092f2f",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=825，按歌曲编号查找旧波形对齐任务与剪口记录",
+              "status": "no_local_record",
+              "evidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0825/source-snapshot/",
+              "title": "ディスコティックブルー",
+              "artists": [
+                "初音ミク"
+              ],
+              "pulled": false,
+              "format": null,
+              "hasLyricWordUnits": null,
+              "candidates": [],
+              "reason": "本次检查的旧归档目录中未找到该任务记录。未据此判断外部平台有无歌词。"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "a76dcdc13d077ef9e77ef8c91b47452016b1f9cf8022c99152beb0bedc8f3569",
+        "wordTimedLines": 30,
+        "wordUnits": 243,
+        "platformWordTiming": false,
+        "playbackLines": 31,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "已有映射标注首行开头有约 0.49 秒裁切。复核实装的双声道及其中心与差分，9.0 至 9.53 秒有一处短音，未能还原整行的发音次序，首行仅收短显示时间。其余各行核对主唱、重复曲名和结尾长音。"
+      },
+      "nextStep": "实装人声逐字仅覆盖部分行。未采用行及原因见复核记录。"
+    },
+    {
+      "musicId": 814,
+      "title": "こわれちゃった！！",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=814，vocalId=1858，按 vs_0814_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0814_01",
+              "title": "こわれちゃった！！",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1858,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0814_01/vs_0814_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "1846d72db0c722db139017ff7f102f1a282feeafcc1add3cfb3b196939903209",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=814，复核旧时间来源 3370086903 的游戏剪辑映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "3370086903",
+              "title": "こわれちゃった！！",
+              "artists": [
+                "初音ミク"
+              ],
+              "artistScope": "game_reference",
+              "format": "JSON",
+              "source_url": "https://music.163.com/song?id=3370086903",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0814/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0814/source-snapshot/cut-map.json",
+              "mapSha256": "77e7bc3cdc85a42287b840050a2de106dd7f4d4e638c4b518747c0a7dee9f9cf",
+              "alignment": "waveform",
+              "cuts": [],
+              "decision": "reference_only",
+              "reason": "核对归档任务和剪辑映射，未记录内部剪口。按实装人声处理拟声和半角浊点。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "79b4e5fd36ab55cd9d15b1bc197907aff27640e6c1d8eff52aff28d678ec6600",
+        "wordTimedLines": 36,
+        "wordUnits": 347,
+        "platformWordTiming": false,
+        "playbackLines": 36,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "核实半角提示声的浊点、罗马音及快读词组。多次呼声按每次起音细分，拉长的「さ」按一次发声保留，后段两个「て」依据辅音起点恢复。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 446,
+      "title": "オーバーコード",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=446，vocalId=984，按 vs_0446_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0446_01",
+              "title": "オーバーコード",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 984,
+              "vocalType": "virtual_singer",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0446_01/vs_0446_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "e258a20376a79d4dfa1bc397040fc7a8e3500872fe8617cf764ebaecbccfe6b1",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=446，按旧句轴的实装剪口查询保存的来源行和波形映射",
+              "status": "ok"
+            },
+            {
+              "query": "musicId=446，复核归档对照来源 2649247127 与实装映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "QQ音乐",
+              "id": "545994230",
+              "mid": "003tZHKt0qoMMU",
+              "title": "オーバーコード",
+              "artists": [
+                "いえぬ",
+                "初音未来"
+              ],
+              "format": "LRC",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003tZHKt0qoMMU",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0446/evidence/selected/source.qqmusic.json",
+              "sha256": "bd3bfeb1893522e88b3d1010db8ff249399cb71f258b770c64107f236dea7624",
+              "clockEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0446/evidence/selected/clock-evidence.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0446/evidence/selected/audio-evidence.json",
+              "mapSha256": "1157a801e7b809bd9f253506e8cb084ad8f62a2b0e522b14adfaff806f455425",
+              "referenceClock": {
+                "rate": 0.9998495834791653,
+                "offset": -0.32156904089349425
+              },
+              "cuts": [
+                {
+                  "target_time": 50.984,
+                  "source_before": 51.97325,
+                  "source_after": 119.97325000000001,
+                  "removed_source_seconds": 68.0,
+                  "method": "Minimum cumulative framewise spectral mismatch between two cached constant-offset hypotheses",
+                  "search_interval": [
+                    41,
+                    57
+                  ]
+                }
+              ],
+              "sourceCueSeconds": [
+                51.21,
+                115.12
+              ],
+              "decision": "exclude_cut_and_unmatched_rows",
+              "reason": "归档 QQ 普通 LRC 先乘约 0.99985 再平移 −0.322 秒到独立参考录音。实装在 50.984 秒由参考 51.97325 秒跳到 119.97325 秒。QQ 115.12 秒句在被剪段中。51.21 秒句只有开头可能落在剪口前，但原混音和分离人声是前句延音和呼声，没有这一长串歌词。双语原稿也无此两行。"
+            },
+            {
+              "provider": "网易云音乐",
+              "id": "2649247127",
+              "title": "オーバーコード",
+              "artists": [
+                "初音ミク"
+              ],
+              "artistScope": "game_reference",
+              "source_url": "https://music.163.com/song?id=2649247127",
+              "format": "LRC",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0446/evidence/selected/source.reference.lrc",
+              "sha256": "04396e2bf1cd96c93af45fd01016f874747fffc507b1b17531a00cca199c811d",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0446/evidence/selected/audio-evidence.json",
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0446/evidence/selected/song-result.json",
+              "decision": "reference_only",
+              "reason": "复核标点、实装剪口和唱段次序。原曲 120.011 秒提示对应剪口后的新段。「もーいーよ」原提示曾有约 11.56 秒的偏差，按本次人声定位。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "478866f3bbd1d0adfa1265a34eaaa1de2d11addcf7dd240815409dbbe16945d5",
+        "wordTimedLines": 43,
+        "wordUnits": 292,
+        "platformWordTiming": false,
+        "playbackLines": 43,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "按 50.984 秒剪口去掉独立稿的两个残行并补回双语稿中的短呼声。中段比较左右声道、差分、原混音慢速音素和能量转折。滤波较重的部分采用短词组。结尾的标题唱词按本次高频变音收尾。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。",
+      "removedLrcRows": [
+        {
+          "originalRow": 6,
+          "cueStart": 50.984,
+          "text": "もういいんだよ"
+        },
+        {
+          "originalRow": 5,
+          "cueStart": 49.891,
+          "text": "見返せば苦し紛れの"
+        }
+      ]
+    },
+    {
+      "musicId": 782,
+      "title": "プシ",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=782，vocalId=1339，按 vs_0782_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0782_01",
+              "title": "プシ",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1339,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0782_01/vs_0782_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "adcb7042e933c22d349e7f0cd45996c046af3cccb7425470a1c6d13ed0155300",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=782，按歌曲编号查找旧波形对齐任务与剪口记录",
+              "status": "no_local_record",
+              "evidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0782/source-snapshot/",
+              "title": "プシ",
+              "artists": [
+                "初音ミク"
+              ],
+              "pulled": false,
+              "format": null,
+              "hasLyricWordUnits": null,
+              "candidates": [],
+              "reason": "本次检查的旧归档目录中未找到该任务记录。未据此判断外部平台有无歌词。"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "29692715763272c07c95c6055950aed5a9941e6b6a8482cbb857d6bc53ca8b74",
+        "wordTimedLines": 37,
+        "wordUnits": 363,
+        "platformWordTiming": false,
+        "playbackLines": 37,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "首行滤波较重，比较原混音和分离音的辅音。两段快读分别复核。57 秒起的反复只标原稿实际写出的八组「次の」，省略号后的发声不扩写。末行按连续谐波伸展到主音消失。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 697,
+      "title": "Internet Junk Junkie",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=697，vocalId=1254，按 vs_0697_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0697_01",
+              "title": "Internet Junk Junkie",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1254,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0697_01/vs_0697_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "3aa0c2008d5c4b5d951cd9bb69f75b239ba452b2660124e3819c7ba16f9a7fc6",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=697，按旧句轴的实装剪口查询保存的来源行和波形映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "2757630987",
+              "title": "Internet Junk Junkie",
+              "artists": [
+                "初音ミク"
+              ],
+              "artistScope": "game_reference",
+              "format": "LRC",
+              "source_url": "https://music.163.com/song?id=2757630987",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0697/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0697/source-snapshot/cut-map.json",
+              "mapSha256": "6a0f640c790bb1d2bb2c0e19c33e779e7f3752b655b8b5b76b096eb0262875dc",
+              "alignment": "spectral",
+              "cuts": [
+                {
+                  "target_time": 20.424,
+                  "source_before": 19.064,
+                  "source_after": 28.424,
+                  "removed_source_seconds": 9.36
+                },
+                {
+                  "target_time": 69.584,
+                  "source_before": 77.584,
+                  "source_after": 96.304,
+                  "removed_source_seconds": 18.72
+                }
+              ],
+              "decision": "exclude_cut_residue",
+              "reason": "第一次跳接位于 20.424 秒，由原曲 19.06 秒跳至 28.42 秒。旧独立稿 20.383 秒的整句只剩约 40 毫秒，实装及双语原稿都没有这句完整发声。第二处在 69.584 秒由原曲 77.58 秒跳到 96.30 秒，原曲 89.316 秒的说话被剪掉。后段确有保留的同词句保持独立。",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0697/source-snapshot/source.lrc",
+              "sha256": "bab0a8543cc2adeb28b84b3ffde42f559ddf29592238d9cae32a730066a1a55a",
+              "sourceCueSeconds": [
+                19.023,
+                89.316
+              ]
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "db904e9fdd063b4683b0b00509283041e23762bdea62d4b3585df4dedc8576bb",
+        "wordTimedLines": 36,
+        "wordUnits": 221,
+        "platformWordTiming": false,
+        "playbackLines": 36,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "两处剪口按本地映射与实装录音撤下旧 LRC 残行，保留后半确实唱到的一遍。英语按词核对多速率字母峰、元音与擦音起点。说话段保留停顿。末行分离后信号极弱，改查原混音的连续六个变音。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。",
+      "removedLrcRows": [
+        {
+          "originalRow": 18,
+          "cueStart": 69.584,
+          "text": "Umm… Just one more scroll, Just one more video…"
+        },
+        {
+          "originalRow": 4,
+          "cueStart": 20.383,
+          "text": "Selling lies me in dopamine beams"
+        }
+      ]
+    },
+    {
+      "musicId": 626,
+      "title": "フィッシュアンドTips",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=626，vocalId=1183，按 vs_0626_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0626_01",
+              "title": "フィッシュアンドTips",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1183,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0626_01/vs_0626_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "e68063fa8b6ae39cc8c8ada80bf13269b27068cce4a0ec3849ccb93df2f70356",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=626，复核旧时间来源 0626-1183-vocaloid 的游戏剪辑映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "游戏版对齐归档",
+              "id": "0626-1183-vocaloid",
+              "title": "フィッシュアンドTips",
+              "artists": [
+                "初音ミク"
+              ],
+              "format": "JSON",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0626/source-snapshot/job-result.json",
+              "sha256": "20c1504af303a0fbe3b4d3f7f1fb8cfc71bbdcfb75a716a7ae3da460f135908b",
+              "alignment": "vocal_asr_anchored_ctc",
+              "decision": "reference_only",
+              "reason": "查询旧任务的逐句定位方式。此处未取到可用的剪口记录，本轮以实装歌声、频谱及项目已有文本核对。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "696ca0866091347d1e766679c9fc1ae599001923499d6de1fa75ba6f406052de",
+        "wordTimedLines": 25,
+        "wordUnits": 199,
+        "platformWordTiming": false,
+        "playbackLines": 25,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "按实装分开两次短问声、前后两种不同密度的呼声和尾段。一处英文短句的原标签落在另一行日语主唱内，按可辨出的短音、鼻音和 /bi/ 起音移到「台風の目の中」之后，同步对应译文及双语行。去掉译文「诀窍诀门」的多余字。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 382,
+      "title": "心拍ペアリング",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=382，vocalId=920，按 vs_0382_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0382_01",
+              "title": "心拍ペアリング",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 920,
+              "vocalType": "virtual_singer",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0382_01/vs_0382_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "e8ec8919ca21c5b9ab3964286b3e430e57a7b86fcfb236cd627b8cd9a7d1ca16",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=382，复核旧时间来源 2065210997 的游戏剪辑映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "2065210997",
+              "title": "心拍ペアリング",
+              "artists": [
+                "初音ミク"
+              ],
+              "artistScope": "game_reference",
+              "format": "JSON",
+              "source_url": "https://music.163.com/song?id=2065210997",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0382/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0382/source-snapshot/cut-map.json",
+              "mapSha256": "07b108d254c680bee1555ae7be8bf0452ac3527531558638c32220087362bfea",
+              "alignment": "waveform",
+              "cuts": [
+                {
+                  "target_time": 63.74012,
+                  "source_before": 55.64587,
+                  "source_after": 111.16813,
+                  "removed_source_seconds": 55.52225
+                }
+              ],
+              "decision": "reference_only",
+              "reason": "核对 63.74 秒处的剪口和两段唱词。按实装重新定位 BPM。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "95a3d3714f009b9822cef1a4aea5182923b70dcc88b916581cdc30cb6282965e",
+        "wordTimedLines": 31,
+        "wordUnits": 236,
+        "platformWordTiming": false,
+        "playbackLines": 31,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "按对应实装人声核对 52 秒附近的「心」为「こころ」，同步注音和罗马音。BPM 按字母连唱处理。两处「ずつ」的末辅音均不清晰，按实际连唱收在同一单元。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 590,
+      "title": "マンハッタン",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=590，vocalId=1147，按 vs_0590_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0590_01",
+              "title": "マンハッタン",
+              "artists": [
+                "MEIKO"
+              ],
+              "vocalId": 1147,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0590_01/vs_0590_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "2b5a3f11dae6e64d08750c2a30700ba11638530cd695de96b71ccc1c2f0e9762",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=590，复核旧时间来源 0590-1147-vocaloid 的游戏剪辑映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "游戏版对齐归档",
+              "id": "0590-1147-vocaloid",
+              "title": "マンハッタン",
+              "artists": [
+                "MEIKO"
+              ],
+              "format": "JSON",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0590/source-snapshot/job-result.json",
+              "sha256": "1919d857001616a259884663cecf88aba56a52e252d51fbee2329f94388dbab5",
+              "alignment": "vocal_asr_anchored_ctc",
+              "decision": "reference_only",
+              "reason": "查询旧任务的逐句定位方式。此处未取到可用的剪口记录，本轮以实装歌声、频谱及项目已有文本核对。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+        "playbackSha256": "f7a7532d8b9ed13d4b3ba9da8f3564a07efad3c0995f8a2cad490c1a24d3beb1",
+        "wordTimedLines": 50,
+        "wordUnits": 249,
+        "platformWordTiming": false,
+        "playbackLines": 50,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "前段以主音和清晰度较高的元音为准，排除分句末尾的延迟回声。复核两次长呼声及英文单词的每个唱次。后段部分人声偏向两侧，从左右声道差分重新定位短音和尾辅音。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    }
+  ]
+}
