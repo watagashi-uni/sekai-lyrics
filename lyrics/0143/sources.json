@@ -195,7 +195,7 @@
       "note": "Snapshot 20261110-all-v2; only recorded aligned lines; no cross-version word transfer; shared intervals retained; sub-10-microsecond rounding excess clamped to decoded duration."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "357876364",
       "url": "https://y.qq.com/n/ryqq/songDetail/003oBr382VY9dM",
@@ -208,10 +208,16 @@
       "rows": [
         19
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "retiredWordTimingRows": [
+        19
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "357876364",
       "url": "https://y.qq.com/n/ryqq/songDetail/003oBr382VY9dM",
@@ -224,10 +230,16 @@
       "rows": [
         19
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "retiredWordTimingRows": [
+        19
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "357876364",
       "url": "https://y.qq.com/n/ryqq/songDetail/003oBr382VY9dM",
@@ -239,7 +251,13 @@
         26
       ],
       "note": "同一发行、曲目和歌手，网易云原参考录音已有游戏波形／声谱剪辑图，原生记录与参考时间以唯一实唱短句校时。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-complete-source-audio-early.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-complete-source-audio-early.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "retiredWordTimingRows": [
+        26
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴",
@@ -269,6 +287,47 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-symbol-cues.json",
       "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0143_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0143_01/se_0143_01.mp3",
+      "license": null,
+      "vocalId": 286,
+      "assetbundle": "se_0143_01",
+      "audioSha256": "21fdac7d4a9ee12d6429921c6e0971891ad6ff0cc33ab4435d46cd4c3d547cdb",
+      "date": "2026-12-28",
+      "playbackRows": [
+        19,
+        26
+      ],
+      "retimedRows": [
+        19,
+        26
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-17.json",
+      "note": "句末的延长元音与前字合读。另一处的三个分唱稿都写聢，独立稿记录了实际读法。保留两种字形，按实装读音复核注音和罗马音。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "e74826283eed1a590a7eb2504ee4dd45b822aaf4",
+        "retiredWordTimingRows": [
+          19,
+          26
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "注音及罗马音核对",
+      "provider": "project_lyrics_review",
+      "recordId": "0143-26",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "playbackRows": [
+        26
+      ],
+      "note": "独立稿的たん对应游戏分唱稿的一个字。按此处实唱记录。"
     }
   ]
 }

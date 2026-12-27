@@ -4,6 +4,7 @@
 
 ## 2026-12-28
 
+- 第 17 批核对 《セカイはまだ始まってすらいない》、《アイディスマイル》、《トラフィック・ジャム》、《リモコン》、《からくりピエロ》、《ray》、《心拍数♯0822》、《ナンセンス文学》、《ショウタイム・ルーラー》、《オルターエゴ》 的行内缺字与实唱，更新 10 首共 54 行。《アイディスマイル》补回两句及对应译文、注音、罗马音与分唱，按游戏实际剪接校对文字。《オルターエゴ》依同一段录音校正偏早的逐字时间。《リモコン》恢复原有独立首帧。另核《Just Be Friends》剪口残声，未使用不确定的应答。[新旧时间](reports/evidence/2026-12-28-game-word-gaps-17.json) · [来源与取舍](reports/word-timing-search/2026-12-28-game-word-gaps-17.json)
 - 第 16 批核对 《スイートマジック》、《RAD DOGS》、《ODDS＆ENDS》、《いかないで》、《ポジティブ☆ダンスタイム》、《どりーみんチュチュ》、《トンデモワンダーズ》、《ビターチョコデコレーション》、《六兆年と一夜物語》、《KING》 的行内缺字与实唱，更新 10 首共 16 行。《ODDS＆ENDS》按实唱和双语稿修正一处用字及两处读音。该曲及另核的《Brand New Day》各有一条剪口残句，继续只标实际保留的尾音。[新旧时间](reports/evidence/2026-12-28-game-word-gaps-16.json) · [来源与取舍](reports/word-timing-search/2026-12-28-game-word-gaps-16.json)
 - 第 15 批核对 《劣等上等》、《ワーワーワールド》、《Gimme×Gimme》、《恋愛裁判》、《チュルリラ・チュルリラ・ダッダッダ！》、《限りなく灰色へ》、《乙女解剖》、《from Y to Y》、《サンドリヨン 10th Anniversary》、《愛されなくても君がいる》 的行内缺字与实唱，更新 10 首共 16 行。《恋愛裁判》将两处括号读音还原成注音。《愛されなくても君がいる》末段两轮和声分别计时。[新旧时间](reports/evidence/2026-12-28-game-word-gaps-15.json) · [来源与取舍](reports/word-timing-search/2026-12-28-game-word-gaps-15.json)
 - 第 14 批核对 《Tell Your World》、《ヒバナ -Reloaded-》、《タイムマシン》、《ビバハピ》、《drop pop candy》、《脱法ロック》、《ドクター＝ファンクビート》、《ミラクルペイント》、《Ready Steady》、《ジャックポットサッドガール》 的行内缺字与实唱，更新 10 首共 25 行。《Tell Your World》另补双语稿漏掉的一行和本次补译，保留原注音与罗马音。[新旧时间](reports/evidence/2026-12-28-game-word-gaps-14.json) · [来源与取舍](reports/word-timing-search/2026-12-28-game-word-gaps-14.json)

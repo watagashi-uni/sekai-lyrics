@@ -143,7 +143,7 @@
       "note": "Snapshot 20261110-all-v2; only recorded aligned lines; no cross-version word transfer; shared intervals retained."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "467443935",
       "url": "https://y.qq.com/n/ryqq/songDetail/001yIjkf0q940I",
@@ -162,7 +162,20 @@
         16,
         17
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-standalone-review.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-standalone-review.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "retiredWordTimingRows": [
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -172,6 +185,54 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0147_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0147_01/se_0147_01.mp3",
+      "license": null,
+      "vocalId": 305,
+      "assetbundle": "se_0147_01",
+      "audioSha256": "eb16d5f923efe454770bb9f1bba6a15d7cc7ccaace6e2f6590ccad27a7ffbee9",
+      "date": "2026-12-28",
+      "playbackRows": [
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "retimedRows": [
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-17.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-17.json",
+      "note": "八处行首元音在独立稿漏记，且部分旧词点将其后的首词挤到了元音里。分别以每次换气、转音和辅音为准恢复。第 16 行开头原独立稿混入一个残字片段，按项目的游戏分行还原。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "e74826283eed1a590a7eb2504ee4dd45b822aaf4",
+        "retiredWordTimingRows": [
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
