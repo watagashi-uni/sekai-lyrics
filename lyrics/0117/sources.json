@@ -122,12 +122,25 @@
         1,
         15,
         17,
-        18,
         19,
         20
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-low-native-0117-local-clock.json",
-      "note": "当前已采用的原始全长 QRC，按与 Sony 同录音的三段真实剪辑逐段限定。中段用既有词点反求原生时钟，前段和尾段使用与原始录音匹配所得的独立剪辑偏移。未把任何已剪掉的近似歌词绑定到另一段。"
+      "note": "当前已采用的原始全长 QRC，按与 Sony 同录音的三段真实剪辑逐段限定。中段用既有词点反求原生时钟，前段和尾段使用与原始录音匹配所得的独立剪辑偏移。未把任何已剪掉的近似歌词绑定到另一段。",
+      "previousPlaybackRows": [
+        0,
+        1,
+        15,
+        17,
+        18,
+        19,
+        20
+      ],
+      "retiredWordTimingRows": [
+        18
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "实装剪辑核对",
@@ -148,6 +161,47 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0117_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0117_01/vs_0117_01.mp3",
+      "license": null,
+      "vocalId": 176,
+      "assetbundle": "vs_0117_01",
+      "audioSha256": "5580e0a4ff44640c93478a3afb725c0455711cebbcb341f6366bb9daf6bcf1ad",
+      "date": "2026-12-28",
+      "playbackRows": [
+        1,
+        4,
+        18
+      ],
+      "retimedRows": [
+        18
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-16.json",
+      "note": "前两行缺口来自等音假名和方、暮的字界。第三处按已有双语底稿和原录音复原目一杯，修正读音并补末音。后一行在剪口只留下另一声部最后一个原词点，维持该部分覆盖。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "be7a14dde4fba0061531c5867a5b7588dabdabb6",
+        "retiredWordTimingRows": [
+          18
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "实装读音及正文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0117-full-000002-000019",
+      "playbackRows": [
+        1,
+        18
+      ],
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "note": "何据双语稿原假名作なん。目一杯按原稿还原，注音及罗马音以双语稿和实唱核对。"
     }
   ]
 }

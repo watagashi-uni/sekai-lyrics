@@ -244,11 +244,20 @@
       "assetbundle": "0041_02",
       "rows": [
         0,
-        1,
         14
       ],
       "note": "同唱酷狗完整发行 103941978（211.67 秒）含三段实际拟声源行。官方同唱与游戏三处录音均在全段近乎同一波形，另与 14 个采用中的独立歌词起点校验时钟。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-low-native-seventh.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-low-native-seventh.json",
+      "previousPlaybackRows": [
+        0,
+        1,
+        14
+      ],
+      "retiredWordTimingRows": [
+        1
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -291,6 +300,33 @@
       "sourceRevision": "eb32412cd1eeece03ed6a178f6ac79404413cd8b",
       "note": "同阵容 2DMV 完整版的 12 个独立原生合唱事件，以对应配套录音对游戏 WAV 分段定位。歌词沿现有双语词形；两段源减游戏偏移分别为 -8.449063 秒及 +50.055 秒。原主唱词的时间、分唱和译文保留。",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0041-0088-bracketed-hai.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "0041_02",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/0041_02/0041_02.mp3",
+      "license": null,
+      "vocalId": 38,
+      "assetbundle": "0041_02",
+      "audioSha256": "d23abbec6ad58e7c49a02d57b8254a446dab40f21753ee7b30d928eb8d2f4374",
+      "date": "2026-12-28",
+      "playbackRows": [
+        1
+      ],
+      "retimedRows": [
+        1
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-16.json",
+      "note": "独立日语稿把开场短呼分成四条，双语稿按声部分两行。末组最后的短音漏标，旧词点从第二声开始已逐渐偏离当前起声。保留原来两种分行及分唱，单独测量最后一组。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "be7a14dde4fba0061531c5867a5b7588dabdabb6",
+        "retiredWordTimingRows": [
+          1
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

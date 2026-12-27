@@ -114,7 +114,7 @@
       ]
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "349800148",
       "url": "https://y.qq.com/n/ryqq/songDetail/00297IqY3ELp7a",
@@ -127,7 +127,40 @@
       "rows": [
         12
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0129_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0129_01/se_0129_01.mp3",
+      "license": null,
+      "vocalId": 347,
+      "assetbundle": "se_0129_01",
+      "audioSha256": "b2dc4f73bcfd9fae1afe88578313f49520f0a2035f5dafcb49377291938eeba9",
+      "date": "2026-12-28",
+      "playbackRows": [
+        12
+      ],
+      "retimedRows": [
+        12
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-16.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-16.json",
+      "note": "独立稿的两句在接缝重复一个字，游戏稿漏了最初的 /bi/。按实唱作为一行，拗音和连续长音合标。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "be7a14dde4fba0061531c5867a5b7588dabdabb6",
+        "retiredWordTimingRows": [
+          12
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
