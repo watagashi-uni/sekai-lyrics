@@ -117,9 +117,16 @@ def next_step(timed, review, qq, qrc, checks, batches):
     return 'QQ已查，历史快照拉取结果无歌词QRC' if qq else '未找到QQ逐曲搜索索引，待补查'
 
 
-def write_csv(name, records):
+def public_capture_path(path):
+    """Keep old capture identifiers and refer to temporary storage by name."""
+    if not path:
+        return path
+    return re.sub(r'^(维护服务器:)?/tmp/', lambda m: '维护服务器临时记录:' if m[1] else '临时记录:', path)
+
+
+def write_csv(name, records, *, fieldnames=None):
     with (REPORTS / name).open('w', encoding='utf-8-sig', newline='') as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(records[0]))
+        writer = csv.DictWriter(handle, fieldnames=fieldnames or list(records[0]))
         writer.writeheader()
         writer.writerows(records)
 
@@ -297,7 +304,7 @@ def main(history_path):
                 '歌手': ' / '.join(c.get('artists') or []),
                 '逐字单元': c.get('wordUnits', ''),
                 '链接': c.get('source_url'),
-                '原始逐字文件': c.get('rawEvidence', ''),
+                '原始逐字文件': public_capture_path(c.get('rawEvidence', '')),
                 '状态': c['decision'],
                 '核验结果': c['reason'],
                 '证据': c['evidence'],
@@ -341,7 +348,11 @@ def main(history_path):
         json.dumps(report, ensure_ascii=False, separators=(',', ':')) + '\n',
     )
     write_csv('source-history-audit.csv', inventory)
-    write_csv('word-timing-followup.csv', sorted(followup, key=lambda r: (not r['QQ已存歌词QRC数'], r['歌曲ID'])))
+    write_csv(
+        'word-timing-followup.csv',
+        sorted(followup, key=lambda r: (not r['QQ已存歌词QRC数'], r['歌曲ID'])),
+        fieldnames=list(inventory[0]),
+    )
     write_csv('qq-word-candidates.csv', candidate_rows)
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

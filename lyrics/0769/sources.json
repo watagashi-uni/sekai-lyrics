@@ -21,7 +21,7 @@
       "note": "采用 SEKAI 版 game 剪辑第 2–14 行的文字、译文、注音和分唱。第 6、7 行在字幕里同一条，合为一行。开头两行「(Kick Back, Kick Back, Kick Back...)」和末行「ルララ～」没有可用的时间来源，未收录。"
     },
     {
-      "usage": "逐句时间",
+      "usage": "历史逐句时间",
       "provider": "Bilibili CC 字幕",
       "recordId": "BV1PcCBzuEur",
       "url": "https://www.bilibili.com/video/BV1PcCBzuEur/",
@@ -42,7 +42,9 @@
         11
       ],
       "evidence": "reports/word-timing-search/2026-12-13-0769-0841-new-songs.json",
-      "note": "人工日文 CC 字幕第 0–15 条，按官方 2DMV（SEKAI 版完整版）时钟。2DMV 音频与实装 se_0769_01 在游戏 14–100 秒整段同一偏移（相关 0.85–0.95），字幕时间加 7.038 秒。句首与分离人声的起声或换气低谷对照，未逐句改时间。没有逐字时间。"
+      "note": "人工日文 CC 字幕第 0–15 条，按官方 2DMV（SEKAI 版完整版）时钟。2DMV 音频与实装 se_0769_01 在游戏 14–100 秒整段同一偏移（相关 0.85–0.95），字幕时间加 7.038 秒。句首与分离人声的起声或换气低谷对照，未逐句改时间。没有逐字时间。",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-02.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "罗马音",
@@ -51,6 +53,41 @@
       "url": null,
       "license": null,
       "note": "按注音与 Janome 自动生成。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0769_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0769_01/se_0769_01.mp3",
+      "license": null,
+      "vocalId": 2142,
+      "vocalType": "sekai",
+      "artists": [
+        "青柳冬弥",
+        "鏡音リン",
+        "小豆沢こはね",
+        "白石杏",
+        "東雲彰人"
+      ],
+      "audioSha256": "e3ac83e8652f897c2cbcd23da35e905ffeda823cbfd16a9ae9e41b3fa9c3490a",
+      "date": "2026-12-27",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-02.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-02.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
     }
   ]
 }
