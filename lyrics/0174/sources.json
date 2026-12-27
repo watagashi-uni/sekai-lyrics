@@ -152,6 +152,16 @@
       ],
       "evidence": "reports/singer-search/sekaipedia-2026-11-15.json",
       "playbackRows": [
+        4,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13
+      ],
+      "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。",
+      "previousPlaybackRows": [
         2,
         6,
         7,
@@ -160,7 +170,8 @@
         12,
         13
       ],
-      "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。"
+      "rowUpdateEvidence": "reports/evidence/2026-12-28-partial-game-vocals.json",
+      "rowUpdateNote": "主唱首句按实装排在四组前奏呼声之后。旧快照的播放行 2、3、4 分别对应现行 4、2、3。旧报告所说的衬声逐句时间只代表当时状态。"
     },
     {
       "usage": "逐字时间轴（实装同录音原生 QRC）",
@@ -171,7 +182,7 @@
       "gameVocalId": 554,
       "sharedPlaybackVocalId": 555,
       "playbackRows": [
-        2,
+        4,
         5,
         6,
         7,
@@ -193,7 +204,30 @@
       ],
       "wordUnits": 228,
       "note": "ワンダーランズ×ショウタイム正式发行与实装组合版吻合，游戏组合与司／えむ可选版实测各段共享时钟。只补各实际唱段原生词，不将其它出现的副歌时间代入。末句用已录制的三组同义拟音对应「我愛你」。",
-      "evidence": "reports/word-timing-search/2026-11-27-native-0174-shared-album-qrc.json"
+      "evidence": "reports/word-timing-search/2026-11-27-native-0174-shared-album-qrc.json",
+      "previousPlaybackRows": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "rowUpdateEvidence": "reports/evidence/2026-12-28-partial-game-vocals.json",
+      "rowUpdateNote": "主唱首句按实装排在四组前奏呼声之后。旧快照的播放行 2、3、4 分别对应现行 4、2、3。旧报告所说的衬声逐句时间只代表当时状态。"
     },
     {
       "usage": "逐字与同唱次异写的词组补齐",
@@ -205,11 +239,41 @@
       "referenceVocalId": 555,
       "assetbundle": "se_0174_01",
       "playbackRows": [
-        2,
+        4,
         5
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-28-native-0174-published-vocal-stems.json",
-      "note": "同唱正式 QRC 第 4、6 行按共享实装时钟补齐。对照默认、团体、原虚拟实装及原唱分轨，前移首句独立于衬声的起点。使用原生片假名时间映射读音相同的你好、漢語。 四行重叠衬声按括号显示，保留各自原逐句时间；原项目索引不变。"
+      "note": "同唱正式 QRC 第 4、6 行按共享实装时钟补齐。对照默认、团体、原虚拟实装及原唱分轨，前移首句独立于衬声的起点。使用原生片假名时间映射读音相同的你好、漢語。 四行重叠衬声按括号显示，保留各自原逐句时间；原项目索引不变。",
+      "previousPlaybackRows": [
+        2,
+        5
+      ],
+      "rowUpdateEvidence": "reports/evidence/2026-12-28-partial-game-vocals.json",
+      "rowUpdateNote": "主唱首句按实装排在四组前奏呼声之后。旧快照的播放行 2、3、4 分别对应现行 4、2、3。旧报告所说的衬声逐句时间只代表当时状态。"
+    },
+    {
+      "usage": "衬声逐句、逐字、长音范围和分字读音",
+      "provider": "game_vocal_alignment",
+      "recordId": "an_0174_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/an_0174_01/an_0174_01.mp3",
+      "license": null,
+      "vocalId": 555,
+      "assetbundle": "an_0174_01",
+      "audioSha256": "29bc9fb57ac5703876d31154131fa80de63fcb1ed86a50fccfec1313d4b60a38",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        19,
+        26,
+        27
+      ],
+      "timeOrigin": "selected_game_recording_start_including_pre_roll",
+      "evidence": "reports/evidence/2026-12-28-partial-game-vocals.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-partial-game-vocals.json",
+      "note": "将实装检查窗向旧第一条提示以前扩展。人声轨在主唱前有且只有四组短呼，四行依原项目顺序排回 28.020 秒前。原主唱第 2 行现为第 4 行，两个附加版本的分唱与既有来源行号跟随原唱词。两个字各自发声，哈字旧注音多出的前一声删除。保留项目罗马音。 三行相同长音符仅修正覆盖范围，不增设字时。 原点为游戏录音开头。词点按对应唱次的实际声音估计，同词演唱版本共用。"
     }
   ]
 }
