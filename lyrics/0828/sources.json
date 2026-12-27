@@ -3,12 +3,14 @@
   "title": "プレデター",
   "sources": [
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "网易云音乐",
       "recordId": "3458300428",
       "url": "https://music.163.com/song?id=3458300428",
       "license": null,
-      "note": "网易云セカイ game size 录音与游戏音频同轨；固定偏移 +8.969 秒。 2026-11-14：仅保留既有时间轴；歌词、译文改用 MoeSekai，旧译者不再用于当前文本。"
+      "note": "网易云セカイ game size 录音与游戏音频同轨；固定偏移 +8.969 秒。 2026-11-14：仅保留既有时间轴；歌词、译文改用 MoeSekai，旧译者不再用于当前文本。",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-06.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "歌词文字、中文译文、注音与分唱",
@@ -62,6 +64,78 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "component": "renditions/sekai/version"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0828_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0828_01/se_0828_01.mp3",
+      "license": null,
+      "vocalId": 2118,
+      "vocalType": "sekai",
+      "artists": [
+        "KAITO",
+        "東雲彰人",
+        "青柳冬弥"
+      ],
+      "audioSha256": "587b37229164cbaad0857074deb73bad2e34ccdf4328606907d3eaef9751b899",
+      "date": "2026-12-27",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-06.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-06.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+    },
+    {
+      "usage": "共用游戏剪辑音素复核",
+      "provider": "game_vocal_review",
+      "recordId": "vs_0828_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0828_01/vs_0828_01.mp3",
+      "license": null,
+      "vocalId": 1872,
+      "audioSha256": "968cf97917290752116777acf2e8614c728c4cc9a7fb0da3172ff62f23afd3d1",
+      "artists": [
+        "flower"
+      ],
+      "date": "2026-12-27",
+      "intervalsSec": [
+        [
+          27.0,
+          34.25
+        ],
+        [
+          93.0,
+          96.7
+        ]
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-06.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-06.json",
+      "note": "只复核共用游戏剪辑中指定位置的音素次序。采用时间仍以参考演唱为准，不更改分唱。"
     }
   ]
 }
