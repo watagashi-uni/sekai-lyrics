@@ -128,7 +128,7 @@
       "note": "Snapshot 20261110-all-v2; only recorded aligned lines; no cross-version word transfer; shared intervals retained."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "405500803",
       "url": "https://y.qq.com/n/ryqq/songDetail/000QHZLL3QYXZu",
@@ -141,7 +141,13 @@
       "rows": [
         15
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "retiredWordTimingRows": [
+        15
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（补齐）",
@@ -173,6 +179,33 @@
       "wordUnits": 5,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0178-0218-retained-vowels.json",
       "note": "实装末段与官方 2DMV 同录音。按原生假名读音，将「りこー」对应到一个完整「利口」显示单元，保留相邻「お」「ちゃん」的逐字。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0178_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0178_01/se_0178_01.mp3",
+      "license": null,
+      "vocalId": 481,
+      "assetbundle": "se_0178_01",
+      "audioSha256": "9eac409082bb964992055d2a7062b389778d9eecdf1c9186d99d6069eab60082",
+      "date": "2026-12-28",
+      "playbackRows": [
+        15
+      ],
+      "retimedRows": [
+        15
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-19.json",
+      "note": "括号中的恐对应说话时的神情。前面整句在旧数据只占 266 毫秒，混音里实际可听到约 0.7 秒。恢复台词的各音入口和与另一声部的重叠，不把表情另读作一个词。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "dd41c4bdc5e2f6650a2c16808bcee08339caefaf",
+        "retiredWordTimingRows": [
+          15
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

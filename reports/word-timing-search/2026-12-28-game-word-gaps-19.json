@@ -1,0 +1,1863 @@
+{
+  "date": "2026-12-28",
+  "baseCommit": "dd41c4bdc5e2f6650a2c16808bcee08339caefaf",
+  "rowIndex": "zero_based",
+  "snapshot": "reports/word-timing-search/2026-12-28-game-incomplete-text.json",
+  "scope": "复核游戏逐字行内缺字、截断词和重叠声部。使用项目原稿和本地实装素材，不计为新查平台逐字接口。",
+  "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+  "songs": [
+    {
+      "musicId": 178,
+      "title": "にっこり^^調査隊のテーマ",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=178 vocalId=481 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0178_01",
+                "vs_0178_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0178_01",
+              "title": "にっこり^^調査隊のテーマ",
+              "artists": [
+                "鳳えむ",
+                "初音ミク",
+                "天馬司",
+                "草薙寧々",
+                "神代類"
+              ],
+              "vocalId": 481,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0178_01/se_0178_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "9eac409082bb964992055d2a7062b389778d9eecdf1c9186d99d6069eab60082",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "括号中的恐对应说话时的神情。前面整句在旧数据只占 266 毫秒，混音里实际可听到约 0.7 秒。恢复台词的各音入口和与另一声部的重叠，不把表情另读作一个词。"
+            },
+            {
+              "id": "vs_0178_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0178_01/vs_0178_01.mp3",
+              "title": "にっこり^^調査隊のテーマ",
+              "artists": [
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "vocalId": 386,
+              "vocalType": "original_song",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "760c95323f5b9a15ad9d609d64b8ce03412d514ddddf792ec27228a0f6724a03",
+              "duration": 134.687347,
+              "sampleRate": 44100,
+              "decodedFrames": 5939712,
+              "decision": "control_only",
+              "reason": "辅助判别两条同时说出的台词。只在默认声部定位，不用相关性较低的合成演唱推导词时。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=178 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0178@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0178@fe57b42498",
+              "title": "にっこり^^調査隊のテーマ",
+              "artists": [
+                "鳳えむ",
+                "初音ミク",
+                "天馬司",
+                "草薙寧々",
+                "神代類"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0178/sources.json",
+              "sha256": "ff528f2c030d4131588fd962f634cad4b9b5468f533f82d2613302d5e5f465b0",
+              "decision": "check_existing_word_ranges",
+              "reason": "括号中的恐对应说话时的神情。前面整句在旧数据只占 266 毫秒，混音里实际可听到约 0.7 秒。恢复台词的各音入口和与另一声部的重叠，不把表情另读作一个词。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "括号中的恐对应说话时的神情。前面整句在旧数据只占 266 毫秒，混音里实际可听到约 0.7 秒。恢复台词的各音入口和与另一声部的重叠，不把表情另读作一个词。",
+        "playbackRows": [
+          15
+        ],
+        "checkedRows": [
+          15
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 74,
+          "wordTimedLines": 74,
+          "wordUnits": 632
+        },
+        "after": {
+          "playbackLines": 74,
+          "wordTimedLines": 74,
+          "wordUnits": 632
+        }
+      }
+    },
+    {
+      "musicId": 193,
+      "title": "ワールドワイドワンダー",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=193 vocalId=446 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0193_01",
+                "an_0193_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0193_01",
+              "title": "ワールドワイドワンダー",
+              "artists": [
+                "花里みのり",
+                "KAITO",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 446,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0193_01/se_0193_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "75c6e8182a36048c73ec211eef084b6d993f6d967e42ef1187716b772bc99c2e",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "开头连叫三次，原 KRC 与独立稿均只写一个开头。依此次实装的三个独立起音读回游戏原稿，拗音按一个音节。"
+            },
+            {
+              "id": "an_0193_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0193_01/an_0193_01.mp3",
+              "title": "ワールドワイドワンダー",
+              "artists": [
+                "花里みのり"
+              ],
+              "vocalId": 461,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "aac9f9f19c18039c70aacd59307eb49c83a8cb9e03222bd1c4c5e1a1bcf452ef",
+              "duration": 104.515918,
+              "sampleRate": 44100,
+              "decodedFrames": 4609152,
+              "decision": "control_only",
+              "reason": "与原游戏混音的起声高度相关。以本次同一唱者录音确认三个开口的独立性。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=193 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0193@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0193@fe57b42498",
+              "title": "ワールドワイドワンダー",
+              "artists": [
+                "花里みのり",
+                "KAITO",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0193/sources.json",
+              "sha256": "dceb3b6af13449161ffe0632fc2f0fd4d4189f63374fa490029833e5f2bbf789",
+              "decision": "check_existing_word_ranges",
+              "reason": "开头连叫三次，原 KRC 与独立稿均只写一个开头。依此次实装的三个独立起音读回游戏原稿，拗音按一个音节。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=193 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_193"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_193",
+              "title": "ワールドワイドワンダー",
+              "artists": [
+                "花里みのり",
+                "KAITO",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 446,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Worldwide_Wander?oldid=337237",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_193.json",
+              "sha256": "49be2f64dff6cb5908235a99a494e167bf484caeebc6e48525713c004a557660",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "原分行稿有三个相连的キャ。保留原有唱者和各自的短休。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "408609978 既有 QRC 存档 开头三次短声",
+              "status": "ok",
+              "candidateIds": [
+                "408609978"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "408609978",
+              "title": "ワールドワイドワンダー",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004etuH10ycRj4",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/408609978/source.words.json",
+              "sha256": "e122913c415d0d3a29c2ddd7614e2783a7136410faa0a35135d68172f73ed981",
+              "vocalId": 446,
+              "checkedRows": [
+                4
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "同一处第 4 行只写一次キャ，无法提供前两次边界。以录音的三次独立短声为准。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "开头连叫三次，原 KRC 与独立稿均只写一个开头。依此次实装的三个独立起音读回游戏原稿，拗音按一个音节。",
+        "playbackRows": [
+          1
+        ],
+        "checkedRows": [
+          1
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 19,
+          "wordTimedLines": 19,
+          "wordUnits": 214
+        },
+        "after": {
+          "playbackLines": 19,
+          "wordTimedLines": 19,
+          "wordUnits": 212
+        }
+      }
+    },
+    {
+      "musicId": 194,
+      "title": "妄想感傷代償連盟",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=194 vocalId=448 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0194_01",
+                "an_0194_01",
+                "an_0194_02"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0194_01",
+              "title": "妄想感傷代償連盟",
+              "artists": [
+                "初音ミク",
+                "宵崎奏",
+                "東雲絵名"
+              ],
+              "vocalId": 448,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0194_01/se_0194_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "c12243b257ddfcbcd515e41893cca6850f8bf235b60291fcf0c856c3484a64b1",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "尾段八处主声后各有拟声。前半与后半原先使用了不同的录音或逐帧来源，特别是后四行，原主声入口也有提前。直接按本次游戏混音逐次测量整句，保留词间短休及最后一声的自然衰减。"
+            },
+            {
+              "id": "an_0194_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0194_01/an_0194_01.mp3",
+              "title": "妄想感傷代償連盟",
+              "artists": [
+                "宵崎奏"
+              ],
+              "vocalId": 599,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "f97d61acf9308304fde5983f6903bfb46c77516f621354716f0bf4b9b4135423",
+              "duration": 150.83102,
+              "sampleRate": 44100,
+              "decodedFrames": 6651648,
+              "decision": "control_only",
+              "reason": "辅助分辨快速的齿龈音、末段轻声和母音衔接。末行在 145.48 秒后仍有两次换音，实测延至 146.46 秒附近。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            },
+            {
+              "id": "an_0194_02",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0194_02/an_0194_02.mp3",
+              "title": "妄想感傷代償連盟",
+              "artists": [
+                "東雲絵名"
+              ],
+              "vocalId": 600,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "9e101a98ef0c25c70883e5f397ea87ae9d0572deb2d40051c1b1ef38164bad74",
+              "duration": 150.83102,
+              "sampleRate": 44100,
+              "decodedFrames": 6651648,
+              "decision": "control_only",
+              "reason": "辅助分辨快速的齿龈音、末段轻声和母音衔接。末行在 145.48 秒后仍有两次换音，实测延至 146.46 秒附近。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=194 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0194@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0194@fe57b42498",
+              "title": "妄想感傷代償連盟",
+              "artists": [
+                "初音ミク",
+                "宵崎奏",
+                "東雲絵名"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0194/sources.json",
+              "sha256": "cd807c8083c07382537c3b4af076da11d8bfab3a52a06c97c18542f51520d650",
+              "decision": "check_existing_word_ranges",
+              "reason": "尾段八处主声后各有拟声。前半与后半原先使用了不同的录音或逐帧来源，特别是后四行，原主声入口也有提前。直接按本次游戏混音逐次测量整句，保留词间短休及最后一声的自然衰减。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "108344841 既有 QRC 存档 主声和叠唱的分行",
+              "status": "ok",
+              "candidateIds": [
+                "108344841"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "108344841",
+              "title": "妄想感傷代償連盟",
+              "artists": [
+                "DECO*27",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000qiToY03CMRk",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/108344841/source.words.json",
+              "sha256": "26bd3eaf5bc7af8f6007f2d73e763ca7ebbbf5e782468f2e4d308e51836692a3",
+              "vocalId": 448,
+              "checkedRows": [
+                29,
+                30,
+                31,
+                32,
+                66
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "原生记录的同文主句没有这一处拟声的逐字。未从其他唱次迁移。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "尾段八处主声后各有拟声。前半与后半原先使用了不同的录音或逐帧来源，特别是后四行，原主声入口也有提前。直接按本次游戏混音逐次测量整句，保留词间短休及最后一声的自然衰减。",
+        "playbackRows": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "checkedRows": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 41,
+          "wordTimedLines": 41,
+          "wordUnits": 425
+        },
+        "after": {
+          "playbackLines": 41,
+          "wordTimedLines": 41,
+          "wordUnits": 461
+        }
+      }
+    },
+    {
+      "musicId": 200,
+      "title": "ガランド",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=200 vocalId=476 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0200_01",
+                "an_0200_01",
+                "an_0200_02"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0200_01",
+              "title": "ガランド",
+              "artists": [
+                "鏡音レン",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "vocalId": 476,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0200_01/se_0200_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "4d2a1bb5750c94f95d67dcd266c7106a39e51fd96aa2a2ef07b0981a7cf3ac4c",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "两处旧词点只到今字并缺后续拟声。按各自的声波补上末字、前组的最后两个短音及后组前半。保留同次唱段已有的 ASS 毫秒边界。第二处与本行交错的另一条独立稿仍原样保留。"
+            },
+            {
+              "id": "an_0200_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0200_01/an_0200_01.mp3",
+              "title": "ガランド",
+              "artists": [
+                "東雲彰人"
+              ],
+              "vocalId": 477,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "4c98c930d35ddb29f346e8a9b1a296d5cbce8102804796654c3eecc5416a8da2",
+              "duration": 138.370612,
+              "sampleRate": 44100,
+              "decodedFrames": 6102144,
+              "decision": "control_only",
+              "reason": "两组同文呼声分开核对。角色录音在第一组 69 秒附近和第二组 99.96 秒附近均辅助确认了单独的爆发音。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            },
+            {
+              "id": "an_0200_02",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0200_02/an_0200_02.mp3",
+              "title": "ガランド",
+              "artists": [
+                "青柳冬弥"
+              ],
+              "vocalId": 478,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "0db0f33bb5f8ef8843edab63a12fa27917f83235018e9c9aedc643ae56db1e4a",
+              "duration": 142.001633,
+              "sampleRate": 44100,
+              "decodedFrames": 6262272,
+              "decision": "control_only",
+              "reason": "两组同文呼声分开核对。角色录音在第一组 69 秒附近和第二组 99.96 秒附近均辅助确认了单独的爆发音。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=200 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0200@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0200@fe57b42498",
+              "title": "ガランド",
+              "artists": [
+                "鏡音レン",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0200/sources.json",
+              "sha256": "646c2000e226c272eac6dc2d2c2bcd4951aa00ae37ee2780ff080fe7c00d2be8",
+              "decision": "check_existing_word_ranges",
+              "reason": "两处旧词点只到今字并缺后续拟声。按各自的声波补上末字、前组的最后两个短音及后组前半。保留同次唱段已有的 ASS 毫秒边界。第二处与本行交错的另一条独立稿仍原样保留。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=200 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_200"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_200",
+              "title": "ガランド",
+              "artists": [
+                "鏡音レン",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "vocalId": 476,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Garando?oldid=330244",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_200.json",
+              "sha256": "3c98580e4ae2158923ca96ea000088cb707e20e2713c45ec885b7f0b791b41e5",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "两个副歌尾段的拟声写法不完全一致。独立稿依各自实际唱词采用游戏分行，保持两组区别。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "467443957 既有 QRC 存档 副歌末字与拟声",
+              "status": "ok",
+              "candidateIds": [
+                "467443957"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "467443957",
+              "title": "ガランド",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001oW44M4XXI0Z",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/467443957/source.words.json",
+              "sha256": "34d8d58a88ae47ead1a5ca39968b39c3c2cf3246c704d282490ffaa699b9b1a8",
+              "vocalId": 476,
+              "checkedRows": [
+                21,
+                44
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "完整发行分句和当前游戏稿不同。现有主声与拟声端点保留，以两处实唱补证。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "两处旧词点只到今字并缺后续拟声。按各自的声波补上末字、前组的最后两个短音及后组前半。保留同次唱段已有的 ASS 毫秒边界。第二处与本行交错的另一条独立稿仍原样保留。",
+        "playbackRows": [
+          18,
+          19,
+          20,
+          25,
+          26,
+          27
+        ],
+        "checkedRows": [
+          18,
+          19,
+          20,
+          25,
+          26,
+          27
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 32,
+          "wordTimedLines": 32,
+          "wordUnits": 316
+        },
+        "after": {
+          "playbackLines": 32,
+          "wordTimedLines": 32,
+          "wordUnits": 334
+        }
+      }
+    },
+    {
+      "musicId": 202,
+      "title": "Q",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=202 vocalId=507 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "vs_0202_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0202_01",
+              "title": "Q",
+              "artists": [
+                "鏡音リン"
+              ],
+              "vocalId": 507,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0202_01/vs_0202_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "21a8964ec8bfd6f674c649111a11c07716fce6bd4a8918a5c6da728359b4b0e3",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "review_text_ranges",
+              "reason": "两处日语拟声后重复附了同一句拉丁读音。把拉丁读音放回罗马音栏，不为它另标一遍发声。第二次游戏只保留末两音，分行稿及独立译文同步指明现有片段。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=202 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0202@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0202@fe57b42498",
+              "title": "Q",
+              "artists": [
+                "鏡音リン"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0202/sources.json",
+              "sha256": "433f835b7af032dea34711796a272d5f429900c05b0abf265510719510974fb5",
+              "decision": "check_existing_word_ranges",
+              "reason": "两处日语拟声后重复附了同一句拉丁读音。把拉丁读音放回罗马音栏，不为它另标一遍发声。第二次游戏只保留末两音，分行稿及独立译文同步指明现有片段。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=202 vocaloid/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_202"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_202",
+              "title": "Q",
+              "artists": [
+                "鏡音リン"
+              ],
+              "vocalId": 507,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Q?oldid=324533",
+              "format": "项目分行 JSON",
+              "version": "vocaloid/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_202.json",
+              "sha256": "27b04e02b020de99f18051be3119dbe30184fe75d781e615f9db487fd53807b2",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "原分行稿只列第一行日文拟声。保留第二次当前独立稿的剪辑显示行，拉丁部分仅为读音，中文按原同句末两音补上。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "decision": "review_text_ranges",
+        "reason": "两处日语拟声后重复附了同一句拉丁读音。把拉丁读音放回罗马音栏，不为它另标一遍发声。第二次游戏只保留末两音，分行稿及独立译文同步指明现有片段。",
+        "playbackRows": [
+          13,
+          18
+        ],
+        "checkedRows": [
+          13,
+          18
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 31,
+          "wordTimedLines": 31,
+          "wordUnits": 123
+        },
+        "after": {
+          "playbackLines": 31,
+          "wordTimedLines": 31,
+          "wordUnits": 123
+        }
+      }
+    },
+    {
+      "musicId": 203,
+      "title": "トリコロージュ",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=203 vocalId=483 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0203_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0203_01",
+              "title": "トリコロージュ",
+              "artists": [
+                "宵崎奏",
+                "初音ミク",
+                "朝比奈まふゆ",
+                "東雲絵名",
+                "暁山瑞希"
+              ],
+              "vocalId": 483,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0203_01/se_0203_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "ce93fe72fac85b66643db3710b7dcef638581cb0dde1045f68f436dd378f3d10",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "第一处把误放在义务一词前面的助词移回实唱位置。第二处录音、原生记录和原有罗马音均为等待的意思，同步校正译文和注音。另两处是引号后的促音，与相邻的て共用原有时间。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=203 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0203@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0203@fe57b42498",
+              "title": "トリコロージュ",
+              "artists": [
+                "宵崎奏",
+                "初音ミク",
+                "朝比奈まふゆ",
+                "東雲絵名",
+                "暁山瑞希"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0203/sources.json",
+              "sha256": "96dd8fb388209c99e158eed586c0e2a1d50e5c3fee212b3e9a7848161b76bb8a",
+              "decision": "check_existing_word_ranges",
+              "reason": "第一处把误放在义务一词前面的助词移回实唱位置。第二处录音、原生记录和原有罗马音均为等待的意思，同步校正译文和注音。另两处是引号后的促音，与相邻的て共用原有时间。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=203 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_203"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_203",
+              "title": "トリコロージュ",
+              "artists": [
+                "宵崎奏",
+                "初音ミク",
+                "朝比奈まふゆ",
+                "東雲絵名",
+                "暁山瑞希"
+              ],
+              "vocalId": 483,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Tricologe?oldid=337239",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_203.json",
+              "sha256": "fd4253648879d682677c26e7147293080aba015de9c0590cacb3ec7b7e0edd43",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "项目底稿第一处字序有误，第二处汉字和罗马音相矛盾。保留原分唱，以同一处原生记录和实唱修正显示。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "341893034 按编号查本地来源目录",
+              "status": "archive_record_not_found",
+              "candidateIds": []
+            },
+            {
+              "query": "0203 历史批次 341893034 原生单元、助词、同音字与引号",
+              "status": "ok",
+              "candidateIds": [
+                "341893034"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "341893034",
+              "provider": "QQ音乐",
+              "title": "トリコロージュ",
+              "artists": [
+                "宵崎奏",
+                "初音ミク",
+                "朝比奈まふゆ",
+                "東雲絵名",
+                "暁山瑞希"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/002oH9rW0IviIA",
+              "format": "QRC",
+              "version": "现行游戏歌手对应的全长发行",
+              "checkedRows": [
+                7,
+                14,
+                29,
+                30
+              ],
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0203/evidence/round2-203/evidence/source.native.raw.json",
+              "sha256": "205e8a4c2053de71864b036cbbe19c5fa4cb2dc56a623c3073d195e2ce320b61",
+              "hasLyricWordUnits": true,
+              "decision": "use_saved_native_units",
+              "reason": "常用编号归档未找到文件。改从本曲历史批次取出相同记录，核对两处有时长的词。两个促音仅有起点，不将引号的时长给促音。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "kugouArchive": {
+          "queries": [
+            {
+              "query": "旧编号 126499218 在本地 QQ 编号目录的交叉核对",
+              "status": "archive_record_not_found",
+              "candidateIds": [],
+              "note": "此为酷狗 KRC 的编号，所查目录不适用。以本曲原有同阵容 KRC 报告复核。未新查任何线上接口。"
+            }
+          ],
+          "fetched": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "第一处把误放在义务一词前面的助词移回实唱位置。第二处录音、原生记录和原有罗马音均为等待的意思，同步校正译文和注音。另两处是引号后的促音，与相邻的て共用原有时间。",
+        "playbackRows": [
+          4,
+          10,
+          22,
+          23
+        ],
+        "checkedRows": [
+          4,
+          10,
+          22,
+          23
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 31,
+          "wordTimedLines": 31,
+          "wordUnits": 358
+        },
+        "after": {
+          "playbackLines": 31,
+          "wordTimedLines": 31,
+          "wordUnits": 360
+        }
+      }
+    },
+    {
+      "musicId": 205,
+      "title": "踊",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=205 vocalId=497 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0205_01",
+                "an_0205_01",
+                "an_0205_02"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0205_01",
+              "title": "踊",
+              "artists": [
+                "小豆沢こはね",
+                "白石杏"
+              ],
+              "vocalId": 497,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0205_01/se_0205_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "5c55eef12d395fa8e53ad961ec83a515961b61ceedf322b5a6076309bca6fbca",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "补上最后一次口号开头的主唱。这一处临近结尾的呼声实唱六次，旧独立稿也列了六次。按实唱补一个短声，再定位最后的独立滑音，保留原演唱人。"
+            },
+            {
+              "id": "an_0205_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0205_01/an_0205_01.mp3",
+              "title": "踊",
+              "artists": [
+                "小豆沢こはね"
+              ],
+              "vocalId": 498,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "588678e09004f15ce96265b938f290e34a5bd2fd72ce58fb108dce07b69cf17b",
+              "duration": 149.629388,
+              "sampleRate": 44100,
+              "decodedFrames": 6598656,
+              "decision": "control_only",
+              "reason": "498、499 只核对该处短呼与滑音次数。末段声部在 110.25 秒附近确有第六次短呼。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            },
+            {
+              "id": "an_0205_02",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0205_02/an_0205_02.mp3",
+              "title": "踊",
+              "artists": [
+                "白石杏"
+              ],
+              "vocalId": 499,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "3acd82c3ec81cc6342dea11106d8ddfce7e6f5ead19cd34bb6061164408324e5",
+              "duration": 149.629388,
+              "sampleRate": 44100,
+              "decodedFrames": 6598656,
+              "decision": "control_only",
+              "reason": "498、499 只核对该处短呼与滑音次数。末段声部在 110.25 秒附近确有第六次短呼。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=205 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0205@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0205@fe57b42498",
+              "title": "踊",
+              "artists": [
+                "小豆沢こはね",
+                "白石杏"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0205/sources.json",
+              "sha256": "b6a43fef2d60113f98643e715ef4783acb483c907530c301b19ef571f18b99bf",
+              "decision": "check_existing_word_ranges",
+              "reason": "补上最后一次口号开头的主唱。这一处临近结尾的呼声实唱六次，旧独立稿也列了六次。按实唱补一个短声，再定位最后的独立滑音，保留原演唱人。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=205 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_205"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_205",
+              "title": "踊",
+              "artists": [
+                "小豆沢こはね",
+                "白石杏"
+              ],
+              "vocalId": 497,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Odo?oldid=330245",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_205.json",
+              "sha256": "b76845dbb8a58e27a5c888aeff32d9646c283d4927f43e1c915f10953c4243b0",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "底稿此处只有五次短声加一次滑音。独立日文稿另多一次短声，经实唱与同曲两个角色录音确认。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "467443955 既有 QRC 存档 终段口号与出现次数",
+              "status": "ok",
+              "candidateIds": [
+                "467443955"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "467443955",
+              "title": "踊",
+              "artists": [
+                "Vivid BAD SQUAD"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0008WBuS1GEKNX",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/467443955/source.words.json",
+              "sha256": "f7d03a654a4b66bce2b6042ee82be0bbe741c987034c15e6b034edac6728d4bd",
+              "vocalId": 497,
+              "checkedRows": [
+                3,
+                25,
+                50
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "实装此次有独立的短句开头。以本次人声量取，不套用其他唱次的号令或整段时间。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "补上最后一次口号开头的主唱。这一处临近结尾的呼声实唱六次，旧独立稿也列了六次。按实唱补一个短声，再定位最后的独立滑音，保留原演唱人。",
+        "playbackRows": [
+          18,
+          19
+        ],
+        "checkedRows": [
+          18,
+          19
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 24,
+          "wordTimedLines": 24,
+          "wordUnits": 376
+        },
+        "after": {
+          "playbackLines": 24,
+          "wordTimedLines": 24,
+          "wordUnits": 382
+        }
+      }
+    },
+    {
+      "musicId": 207,
+      "title": "Peaky Peaky",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=207 vocalId=510 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0207_01",
+                "an_0207_03"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0207_01",
+              "title": "Peaky Peaky",
+              "artists": [
+                "日野森志歩",
+                "星乃一歌",
+                "KAITO",
+                "天馬咲希",
+                "望月穂波"
+              ],
+              "vocalId": 510,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0207_01/se_0207_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "f9b9865307b383465d3e96495f06a1fec3d86effc68b1125dbe3d70355e41cd1",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "齐唱前有单独一声。补回游戏稿中这个起声并保留随后两次英语原点。"
+            },
+            {
+              "id": "an_0207_03",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0207_03/an_0207_03.mp3",
+              "title": "Peaky Peaky",
+              "artists": [
+                "日野森志歩"
+              ],
+              "vocalId": 513,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "196c26491beb7d4e0f352b4dd37e59164b47c2e2da00510477aa97e50079b548",
+              "duration": 114.02449,
+              "sampleRate": 44100,
+              "decodedFrames": 5028480,
+              "decision": "control_only",
+              "reason": "辅助核对英语齐唱的入口。短声取默认版本独立起声范围。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=207 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0207@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0207@fe57b42498",
+              "title": "Peaky Peaky",
+              "artists": [
+                "日野森志歩",
+                "星乃一歌",
+                "KAITO",
+                "天馬咲希",
+                "望月穂波"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0207/sources.json",
+              "sha256": "464808d6a35bfd1d7887a02b5affb993082cb12679038321024ae56c8631c43b",
+              "decision": "check_existing_word_ranges",
+              "reason": "齐唱前有单独一声。补回游戏稿中这个起声并保留随后两次英语原点。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "417501313 既有 QRC 存档 本处英语齐唱的独立起音",
+              "status": "ok",
+              "candidateIds": [
+                "417501313"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "417501313",
+              "title": "Peaky Peaky",
+              "artists": [
+                "Leo/need"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0004eJyh1ZzcLr",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/417501313/source.words.json",
+              "sha256": "4f7dd5b0eb838bdf965498a5452ee38015db0cacaac9347297c51897d4b2f72e",
+              "vocalId": 510,
+              "checkedRows": [
+                17,
+                18,
+                33,
+                44,
+                45
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "已有 QRC 没有标前面的独立发声。只补此次短声。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "齐唱前有单独一声。补回游戏稿中这个起声并保留随后两次英语原点。",
+        "playbackRows": [
+          18
+        ],
+        "checkedRows": [
+          18
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 25,
+          "wordTimedLines": 25,
+          "wordUnits": 188
+        },
+        "after": {
+          "playbackLines": 25,
+          "wordTimedLines": 25,
+          "wordUnits": 189
+        }
+      }
+    },
+    {
+      "musicId": 208,
+      "title": "僕らまだアンダーグラウンド",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=208 vocalId=549 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0208_01",
+                "vs_0208_01",
+                "an_0208_02"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0208_01",
+              "title": "僕らまだアンダーグラウンド",
+              "artists": [
+                "初音ミク",
+                "星乃一歌",
+                "日野森志歩"
+              ],
+              "vocalId": 549,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0208_01/se_0208_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "63c600d625cd2c98041253ff1b36fc8443998b5303cfabae85184c5fe2729971",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "review_only",
+              "reason": "行首括号提示在双语稿中可见，独立日语及原生稿均从后面的拜拜开始。未取得单独唱出的明确证据，维持原状。"
+            },
+            {
+              "id": "vs_0208_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0208_01/vs_0208_01.mp3",
+              "title": "僕らまだアンダーグラウンド",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 514,
+              "vocalType": "original_song",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "dc01453cf32808cde677eb23d511372fbb702520b8892297c6d1cfc30671ea88",
+              "duration": 130.977959,
+              "sampleRate": 44100,
+              "decodedFrames": 5776128,
+              "decision": "control_only",
+              "reason": "551 与默认节奏的侧声相关较高，514 在此处相关较弱。两者都没有提供足以取代默认唱词的另一个发声入口。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            },
+            {
+              "id": "an_0208_02",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0208_02/an_0208_02.mp3",
+              "title": "僕らまだアンダーグラウンド",
+              "artists": [
+                "日野森志歩"
+              ],
+              "vocalId": 551,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "9fba8f2be1d4c88b9747c2003848d7858cff63920719b86089dd276e45b6e7ae",
+              "duration": 130.951837,
+              "sampleRate": 44100,
+              "decodedFrames": 5774976,
+              "decision": "control_only",
+              "reason": "551 与默认节奏的侧声相关较高，514 在此处相关较弱。两者都没有提供足以取代默认唱词的另一个发声入口。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=208 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0208@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0208@fe57b42498",
+              "title": "僕らまだアンダーグラウンド",
+              "artists": [
+                "初音ミク",
+                "星乃一歌",
+                "日野森志歩"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0208/sources.json",
+              "sha256": "9fe10b45918d87dee73aeed8d400db9c53a47abd6e64c96eecb759b6d8cdb4ab",
+              "decision": "check_existing_word_ranges",
+              "reason": "行首括号提示在双语稿中可见，独立日语及原生稿均从后面的拜拜开始。未取得单独唱出的明确证据，维持原状。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "467443984 既有 QRC 存档 句首有无独立发声",
+              "status": "ok",
+              "candidateIds": [
+                "467443984"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "467443984",
+              "title": "僕らまだアンダーグラウンド",
+              "artists": [
+                "Leo/need"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0011J15s1lQ6Qh",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/467443984/source.words.json",
+              "sha256": "f58888452cadd7fca972cd311856e764b5d50e930967cc782b90713db82fa633",
+              "vocalId": 549,
+              "checkedRows": [
+                28,
+                78
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "相应两处原稿均没有分辨出单独首字。保留括注不另设点。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "review_only",
+        "reason": "行首括号提示在双语稿中可见，独立日语及原生稿均从后面的拜拜开始。未取得单独唱出的明确证据，维持原状。",
+        "playbackRows": [],
+        "checkedRows": [
+          24
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 29,
+          "wordTimedLines": 29,
+          "wordUnits": 340
+        },
+        "after": {
+          "playbackLines": 29,
+          "wordTimedLines": 29,
+          "wordUnits": 340
+        }
+      }
+    },
+    {
+      "musicId": 209,
+      "title": "メタモリボン",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=209 vocalId=516 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0209_01",
+                "an_0209_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0209_01",
+              "title": "メタモリボン",
+              "artists": [
+                "日野森雫",
+                "鏡音リン",
+                "花里みのり",
+                "桐谷遥",
+                "桃井愛莉"
+              ],
+              "vocalId": 516,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0209_01/se_0209_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "97e97cd2c2c17e0c68e270b77bc8318ccf39d2bf6386103bdc73a0ce528d0754",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "首句末字拉长时另有一位应答，后一处英语借词的末尾又有三人合唱。依据游戏稿保留各自分唱和叠声。"
+            },
+            {
+              "id": "an_0209_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0209_01/an_0209_01.mp3",
+              "title": "メタモリボン",
+              "artists": [
+                "日野森雫"
+              ],
+              "vocalId": 517,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "6f0fe83ad4e687941925f7150ba187f6495c554375cb79cfba0d5cc498f7423c",
+              "duration": 112.84898,
+              "sampleRate": 44100,
+              "decodedFrames": 4976640,
+              "decision": "control_only",
+              "reason": "核对主唱、回唱及短停，补入实装的两个独立词。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=209 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0209@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0209@fe57b42498",
+              "title": "メタモリボン",
+              "artists": [
+                "日野森雫",
+                "鏡音リン",
+                "花里みのり",
+                "桐谷遥",
+                "桃井愛莉"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0209/sources.json",
+              "sha256": "366556fc558fd2fc881f5d7cf71a73c01bcb80186bb0c54df232378f403d73b7",
+              "decision": "check_existing_word_ranges",
+              "reason": "首句末字拉长时另有一位应答，后一处英语借词的末尾又有三人合唱。依据游戏稿保留各自分唱和叠声。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "408609979 既有 QRC 存档 两处括号应答",
+              "status": "ok",
+              "candidateIds": [
+                "408609979"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "408609979",
+              "title": "メタモリボン (变身领结)",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004Zlxvu1ACegu",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/408609979/source.words.json",
+              "sha256": "2007308885933f4584a4118eaa7e29b739684adddedca0c85cef5b53441ae0ea",
+              "vocalId": 516,
+              "checkedRows": [
+                12,
+                15
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "check_existing_record",
+              "reason": "原记录仅标主声部，不把它的词点复制到回唱。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "首句末字拉长时另有一位应答，后一处英语借词的末尾又有三人合唱。依据游戏稿保留各自分唱和叠声。",
+        "playbackRows": [
+          10,
+          13
+        ],
+        "checkedRows": [
+          10,
+          13
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 32,
+          "wordTimedLines": 32,
+          "wordUnits": 236
+        },
+        "after": {
+          "playbackLines": 32,
+          "wordTimedLines": 32,
+          "wordUnits": 238
+        }
+      }
+    },
+    {
+      "musicId": 210,
+      "title": "雨とペトラ",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=210 vocalId=519 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0210_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-incomplete-text.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0210_01",
+              "title": "雨とペトラ",
+              "artists": [
+                "鏡音レン",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "vocalId": 519,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0210_01/se_0210_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "aa1944a6dae03c7dafde0ed7cb137d96218d71a1661cc7dde91b244b56dbf448",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "旧增强稿在句末把下一剪段的文字插到最后一个长音上。恢复末字并清理独立稿的一条无对应实唱提示，保持原游戏分唱与翻译。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=210 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0210@fe57b42498"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0210@fe57b42498",
+              "title": "雨とペトラ",
+              "artists": [
+                "鏡音レン",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0210/sources.json",
+              "sha256": "35eee5049255fe38012ee2def99dba7f73276e7658fa54aea46b7c555834eb30",
+              "decision": "check_existing_word_ranges",
+              "reason": "旧增强稿在句末把下一剪段的文字插到最后一个长音上。恢复末字并清理独立稿的一条无对应实唱提示，保持原游戏分唱与翻译。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=210 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_210"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_210",
+              "title": "雨とペトラ",
+              "artists": [
+                "鏡音レン",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "vocalId": 519,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Ame_to_Petra?oldid=330246",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_210.json",
+              "sha256": "e8cd5f405bfad238a273f5b4a100c84466f1656f10d6ec07a726e91fc595aac9",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "游戏分行稿此处与人声一致。额外的独立提示不在当前实装剪辑内。",
+              "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "旧增强稿在句末把下一剪段的文字插到最后一个长音上。恢复末字并清理独立稿的一条无对应实唱提示，保持原游戏分唱与翻译。",
+        "playbackRows": [
+          14
+        ],
+        "checkedRows": [
+          14
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+        "before": {
+          "playbackLines": 19,
+          "wordTimedLines": 19,
+          "wordUnits": 250
+        },
+        "after": {
+          "playbackLines": 19,
+          "wordTimedLines": 19,
+          "wordUnits": 251
+        }
+      }
+    }
+  ]
+}

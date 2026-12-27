@@ -141,7 +141,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "467443955",
       "url": "https://y.qq.com/n/ryqq/songDetail/0008WBuS1GEKNX",
@@ -153,7 +153,13 @@
         18
       ],
       "note": "原生源时钟按当前同一唱段的多个起止点分别校准。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-cut-words.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "retiredWordTimingRows": [
+        18
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同录音独立卡拉 OK）",
@@ -204,6 +210,45 @@
       "wordUnits": 1,
       "note": "同实装分唱字幕将括号内 Say No 单独标为青色白石杏声部。按青色声部淡入、淡出各自过半的原生帧读整组时间。主唱已有两个词点，两路保留各自范围。",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0205-choir.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0205_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0205_01/se_0205_01.mp3",
+      "license": null,
+      "vocalId": 497,
+      "assetbundle": "se_0205_01",
+      "audioSha256": "5c55eef12d395fa8e53ad961ec83a515961b61ceedf322b5a6076309bca6fbca",
+      "date": "2026-12-28",
+      "playbackRows": [
+        18,
+        19
+      ],
+      "retimedRows": [
+        18
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-19.json",
+      "note": "补上最后一次口号开头的主唱。这一处临近结尾的呼声实唱六次，旧独立稿也列了六次。按实唱补一个短声，再定位最后的独立滑音，保留原演唱人。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "dd41c4bdc5e2f6650a2c16808bcee08339caefaf",
+        "retiredWordTimingRows": [
+          18
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "尾段短呼次数与实唱文本",
+      "provider": "project_lyrics_review",
+      "recordId": "0205-game-19",
+      "date": "2026-12-28",
+      "playbackRows": [
+        19
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-19.json",
+      "note": "保留前五个原有卡拉 OK 单元。按独立稿及录音补入第六个同词和原来未标的末尾滑音。"
     }
   ]
 }
