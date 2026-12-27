@@ -144,11 +144,20 @@
       "assetbundle": "se_0280_01",
       "rows": [
         1,
-        11,
         36
       ],
       "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json",
+      "previousPlaybackRows": [
+        1,
+        11,
+        36
+      ],
+      "retiredWordTimingRows": [
+        11
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同源行内补齐）",
@@ -231,6 +240,33 @@
       "license": null,
       "evidence": "reports/word-timing-search/2026-12-01-romaji.json",
       "note": "2026-12-01 人工罗马音输入的旧字形改与正文一致，或固定复核读音；见逐行记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0280_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0280_01/se_0280_01.mp3",
+      "license": null,
+      "vocalId": 702,
+      "assetbundle": "se_0280_01",
+      "audioSha256": "ebd03b702a8e0de282141e2c8957cc27cb9ecfe529f42a51635b8b81c567dd77",
+      "date": "2026-12-28",
+      "playbackRows": [
+        11
+      ],
+      "retimedRows": [
+        11
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-21.json",
+      "note": "项目游戏稿首尾各写四声，独立稿与原始 QRC 使用合并的三个音节。两次都能分辨实际换音，保留每次各自的时间。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "66f682434e44d7c4b53ef951011cfa92907a0c4e",
+        "retiredWordTimingRows": [
+          11
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

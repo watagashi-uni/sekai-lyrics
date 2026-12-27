@@ -93,7 +93,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "1163039",
       "url": "https://y.qq.com/n/ryqq/songDetail/000eg6fQ3iDEbP",
@@ -106,7 +106,13 @@
       "rows": [
         19
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "retiredWordTimingRows": [
+        19
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（实装同录音原生 QRC）",
@@ -139,6 +145,34 @@
       "wordUnits": 371,
       "note": "重新实取与实装三相位强波形匹配的正式参照音频。QQ 原生记录与唱片速度不同，以 47 个同次唱词起点确定整首换算，再分别投影两个保留演唱段。保留原始单元、重复副歌和独立片段，其余游戏唱词显示原文。",
       "evidence": "reports/word-timing-search/2026-11-27-native-0275-reference-clock.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0275_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0275_01/vs_0275_01.mp3",
+      "license": null,
+      "vocalId": 691,
+      "assetbundle": "vs_0275_01",
+      "audioSha256": "8786272c2e54118fd3e2bbd406f6fd5fcc95292c66d49eaeba916aa8dd8f06ef",
+      "date": "2026-12-28",
+      "playbackRows": [
+        18,
+        19
+      ],
+      "retimedRows": [
+        19
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-21.json",
+      "note": "独立稿第二个提示在混音里确有同一唱次的快速发声。前一组词点压入这段，校正前半的字界并按实际连读补上后面的长词。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "66f682434e44d7c4b53ef951011cfa92907a0c4e",
+        "retiredWordTimingRows": [
+          19
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

@@ -69,7 +69,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "459855200",
       "url": "https://y.qq.com/n/ryqq/songDetail/003MyTo73P12ML",
@@ -83,7 +83,44 @@
         9,
         18
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "retiredWordTimingRows": [
+        9,
+        18
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0294_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0294_01/se_0294_01.mp3",
+      "license": null,
+      "vocalId": 743,
+      "assetbundle": "se_0294_01",
+      "audioSha256": "b274473fa31d9a1c4ed26fb91de58b50c9ac64cfbce0bc1e7ec991845e59f26a",
+      "date": "2026-12-28",
+      "playbackRows": [
+        9,
+        18
+      ],
+      "retimedRows": [
+        9,
+        18
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-21.json",
+      "note": "一处在独立稿接缝重写第三个假名，末句则在长音结束以前被截断。恢复两处唱词及本次长音的尾端。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "66f682434e44d7c4b53ef951011cfa92907a0c4e",
+        "retiredWordTimingRows": [
+          9,
+          18
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

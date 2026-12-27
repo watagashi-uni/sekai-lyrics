@@ -77,7 +77,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "467443950",
       "url": "https://y.qq.com/n/ryqq/songDetail/001UWbRj1Ae0wS",
@@ -90,7 +90,88 @@
       "rows": [
         29
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "retiredWordTimingRows": [
+        29
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0291_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0291_01/se_0291_01.mp3",
+      "license": null,
+      "vocalId": 736,
+      "assetbundle": "se_0291_01",
+      "audioSha256": "0f602c0ea843d4f012325648aac4f2442fd767753dd9d6ff69d1b00ff61c327d",
+      "date": "2026-12-28",
+      "playbackRows": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "retimedRows": [
+        29
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-21.json",
+      "note": "独立稿从促音后的て进入。原声可辨前面两个汉字和助词，按这次唱音恢复句首并重测整行。随后至末尾的 18 行有同向偏差，取 116 处音素的中位差校准原有逐字轴，整体后移 418 毫秒。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "66f682434e44d7c4b53ef951011cfa92907a0c4e",
+        "retiredWordTimingRows": [
+          29
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "同一段原生逐字的校准",
+      "provider": "QQ音乐",
+      "recordId": "467443950",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-21.json",
+      "gameCorrectionMs": 418,
+      "note": "第 51 至 69 条的相对位置沿用原生时差，调整映射时的偏移量。"
     }
   ]
 }
