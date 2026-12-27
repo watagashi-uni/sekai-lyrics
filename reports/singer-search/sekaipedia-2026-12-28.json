@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-28",
+  "selection": "本批逐字复核中发现双语稿漏掉实唱行的歌曲。",
+  "method": "只核对已在原项目及对齐归档内保存的 Sekaipedia 完整版和游戏版 JSON，未另行访问网页。根据实装音频、收录版本和上下文核对唱段。",
+  "songs": [
+    {
+      "musicId": 648,
+      "title": "Life Will Change",
+      "wordTimingSearch": false,
+      "providers": {
+        "sekaipedia": {
+          "queries": [
+            {
+              "query": "musicId=648 / vocaloid / Full Version 与 Game Version 的文本、分唱及 relation",
+              "status": "ok",
+              "access": "项目原文和对齐归档中保存的同一修订"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "Life_Will_Change@330605",
+              "title": "Life Will Change",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "revision": 330605,
+              "source_url": "https://www.sekaipedia.org/wiki/Life_Will_Change?oldid=330605",
+              "format": "JSON",
+              "wordUnits": 0,
+              "hasLyricWordUnits": false,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "remoteRequest": false,
+              "sha256": "0a3f2b30267b7d00b2ebc3f7220ee219b430c281a92d95e5c65d4a1e4022740b",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_648.json",
+              "projectRevision": 3,
+              "reason": "游戏稿的 relation 略去 full-000009 至 full-000011。音频在 48.92 至 62.45 秒确有这三行，选用原项目完整稿对应的文字、译文和分唱。未采用游戏剪辑未唱的后续唱段。",
+              "decision": "adopt_full_text_and_singers"
+            }
+          ]
+        }
+      },
+      "singerReview": {
+        "status": "已补分唱",
+        "versions": [
+          {
+            "vocalId": 1205,
+            "status": "adopted",
+            "table": "renditions/vocaloid/full",
+            "tabs": [
+              "Full Version"
+            ],
+            "playbackRows": [
+              8,
+              9,
+              10
+            ],
+            "sourceLineIds": [
+              "full-000009",
+              "full-000010",
+              "full-000011"
+            ],
+            "performers": [
+              {
+                "performerId": "歌唱者-21",
+                "name": "初音ミク"
+              },
+              {
+                "performerId": "歌唱者-22",
+                "name": "鏡音リン"
+              },
+              {
+                "performerId": "歌唱者-23",
+                "name": "鏡音レン"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "musicId": 679,
+      "title": "CRASH THE PARTY",
+      "wordTimingSearch": false,
+      "providers": {
+        "sekaipedia": {
+          "queries": [
+            {
+              "query": "musicId=679 / SEKAI Full Version 与两版 Game Version 开场和剪口，核对原文、译文、分唱",
+              "status": "ok",
+              "access": "使用对齐归档已有修订"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "CRASH_THE_PARTY@327860",
+              "title": "CRASH THE PARTY",
+              "artists": [
+                "小豆沢こはね",
+                "白石杏",
+                "東雲彰人",
+                "青柳冬弥",
+                "巡音ルカ"
+              ],
+              "gameArtists": [
+                "初音ミク",
+                "重音テト",
+                "GUMI"
+              ],
+              "revision": 327860,
+              "source_url": "https://www.sekaipedia.org/wiki/CRASH_THE_PARTY?oldid=327860",
+              "format": "JSON",
+              "wordUnits": 0,
+              "hasLyricWordUnits": false,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "remoteRequest": false,
+              "sha256": "ac090d393cfdf287166a2632d3e906c49b5c73d8db7143ed23725468aa7ea91c",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_679.json",
+              "projectRevision": 5,
+              "reason": "两版游戏稿均未列出开场两处短呼，SEKAI 完整稿和默认版独立稿均保留这两处。实装两版均能定位，对齐后沿用完整稿的同文译文，仅为 SEKAI 采用完整稿的开场分唱。虚拟歌手版没有相应的完整稿分唱，不能交叉套用。",
+              "decision": "restore_two_calls_and_sekai_singers"
+            }
+          ]
+        }
+      },
+      "singerReview": {
+        "status": "已补 SEKAI 版开场两行，原唱版新增两行分唱待核",
+        "versions": [
+          {
+            "vocalId": 1793,
+            "status": "adopted",
+            "table": "renditions/sekai/full",
+            "tabs": [
+              "Full Version"
+            ],
+            "playbackRows": [
+              0,
+              2
+            ],
+            "sourceLineIds": [
+              "full-000002",
+              "full-000004"
+            ],
+            "performers": [
+              {
+                "performerId": "歌唱者-09",
+                "name": "小豆沢こはね"
+              },
+              {
+                "performerId": "歌唱者-10",
+                "name": "白石杏"
+              },
+              {
+                "performerId": "歌唱者-11",
+                "name": "東雲彰人"
+              },
+              {
+                "performerId": "歌唱者-12",
+                "name": "青柳冬弥"
+              },
+              {
+                "performerId": "歌唱者-24",
+                "name": "巡音ルカ"
+              }
+            ]
+          },
+          {
+            "vocalId": 1236,
+            "status": "no_verified_singers_for_added_lines",
+            "playbackRows": [
+              0,
+              2
+            ],
+            "reason": "未见本版开场短呼的分唱记录，保留空标记。"
+          }
+        ]
+      }
+    }
+  ]
+}

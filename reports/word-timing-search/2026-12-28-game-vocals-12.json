@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-28",
+  "scope": "未带逐字的游戏版歌词第 12 批。按实装人声标注逐字与句界，仅使用本地游戏录音与已有歌词资料。未新增音乐平台逐字接口请求。",
+  "rowIndex": "zero_based",
+  "analysis": "reports/evidence/2026-12-28-game-vocals-12.json",
+  "songs": [
+    {
+      "musicId": 263,
+      "title": "Highlight",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=263，vocalId=655，按 vs_0263_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0263_01",
+              "title": "Highlight",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 655,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0263_01/vs_0263_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "09f1a9c40e8c7f0872443bd1bcab81a3f4fb11b284f69498e46c72dcadf58d05",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=263，按旧句轴的实装剪口查询保存的来源行和波形映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "2054983197",
+              "title": "Highlight",
+              "artists": [
+                "初音ミク"
+              ],
+              "artistScope": "game_reference",
+              "format": "LRC",
+              "source_url": "https://music.163.com/song?id=2054983197",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0263/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0263/source-snapshot/cut-map.json",
+              "mapSha256": "764dea8753732280c26cf872192489292cbc5b523da97fa801207934e65e4e0e",
+              "alignment": "waveform",
+              "cuts": [
+                {
+                  "target_time": 55.981,
+                  "source_before": 49.7505,
+                  "source_after": 164.212,
+                  "removed_source_seconds": 114.4615
+                }
+              ],
+              "decision": "exclude_unconfirmed_source_line",
+              "reason": "归档 LRC 02:57.76 有一处括号内的六词小句，原游戏独立稿映在 69.529 秒，双语文字无此句。原混音、分离人声、左右、侧声和中置声道均未找到能对应六个词的连贯发声。上一句主体在 67.45 秒附近收尾，其后主要为混响与逐渐增强的噪声，70.43 秒附近骤降，70.80 秒起已是下一句。没有足够证据保留该来源行，保留历史及外部原始定位。",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0263/source-snapshot/source.lrc",
+              "sha256": "adbed69f1cbcb53308713fc21910e6a3b06c6f6f0ccaa7aec1c2054ddc89e498",
+              "sourceCueSeconds": 177.76
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-12.json",
+        "playbackSha256": "725826e6c96efbbf474669b403b89fe95790e8275cb65440f0720d7f33839068",
+        "wordTimedLines": 34,
+        "wordUnits": 182,
+        "platformWordTiming": false,
+        "playbackLines": 34,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "逐词检查英文短句。按录音中的节奏、辅音及高低声部交替重定位起声，第一段唱次与跳接后的实际段落分别核对。原独立稿多出一条没有足够演唱证据的括号行，归档保留原位置。末段各次回应重新在各自的实装时间上核对。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。",
+      "removedLrcRows": [
+        {
+          "originalRow": 18,
+          "cueStart": 69.529,
+          "text": "('Cause you know that we are)"
+        }
+      ]
+    },
+    {
+      "musicId": 648,
+      "title": "Life Will Change",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=648，vocalId=1205，按 vs_0648_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0648_01",
+              "title": "Life Will Change",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "vocalId": 1205,
+              "vocalType": "virtual_singer",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0648_01/vs_0648_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "8c1a22862f738e5d80deed6e93d331d2d3e119a42d67b93f95faba3192aa7737",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=648，复核旧时间来源 2731018506 的游戏剪辑映射",
+              "status": "ok"
+            },
+            {
+              "query": "musicId=648，复核归档对照来源 0648-v1205-canonical-lines 与实装映射",
+              "status": "ok"
+            },
+            {
+              "query": "musicId=648，复核归档对照来源 0648-v1205-preferred-lyrics 与实装映射",
+              "status": "ok"
+            },
+            {
+              "query": "musicId=648，复核归档对照来源 0648-v1205-timing-overlay 与实装映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "2731018506",
+              "title": "Life Will Change",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "artistScope": "game_reference",
+              "format": "LRC",
+              "source_url": "https://music.163.com/song?id=2731018506",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0648/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0648/source-snapshot/cut-map.json",
+              "mapSha256": "14c48da8a939df44b795b5e8503ab35d8bf8eca09f9289856d63d75271882d15",
+              "alignment": "waveform",
+              "cuts": [],
+              "decision": "verify_game_cut_and_full_text",
+              "reason": "原游戏 LRC 第 8 至 10 行与完整双语资料、游戏实唱相符，按完整稿补入播放行。第 10 行前无单独 You 的唱音。第 19 至 21 行是长曲下一段开头，本地波形参考匹配覆盖伴奏，不能据此认定游戏也唱到下一段。127 秒后没有可分辨的下一句，128.7 秒附近伴奏结束，余下为衰减和静音。",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0648/source-snapshot/source.lrc",
+              "sha256": "1ff7a80ad283c68a0011a339b7571999cccfc761fe610f9bad298614a5649a99",
+              "sourceMinusTarget": 4.512,
+              "excludedGameLrcRows": [
+                {
+                  "row": 19,
+                  "cueStart": 127.258,
+                  "text": "Ain't it a shame"
+                },
+                {
+                  "row": 20,
+                  "cueStart": 128.81,
+                  "text": "I'm not a figment of your ailing old mind"
+                },
+                {
+                  "row": 21,
+                  "cueStart": 133.809,
+                  "text": "I′m just as real as"
+                }
+              ]
+            },
+            {
+              "provider": "项目双语映射归档",
+              "id": "0648-v1205-canonical-lines",
+              "title": "Life Will Change",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "format": "JSON",
+              "source_url": "https://www.sekaipedia.org/wiki/Life_Will_Change?oldid=330605",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0648/source-snapshot/canonical-lines.json",
+              "sha256": "212fb3dc9f97dadd8fa26e91219b77bb0fc61d9269938052e44e24891652868a",
+              "decision": "verify_omitted_source_lines",
+              "reason": "归档 game 版的 16 行没有独立稿中段的三行。"
+            },
+            {
+              "provider": "项目双语映射归档",
+              "id": "0648-v1205-preferred-lyrics",
+              "title": "Life Will Change",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "format": "JSON",
+              "source_url": "https://www.sekaipedia.org/wiki/Life_Will_Change?oldid=330605",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0648/source-snapshot/preferred-lyrics.json",
+              "sha256": "ef9b9c75d03793497b16e08eccd9fd7be913b2b78acfceafed834917652ca8ff",
+              "decision": "verify_omitted_source_lines",
+              "reason": "存档只有逐句，未覆盖实唱的第 8 至 10 行。"
+            },
+            {
+              "provider": "项目双语映射归档",
+              "id": "0648-v1205-timing-overlay",
+              "title": "Life Will Change",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン"
+              ],
+              "format": "JSON",
+              "source_url": "https://www.sekaipedia.org/wiki/Life_Will_Change?oldid=330605",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0648/source-snapshot/timing-overlay.json",
+              "sha256": "d42e7c0f1b70ab4f1ef997b2e4f64a715b5327499b7249ab29c3718d43cb24c1",
+              "decision": "verify_omitted_source_lines",
+              "reason": "核对旧 source_skip 的中段三行与最后三行，前者实唱，后者仅出现在参考来源。"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-12.json",
+        "playbackSha256": "84849294ef2a687938bb1e05231c8db5231a57606f20d9c6de8171cb51137a0f",
+        "wordTimedLines": 19,
+        "wordUnits": 106,
+        "platformWordTiming": false,
+        "playbackLines": 19,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "按实装英文合成歌声的各处塞音、元音变化和多声部重起逐词核对。旧游戏稿从完整版第 8 行直接跳到第 12 行，和录音不符。中间三行从原项目完整稿恢复，沿用相同的三位歌手及原译。另核查末段伴奏和衰减，排除原独立稿中下一段的三行。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 679,
+      "title": "CRASH THE PARTY",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=679，vocalId=1236，按 vs_0679_01 读取本地长版游戏录音",
+              "status": "ok"
+            },
+            {
+              "query": "JP musicId=679，vocalId=1793，按 se_0679_01 复核同一游戏剪辑中的局部唱段",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0679_01",
+              "title": "CRASH THE PARTY",
+              "artists": [
+                "初音ミク",
+                "重音テト",
+                "GUMI"
+              ],
+              "vocalId": 1236,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0679_01/vs_0679_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "576f9c6f08ee8c1e3eeae569d0528efa55f9d7b1ec550df931d2c7da1a0d232a",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            },
+            {
+              "id": "se_0679_01",
+              "title": "CRASH THE PARTY",
+              "vocalId": 1793,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0679_01/se_0679_01.mp3",
+              "artists": [
+                "白石杏",
+                "巡音ルカ",
+                "小豆沢こはね",
+                "東雲彰人",
+                "青柳冬弥"
+              ],
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "ea9a480719d8b4e713db58311f0fdea5da08aad682ac4c50ded6a13d9b34f669",
+              "duration": 129.018776,
+              "decision": "co_verified_shared_opening_calls",
+              "reason": "检查两个版本的剪口、开头呼声、日英切换和重叠唱段。两处短呼两版均保留，仅在 SEKAI 使用该版完整稿中的分唱。时间共用。",
+              "sideChannelChecks": [
+                {
+                  "centerSec": 12.05,
+                  "lagMs": 0.0,
+                  "corr": 0.505
+                },
+                {
+                  "centerSec": 27.8,
+                  "lagMs": 0.227,
+                  "corr": 0.053
+                },
+                {
+                  "centerSec": 91.35,
+                  "lagMs": 0.204,
+                  "corr": 0.072
+                },
+                {
+                  "centerSec": 108.0,
+                  "lagMs": 0.023,
+                  "corr": 0.124
+                }
+              ],
+              "separation": {
+                "model": "Kim Vocal 2",
+                "reviewWindowsSec": [
+                  [
+                    10.1,
+                    15.36
+                  ],
+                  [
+                    26.8,
+                    28.8
+                  ],
+                  [
+                    90.3,
+                    92.4
+                  ],
+                  [
+                    104.5,
+                    111.5
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=679，复核旧时间来源 0679-1236-vocaloid 的游戏剪辑映射",
+              "status": "ok"
+            },
+            {
+              "query": "musicId=679，复核归档对照来源 0679-1236-vocaloid-source-lrc 与实装映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "游戏版对齐归档",
+              "id": "0679-1236-vocaloid",
+              "title": "CRASH THE PARTY",
+              "artists": [
+                "初音ミク",
+                "重音テト",
+                "GUMI"
+              ],
+              "format": "JSON",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0679/source-snapshot/job-result.json",
+              "sha256": "d63b1659e69fd8c97c4981016c0244df876c129991d6659ca9198a7907814a1c",
+              "alignment": "spectral",
+              "decision": "check_before_and_after_repair",
+              "reason": "复核存档后发现最初任务的来源行解析失败，后来已修复导出。旧 provider-evidence 没有逐字采用记录。本次另查剪口和保留的来源 LRC。",
+              "relatedEvidence": [
+                {
+                  "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0679/source-snapshot/provider-evidence.json",
+                  "sha256": "44e223e31674da52ca39fe49fa04aa9a9f4bb9503cc79f4b0c534a4b6156be06"
+                },
+                {
+                  "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0679/source-snapshot/credits.json",
+                  "sha256": "863c3c27572e5b97e4b9b2a44683bb16ff4d72e5575ffcc128a051672e2748f1"
+                }
+              ]
+            },
+            {
+              "provider": "网易云音乐",
+              "id": "0679-1236-vocaloid-source-lrc",
+              "title": "CRASH THE PARTY",
+              "artists": [
+                "初音ミク",
+                "重音テト",
+                "GUMI"
+              ],
+              "artistScope": "game_reference",
+              "gameArtists": [
+                "初音ミク",
+                "重音テト",
+                "GUMI"
+              ],
+              "format": "LRC",
+              "source_url": null,
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0679/source-snapshot/source.lrc",
+              "sha256": "e1887b211a0fec15a1b1a7fbe873ca09629e6e2bfbbed1693f965a8e38a77071",
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0679/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0679/source-snapshot/cut-map.json",
+              "mapSha256": "d571cc4afc7e107d10d6fabed381e6503178752d534c2838238d68d5e2946587",
+              "cuts": [
+                {
+                  "target_time": 27.144,
+                  "source_before": 24.064,
+                  "source_after": 35.904,
+                  "removed_source_seconds": 11.84
+                },
+                {
+                  "target_time": 97.864,
+                  "source_before": 106.624,
+                  "source_after": 165.864,
+                  "removed_source_seconds": 59.24
+                }
+              ],
+              "segments": [
+                {
+                  "target_start": 9.0,
+                  "target_end": 27.144,
+                  "source_start": 5.92,
+                  "source_end": 24.064,
+                  "source_minus_target": -3.08,
+                  "matched_windows": 7,
+                  "median_score": 0.880798,
+                  "gain": 0.041089796398058154
+                },
+                {
+                  "target_start": 27.144,
+                  "target_end": 97.864,
+                  "source_start": 35.904,
+                  "source_end": 106.624,
+                  "source_minus_target": 8.76,
+                  "matched_windows": 35,
+                  "median_score": 0.957335,
+                  "gain": 0.0699952300284976
+                },
+                {
+                  "target_start": 97.864,
+                  "target_end": 124.14738,
+                  "source_start": 165.864,
+                  "source_end": 192.14738,
+                  "source_minus_target": 68.0,
+                  "matched_windows": 13,
+                  "median_score": 0.823068,
+                  "gain": 0.07039841694704374
+                }
+              ],
+              "decision": "compare_with_game_and_restore_two_calls",
+              "reason": "同一工作记录以 3370997535 为候选，初次解析失败。复核修复后的来源 LRC、游戏独立稿及项目保存的完整词。短呼按实唱恢复。开头更早的 Uhuh 无对应音。独立稿 27.1 秒的一句在游戏剪口后不再完整演唱，按两版游戏稿保留呼声，后面 86 秒的同文句按演唱另标。没有将旧 LRC 或其空标签当作逐字。",
+              "initialCandidate": {
+                "id": "3370997535",
+                "title": "CRASH THE PARTY",
+                "artists": [
+                  "KIRA"
+                ],
+                "source_url": "https://music.163.com/song?id=3370997535",
+                "status": "export_failed",
+                "reason": "初次读取未解析出带时间标签的行，该次没有形成可用歌词。修复后的来源 LRC 是否沿用这一记录号未得到直接证实。"
+              }
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-12.json",
+        "playbackSha256": "94dc6b7c23af53384b10998c9ba4d4c4192c60210dc04e9f243a57a27a353304",
+        "wordTimedLines": 62,
+        "wordUnits": 321,
+        "platformWordTiming": false,
+        "playbackLines": 62,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "按实装核对英语、日语交替、长音与节奏口白。开头两组呼声取自独立稿，复核了两个录音的声谱、歌词和版本，时间共用。原分唱随对应播放行调整行号，开场仅 SEKAI 版有可核对的分唱。保留实唱重叠，同一句内没有可靠独立起音的断续辅音合并。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    },
+    {
+      "musicId": 731,
+      "title": "アルティメットセンパイ",
+      "wordTimingSearch": true,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicId=731，vocalId=2091，按 se_0731_01 读取本地长版游戏录音",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0731_01",
+              "title": "アルティメットセンパイ",
+              "artists": [
+                "初音ミク",
+                "天馬司",
+                "鳳えむ",
+                "草薙寧々",
+                "神代類"
+              ],
+              "vocalId": 2091,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0731_01/se_0731_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "5644a6a6ff210b4d0e1d119fc15e5556d11fec084dd70d55f75e8820e47f35e1",
+              "decision": "adopted_acoustic_timing",
+              "reason": "实装参考音频与当前 vocalId、剪辑和时间原点对应。采用本轮分析得到的句界及逐字估计，MP3 本身不含原生逐字。"
+            }
+          ]
+        },
+        "gameArchive": {
+          "queries": [
+            {
+              "query": "musicId=731，复核旧时间来源 3447517810 的游戏剪辑映射",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "provider": "网易云音乐",
+              "id": "3447517810",
+              "title": "アルティメットセンパイ",
+              "artists": [
+                "初音ミク",
+                "天馬司",
+                "鳳えむ",
+                "草薙寧々",
+                "神代類"
+              ],
+              "artistScope": "game_reference",
+              "format": "LRC",
+              "source_url": "https://music.163.com/song?id=3447517810",
+              "access": "alignment_archive",
+              "fetchedFromArchive": true,
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "jobEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0731/source-snapshot/job-result.json",
+              "mapEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0731/source-snapshot/cut-map.json",
+              "mapSha256": "a61e982e1f4f21b29c8800849c361c6aa5972bd542b28086bc3650a0500dd0c5",
+              "alignment": "waveform",
+              "cuts": [],
+              "decision": "reference_only",
+              "reason": "复核存档 LRC 的分词、剪口和唱段次序。仅作对照。",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0731/source-snapshot/source.lrc",
+              "sha256": "694cc44cd86e9a1b1b856a633c5f2394217a227e79b599a9a17e8cdb03ab9730"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "evidence": "reports/evidence/2026-12-28-game-vocals-12.json",
+        "playbackSha256": "7695b4e8318c36ea2986d218f294250b068aee02524f57cd5a648f13c58a3381",
+        "wordTimedLines": 57,
+        "wordUnits": 459,
+        "platformWordTiming": false,
+        "playbackLines": 57,
+        "recordingInventory": "reports/word-timing-search/2026-12-27-game-audio-inventory.json",
+        "review": "按各段实唱拆开旧稿共用行界。开头六组括号内的拟声、伴唱在人声分离中有缺失，按左右声道差分、中置抑制后的波形和主声转音逐次核对。题名每次出现均独立检查起音，长呼的尾元音合读。"
+      },
+      "nextStep": "已按实装人声标注逐字。后续按录音复核连音及词组边界。"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "date": "2026-12-28",
+  "baseCommit": "7b952d327395fed7de52c5d0299cf2f5fc70c282",
+  "scope": "六曲七行的持续元音收尾复查。只更新行尾和对应末单元的结束时刻，沿用原有的其他时间、原文、译文、读音及分唱。",
+  "rowIndex": "zero_based",
+  "method": "在原批次的同一录音上检查稳定谐波、滑音和衰减。两条分离轨的短时能量采样只作辅助，未用统一阈值切分。levels 为 [游戏毫秒, Kim Vocal 2 估计分贝, HTDemucs 估计分贝]。模型及录音哈希见原批次。",
+  "songs": [
+    {
+      "musicId": 758,
+      "title": "ラプス",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "musicId=758，vocalId=1315，按实装校对持续元音结束位置",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0758_01",
+              "title": "ラプス",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1315,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0758_01/vs_0758_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "e75884b13c9bbf5fb5b1c693f69d0aad8581e2992d435b9d7d63a2a9d34241b5",
+              "decision": "retime_last_vowel",
+              "reason": "末尾的 /ke/ 在 81.26 秒附近开始，主声谐波保持至 82.4 秒附近，在下一行之前留下间隙。"
+            }
+          ]
+        }
+      },
+      "previousBatch": "reports/word-timing-search/2026-12-27-game-vocals-01.json",
+      "previousEvidence": "reports/evidence/2026-12-27-game-vocals-01.json",
+      "audioReview": {
+        "vocalId": 1315,
+        "beforePlaybackSha256": "6057d7c22ba268923b75fa8dbf352d9303910f8008f1a997035dae81bef8679c",
+        "playbackSha256": "1f3390ef5da52542584c5633880be7310b9d3b1a0faeb0e19ee2d807532b41e4",
+        "corrections": [
+          {
+            "row": 11,
+            "unit": 8,
+            "text": "け",
+            "offset": [
+              9,
+              10
+            ],
+            "startMs": 81260,
+            "beforeEndMs": 81835,
+            "endMs": 82395,
+            "levels": [
+              [
+                81835,
+                -17.6,
+                -19.1
+              ],
+              [
+                82115,
+                -17.1,
+                -18.2
+              ],
+              [
+                82245,
+                -17.6,
+                -19.7
+              ],
+              [
+                82335,
+                -19.0,
+                -23.2
+              ],
+              [
+                82395,
+                -24.9,
+                -27.0
+              ],
+              [
+                82440,
+                -28.7,
+                -30.6
+              ],
+              [
+                82495,
+                -29.2,
+                -28.4
+              ]
+            ]
+          }
+        ],
+        "review": "末尾的 /ke/ 在 81.26 秒附近开始，主声谐波保持至 82.4 秒附近，在下一行之前留下间隙。"
+      }
+    },
+    {
+      "musicId": 665,
+      "title": "ロケットサイダー",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "musicId=665，vocalId=1715，按实装校对持续元音结束位置",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0665_01",
+              "title": "ロケットサイダー",
+              "artists": [
+                "初音ミク",
+                "星乃一歌",
+                "天馬咲希",
+                "望月穂波",
+                "日野森志歩"
+              ],
+              "vocalId": 1715,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0665_01/se_0665_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "6941e0b6463236610b39195648290504d5ebcf50850b1ba5a646d752350b9875",
+              "decision": "retime_last_vowel",
+              "reason": "末音从约 76.84 秒延长，79.58 秒附近主声消失。分离轨保留的其余弱声没有继续高亮。"
+            }
+          ]
+        }
+      },
+      "previousBatch": "reports/word-timing-search/2026-12-27-game-vocals-01.json",
+      "previousEvidence": "reports/evidence/2026-12-27-game-vocals-01.json",
+      "audioReview": {
+        "vocalId": 1715,
+        "beforePlaybackSha256": "4b73b09dbfac1be75c24768e7d594000679cc660db43cb10d00f4fe47e2e8724",
+        "playbackSha256": "2c9efa8991810576722ea5dc09eaeeb75b35c0f00625ae521405beef1a43925a",
+        "corrections": [
+          {
+            "row": 10,
+            "unit": 2,
+            "text": "ら",
+            "offset": [
+              2,
+              3
+            ],
+            "startMs": 76835,
+            "beforeEndMs": 79010,
+            "endMs": 79585,
+            "levels": [
+              [
+                79010,
+                -17.1,
+                -16.2
+              ],
+              [
+                79295,
+                -18.4,
+                -18.4
+              ],
+              [
+                79435,
+                -18.3,
+                -17.8
+              ],
+              [
+                79525,
+                -20.6,
+                -20.1
+              ],
+              [
+                79585,
+                -29.2,
+                -27.0
+              ],
+              [
+                79630,
+                -48.9,
+                -31.3
+              ],
+              [
+                79685,
+                -57.0,
+                -31.1
+              ]
+            ]
+          }
+        ],
+        "review": "末音从约 76.84 秒延长，79.58 秒附近主声消失。分离轨保留的其余弱声没有继续高亮。"
+      }
+    },
+    {
+      "musicId": 93,
+      "title": "青く駆けろ！",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "musicId=93，vocalId=570，按实装校对持续元音结束位置",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "af_0093_01",
+              "title": "青く駆けろ！",
+              "artists": [
+                "初音ミク",
+                "星乃一歌",
+                "天馬咲希",
+                "桃井愛莉",
+                "東雲絵名"
+              ],
+              "vocalId": 570,
+              "vocalType": "april_fool_2022",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/af_0093_01/af_0093_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "1047b82e90e16c722a07dc4a73fa49b60d9004915fc4e84d4c0bca976abc8182",
+              "decision": "retime_last_vowel",
+              "reason": "最后一个 /yo/ 在原结束点后仍有清晰的基频和高次谐波，115.18 秒附近两条分离轨均衰减。"
+            }
+          ]
+        }
+      },
+      "previousBatch": "reports/word-timing-search/2026-12-27-game-vocals-01.json",
+      "previousEvidence": "reports/evidence/2026-12-27-game-vocals-01.json",
+      "audioReview": {
+        "vocalId": 570,
+        "beforePlaybackSha256": "6301851df751fced05bad8f5d827d4ac6292eceb779f2b8d92bd6487a770ddfd",
+        "playbackSha256": "33102e96c217dc04adf273f7ab97331d8597c9f51d40656892469a644b7244a3",
+        "corrections": [
+          {
+            "row": 19,
+            "unit": 3,
+            "text": "よ",
+            "offset": [
+              3,
+              4
+            ],
+            "startMs": 113665,
+            "beforeEndMs": 114185,
+            "endMs": 115175,
+            "levels": [
+              [
+                114185,
+                -13.6,
+                -13.8
+              ],
+              [
+                114680,
+                -14.6,
+                -14.4
+              ],
+              [
+                115025,
+                -17.1,
+                -16.5
+              ],
+              [
+                115115,
+                -20.9,
+                -21.2
+              ],
+              [
+                115175,
+                -26.8,
+                -27.1
+              ],
+              [
+                115220,
+                -38.9,
+                -35.1
+              ],
+              [
+                115275,
+                -39.6,
+                -36.3
+              ]
+            ]
+          }
+        ],
+        "review": "最后一个 /yo/ 在原结束点后仍有清晰的基频和高次谐波，115.18 秒附近两条分离轨均衰减。"
+      }
+    },
+    {
+      "musicId": 641,
+      "title": "君が飛び降りるのならば",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "musicId=641，vocalId=1747，按实装校对持续元音结束位置",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0641_01",
+              "title": "君が飛び降りるのならば",
+              "artists": [
+                "MEIKO",
+                "星乃一歌",
+                "天馬咲希",
+                "望月穂波",
+                "日野森志歩"
+              ],
+              "vocalId": 1747,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0641_01/se_0641_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "222e19622b5eefc47af1e6323b8c348c772427a26f39a0a5bd2271e78e4bafa7",
+              "decision": "retime_last_vowel",
+              "reason": "两次「は」分别对照 73.2 秒附近的上滑收音和 82.42 秒附近的突然截断。"
+            }
+          ]
+        }
+      },
+      "previousBatch": "reports/word-timing-search/2026-12-27-game-vocals-02.json",
+      "previousEvidence": "reports/evidence/2026-12-27-game-vocals-02.json",
+      "audioReview": {
+        "vocalId": 1747,
+        "beforePlaybackSha256": "7bbd0e448937c804f416208a4184f8246fb4672823223ce2919d3650d9967775",
+        "playbackSha256": "69e2e45761c3550b85c10c0ec203af0bfdc866a9ff337d53ead2afdb9f3d4aba",
+        "corrections": [
+          {
+            "row": 18,
+            "unit": 5,
+            "text": "は",
+            "offset": [
+              6,
+              7
+            ],
+            "startMs": 71840,
+            "beforeEndMs": 72970,
+            "endMs": 73240,
+            "levels": [
+              [
+                72970,
+                -14.3,
+                -14.7
+              ],
+              [
+                73105,
+                -14.6,
+                -14.7
+              ],
+              [
+                73090,
+                -14.5,
+                -14.4
+              ],
+              [
+                73180,
+                -16.7,
+                -16.9
+              ],
+              [
+                73240,
+                -21.5,
+                -20.9
+              ],
+              [
+                73285,
+                -26.2,
+                -23.5
+              ],
+              [
+                73340,
+                -24.8,
+                -22.8
+              ]
+            ]
+          },
+          {
+            "row": 20,
+            "unit": 4,
+            "text": "は",
+            "offset": [
+              6,
+              7
+            ],
+            "startMs": 80940,
+            "beforeEndMs": 82010,
+            "endMs": 82420,
+            "levels": [
+              [
+                82010,
+                -14.6,
+                -14.9
+              ],
+              [
+                82215,
+                -14.9,
+                -14.8
+              ],
+              [
+                82270,
+                -15.8,
+                -15.8
+              ],
+              [
+                82360,
+                -15.8,
+                -15.8
+              ],
+              [
+                82420,
+                -21.0,
+                -21.3
+              ],
+              [
+                82465,
+                -34.6,
+                -34.9
+              ],
+              [
+                82520,
+                -42.3,
+                -37.4
+              ]
+            ]
+          }
+        ],
+        "review": "两次「は」分别对照 73.2 秒附近的上滑收音和 82.42 秒附近的突然截断。"
+      }
+    },
+    {
+      "musicId": 794,
+      "title": "デロスサントス",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "musicId=794，vocalId=1351，按实装校对持续元音结束位置",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0794_01",
+              "title": "デロスサントス",
+              "artists": [
+                "重音テト"
+              ],
+              "vocalId": 1351,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0794_01/vs_0794_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "7570410643016649f05bec40f08e5c2922cf76f2b2f791c506e4b6da17c32461",
+              "decision": "retime_last_vowel",
+              "reason": "最后一个 /su/ 起声后持续超过两秒。两条独立人声轨均在 127.4 秒附近下滑收声。"
+            }
+          ]
+        }
+      },
+      "previousBatch": "reports/word-timing-search/2026-12-28-game-vocals-08.json",
+      "previousEvidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+      "audioReview": {
+        "vocalId": 1351,
+        "beforePlaybackSha256": "42370783ab925a851c6dac2abf7c1d1aa55567cbf72505bfe79f199585b8d2ba",
+        "playbackSha256": "c8fb5d3f4fc4536c60256e7135607b4d4a638974054133ca92ec0a16d1f566cc",
+        "corrections": [
+          {
+            "row": 20,
+            "unit": 7,
+            "text": "ス",
+            "offset": [
+              11,
+              12
+            ],
+            "startMs": 124985,
+            "beforeEndMs": 125745,
+            "endMs": 127460,
+            "levels": [
+              [
+                125745,
+                -13.6,
+                -14.0
+              ],
+              [
+                126600,
+                -11.4,
+                -11.4
+              ],
+              [
+                127310,
+                -16.3,
+                -16.3
+              ],
+              [
+                127400,
+                -24.9,
+                -25.0
+              ],
+              [
+                127460,
+                -30.4,
+                -30.4
+              ],
+              [
+                127505,
+                -32.3,
+                -32.4
+              ],
+              [
+                127560,
+                -35.6,
+                -35.6
+              ]
+            ]
+          }
+        ],
+        "review": "最后一个 /su/ 起声后持续超过两秒。两条独立人声轨均在 127.4 秒附近下滑收声。"
+      }
+    },
+    {
+      "musicId": 756,
+      "title": "Gimme more!",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "musicId=756，vocalId=1843，按实装校对持续元音结束位置",
+              "status": "ok"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0756_01",
+              "title": "Gimme more!",
+              "artists": [
+                "花里みのり",
+                "初音ミク",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 1843,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0756_01/se_0756_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "0e004345c95c81bc55df4f375f919f99ef50b7e06f9827c50dbd88dfd4a84cd8",
+              "decision": "retime_last_vowel",
+              "reason": "56.05 秒起的长音保持到 57.8 秒后才完全转弱，下一次起声约在 58.25 秒。"
+            }
+          ]
+        }
+      },
+      "previousBatch": "reports/word-timing-search/2026-12-28-game-vocals-10.json",
+      "previousEvidence": "reports/evidence/2026-12-28-game-vocals-10.json",
+      "audioReview": {
+        "vocalId": 1843,
+        "beforePlaybackSha256": "cfcd3101a53a275cab9c791141efad3b9d00176a6839bec63555edee2901193d",
+        "playbackSha256": "25ff75dbb4574d065864b617a90af7118aa6c254cf3389048fd1966d6c4d75f2",
+        "corrections": [
+          {
+            "row": 18,
+            "unit": 12,
+            "text": "よ",
+            "offset": [
+              17,
+              18
+            ],
+            "startMs": 56050,
+            "beforeEndMs": 57170,
+            "endMs": 57880,
+            "levels": [
+              [
+                57170,
+                -17.2,
+                -16.7
+              ],
+              [
+                57525,
+                -17.0,
+                -16.9
+              ],
+              [
+                57730,
+                -15.2,
+                -15.1
+              ],
+              [
+                57820,
+                -21.9,
+                -22.8
+              ],
+              [
+                57880,
+                -28.2,
+                -27.5
+              ],
+              [
+                57925,
+                -33.3,
+                -29.3
+              ],
+              [
+                57980,
+                -41.3,
+                -30.3
+              ]
+            ]
+          }
+        ],
+        "review": "56.05 秒起的长音保持到 57.8 秒后才完全转弱，下一次起声约在 58.25 秒。"
+      }
+    }
+  ]
+}

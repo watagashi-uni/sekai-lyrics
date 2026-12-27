@@ -112,7 +112,8 @@
       ],
       "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
       "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-08.json",
-      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。",
+      "endCorrectionEvidence": "reports/word-timing-search/2026-12-28-vocal-tails.json"
     },
     {
       "usage": "实装文字、注音及罗马音校对",
@@ -142,6 +143,30 @@
       "note": "69.704 秒处由原曲约 104.9 秒跳到 122.34 秒。原曲 117.286 秒对应内容落在剪掉的部分，实装该处为长呼声，游戏双语原稿没有这一句。保留其前后的实际唱段。",
       "evidence": "reports/word-timing-search/2026-12-28-game-vocals-08.json",
       "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0794/source-snapshot/source.lrc"
+    },
+    {
+      "usage": "句尾与对应末字结束时间复核",
+      "provider": "game_vocal_review",
+      "recordId": "vs_0794_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0794_01/vs_0794_01.mp3",
+      "date": "2026-12-28",
+      "license": null,
+      "vocalId": 1351,
+      "audioSha256": "7570410643016649f05bec40f08e5c2922cf76f2b2f791c506e4b6da17c32461",
+      "playbackRows": [
+        20
+      ],
+      "endCorrections": [
+        {
+          "row": 20,
+          "unit": 7,
+          "beforeEndMs": 125745,
+          "endMs": 127460
+        }
+      ],
+      "previousTimingEvidence": "reports/evidence/2026-12-28-game-vocals-08.json",
+      "evidence": "reports/word-timing-search/2026-12-28-vocal-tails.json",
+      "note": "最后一个 /su/ 起声后持续超过两秒。两条独立人声轨均在 127.4 秒附近下滑收声。"
     }
   ]
 }
