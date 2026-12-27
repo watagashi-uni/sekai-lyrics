@@ -67,28 +67,34 @@
       "note": "renditions/sekai/version"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "已验证参考音源（平台未注明）",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "已保存来源标签，未记录可直接引用的链接"
+      "note": "已保存来源标签，未记录可直接引用的链接",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "actual_game_phrase_observation",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "已保存来源标签，未记录可直接引用的链接"
+      "note": "已保存来源标签，未记录可直接引用的链接",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 se_0536_01（vocalId 1581）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 2 行起点、2 行句尾随下一句起点（双语行起止）；4 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 se_0536_01（vocalId 1581）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 2 行起点、2 行句尾随下一句起点（双语行起止）；4 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "罗马音",
@@ -99,6 +105,74 @@
       "via": "https://github.com/shinonomeenana/sekai_lyrics",
       "revision": "9c7d8dc9b519d2b3b6fcdb8f512b759dcd65a01b",
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0536_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0536_01/se_0536_01.mp3",
+      "license": null,
+      "vocalId": 1581,
+      "vocalType": "sekai",
+      "artists": [
+        "鏡音レン",
+        "KAITO",
+        "東雲彰人",
+        "青柳冬弥",
+        "天馬司",
+        "神代類"
+      ],
+      "audioSha256": "bf42e1c2e619665c7a09dc9b654767c912d564d6078c9daa09b77716da2d3525",
+      "date": "2026-12-27",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-04.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
+    },
+    {
+      "usage": "共用游戏剪辑音素复核",
+      "provider": "game_vocal_review",
+      "recordId": "vs_0536_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0536_01/vs_0536_01.mp3",
+      "license": null,
+      "vocalId": 1093,
+      "audioSha256": "354d5ed511e303d4677a3801dad9c2db30ae28ba0dfb0801160c3a0c2df0dcc9",
+      "artists": [
+        "鏡音レン"
+      ],
+      "date": "2026-12-27",
+      "intervalsSec": [
+        [
+          23.2,
+          34.7
+        ],
+        [
+          66.4,
+          72.3
+        ]
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-04.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "note": "只复核共用游戏剪辑中指定位置的音素次序。采用时间仍以参考演唱为准，不更改分唱。"
     }
   ]
 }

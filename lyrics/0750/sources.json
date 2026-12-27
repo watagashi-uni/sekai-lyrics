@@ -55,20 +55,66 @@
       "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句尾校准：按默认音频 se_0750_01（vocalId 2059）的 htdemucs 人声轨，用 sekai_lyrics 的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票，句尾吸附人声静音）校准 2 行（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/end-calibration-2026-11.md）。时间含前置空白。逐行依据见 reports/archive/end-calibration-2026-11.json"
+      "note": "2026-11 句尾校准：按默认音频 se_0750_01（vocalId 2059）的 htdemucs 人声轨，用 sekai_lyrics 的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票，句尾吸附人声静音）校准 2 行（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/end-calibration-2026-11.md）。时间含前置空白。逐行依据见 reports/archive/end-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 se_0750_01（vocalId 2059）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 4 行起点、1 行句尾随下一句起点（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 se_0750_01（vocalId 2059）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 4 行起点、1 行句尾随下一句起点（双语行起止）；1 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "timingReview": "2026-12-27 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0750_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0750_01/se_0750_01.mp3",
+      "license": null,
+      "vocalId": 2059,
+      "vocalType": "sekai",
+      "artists": [
+        "KAITO",
+        "小豆沢こはね",
+        "白石杏",
+        "東雲彰人",
+        "青柳冬弥"
+      ],
+      "audioSha256": "3e2afbf21a37d596ed6ac8eaf64f65b8e52d447e88bd748763cd063447c36798",
+      "date": "2026-12-27",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "evidence": "reports/evidence/2026-12-27-game-vocals-04.json",
+      "sourceReview": "reports/word-timing-search/2026-12-27-game-vocals-04.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
     }
   ]
 }
