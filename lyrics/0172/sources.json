@@ -284,7 +284,7 @@
       "note": "6-second windows every 4 seconds; >=90% consistent within 20ms, score>=0.65, median>=0.8, max supported gap 8s, bounded tails. Line-only; no inherited words or segments. Lyrics licenses/translation credits remain those of default version."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "467443934",
       "url": "https://y.qq.com/n/ryqq/songDetail/003vDQYT3c0Azw",
@@ -297,7 +297,40 @@
       "rows": [
         27
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-18.json",
+      "retiredWordTimingRows": [
+        27
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-18.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0172_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0172_01/se_0172_01.mp3",
+      "license": null,
+      "vocalId": 369,
+      "assetbundle": "se_0172_01",
+      "audioSha256": "741474b22148b5427f3535b0e935d91a14c018c6c4f149bbd6424ff14b46d0c1",
+      "date": "2026-12-28",
+      "playbackRows": [
+        27
+      ],
+      "retimedRows": [
+        27
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-18.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-18.json",
+      "note": "旧独立稿只从て开始。以当前唱次的连续人声入口确认だって并重定这一整句。独立稿补齐句首。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "25851295cd439eb23ab5407fe74b2f03b3e5ad53",
+        "retiredWordTimingRows": [
+          27
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
