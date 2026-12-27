@@ -85,13 +85,15 @@
       "evidence": "reports/word-timing-search/2026-11-15-0624.json"
     },
     {
-      "usage": "逐句时间与叠唱复核",
+      "usage": "历史逐句时间与叠唱复核",
       "provider": "actual_game_phrase_observation",
       "recordId": "1181",
       "url": "https://assets-direct.unipjsk.com/ondemand/music/long/vs_0624_01/vs_0624_01.mp3",
       "license": null,
       "note": "沿用以游戏录音复核的显示区间及叠唱；独立动作证据覆盖首末「ふーっ！」和「えーりん！」。",
-      "evidence": "reports/word-timing-search/2026-11-15-0624.json"
+      "evidence": "reports/word-timing-search/2026-11-15-0624.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-10.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
       "usage": "历史时间轴复核",
@@ -113,7 +115,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐句起点",
+      "usage": "历史逐句起点",
       "provider": "网易云音乐",
       "recordId": "2697932176",
       "url": "https://music.163.com/song?id=2697932176",
@@ -166,15 +168,86 @@
         41
       ],
       "evidence": "reports/word-timing-search/2026-11-15-0624.json",
-      "note": "同阵容专辑录音经波形复核后映射到游戏剪辑，采用对应唱词的逐句起点。"
+      "note": "同阵容专辑录音经波形复核后映射到游戏剪辑，采用对应唱词的逐句起点。",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-10.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
     },
     {
-      "usage": "时间轴",
+      "usage": "历史时间轴",
       "provider": "game_audio_review",
       "recordId": null,
       "url": null,
       "license": null,
-      "note": "2026-11 句首校准（试点）：按默认音频 vs_0624_01（vocalId 1181）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；16 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json"
+      "note": "2026-11 句首校准（试点）：按默认音频 vs_0624_01（vocalId 1181）的 htdemucs 人声轨，沿用句尾校准的对齐方法（日语音素 CTC、MMS、Whisper large-v3 强制对齐，网易云 LRC 局部偏移投票），起点按人声静音结束细化；改动 0 行起点；16 行两个对齐器不在置信区间或证据冲突，列为待复核、未改（见 reports/review/start-calibration-2026-11.md）。逐字单元未改。时间含前置空白。逐行依据见 reports/archive/start-calibration-2026-11.json",
+      "timingSupersededBy": "reports/word-timing-search/2026-12-28-game-vocals-10.json",
+      "timingReview": "2026-12-28 保留旧句轴供追溯和唱段定位。当前逐句起止与逐字取实装人声分析结果。"
+    },
+    {
+      "usage": "游戏版逐句及逐字时间轴",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0624_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0624_01/vs_0624_01.mp3",
+      "license": null,
+      "vocalId": 1181,
+      "vocalType": "original_song",
+      "artists": [
+        "初音ミク",
+        "鏡音リン",
+        "鏡音レン",
+        "巡音ルカ",
+        "MEIKO",
+        "KAITO"
+      ],
+      "audioSha256": "bab20c15a88426c9692a20ce81e491d4a458732ff668ef40981ed4e58df592f2",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-vocals-10.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-10.json",
+      "note": "以所列实装录音解码起点为 0 秒，保留前置空白。对分离人声的音素、频谱和原混音定位，同词的游戏演唱版本共用此轴。逐字为声学估计，连续发音难区分处保留词组，未套用平台逐字。行号从 0 开始。"
     }
   ]
 }
