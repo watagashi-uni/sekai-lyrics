@@ -136,7 +136,7 @@
       "note": "Snapshot 20261110-all-v2; only recorded aligned lines; no cross-version word transfer; shared intervals retained."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "459855176",
       "url": "https://y.qq.com/n/ryqq/songDetail/002mr4vT4b8m4G",
@@ -149,7 +149,40 @@
       "rows": [
         16
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "retiredWordTimingRows": [
+        16
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0246_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0246_01/se_0246_01.mp3",
+      "license": null,
+      "vocalId": 617,
+      "assetbundle": "se_0246_01",
+      "audioSha256": "9a403bf21736d88cd503a3baf3a3b8d89a0752f1e923cccc15962774cf6b5826",
+      "date": "2026-12-28",
+      "playbackRows": [
+        16
+      ],
+      "retimedRows": [
+        16
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-20.json",
+      "note": "旧稿首字漏亮，后面各字有系统性提前。按游戏实唱重校整句，合并原独立稿被截开的两个提示。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "f1942fbedd7e647f9ac1945c88f0ed0d3ffbad26",
+        "retiredWordTimingRows": [
+          16
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

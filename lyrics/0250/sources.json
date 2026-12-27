@@ -92,13 +92,30 @@
         6,
         7,
         8,
+        10,
+        11
+      ],
+      "note": "同初音ミク原唱的独立 QRC。在同录音参考 LRC 的 12 条原曲唱句上核对时钟，用于首段；原 105571793 前段有明显迟移或被挤压的原始行。",
+      "evidence": "reports/word-timing-search/2026-11-27-native-lrc-archive-recovery.json",
+      "previousPlaybackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
         9,
         10,
         11
       ],
-      "wordUnits": 214,
-      "note": "同初音ミク原唱的独立 QRC。在同录音参考 LRC 的 12 条原曲唱句上核对时钟，用于首段；原 105571793 前段有明显迟移或被挤压的原始行。",
-      "evidence": "reports/word-timing-search/2026-11-27-native-lrc-archive-recovery.json"
+      "previousWordUnits": 214,
+      "retiredWordTimingRows": [
+        9
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同实装录音 QRC）",
@@ -123,6 +140,34 @@
       "wordUnits": 176,
       "note": "采用已验证的实装初音ミク同录音剪辑。两个后段使用不同原生行，首段使用另一完整同原唱档。剪接后「その裏」仅保留切入时仍存在的末三单元。",
       "evidence": "reports/word-timing-search/2026-11-27-native-lrc-archive-recovery.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0250_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0250_01/vs_0250_01.mp3",
+      "license": null,
+      "vocalId": 622,
+      "assetbundle": "vs_0250_01",
+      "audioSha256": "1e7df738c2aa53877b581333a87c0ef2657375aaa6aa163d18732bc86a07afdb",
+      "date": "2026-12-28",
+      "playbackRows": [
+        7,
+        9
+      ],
+      "retimedRows": [
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-20.json",
+      "note": "第一处促音归入其前的拟声，后一处歌词原先把快速唱词挤在了过短的时段。按当处录音复核发声，保持双语底稿原来的两行分法。另一剪口只保留原来能确认的尾音。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "f1942fbedd7e647f9ac1945c88f0ed0d3ffbad26",
+        "retiredWordTimingRows": [
+          9
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

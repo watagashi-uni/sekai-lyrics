@@ -143,9 +143,16 @@
       "assetbundle": null,
       "selectedJobId": "0235-592-sekai",
       "rows": [
-        30
+        33
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "priorRowMapping": {
+        "rows": [
+          30
+        ],
+        "review": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+        "comment": "新增行使后续播放索引变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -156,11 +163,26 @@
       "license": null,
       "vocalId": 592,
       "rows": [
+        47
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-audio-display-review.json",
+      "note": "沿用同一游戏版独立增强 LRC 已保存的词时刻；只标注有时间的 Journey，省略独立的 Jo-jo-jo 单元。",
+      "previousPlaybackRows": [
         0,
         44
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-audio-display-review.json",
-      "note": "沿用同一游戏版独立增强 LRC 已保存的词时刻；只标注有时间的 Journey，省略独立的 Jo-jo-jo 单元。"
+      "retiredWordTimingRows": [
+        0
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          44
+        ],
+        "review": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+        "comment": "新增行使后续播放索引变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -172,10 +194,74 @@
       "vocalId": 592,
       "assetbundle": "se_0235_01",
       "rows": [
-        29
+        32
       ],
       "note": "同阵容发行与游戏在此全段一一对应，当前逐字的原生端点为各次独立发生校准。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-journey-echo.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-journey-echo.json",
+      "priorRowMapping": {
+        "rows": [
+          29
+        ],
+        "review": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+        "comment": "新增行使后续播放索引变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0235_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0235_01/se_0235_01.mp3",
+      "license": null,
+      "vocalId": 592,
+      "assetbundle": "se_0235_01",
+      "audioSha256": "8a8dc87c757ba6f21cb24690a6931ce49097be894b98f63d0c5e1dfabeae178b",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        47
+      ],
+      "retimedRows": [
+        3
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-20.json",
+      "note": "开头的三组呼声在独立增强稿和原生 QRC 中逐一存在，游戏声部亦可确认。恢复这三行及全部 18 个原有词点，保留原分行中的主句分唱。开场和尾句中各有三次清楚的短促起音，分别测量。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "newPlaybackRows": [
+        0,
+        1,
+        2
+      ],
+      "previousTimingScope": {
+        "previousCommit": "f1942fbedd7e647f9ac1945c88f0ed0d3ffbad26",
+        "retiredWordTimingRows": [
+          0
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "三个开场呼声的文字、原有逐字及分行",
+      "provider": "QQ音乐",
+      "recordId": "379629425",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000d4ZIg01dE4Q",
+      "sourceFormat": "QRC 及独立增强 LRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "sourceRows": [
+        4,
+        5,
+        6
+      ],
+      "playbackRows": [
+        0,
+        1,
+        2
+      ],
+      "wordUnits": 18,
+      "note": "直接保留独立增强稿中三个唱次各自的端点，原记录相对游戏偏移约 8.095 至 8.097 秒。译文栏保留相同的英文拟声。原分唱稿未给这些行单独定人，演唱人列表留空。"
     }
   ]
 }

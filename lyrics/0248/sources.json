@@ -120,11 +120,21 @@
       "rows": [
         2,
         4,
-        25,
         26
       ],
       "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json",
+      "previousPlaybackRows": [
+        2,
+        4,
+        25,
+        26
+      ],
+      "retiredWordTimingRows": [
+        25
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -134,6 +144,70 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0248_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0248_01/se_0248_01.mp3",
+      "license": null,
+      "vocalId": 620,
+      "assetbundle": "se_0248_01",
+      "audioSha256": "ec1ae8fc17e6ffd6c463e478a35fe6f826d0b6a08b6f281b9e1ea53a816d345c",
+      "date": "2026-12-28",
+      "playbackRows": [
+        25,
+        26
+      ],
+      "retimedRows": [
+        25
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-20.json",
+      "note": "四个连在一起的短音原先显示在前一行最前面，当前游戏实唱、独立增强稿与原生记录都把它们放在ぐるぐる之后。两行是同一人演唱，按实际顺序归行并同步中文、注音和罗马音。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "f1942fbedd7e647f9ac1945c88f0ed0d3ffbad26",
+        "retiredWordTimingRows": [
+          25
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原生逐字及短声归行、注音与译文",
+      "provider": "QQ音乐",
+      "recordId": "413634266",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000PEYqq3I2EP3",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        25,
+        26
+      ],
+      "sourceRow": 33,
+      "wordUnits": 4,
+      "nativeMs": [
+        [
+          87672,
+          87756
+        ],
+        [
+          87756,
+          87840
+        ],
+        [
+          87840,
+          87924
+        ],
+        [
+          87925,
+          88009
+        ]
+      ],
+      "startSeconds": 90.784368,
+      "rate": 0.9997477744807263,
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "date": "2026-12-28",
+      "note": "第 33 行首末分别与第 32、34 行相邻单元衔接。先前的独立日文稿也在同一处标有四个时间，并非均分。保留分唱稿的半角字形。"
     }
   ]
 }

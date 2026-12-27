@@ -93,7 +93,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "595295624",
       "url": "https://y.qq.com/n/ryqq/songDetail/002DZ1YX0UzhPr",
@@ -107,7 +107,14 @@
         5,
         21
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "retiredWordTimingRows": [
+        5,
+        21
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（实装同录音原生 QRC）",
@@ -118,6 +125,28 @@
       "gameVocalId": 576,
       "sharedPlaybackVocalId": 576,
       "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "note": "同阵容的官方完整版与玩家实装录音全曲同轴。复用存档已有逐字确认的精确时间映射，两个副歌使用各自原始唱词，分唱断开处亦同步独立 LRC。",
+      "evidence": "reports/word-timing-search/2026-11-27-native-0230-complete-release.json",
+      "previousPlaybackRows": [
         0,
         1,
         2,
@@ -138,9 +167,12 @@
         43,
         44
       ],
-      "wordUnits": 216,
-      "note": "同阵容的官方完整版与玩家实装录音全曲同轴。复用存档已有逐字确认的精确时间映射，两个副歌使用各自原始唱词，分唱断开处亦同步独立 LRC。",
-      "evidence": "reports/word-timing-search/2026-11-27-native-0230-complete-release.json"
+      "previousWordUnits": 216,
+      "retiredWordTimingRows": [
+        4
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -150,6 +182,40 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0230_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0230_01/se_0230_01.mp3",
+      "license": null,
+      "vocalId": 576,
+      "assetbundle": "se_0230_01",
+      "audioSha256": "42eb7312d0d1865663e78597d0e004077d43e414120f11cec77d5fe1321e380c",
+      "date": "2026-12-28",
+      "playbackRows": [
+        4,
+        5,
+        7,
+        21
+      ],
+      "retimedRows": [
+        4,
+        5,
+        21
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-20.json",
+      "note": "三次短声都接在同一句的延音里，原记录只给主词。核对实装，将夸张延长的词尾收回，逐次标出三个短音。第一处后面另有呼声和停顿，问句末另有一声应答。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "f1942fbedd7e647f9ac1945c88f0ed0d3ffbad26",
+        "retiredWordTimingRows": [
+          4,
+          5,
+          21
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
