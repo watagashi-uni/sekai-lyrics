@@ -139,14 +139,27 @@
       "evidence": "reports/singer-search/sekaipedia-2026-11-15.json",
       "playbackRows": [
         0,
+        10,
         11,
-        13,
-        30,
-        32,
-        40,
-        42
+        27,
+        28,
+        35,
+        36
       ],
-      "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。"
+      "note": "以 JP master 的演唱类型和阵容筛选分页，按游戏歌词顺序精确匹配正文。重复文字以相邻的唯一歌词和候选分唱一致性消歧。忽略大小写、空白与标点。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          11,
+          13,
+          30,
+          32,
+          40,
+          42
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-27.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -158,6 +171,7 @@
       "vocalId": 712,
       "assetbundle": "vs_0285_01",
       "rows": [
+        1,
         2,
         3,
         4,
@@ -166,29 +180,62 @@
         7,
         8,
         9,
-        10,
+        12,
+        13,
+        14,
         15,
         16,
         17,
         18,
         19,
-        20,
-        21,
         22,
+        23,
+        24,
         25,
         26,
-        27,
-        28,
         29,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39
+        30,
+        31,
+        32,
+        33,
+        34
       ],
       "note": "原生记录及对应录音的既有声学剪辑证据 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-complete-source-audio-early.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-complete-source-audio-early.json",
+      "priorRowMapping": {
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-27.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -201,12 +248,31 @@
       "license": null,
       "rows": [
         0,
+        21,
+        27
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-krc-gaps.json",
+      "note": "该 KRC 的原生词时钟与已核验的同录音 QQ 记录逐项重合，使用原游戏剪辑图。",
+      "previousPlaybackRows": [
+        0,
         24,
         30,
         31
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-krc-gaps.json",
-      "note": "该 KRC 的原生词时钟与已核验的同录音 QQ 记录逐项重合，使用原游戏剪辑图。"
+      "retiredWordTimingRows": [
+        31
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-27.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          24,
+          30
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-27.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（独立同步录音的不可辨读音节）",
@@ -219,14 +285,102 @@
       "vocalId": 712,
       "assetbundle": "vs_0285_01",
       "rows": [
+        10,
         11,
-        13,
-        32,
-        40,
-        42
+        28,
+        35,
+        36
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-amara-petitlyrics.json",
-      "note": "使用同一原作者录音的独立同步资料。按游戏音频确认五处不可辨读声的原生片段，使用同一发声的字面范围。 引号内转述仍按原行显示。"
+      "note": "使用同一原作者录音的独立同步资料。按游戏音频确认五处不可辨读声的原生片段，使用同一发声的字面范围。 引号内转述仍按原行显示。",
+      "priorRowMapping": {
+        "rows": [
+          11,
+          13,
+          32,
+          40,
+          42
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-27.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "逐字文字范围复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0285_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0285_01/vs_0285_01.mp3",
+      "license": null,
+      "vocalId": 712,
+      "assetbundle": "vs_0285_01",
+      "audioSha256": "8b252e7291c95565c8ee89b4027cb87fa0ad86a30208c774080d36f1f6a00d8b",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        10,
+        11,
+        27,
+        28,
+        35,
+        36
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-27.json",
+      "note": "游戏同一段未知语言的唱词和画面解释原来分别排成两行。复核七组录音，未发现另一路完整读出日语解释的声音。用一条原有发声记录承载对应的中文解释，日文注释和旧译文保存在复核记录中。 所有时间均来自这些行既有的来源。录音只作校对。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        1,
+        12,
+        14,
+        31,
+        33,
+        41,
+        43
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          1,
+          12,
+          14,
+          31,
+          33,
+          41,
+          43
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+        "reason": "游戏同一段未知语言的唱词和画面解释原来分别排成两行。复核七组录音，未发现另一路完整读出日语解释的声音。用一条原有发声记录承载对应的中文解释，日文注释和旧译文保存在复核记录中。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "0d79a51f2efc0e807439f5b3a01bc7e9dd73d154",
+        "retiredWordTimingRows": [
+          1,
+          12,
+          14,
+          31,
+          33,
+          41,
+          43
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0285-cut-27",
+      "playbackRows": [
+        0,
+        10,
+        11,
+        27,
+        28,
+        35,
+        36
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "date": "2026-12-28",
+      "note": "将原有七处同步说明中的中文转述附在各自实唱行。原日文说明及原来误绑的时间保留在这一版复核证据内。"
     }
   ]
 }

@@ -157,6 +157,67 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "0027_02",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/0027_02/0027_02.mp3",
+      "license": null,
+      "vocalId": 30,
+      "assetbundle": "0027_02",
+      "audioSha256": "574bc18fe308a279da69530b8325009e28eccbc8b52bf23a131d421a87be6fdd",
+      "date": "2026-12-28",
+      "playbackRows": [
+        30,
+        31,
+        32
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-27.json",
+      "note": "同一英文短语在原曲结尾出现多遍。按游戏剪接保留前一段的主唱，以及后一段确实接进来的应答。独立增强 LRC 已经留有对应的实唱词点，本次将播放稿与之逐项对齐。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
+    },
+    {
+      "usage": "末段应答实唱与原生逐字",
+      "provider": "QQ音乐",
+      "recordId": "357876399",
+      "format": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "playbackRows": [
+        32
+      ],
+      "wordUnitsAdded": 1,
+      "providerRow": 95,
+      "providerWord": 2,
+      "matchedStageWord": {
+        "text": "be",
+        "start": 131.302501,
+        "end": 131.526393,
+        "source_start_ms": 291283,
+        "source_duration_ms": 224,
+        "source_end_ms": 291507,
+        "provider_row_index": 95,
+        "provider_word_index": 2,
+        "segment": 2,
+        "end_is_explicit": true,
+        "boundary_clipped": false
+      },
+      "note": "取游戏映射记录中已核验的独立时刻，后半句沿用另一条原生记录第 96 行。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0027-cut-27",
+      "playbackRows": [
+        30,
+        31,
+        32
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "date": "2026-12-28",
+      "note": "用已核验的实装唱次区分括号内容，保留相应演唱者和原行内停顿。"
     }
   ]
 }

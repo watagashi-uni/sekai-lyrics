@@ -150,6 +150,20 @@
         1,
         2,
         3,
+        31,
+        32,
+        33,
+        34,
+        40,
+        41
+      ],
+      "note": "取游戏实装初音ミク与正式单曲的三段精确波形，使用各个保留唱段本身的 QRC／YRC 原生单元。仅有音效的遮罩字与游戏截去的附声保持原字显示。",
+      "evidence": "reports/word-timing-search/2026-11-27-native-0691-0700-0703-playable.json",
+      "previousPlaybackRows": [
+        0,
+        1,
+        2,
+        3,
         28,
         29,
         31,
@@ -159,9 +173,59 @@
         40,
         41
       ],
-      "wordUnits": 136,
-      "note": "取游戏实装初音ミク与正式单曲的三段精确波形，使用各个保留唱段本身的 QRC／YRC 原生单元。仅有音效的遮罩字与游戏截去的附声保持原字显示。",
-      "evidence": "reports/word-timing-search/2026-11-27-native-0691-0700-0703-playable.json"
+      "previousWordUnits": 136,
+      "retiredWordTimingRows": [
+        28,
+        29
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-27.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0700_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0700_01/se_0700_01.mp3",
+      "license": null,
+      "vocalId": 1745,
+      "assetbundle": "se_0700_01",
+      "audioSha256": "c0fa2a4aca4e587af18b175d311507ae22338f4b26a45dffd68b482c1574464e",
+      "date": "2026-12-28",
+      "playbackRows": [
+        28,
+        29,
+        30
+      ],
+      "retimedRows": [
+        28,
+        29,
+        30
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-27.json",
+      "note": "保留原作遮字符号。两处短消音分别按连续纯音计时，后一整串按连续遮罩音效计时。音效内部的变化与圈的数量不对应，不能推断被遮住的文字。相邻实际发声按本段音素和能量边缘复核。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "0d79a51f2efc0e807439f5b3a01bc7e9dd73d154",
+        "retiredWordTimingRows": [
+          28,
+          29,
+          30
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "遮罩音效与显示同步",
+      "provider": "game_audio_review",
+      "recordId": "se_0700_01",
+      "playbackRows": [
+        28,
+        29,
+        30
+      ],
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-27.json",
+      "note": "三处遮字各为一个音效单元。实际人声接回时允许与音效短时重合。"
     }
   ]
 }
