@@ -101,7 +101,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "583425396",
       "url": "https://y.qq.com/n/ryqq/songDetail/0019SkEq3LN5WB",
@@ -114,7 +114,119 @@
         9
       ],
       "note": "按同一默认游戏录音的相邻逐字行核对原生来源，保留分句、剪辑及歌词显示差异中可对应的完整原生单元。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-split-formatting.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-split-formatting.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-29.json",
+      "retiredWordTimingRows": [
+        9
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-29.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0443_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0443_01/se_0443_01.mp3",
+      "license": null,
+      "vocalId": 1494,
+      "assetbundle": "se_0443_01",
+      "audioSha256": "bae88a629563fc49c7616aa0090baa9afb2a92c7fad942d0f3bb183b1f49581e",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "retimedRows": [
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-29.json",
+      "note": "游戏接合两次不同歌词。前一句是唯独一人，紧接另一段末尾的故事。按当前人声恢复独唱及换到合唱的位置，同步更正日文、中文与罗马音。原有演员分界保留。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "54c9d5da32363bbb391a4676c82b2303d1d4d4c4",
+        "retiredWordTimingRows": [
+          9
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "583425396",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "priorSections": [
+        [
+          0,
+          9,
+          208
+        ],
+        [
+          10,
+          18,
+          246
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        9
+      ],
+      "pairedPeaks": 125,
+      "note": "分段校正游戏混音相对于原逐字的延迟。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0443-cut-29",
+      "playbackRows": [
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+      "date": "2026-12-28",
+      "note": "保留独唱和随后合唱的演员；接合处用游戏前半实际唱出的ひとり。"
     }
   ]
 }

@@ -77,7 +77,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（存档词块及分句补齐）",
+      "usage": "历史逐字时间轴（存档词块及分句补齐）",
       "provider": "QQ音乐",
       "recordId": "464635197",
       "format": "qrc",
@@ -91,7 +91,63 @@
       "wordUnits": 1,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/464635197/source.words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-recovered-splits.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-29.json",
+      "retiredWordTimingRows": [
+        7
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-29.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0467_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0467_01/vs_0467_01.mp3",
+      "license": null,
+      "vocalId": 1005,
+      "assetbundle": "vs_0467_01",
+      "audioSha256": "6bf491d39985faae02ea1e26186e440a98bc1b3fd18b5f67cc2fad8d22abdae4",
+      "date": "2026-12-28",
+      "playbackRows": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "retimedRows": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-29.json",
+      "note": "旧稿将前三句的快唱挤在了两秒多里，还将完整版的一句塞入同一位置。游戏从 18.9 秒到 25.5 秒实际连续演唱三句，之后才逐个喊出四个词。按本次实装换音重排，独立稿同步到游戏用词。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "54c9d5da32363bbb391a4676c82b2303d1d4d4c4",
+        "retiredWordTimingRows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0467-cut-29",
+      "playbackRows": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+      "date": "2026-12-28",
+      "note": "按同一声部的游戏词序去掉独立稿里混入的完整版唱句，实际唱词和译文同原游戏稿。"
     }
   ]
 }

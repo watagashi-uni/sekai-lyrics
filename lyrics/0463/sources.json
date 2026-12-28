@@ -98,12 +98,24 @@
         10,
         11,
         12,
+        13
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        9,
+        10,
+        11,
+        12,
         13,
         14
       ],
-      "wordUnits": 57,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 57,
+      "retiredWordTimingRows": [
+        14
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-29.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生句首和句尾补齐）",
@@ -142,6 +154,40 @@
       "supersededBy": "reports/word-timing-search/2026-11-27-native-0463-0709-vocal-edge-controls.json",
       "note": "旧批次已撤下该行的 6 个词点。本次再比较实装的尾部信号和同唱录音，把在实装静音期间的整条字幕移入历史。",
       "displayRetiredBy": "reports/word-timing-search/2026-11-28-native-0463-final-cut-display.json"
+    },
+    {
+      "usage": "游戏剪辑与非演唱行复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0463_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0463_01/vs_0463_01.mp3",
+      "license": null,
+      "vocalId": 1001,
+      "assetbundle": "vs_0463_01",
+      "audioSha256": "88569c8fb4f0000e78da5283b0679f30ddd383f1b3d5ba0b1ed02838f43a00e9",
+      "date": "2026-12-28",
+      "playbackRows": [],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-29.json",
+      "note": "实装尾声在最后一个菜名之后是器乐和音效。原独立歌词残留的整句属于未保留的演唱，在双语游戏稿和中文稿中也没有对应实唱。将原句和已失效的时间移入历史。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        14
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          14
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-29.json",
+        "reason": "实装尾声在最后一个菜名之后是器乐和音效。原独立歌词残留的整句属于未保留的演唱，在双语游戏稿和中文稿中也没有对应实唱。将原句和已失效的时间移入历史。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "54c9d5da32363bbb391a4676c82b2303d1d4d4c4",
+        "retiredWordTimingRows": [
+          14
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
