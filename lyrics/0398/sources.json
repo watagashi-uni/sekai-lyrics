@@ -175,12 +175,22 @@
       "assetbundle": "se_0398_01",
       "rows": [
         4,
-        6,
         16,
         17
       ],
       "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-publisher-lyric-variants.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-publisher-lyric-variants.json",
+      "previousPlaybackRows": [
+        4,
+        6,
+        16,
+        17
+      ],
+      "retiredWordTimingRows": [
+        6
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -250,6 +260,35 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0398-0460-verified-edge-words.json",
       "note": "同一网易云 YRC 的「て」紧接当前「く」。短窗核实默认录音相位持续；按原显示句尾裁切 YRC 单元。独立增强 LRC 已保有该字的 QQ 轴。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0398_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0398_01/se_0398_01.mp3",
+      "license": null,
+      "vocalId": 1361,
+      "assetbundle": "se_0398_01",
+      "audioSha256": "261d9dbf904bc23903740af8fa1a2776ced8566e5762462a0052095989d52f50",
+      "date": "2026-12-28",
+      "playbackRows": [
+        5,
+        6,
+        24
+      ],
+      "retimedRows": [
+        6
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-24.json",
+      "note": "独立稿把英文代词和读法连写在前句，播放稿在行首单独显示。这一声只亮一次。末段另一名演唱者的句尾与下一句入口重合，按两人各自换气保留连读的最后两字。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "4bfc87392bf7dc9f09f4a626195dbaf5eed6277c",
+        "retiredWordTimingRows": [
+          6
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

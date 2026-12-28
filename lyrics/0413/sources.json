@@ -96,10 +96,18 @@
       "assetbundle": null,
       "selectedJobId": "0413-1426-sekai",
       "rows": [
+        27
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "previousPlaybackRows": [
         27,
         35
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "retiredWordTimingRows": [
+        35
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（补齐）",
@@ -117,7 +125,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json"
     },
     {
-      "usage": "逐字时间轴（存档词块及分句补齐）",
+      "usage": "历史逐字时间轴（存档词块及分句补齐）",
       "provider": "QQ音乐",
       "recordId": "583032619",
       "format": "qrc",
@@ -131,7 +139,13 @@
       "wordUnits": 7,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/583032619/source.words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-recovered-splits.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "retiredWordTimingRows": [
+        34
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（括号声部补齐）",
@@ -165,6 +179,66 @@
       "wordUnits": 4,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0413-0355-princess-cues.json",
       "note": "上一次双语行截止过早，错过同一唱次中已存到独立增强 LRC 的「足長いし」。从与相邻词点一致的原生 QRC 时钟恢复四枚单位。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0413_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0413_01/se_0413_01.mp3",
+      "license": null,
+      "vocalId": 1426,
+      "assetbundle": "se_0413_01",
+      "audioSha256": "cdb5169b6627be723f8fd7e7db44b77a8ac3a71b790a0b285bdd63000d900fe2",
+      "date": "2026-12-28",
+      "playbackRows": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "retimedRows": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-24.json",
+      "note": "剪辑将两遍歌中的同一词接在一起，原播放稿保留了两遍整句。按游戏实际保留的短呼、一遍歌名和末句分为两行。合并交界处同一个鼻音，依原分唱接续声部，另核后续快唱位置。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "4bfc87392bf7dc9f09f4a626195dbaf5eed6277c",
+        "retiredWordTimingRows": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "剪接处的分唱与译文范围",
+      "provider": "project_lyrics_review",
+      "recordId": "0413-cut-34-38",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "playbackRows": [
+        34,
+        35
+      ],
+      "note": "第 34 行保留短呼、原双人句首，末组三个假名自原第 35 行取合唱标记。第 35 行保留后一组的实际续唱。双语稿保留原始两行和角色。"
     }
   ]
 }

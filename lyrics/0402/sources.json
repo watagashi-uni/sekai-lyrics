@@ -472,14 +472,25 @@
       "assetbundle": "se_0402_01",
       "rows": [
         10,
+        38,
+        40
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-split-phrases.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        10,
         25,
         28,
         38,
         40
       ],
-      "wordUnits": 38,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-split-phrases.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 38,
+      "retiredWordTimingRows": [
+        25,
+        28
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（ASS 歌词）",
@@ -523,6 +534,46 @@
       "license": null,
       "evidence": "reports/word-timing-search/2026-12-01-romaji.json",
       "note": "2026-12-01 人工罗马音输入的旧字形改与正文一致，或固定复核读音；见逐行记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0402_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0402_01/se_0402_01.mp3",
+      "license": null,
+      "vocalId": 1376,
+      "assetbundle": "se_0402_01",
+      "audioSha256": "400234713f987efad409fa10cb48f7c560420145591e3d6f045bf165e9a61053",
+      "date": "2026-12-28",
+      "playbackRows": [
+        10,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "retimedRows": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-24.json",
+      "note": "英语两处冠词均与下词的同元音连读，保留原稿文法和各自的结束时间。后半段旧分词偏早，错误汉字导致缺少一个双音节词，按实装及两份对照录音逐句复核。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "4bfc87392bf7dc9f09f4a626195dbaf5eed6277c",
+        "retiredWordTimingRows": [
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

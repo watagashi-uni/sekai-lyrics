@@ -98,6 +98,15 @@
         1,
         2,
         10,
+        12
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        0,
+        1,
+        2,
+        10,
         12,
         13,
         14,
@@ -110,9 +119,21 @@
         21,
         22
       ],
-      "wordUnits": 117,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 117,
+      "retiredWordTimingRows": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（独立分句）",
@@ -155,6 +176,13 @@
       "assetbundle": "se_0407_01",
       "rows": [
         10,
+        12
+      ],
+      "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/583425374/source.words.json",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-mid-raw-boundary-cues.json",
+      "note": "用同阵容发行录音在短窗分别比对各段剪接。恢复紧邻相同行已采用词点的原生片段；第 2 行尾字跨过第一个剪接，留待词尾独立定位。",
+      "previousPlaybackRows": [
+        10,
         12,
         13,
         14,
@@ -165,10 +193,19 @@
         21,
         22
       ],
-      "wordUnits": 14,
-      "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/583425374/source.words.json",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-mid-raw-boundary-cues.json",
-      "note": "用同阵容发行录音在短窗分别比对各段剪接。恢复紧邻相同行已采用词点的原生片段；第 2 行尾字跨过第一个剪接，留待词尾独立定位。"
+      "previousWordUnits": 14,
+      "retiredWordTimingRows": [
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（实装剪口留存）",
@@ -185,6 +222,60 @@
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/583425374/source.words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-mid-separated-track-cut-cues.json",
       "note": "作者许可发行的同阵容音频中，第一遍「た」有原生开始点，实装在 38.756 秒附近转入新段。保留剪口前清晰连续的约两秒长音。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0407_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0407_01/se_0407_01.mp3",
+      "license": null,
+      "vocalId": 1438,
+      "assetbundle": "se_0407_01",
+      "audioSha256": "5a6d0337d1111ca9ee203c9441e3bc410749f4eb1846de3c51e6142fedc1070c",
+      "date": "2026-12-28",
+      "playbackRows": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "retimedRows": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-24.json",
+      "note": "末段剪辑有三个未标全的唱句。其中一处漏掉后半个短语，最后一行遗漏了超过四秒的长音。按各句独立的声部和发音，重核这一段的起止与逐字。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "4bfc87392bf7dc9f09f4a626195dbaf5eed6277c",
+        "retiredWordTimingRows": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

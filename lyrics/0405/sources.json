@@ -249,13 +249,22 @@
       "vocalId": 1378,
       "assetbundle": "se_0405_01",
       "rows": [
+        27
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-split-phrases.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
         8,
         17,
         27
       ],
-      "wordUnits": 29,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-split-phrases.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 29,
+      "retiredWordTimingRows": [
+        8,
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（ASS 歌词）",
@@ -315,7 +324,7 @@
       "note": "从当前行已采用的同一 QRC 词单位锁定该次唱段的时间。相同显示、同词异写及已有注音对应未覆盖词位，保留原词级粒度。"
     },
     {
-      "usage": "逐字时间轴（同源词点与剪口）",
+      "usage": "历史逐字时间轴（同源词点与剪口）",
       "provider": "QQ音乐",
       "recordId": "522866616",
       "url": "https://y.qq.com/n/ryqq/songDetail/00084iqw4BpXjj",
@@ -327,7 +336,70 @@
       ],
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-inline-words.json",
-      "note": "同一次唱段两个写法都保留末尾「て」。按原生时点补回旧结束边界少保留的单位。"
+      "note": "同一次唱段两个写法都保留末尾「て」。按原生时点补回旧结束边界少保留的单位。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "retiredWordTimingRows": [
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0405_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0405_01/se_0405_01.mp3",
+      "license": null,
+      "vocalId": 1378,
+      "assetbundle": "se_0405_01",
+      "audioSha256": "fed132bef214fe73fb97e72bb12ead2b9e58b67ee7564a832b3d10e17eebb767",
+      "date": "2026-12-28",
+      "playbackRows": [
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        43
+      ],
+      "retimedRows": [
+        7,
+        8,
+        9,
+        15,
+        16,
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-24.json",
+      "note": "开场短句和结尾短句各只唱两组拟声。分别核对两处的声部和已有原生字幕，保留每处自身的音节，不把多写的一组压进停顿或下一个词。另按实唱修正两行用字与读音。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "4bfc87392bf7dc9f09f4a626195dbaf5eed6277c",
+        "retiredWordTimingRows": [
+          7,
+          8,
+          9,
+          15,
+          16,
+          17
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "522866616",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-word-gaps-24.json",
+      "playbackRows": [
+        8,
+        17
+      ],
+      "note": "第 6、15 条对照独立稿更正正文，时间依游戏当前录音。"
     }
   ]
 }
