@@ -151,11 +151,20 @@
       "assetbundle": null,
       "selectedJobId": "0538-1611-alternate-game-size-tsukasa-emu-nene-rui-kaito",
       "rows": [
-        8,
+        7,
         15,
         23
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "priorRowMapping": {
+        "rows": [
+          8,
+          15,
+          23
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（已核验实装演唱 QQ 原生 QRC）",
@@ -166,6 +175,14 @@
       "gameVocalId": 1611,
       "sharedPlaybackVocalId": 1611,
       "playbackRows": [
+        8,
+        12,
+        18,
+        24
+      ],
+      "note": "正式发行组合版与游戏保留首段吻合，重新从原始 req_1 解析旧格式回退，278 个已采用的原生端点可复验。保持显示异写与行号，原生单位按确切词对应。",
+      "evidence": "reports/word-timing-search/2026-11-27-mid-full-editions-and-cut-phrases.json",
+      "previousPlaybackRows": [
         0,
         7,
         12,
@@ -173,9 +190,144 @@
         18,
         24
       ],
-      "wordUnits": 59,
-      "note": "正式发行组合版与游戏保留首段吻合，重新从原始 req_1 解析旧格式回退，278 个已采用的原生端点可复验。保持显示异写与行号，原生单位按确切词对应。",
-      "evidence": "reports/word-timing-search/2026-11-27-mid-full-editions-and-cut-phrases.json"
+      "previousWordUnits": 59,
+      "retiredWordTimingRows": [
+        0,
+        16
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          7,
+          12,
+          18,
+          24
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0538_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0538_01/se_0538_01.mp3",
+      "license": null,
+      "vocalId": 1611,
+      "assetbundle": "se_0538_01",
+      "audioSha256": "8ae5afa05634e2696869c0be2c414bddc09e06b629b2f8aa1557a79e983f9850",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "retimedRows": [
+        0,
+        16
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-32.json",
+      "note": "按实装声母恢复「喚いても」及「食いつぶして」。更正熱量的读音。把原先在先后两行颠倒的主唱和译文归回各自的实唱时段。末尾额外三行只在独立稿出现，游戏已转尾奏。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [],
+      "previousTimingScope": {
+        "previousCommit": "a82214e71bfdee5c0617b380b3970e5bfaa23303",
+        "retiredWordTimingRows": [
+          0,
+          16
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "601942545",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "priorSections": [
+        [
+          0,
+          24,
+          216
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        0,
+        16
+      ],
+      "pairedPeaks": 136,
+      "note": "原唱片段的同段起点偏早，按本曲各段读音校正。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0538-cut-32",
+      "playbackRows": [
+        0,
+        7,
+        8,
+        16,
+        24
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "date": "2026-12-28",
+      "note": "核对两处辅音、读音和两行词序。85.9 秒之后实装未再唱出旧独立稿的额外三行。"
     }
   ]
 }

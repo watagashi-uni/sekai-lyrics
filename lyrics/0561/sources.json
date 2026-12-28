@@ -147,7 +147,7 @@
       }
     },
     {
-      "usage": "逐字时间轴（YRC 拟声原生词块）",
+      "usage": "历史逐字时间轴（YRC 拟声原生词块）",
       "provider": "网易云音乐",
       "url": "https://music.163.com/#/song?id=1856798418",
       "recordId": "1856798418",
@@ -158,7 +158,14 @@
       ],
       "wordUnits": 3,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-yrc-vocal-groups.json",
-      "note": "采用相同 v flower 录音的 YRC 原始拟声词块，单元与内容对应来源标注的连续声部。在游戏剪辑保留范围内映射，不将原词块拆成猜测的音节。"
+      "note": "采用相同 v flower 录音的 YRC 原始拟声词块，单元与内容对应来源标注的连续声部。在游戏剪辑保留范围内映射，不将原词块拆成猜测的音节。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        16,
+        28
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（独立视频高亮与剪前残词）",
@@ -199,6 +206,50 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0561_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0561_01/vs_0561_01.mp3",
+      "license": null,
+      "vocalId": 1118,
+      "assetbundle": "vs_0561_01",
+      "audioSha256": "d21d15f0282551e09fac4c164fd46b731dfac70c4704a70267466558422882d8",
+      "date": "2026-12-28",
+      "playbackRows": [
+        11,
+        16,
+        28
+      ],
+      "retimedRows": [
+        16,
+        28
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-32.json",
+      "note": "游戏在第一段只切入一声もっと，随后接入祈って的另一句。两段无词应答按原双语稿和实装音群复原，间奏提示留在历史记录。最后三组由双语原稿逐一对应，尾部不再重复标一声。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "a82214e71bfdee5c0617b380b3970e5bfaa23303",
+        "retiredWordTimingRows": [
+          16,
+          28
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0561-cut-32",
+      "playbackRows": [
+        11,
+        16,
+        28
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "date": "2026-12-28",
+      "note": "还原片段及原双语拟声，原文及旧投影保留在证据。"
     }
   ]
 }

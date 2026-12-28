@@ -80,9 +80,16 @@
       "assetbundle": null,
       "selectedJobId": "0560-1646-sekai",
       "rows": [
-        27
+        26
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-native.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-native.json",
+      "priorRowMapping": {
+        "rows": [
+          27
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（同录音缺行补齐）",
@@ -96,15 +103,39 @@
       "rows": [
         16,
         17,
+        21,
+        23,
+        24
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio-followup.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        16,
+        17,
         18,
         22,
         24,
         25,
         28
       ],
-      "wordUnits": 72,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio-followup.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 72,
+      "retiredWordTimingRows": [
+        18,
+        28
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          16,
+          17,
+          22,
+          24,
+          25
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（同录音缺行补齐）",
@@ -116,14 +147,21 @@
       "vocalId": 1646,
       "assetbundle": "se_0560_01",
       "rows": [
-        23
+        22
       ],
       "wordUnits": 7,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-split-phrases.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "priorRowMapping": {
+        "rows": [
+          23
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
-      "usage": "逐字时间轴（存档词块及分句补齐）",
+      "usage": "历史逐字时间轴（存档词块及分句补齐）",
       "provider": "QQ音乐",
       "recordId": "659875108",
       "format": "qrc",
@@ -137,7 +175,13 @@
       "wordUnits": 2,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875108/source.words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-callouts-and-cut.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        19
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（视频卡拉 OK 高亮）",
@@ -178,17 +222,34 @@
       "gameVocalId": 1646,
       "gameAssetbundle": "se_0560_01",
       "playbackRows": [
+        22,
+        23
+      ],
+      "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875108/source.words.json",
+      "evidence": "reports/word-timing-search/2026-11-27-native-0557-0695-extra-edges.json",
+      "note": "用官方完整音频和发行音频独立核对。两处剪口以局部录音对应核实原生词，采用切口前后各自实际保留的字。",
+      "previousPlaybackRows": [
         18,
         23,
         24
       ],
-      "wordUnits": 11,
-      "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875108/source.words.json",
-      "evidence": "reports/word-timing-search/2026-11-27-native-0557-0695-extra-edges.json",
-      "note": "用官方完整音频和发行音频独立核对。两处剪口以局部录音对应核实原生词，采用切口前后各自实际保留的字。"
+      "previousWordUnits": 11,
+      "retiredWordTimingRows": [
+        18
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          23,
+          24
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
-      "usage": "逐字时间轴（剪前保留词尾）",
+      "usage": "历史逐字时间轴（剪前保留词尾）",
       "provider": "QQ音乐",
       "recordId": "659875108",
       "url": "https://y.qq.com/n/ryqq/songDetail/0017cSyI4fNb2R",
@@ -201,7 +262,13 @@
       "wordUnits": 1,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875108/source.words.json",
       "evidence": "reports/word-timing-search/2026-11-27-native-0560-retained-vowel.json",
-      "note": "正式同录音的末字原生起点按前段时钟映射，只保留剪前声学确认部分。"
+      "note": "正式同录音的末字原生起点按前段时钟映射，只保留剪前声学确认部分。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        18
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（剪后保留词头）",
@@ -212,12 +279,19 @@
       "gameVocalId": 1646,
       "gameAssetbundle": "se_0560_01",
       "playbackRows": [
-        24
+        23
       ],
       "wordUnits": 1,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875108/source.words.json",
       "evidence": "reports/word-timing-search/2026-11-27-native-0560-0578-score-and-cut.json",
-      "note": "同唱发行的原生「痛」横跨实装剪回点。保留 83.050 秒起的音声片段，保留后继已有的「み」原点。"
+      "note": "同唱发行的原生「痛」横跨实装剪回点。保留 83.050 秒起的音声片段，保留后继已有的「み」原点。",
+      "priorRowMapping": {
+        "rows": [
+          24
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（独立声乐谱）",
@@ -228,11 +302,18 @@
       "gameVocalId": 1646,
       "gameAssetbundle": "se_0560_01",
       "playbackRows": [
-        23
+        22
       ],
       "wordUnits": 9,
       "evidence": "reports/word-timing-search/2026-11-27-native-0560-nasal-clock.json",
-      "note": "用正式同唱录音的剪段与作者伴奏相消验证原生主轨及同拍和声，重校「僕は何をしたら良いん」；「良い」为一个原生音符。"
+      "note": "用正式同唱录音的剪段与作者伴奏相消验证原生主轨及同拍和声，重校「僕は何をしたら良いん」；「良い」为一个原生音符。",
+      "priorRowMapping": {
+        "rows": [
+          23
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-32.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "历史时间轴（实装剪掉唱段的字幕）",
@@ -250,6 +331,163 @@
       "evidence": "reports/word-timing-search/2026-11-28-native-0560-cut-phrase-display.json",
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875108/source.words.json",
       "note": "原版对应词在剪口跳过段。独立人声复核只显示前后两个不同的实装音节，不保留被剪句的字幕。相邻笃定的尾音仍保留。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0560_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0560_01/se_0560_01.mp3",
+      "license": null,
+      "vocalId": 1646,
+      "assetbundle": "se_0560_01",
+      "audioSha256": "934a5054ecb4985abff4cf3810751a381fb9a70912dd46e80307c231a7c7687d",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "retimedRows": [
+        18,
+        27
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-32.json",
+      "note": "约 64 秒实装以歩きたい收尾，接间奏，未另起完整的冷たくない一句。第二个剪口在だ后接痛み。保留原来经工程核准的ん和痛起点。两处英语呼声波形相同，统一用此前核实的 Picture。恢复尾奏的四声应答。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        19
+      ],
+      "newPlaybackRows": [
+        34
+      ],
+      "removedFromPlayback": {
+        "beforeRows": [
+          19
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+        "reason": "约 64 秒实装以歩きたい收尾，接间奏，未另起完整的冷たくない一句。第二个剪口在だ后接痛み。保留原来经工程核准的ん和痛起点。两处英语呼声波形相同，统一用此前核实的 Picture。恢复尾奏的四声应答。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "a82214e71bfdee5c0617b380b3970e5bfaa23303",
+        "retiredWordTimingRows": [
+          18,
+          19,
+          28
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "659875108",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "priorSections": [
+        [
+          2,
+          18,
+          -265
+        ],
+        [
+          20,
+          22,
+          -260
+        ],
+        [
+          25,
+          34,
+          -255
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        18,
+        28
+      ],
+      "pairedPeaks": 148,
+      "note": "分三段用日文声母确认。两处工程时间和剪口单独处理。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0560-cut-32",
+      "playbackRows": [
+        18,
+        22,
+        27,
+        34
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "date": "2026-12-28",
+      "note": "只显示实装可辨的剪段和尾奏。保留前后两次对应采样的相同文字，末次呼声无独立分唱来源。"
     }
   ]
 }

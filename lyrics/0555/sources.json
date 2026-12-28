@@ -77,7 +77,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "560592317",
       "url": "https://y.qq.com/n/ryqq/songDetail/001IQtdx4FKCiq",
@@ -90,7 +90,13 @@
       "rows": [
         3
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        3
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（补齐）",
@@ -109,7 +115,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-formatting.json"
     },
     {
-      "usage": "逐字时间轴（存档词块及分句补齐）",
+      "usage": "历史逐字时间轴（存档词块及分句补齐）",
       "provider": "QQ音乐",
       "recordId": "560592317",
       "format": "qrc",
@@ -127,10 +133,20 @@
       "wordUnits": 47,
       "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0555/evidence/selected/source.native-words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-recovered-splits.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        6,
+        21,
+        27,
+        29,
+        33
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（旧行界内外的原生单元）",
+      "usage": "历史逐字时间轴（旧行界内外的原生单元）",
       "provider": "QQ音乐",
       "recordId": "560592317",
       "url": "https://y.qq.com/n/ryqq/songDetail/001IQtdx4FKCiq",
@@ -146,7 +162,82 @@
       "wordUnits": 4,
       "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0555/evidence/selected/source.native-words.json",
       "evidence": "reports/word-timing-search/2026-11-27-native-0555-0695-retained-phrases.json",
-      "note": "同一 Vivid BAD SQUAD 官方完整版、实装参考轨及原生 QRC 两段位置一致。用既有同唱次逐字端点恢复被旧句界和词元过滤遮住的四个词点。"
+      "note": "同一 Vivid BAD SQUAD 官方完整版、实装参考轨及原生 QRC 两段位置一致。用既有同唱次逐字端点恢复被旧句界和词元过滤遮住的四个词点。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        6,
+        27,
+        29,
+        33
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0555_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0555_01/se_0555_01.mp3",
+      "license": null,
+      "vocalId": 1555,
+      "assetbundle": "se_0555_01",
+      "audioSha256": "98efe65d2f969be8df3195323b4de3632e05949fd7f39e15d134f7faf5d2a788",
+      "date": "2026-12-28",
+      "playbackRows": [
+        3,
+        6,
+        26,
+        28,
+        32
+      ],
+      "retimedRows": [
+        3,
+        6,
+        26,
+        28,
+        32
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-32.json",
+      "note": "第一处 Oh 与后面的爆破音分开。按实装读音改回乗り越えりゃ和飛んでこう。五次短音后直接进入效果声和台词，原曲的故事一句在游戏没有单独唱出。保留各句角色。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        21
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          21
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+        "reason": "第一处 Oh 与后面的爆破音分开。按实装读音改回乗り越えりゃ和飛んでこう。五次短音后直接进入效果声和台词，原曲的故事一句在游戏没有单独唱出。保留各句角色。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "a82214e71bfdee5c0617b380b3970e5bfaa23303",
+        "retiredWordTimingRows": [
+          3,
+          6,
+          21,
+          27,
+          29,
+          33
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0555-cut-32",
+      "playbackRows": [
+        3,
+        6,
+        26,
+        28,
+        32
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "date": "2026-12-28",
+      "note": "按实际团体演唱中的连读修正两处文字。未在游戏出现的完整歌词和译文留在记录。"
     }
   ]
 }

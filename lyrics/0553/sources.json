@@ -86,7 +86,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
     },
     {
-      "usage": "逐字时间轴（存档词块及分句补齐）",
+      "usage": "历史逐字时间轴（存档词块及分句补齐）",
       "provider": "QQ音乐",
       "recordId": "488743244",
       "format": "qrc",
@@ -100,10 +100,16 @@
       "wordUnits": 2,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/488743244/source.words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-recovered-splits.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        43
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（原始逐词高亮帧）",
+      "usage": "历史逐字时间轴（原始逐词高亮帧）",
       "provider": "ニコニコ動画（ニコカラ）",
       "url": "https://www.nicovideo.jp/watch/sm43828465",
       "recordId": "sm43828465",
@@ -120,7 +126,17 @@
       ],
       "wordUnits": 16,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-karaoke-frames.json",
-      "note": "同版录音卡拉 OK 字形区域的实际逐词高亮；按逐帧时间和独立游戏声学窗口映射。只采用可辨认的原生起点。"
+      "note": "同版录音卡拉 OK 字形区域的实际逐词高亮；按逐帧时间和独立游戏声学窗口映射。只采用可辨认的原生起点。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-32.json",
+      "retiredWordTimingRows": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-32.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -135,6 +151,70 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-symbol-cues.json",
       "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0553_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0553_01/vs_0553_01.mp3",
+      "license": null,
+      "vocalId": 1110,
+      "assetbundle": "vs_0553_01",
+      "audioSha256": "f76f07dec104306b04f4eb4505e94c39ee6b1fcbda9711daaedd0603b4cd8e3d",
+      "date": "2026-12-28",
+      "playbackRows": [
+        43,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "retimedRows": [
+        43,
+        76,
+        77,
+        78,
+        80,
+        81
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-32.json",
+      "note": "英文倒数的中词有一次清楚的齿音。补足尾奏多轮应答，保留游戏原来的两人合唱。末段在两次拟声之间还有英文，在完整分唱稿有记录，按实际响应位置放回。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [
+        79
+      ],
+      "previousTimingScope": {
+        "previousCommit": "a82214e71bfdee5c0617b380b3970e5bfaa23303",
+        "retiredWordTimingRows": [
+          43,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0553-cut-32",
+      "playbackRows": [
+        43,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-32.json",
+      "date": "2026-12-28",
+      "note": "按完整分唱稿第 79 条恢复唱词与两位演唱者。保留独立原文于变更证据。"
     }
   ]
 }
