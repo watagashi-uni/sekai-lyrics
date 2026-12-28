@@ -85,7 +85,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "340948552",
       "url": "https://y.qq.com/n/ryqq/songDetail/001kwn981Io6X1",
@@ -96,7 +96,13 @@
         42
       ],
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-audio-display-review.json",
-      "note": "原作者视频及归档证实末尾主唱；采用唯一可定位的「主よ」。重复的「愛しい」及括号里的对唱保留逐句。"
+      "note": "原作者视频及归档证实末尾主唱；采用唯一可定位的「主よ」。重复的「愛しい」及括号里的对唱保留逐句。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-25.json",
+      "retiredWordTimingRows": [
+        42
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-25.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -136,7 +142,7 @@
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
     },
     {
-      "usage": "行内逐字、分组与实唱时间复核",
+      "usage": "历史行内逐字、分组与实唱时间复核",
       "provider": "game_vocal_alignment",
       "recordId": "vs_0215_01",
       "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0215_01/vs_0215_01.mp3",
@@ -151,7 +157,51 @@
       "retimedRows": [],
       "evidence": "reports/evidence/2026-12-28-game-word-gaps-20.json",
       "sourceReview": "reports/word-timing-search/2026-12-28-game-word-gaps-20.json",
-      "note": "末尾画面文字与括内实唱不同。主句沿用原有两个同录音时点，括内按唱出的三次重复和最后的名字计时。未能分离出另有三次独立的表层唱法，保留字幕而不将已听见的时间再套给另一组。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。"
+      "note": "末尾画面文字与括内实唱不同。主句沿用原有两个同录音时点，括内按唱出的三次重复和最后的名字计时。未能分离出另有三次独立的表层唱法，保留字幕而不将已听见的时间再套给另一组。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-25.json",
+      "retiredWordTimingRows": [
+        42
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-25.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0215_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0215_01/vs_0215_01.mp3",
+      "license": null,
+      "vocalId": 530,
+      "assetbundle": "vs_0215_01",
+      "audioSha256": "db5117393f4e61d37c1e00738ae85050cd392032e51afbf5bf0b86c976abc790",
+      "date": "2026-12-28",
+      "playbackRows": [
+        42
+      ],
+      "retimedRows": [
+        42
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-25.json",
+      "note": "结尾画面文字与实际发音不同。按原有罗马音、主唱分离及音素次序显示唱出的三次短词和称呼，画面写法保存在双语原文及复核记录。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "a8047e38ab76bbd91e9dcc40e2cf13620b999d2f",
+        "retiredWordTimingRows": [
+          42
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0215-cut-25",
+      "playbackRows": [
+        42
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+      "date": "2026-12-28",
+      "note": "第 20 批证据保留异文。原来的主、よ两个显示用时点改作历史，当前使用实唱写法、原罗马音和对应译文。"
     }
   ]
 }

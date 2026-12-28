@@ -75,22 +75,51 @@
         11,
         12,
         13,
-        19,
+        18,
+        20,
         21,
         22,
         23,
         24,
-        25,
+        26,
         27,
         28,
         29,
         30,
-        31,
-        32
+        31
       ],
       "wordUnits": 115,
       "evidence": "reports/word-timing-search/2026-11-26-remaining-zero-early.json",
-      "note": "CircusP 的 FIVE 同一专辑、初音ミク录音和约 205 秒时长，按游戏实际剪辑配对。"
+      "note": "CircusP 的 FIVE 同一专辑、初音ミク录音和约 205 秒时长，按游戏实际剪辑配对。",
+      "priorRowMapping": {
+        "rows": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          19,
+          21,
+          22,
+          23,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-25.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（补齐）",
@@ -103,9 +132,16 @@
       "vocalId": 568,
       "assetbundle": null,
       "rows": [
-        20
+        19
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-complete-native-between-anchors.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-complete-native-between-anchors.json",
+      "priorRowMapping": {
+        "rows": [
+          20
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-25.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -118,10 +154,18 @@
       "assetbundle": "vs_0228_01",
       "rows": [
         14,
-        26
+        25
       ],
       "note": "游戏版及所选网易云同唱版本有归档声学映射。YRC 来自同一个完整发行记录，仍使用该录音的时间，并按原剪辑对应。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-yrc-exact-recordings.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-yrc-exact-recordings.json",
+      "priorRowMapping": {
+        "rows": [
+          14,
+          26
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-25.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（完整来源补齐）",
@@ -138,13 +182,25 @@
         2,
         15,
         16,
-        18
+        17
       ],
       "note": "发行方公开的同版录音已与当前游戏音频做波形比对，原始 QQ 单元时钟由仍在使用的同一记录的原生起止点锁定。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-retained-lines.json",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          1,
+          2,
+          15,
+          16,
+          18
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-25.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
-      "usage": "逐字时间轴（完整来源补齐）",
+      "usage": "历史逐字时间轴（完整来源补齐）",
       "provider": "QQ音乐",
       "recordId": "230365800",
       "url": "https://y.qq.com/n/ryqq/songDetail/00379rT00mXU4K",
@@ -156,7 +212,60 @@
         17
       ],
       "note": "同一正式发行的波形短窗确认第 17 行来自另一处原生唱段的尾部；相邻第 16 行是原 QRC 第 16 行，这次来自第 32 行。 逐行使用原生时刻、当前剪辑段和实唱顺序。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-goodbye-cut-tail.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-goodbye-cut-tail.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-25.json",
+      "retiredWordTimingRows": [
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-25.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0228_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0228_01/vs_0228_01.mp3",
+      "license": null,
+      "vocalId": 568,
+      "assetbundle": "vs_0228_01",
+      "audioSha256": "24d367b2d76a4b52334f5104b24ad8b91371f6550883dc67805618e7e651df31",
+      "date": "2026-12-28",
+      "playbackRows": [
+        16
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-25.json",
+      "note": "两段的交界在同一声延音里。旧独立稿在约 74 秒把全句又放了一遍，按游戏唱次只保留一次整句，合并末词的前后两段。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        17
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          17
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+        "reason": "两段的交界在同一声延音里。旧独立稿在约 74 秒把全句又放了一遍，按游戏唱次只保留一次整句，合并末词的前后两段。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "a8047e38ab76bbd91e9dcc40e2cf13620b999d2f",
+        "retiredWordTimingRows": [
+          17
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0228-cut-25",
+      "playbackRows": [
+        16
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+      "date": "2026-12-28",
+      "note": "保留 230365800 对应剪辑位置的记录。合并两段末音后只保留一行英文和对应翻译。"
     }
   ]
 }

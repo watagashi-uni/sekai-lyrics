@@ -126,6 +126,7 @@
       "audioSha256": "7209c385ee6bd4d4dece3be75ff8995e2bb9ca748efc6dcfab7ffdc74e092f2f",
       "date": "2026-12-28",
       "playbackRows": [
+        0,
         1,
         2,
         3,
@@ -154,8 +155,7 @@
         26,
         27,
         28,
-        29,
-        30
+        29
       ],
       "evidence": "reports/evidence/2026-12-28-game-vocals-08.json",
       "sourceReview": "reports/word-timing-search/2026-12-28-game-vocals-08.json",
@@ -166,7 +166,77 @@
           "end": 9.535,
           "reason": "原资料注明开头有剪切，首行沿用原逐句起点。约 9.53 秒谐波中断，截短本行显示，无法逐字核实的片段不作高亮。"
         }
-      ]
+      ],
+      "priorRowMapping": {
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-25.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "游戏剪辑与非演唱行复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0825_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0825_01/vs_0825_01.mp3",
+      "license": null,
+      "vocalId": 1869,
+      "assetbundle": "vs_0825_01",
+      "audioSha256": "7209c385ee6bd4d4dece3be75ff8995e2bb9ca748efc6dcfab7ffdc74e092f2f",
+      "date": "2026-12-28",
+      "playbackRows": [],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-25.json",
+      "note": "游戏开头约半秒仅保留残响，没有一整句唱词或可以确认的字音。把原先的短暂整句提示收回到档案。游戏在后半段真正唱到的两处同文仍按各自录音显示。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        0
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          0
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-25.json",
+        "reason": "游戏开头约半秒仅保留残响，没有一整句唱词或可以确认的字音。把原先的短暂整句提示收回到档案。游戏在后半段真正唱到的两处同文仍按各自录音显示。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "a8047e38ab76bbd91e9dcc40e2cf13620b999d2f",
+        "retiredWordTimingRows": [
+          0
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
