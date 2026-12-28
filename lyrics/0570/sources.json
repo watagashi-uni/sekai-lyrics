@@ -129,12 +129,30 @@
         7,
         8,
         9,
+        10
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-ttml.json",
+      "note": "同唱版专辑音频与现用游戏录音核验，并采用独立 TTML span 原始起止。",
+      "previousPlaybackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
         10,
         11
       ],
-      "wordUnits": 90,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-ttml.json",
-      "note": "同唱版专辑音频与现用游戏录音核验，并采用独立 TTML span 原始起止。"
+      "previousWordUnits": 90,
+      "retiredWordTimingRows": [
+        11
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-33.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "注音及罗马音修正",
@@ -148,6 +166,33 @@
       ],
       "note": "用户确认「どこまでも行こう！」中的「行」读「ゆ」，对应罗马音为 dokomademo yukou!。",
       "evidence": "reports/word-timing-search/2026-11-28-0570-reading.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0570_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0570_01/se_0570_01.mp3",
+      "license": null,
+      "vocalId": 1706,
+      "assetbundle": "se_0570_01",
+      "audioSha256": "efd53c846d10f9f6cc11a74c57e12f4525938c97ffbe4901088386122ef7a2b2",
+      "date": "2026-12-28",
+      "playbackRows": [
+        11
+      ],
+      "retimedRows": [
+        11
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-33.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-33.json",
+      "note": "最后一组 La 仍有八声。旧稿标到七个，开头漏了一次入口，不能把末尾空隙平均分配。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "2341a81144108867fe5f05e4f04168435afaab66",
+        "retiredWordTimingRows": [
+          11
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

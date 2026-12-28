@@ -93,7 +93,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（存档词块及分句补齐）",
+      "usage": "历史逐字时间轴（存档词块及分句补齐）",
       "provider": "QQ音乐",
       "recordId": "558341066",
       "format": "qrc",
@@ -108,7 +108,14 @@
       "wordUnits": 11,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/558341066/source.words.json",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-callouts-and-cut.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-33.json",
+      "retiredWordTimingRows": [
+        7,
+        36
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-33.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（录像的歌词高亮或逐词出现）",
@@ -119,11 +126,18 @@
       "license": null,
       "vocalId": 1567,
       "rows": [
-        28
+        29
       ],
       "wordUnits": 4,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-speech-and-chorus-frames.json",
-      "note": "同录音视频明确的高亮开始或独立动态词条的实际 PTS，校验对应声音。"
+      "note": "同录音视频明确的高亮开始或独立动态词条的实际 PTS，校验对应声音。",
+      "priorRowMapping": {
+        "rows": [
+          28
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-33.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（视频卡拉 OK 高亮）",
@@ -157,7 +171,7 @@
       "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
     },
     {
-      "usage": "逐字时间轴（原生实装句界）",
+      "usage": "历史逐字时间轴（原生实装句界）",
       "provider": "QQ音乐",
       "recordId": "558341066",
       "url": "https://y.qq.com/n/ryqq/songDetail/000kzWXX4Gr4g6",
@@ -170,7 +184,162 @@
       "wordUnits": 1,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/558341066/source.words.json",
       "evidence": "reports/word-timing-search/2026-11-27-native-0557-0695-extra-edges.json",
-      "note": "段落独立卡拉与实装同录音，原生 QRC 明确是两次「全」。按字序和邻词端点补第二次，避免借到前面的同字。"
+      "note": "段落独立卡拉与实装同录音，原生 QRC 明确是两次「全」。按字序和邻词端点补第二次，避免借到前面的同字。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-33.json",
+      "retiredWordTimingRows": [
+        36
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-33.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0577_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0577_01/se_0577_01.mp3",
+      "license": null,
+      "vocalId": 1567,
+      "assetbundle": "se_0577_01",
+      "audioSha256": "b3b351cf7fd8445fa4877f149d18eb48e2aa0bde481fce4e665b2a837e38786f",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "retimedRows": [
+        7,
+        36
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-33.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-33.json",
+      "note": "SOS 是与台词同时进行的四声应答。独立歌词有四处入口，播放中此前一处只剩 52 毫秒。尾段按角色交替恢复四声ぜん。同步倒置的两行。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [],
+      "previousTimingScope": {
+        "previousCommit": "2341a81144108867fe5f05e4f04168435afaab66",
+        "retiredWordTimingRows": [
+          7,
+          36
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "558341066",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-33.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38
+      ],
+      "priorSections": [
+        [
+          0,
+          38,
+          156
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        7,
+        28,
+        36
+      ],
+      "pairedPeaks": 108,
+      "note": "校准与游戏保留主歌一致的原生唱段。四声应答与原生卡拉的拟声词另算。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0577-cut-33",
+      "playbackRows": [
+        7,
+        28,
+        29,
+        36,
+        38
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-33.json",
+      "date": "2026-12-28",
+      "note": "SOS 与四次短音按实装核实。旧单语稿多出的三行后话没有唱出。约 98.47 秒后游戏仅剩伴奏衰减。"
     }
   ]
 }

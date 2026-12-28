@@ -162,6 +162,27 @@
       "assetbundle": "se_0596_01",
       "rows": [
         13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        13,
         14,
         15,
         16,
@@ -181,9 +202,13 @@
         30,
         31
       ],
-      "wordUnits": 141,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 141,
+      "retiredWordTimingRows": [
+        14,
+        23
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-33.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生实装句界）",
@@ -202,6 +227,36 @@
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/607690861/source.words.json",
       "evidence": "reports/word-timing-search/2026-11-27-native-0557-0695-extra-edges.json",
       "note": "沿用同一团体版确认过的原生 QRC。游戏曲和正式游戏录像对应，三处原生起字各属于展开后的同一句。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0596_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0596_01/se_0596_01.mp3",
+      "license": null,
+      "vocalId": 1589,
+      "assetbundle": "se_0596_01",
+      "audioSha256": "7665d81cea6656e1f2c4f126260d5041aea4e4faf66e7181d17bec47274de007",
+      "date": "2026-12-28",
+      "playbackRows": [
+        14,
+        23
+      ],
+      "retimedRows": [
+        14,
+        23
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-33.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-33.json",
+      "note": "分唱稿两处较晚进入的紅く各自都读あかく。独立测量每一遍的开头与收尾，同词原唱和组合保留同轴。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "2341a81144108867fe5f05e4f04168435afaab66",
+        "retiredWordTimingRows": [
+          14,
+          23
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }
