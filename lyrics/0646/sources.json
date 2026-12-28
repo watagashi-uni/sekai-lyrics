@@ -289,14 +289,27 @@
       "rows": [
         8,
         10,
-        12,
         14,
         19,
         20,
         21
       ],
       "note": "同一发行逐字记录由相同专辑游戏演唱的波形剪辑图定位。分唱共用逐句区间内按原生单元顺序映射。结尾使用实际拼接的末次副歌时刻，保留原生边界和经波形核对的裁切点。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-0646-retained-native.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-0646-retained-native.json",
+      "previousPlaybackRows": [
+        8,
+        10,
+        12,
+        14,
+        19,
+        20,
+        21
+      ],
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字校对",
@@ -326,6 +339,60 @@
       "wordUnits": 1,
       "evidence": "reports/word-timing-search/2026-11-27-native-high-original-spelling.json",
       "note": "对照发行文字及原生 QRC，使用现有同段邻词对应的毫秒端点恢复漏掉的字。保留其它逐字和每个原生重复的时间。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0646_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0646_01/se_0646_01.mp3",
+      "license": null,
+      "vocalId": 1652,
+      "assetbundle": "se_0646_01",
+      "audioSha256": "0ed658cb8f184febcbfac7c1758228fbf9f750af31d4265b56eab6a0fbf34407",
+      "date": "2026-12-28",
+      "playbackRows": [
+        11,
+        12,
+        21
+      ],
+      "retimedRows": [
+        12
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-34.json",
+      "note": "语尾的しょ与书面う属同一持续音。末次副歌在实际游戏中唱最高のデザートを，按原生第 42 条和当前实装的元音恢复。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "0205aac6770c3a71929062ef2274cdd6d8e10d12",
+        "retiredWordTimingRows": [
+          12
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "659875223",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "playbackRows": [
+        21
+      ],
+      "note": "第 42 条后一遍的の使用原生单元 165937 至 166449 毫秒，按现行同唱次的首尾映射接回。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0646-cut-34",
+      "playbackRows": [
+        11,
+        12,
+        21
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "date": "2026-12-28",
+      "note": "同步独立分行、末尾问句及最后一行助词，原分唱不变。"
     }
   ]
 }

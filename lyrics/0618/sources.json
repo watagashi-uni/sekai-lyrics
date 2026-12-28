@@ -90,18 +90,39 @@
         7,
         8,
         9,
+        11,
         12,
         13,
         14,
-        15,
-        16
+        15
       ],
       "wordUnits": 221,
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/392238878/source.words.json",
       "referenceClockEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0618/source-snapshot/cut-map.json",
       "referenceClockRecordId": "1822526788",
       "evidence": "reports/word-timing-search/2026-11-26-zero-word-archive-02-late.json",
-      "note": "用同名发行、演唱阵容及全曲时长与网易云实际音源核对，以存档游戏剪辑图和当前句界筛选每个原生词块。"
+      "note": "用同名发行、演唱阵容及全曲时长与网易云实际音源核对，以存档游戏剪辑图和当前句界筛选每个原生词块。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-34.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（同录音 YRC 补齐）",
@@ -113,12 +134,74 @@
       "gameVocalId": 1175,
       "gameAssetbundle": "vs_0618_01",
       "playbackRows": [
+        10
+      ],
+      "evidence": "reports/word-timing-search/2026-11-27-yrc-late-exact-recordings.json",
+      "note": "采用与保存的声学剪辑图绑定的同一网易云录音的原生 YRC。发行方公开原声另与当前游戏音频做波形对照。剪接交界只采用实际保留的原生单元。",
+      "previousPlaybackRows": [
         10,
         11
       ],
-      "wordUnits": 18,
-      "evidence": "reports/word-timing-search/2026-11-27-yrc-late-exact-recordings.json",
-      "note": "采用与保存的声学剪辑图绑定的同一网易云录音的原生 YRC。发行方公开原声另与当前游戏音频做波形对照。剪接交界只采用实际保留的原生单元。"
+      "previousWordUnits": 18,
+      "retiredWordTimingRows": [
+        10
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          11
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-34.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0618_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0618_01/vs_0618_01.mp3",
+      "license": null,
+      "vocalId": 1175,
+      "assetbundle": "vs_0618_01",
+      "audioSha256": "545cad9fd32bd5bc4d3859bf5774fcdf7ab0be1c23f558ab1e0b6f66dd4c9ced",
+      "date": "2026-12-28",
+      "playbackRows": [
+        10
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-34.json",
+      "note": "剪口刚好落在不思議的首音内。前一行只有首字的前半，后一行从同一首字接入。合并为一句，保留实际游戏接下来的唱词。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        10
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          10
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "reason": "剪口刚好落在不思議的首音内。前一行只有首字的前半，后一行从同一首字接入。合并为一句，保留实际游戏接下来的唱词。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "0205aac6770c3a71929062ef2274cdd6d8e10d12",
+        "retiredWordTimingRows": [
+          10
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0618-cut-34",
+      "playbackRows": [
+        10
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "date": "2026-12-28",
+      "note": "沿用双语已存在的整句，撤下独立稿重复的前段。"
     }
   ]
 }

@@ -408,12 +408,21 @@
       "gameVocalId": 1762,
       "playbackRows": [
         1,
+        10
+      ],
+      "evidence": "reports/word-timing-search/2026-11-27-native-high-residual-cues.json",
+      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。",
+      "previousPlaybackRows": [
+        1,
         10,
         15
       ],
-      "wordUnits": 31,
-      "evidence": "reports/word-timing-search/2026-11-27-native-high-residual-cues.json",
-      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。"
+      "previousWordUnits": 31,
+      "retiredWordTimingRows": [
+        15
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字校对",
@@ -439,12 +448,20 @@
       "sourceFormat": "QRC",
       "gameVocalId": 1762,
       "playbackRows": [
+        1
+      ],
+      "evidence": "reports/word-timing-search/2026-11-27-native-high-original-spelling.json",
+      "note": "对照发行文字及原生 QRC，使用现有同段邻词对应的毫秒端点恢复漏掉的字。保留其它逐字和每个原生重复的时间。",
+      "previousPlaybackRows": [
         1,
         15
       ],
-      "wordUnits": 2,
-      "evidence": "reports/word-timing-search/2026-11-27-native-high-original-spelling.json",
-      "note": "对照发行文字及原生 QRC，使用现有同段邻词对应的毫秒端点恢复漏掉的字。保留其它逐字和每个原生重复的时间。"
+      "previousWordUnits": 2,
+      "retiredWordTimingRows": [
+        15
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（剪口前的原生起字）",
@@ -461,6 +478,46 @@
       "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/722525502/source.words.json",
       "evidence": "reports/word-timing-search/2026-11-27-native-0557-0695-extra-edges.json",
       "note": "核对 Leo/need 同录音的官方 2DMV 和另一完整公开素材。该字在实装约 76.97 秒接到末遍以前所属的第一段实录，保持相邻「う」及后续既有词点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0642_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0642_01/se_0642_01.mp3",
+      "license": null,
+      "vocalId": 1762,
+      "assetbundle": "se_0642_01",
+      "audioSha256": "ed5440e98b84890c21a4891bce3c4eb7274a44f8c97f1e2361e5ad91553c2bb2",
+      "date": "2026-12-28",
+      "playbackRows": [
+        14,
+        15
+      ],
+      "retimedRows": [
+        15
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-34.json",
+      "note": "与前一句原先共用整段显示，实际只有一次どうせ。保持已核过的剪口首字，末句按实际元音拖长显示ろう。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "0205aac6770c3a71929062ef2274cdd6d8e10d12",
+        "retiredWordTimingRows": [
+          15
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0642-cut-34",
+      "playbackRows": [
+        14,
+        15
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "date": "2026-12-28",
+      "note": "独立稿合并误重复的半词，前段保留实装换接标记。"
     }
   ]
 }

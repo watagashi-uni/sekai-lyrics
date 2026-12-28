@@ -77,7 +77,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "661151993",
       "url": "https://y.qq.com/n/ryqq/songDetail/004DoPtx38IvbO",
@@ -90,10 +90,16 @@
       "rows": [
         12
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-native-0607.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-native-0607.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-34.json",
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "661151993",
       "url": "https://y.qq.com/n/ryqq/songDetail/004DoPtx38IvbO",
@@ -106,10 +112,16 @@
         14
       ],
       "note": "按同一默认游戏录音的相邻逐字行核对原生来源，保留分句、剪辑及歌词显示差异中可对应的完整原生单元。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-split-formatting.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-split-formatting.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-34.json",
+      "retiredWordTimingRows": [
+        14
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（同录音补齐）",
+      "usage": "历史逐字时间轴（同录音补齐）",
       "provider": "QQ音乐",
       "recordId": "661151993",
       "url": "https://y.qq.com/n/ryqq/songDetail/004DoPtx38IvbO",
@@ -121,7 +133,106 @@
       ],
       "wordUnits": 4,
       "evidence": "reports/word-timing-search/2026-11-27-native-high-residual-cues.json",
-      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。"
+      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-34.json",
+      "retiredWordTimingRows": [
+        4
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0607_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0607_01/se_0607_01.mp3",
+      "license": null,
+      "vocalId": 1610,
+      "assetbundle": "se_0607_01",
+      "audioSha256": "b8ed91752249d5334165089e455fc5f8e4eb2a23ec4ab6e945e1758a20ea86e5",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "retimedRows": [
+        4,
+        12,
+        13,
+        14
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-34.json",
+      "note": "按三处长元音实际位置分别标出，末段的两次问答不能合用同一个いや。上一句在约 110.65 秒已停下，下次开口在 113.26 秒附近。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "0205aac6770c3a71929062ef2274cdd6d8e10d12",
+        "retiredWordTimingRows": [
+          4,
+          12,
+          13,
+          14
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "661151993",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "priorSections": [
+        [
+          0,
+          10,
+          339
+        ],
+        [
+          11,
+          14,
+          381
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        4,
+        12,
+        13,
+        14
+      ],
+      "pairedPeaks": 84,
+      "note": "正文原有时钟偏早。末段偏移略增，按后段实唱单独核对。 所列区段均按旧索引，另行复核的行以实测说明为准。"
     }
   ]
 }

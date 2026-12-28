@@ -101,7 +101,7 @@
       "note": "三位同阵容的官方发行。网易云 KARENT 专辑与 QQ SNOW MIKU 合集有 19 条唯一整句锚点，中位 QQ 起点早 0.359 秒。补入两个游戏保留段中时间和文本经独立核对的行。"
     },
     {
-      "usage": "逐字时间轴（同录音 YRC 补齐）",
+      "usage": "历史逐字时间轴（同录音 YRC 补齐）",
       "provider": "网易云音乐",
       "recordId": "461080610",
       "url": "https://music.163.com/song?id=461080610",
@@ -115,7 +115,96 @@
       ],
       "wordUnits": 34,
       "evidence": "reports/word-timing-search/2026-11-27-yrc-late-exact-recordings.json",
-      "note": "采用与保存的声学剪辑图绑定的同一网易云录音的原生 YRC。发行方公开原声另与当前游戏音频做波形对照。按游戏中该次唱段定位并保留现有独立校准边界。"
+      "note": "采用与保存的声学剪辑图绑定的同一网易云录音的原生 YRC。发行方公开原声另与当前游戏音频做波形对照。按游戏中该次唱段定位并保留现有独立校准边界。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-34.json",
+      "retiredWordTimingRows": [
+        5,
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-34.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0614_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0614_01/vs_0614_01.mp3",
+      "license": null,
+      "vocalId": 1171,
+      "assetbundle": "vs_0614_01",
+      "audioSha256": "fa34d88d47905ea4a0c559653e60cb9569295f53257963bfe686e552de66ce61",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "retimedRows": [
+        5,
+        12
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-34.json",
+      "note": "本次积雪句前后的辅音都完整。两个来自不同逐字稿的片段依各自的实际音节测量，其余主唱按本次实装校时。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "0205aac6770c3a71929062ef2274cdd6d8e10d12",
+        "retiredWordTimingRows": [
+          5,
+          12
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "610571433",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "priorSections": [
+        [
+          0,
+          13,
+          177
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        5,
+        12
+      ],
+      "pairedPeaks": 62,
+      "note": "原生 QRC 对应段落的声母整体早于实际演唱，另两行 YRC 单独定位。 所列区段均按旧索引，另行复核的行以实测说明为准。"
     }
   ]
 }

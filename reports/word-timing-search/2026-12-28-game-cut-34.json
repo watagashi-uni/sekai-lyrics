@@ -1,0 +1,2103 @@
+{
+  "date": "2026-12-28",
+  "baseCommit": "0205aac6770c3a71929062ef2274cdd6d8e10d12",
+  "rowIndex": "zero_based",
+  "snapshot": "reports/word-timing-search/2026-12-28-game-cut-inventory.json",
+  "scope": "复核游戏逐字行内缺字、截断词和重叠声部。使用项目原稿和本地实装素材，不计为新查平台逐字接口。",
+  "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+  "songs": [
+    {
+      "musicId": 607,
+      "title": "回る空うさぎ",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=607 vocalId=1610 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0607_01",
+                "an_0607_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0607_01",
+              "title": "回る空うさぎ",
+              "artists": [
+                "巡音ルカ",
+                "花里みのり",
+                "日野森雫"
+              ],
+              "vocalId": 1610,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0607_01/se_0607_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "b8ed91752249d5334165089e455fc5f8e4eb2a23ec4ab6e945e1758a20ea86e5",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "按三处长元音实际位置分别标出，末段的两次问答不能合用同一个いや。上一句在约 110.65 秒已停下，下次开口在 113.26 秒附近。"
+            },
+            {
+              "id": "an_0607_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0607_01/an_0607_01.mp3",
+              "title": "回る空うさぎ",
+              "artists": [
+                "巡音ルカ"
+              ],
+              "vocalId": 1708,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "e376ad31e1a2b1e1d714d2e29070f0e7eb7f3f0f782ae762015cbf736c5bf934",
+              "duration": 135.523265,
+              "sampleRate": 44100,
+              "decodedFrames": 5976576,
+              "decision": "control_only",
+              "reason": "对照声部在 42.25、43.26 秒及 115.73 秒后给出与本次主唱相同的短词。尾声听到 117.02、117.48 秒及更晚的 121.25、121.5 秒两组元音，分开计时。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=607 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0607@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0607@a8047e38ab",
+              "title": "回る空うさぎ",
+              "artists": [
+                "巡音ルカ",
+                "花里みのり",
+                "日野森雫"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0607/sources.json",
+              "sha256": "508d869812baa79a51fb7e96958192c7eedc4246af07c6f51d7fd5faad9c4882",
+              "decision": "check_existing_word_ranges",
+              "reason": "按三处长元音实际位置分别标出，末段的两次问答不能合用同一个いや。上一句在约 110.65 秒已停下，下次开口在 113.26 秒附近。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=607 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_607"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_607",
+              "title": "回る空うさぎ",
+              "artists": [
+                "巡音ルカ",
+                "花里みのり",
+                "日野森雫"
+              ],
+              "vocalId": 1610,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Mawaru_Sora_Usagi?oldid=330538",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_607.json",
+              "sha256": "d08b4c2013f875fc5259f25a35e39817141c276e0683130419ee9966a255f581",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "游戏第 4、12、14 行标出单独的元音和最后的小段重复。各次入口和持续时长在当前混音上分别测量。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "661151993 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "661151993"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "661151993",
+              "title": "回る空うさぎ",
+              "artists": [
+                "MORE MORE JUMP！;巡音ルカ"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004DoPtx38IvbO",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/661151993/source.words.json",
+              "sha256": "a6fc1f5de60abd987d00ac0cdc86d52a2883597a852bfeb6f6eaf953f6a9bff8",
+              "vocalId": 1610,
+              "checkedRows": [
+                7,
+                12,
+                15,
+                16,
+                17
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "第 7 条直接写なら。第 15、17 条未独立记录应答，末音合并到了较长的前音中。游戏中各声部实唱为准。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "按三处长元音实际位置分别标出，末段的两次问答不能合用同一个いや。上一句在约 110.65 秒已停下，下次开口在 113.26 秒附近。",
+        "playbackRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "checkedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 15,
+          "wordTimedLines": 15,
+          "wordUnits": 158
+        },
+        "after": {
+          "playbackLines": 15,
+          "wordTimedLines": 15,
+          "wordUnits": 160
+        }
+      }
+    },
+    {
+      "musicId": 614,
+      "title": "スターナイトスノウ",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=614 vocalId=1171 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "vs_0614_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0614_01",
+              "title": "スターナイトスノウ",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1171,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0614_01/vs_0614_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "fa34d88d47905ea4a0c559653e60cb9569295f53257963bfe686e552de66ce61",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "本次积雪句前后的辅音都完整。两个来自不同逐字稿的片段依各自的实际音节测量，其余主唱按本次实装校时。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=614 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0614@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0614@a8047e38ab",
+              "title": "スターナイトスノウ",
+              "artists": [
+                "初音ミク"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0614/sources.json",
+              "sha256": "b241fd97875c59b80a49e33f0e91268d67eff22b6bf7322c0e1bac10e0b47e69",
+              "decision": "check_existing_word_ranges",
+              "reason": "本次积雪句前后的辅音都完整。两个来自不同逐字稿的片段依各自的实际音节测量，其余主唱按本次实装校时。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=614 vocaloid/full 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_614"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_614",
+              "title": "スターナイトスノウ",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1171,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Star_Night_Snow?oldid=278442",
+              "format": "项目分行 JSON",
+              "version": "vocaloid/full",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_614.json",
+              "sha256": "deeb6196f836372d3ddcdc1a22448632353c77ecf773924ee652d5796184f863",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "第 8 和 13 条都是完整句。本次所补是后段，不移用另一遍。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "610571433 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "610571433"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "610571433",
+              "title": "スターナイトスノウ",
+              "artists": [
+                "n-buna",
+                "Orangestar",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000ewCg62jHWsp",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/610571433/source.words.json",
+              "sha256": "cdac96163b23ef683ef9abca0c6ecc4f34372cecb5fa3f87dccff1455b209cce",
+              "vocalId": 1171,
+              "checkedRows": [
+                15,
+                41,
+                50,
+                51
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "第 50 和 51 条有同次的首尾，但现播放此处来自另一份 YRC。仅核对读法与对应段落，改动按实装起音。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "本次积雪句前后的辅音都完整。两个来自不同逐字稿的片段依各自的实际音节测量，其余主唱按本次实装校时。",
+        "playbackRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "checkedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 14,
+          "wordTimedLines": 14,
+          "wordUnits": 208
+        },
+        "after": {
+          "playbackLines": 14,
+          "wordTimedLines": 14,
+          "wordUnits": 201
+        }
+      }
+    },
+    {
+      "musicId": 615,
+      "title": "四角い地球を丸くする",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=615 vocalId=1172 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "vs_0615_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0615_01",
+              "title": "四角い地球を丸くする",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1172,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0615_01/vs_0615_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "e099b4530c9404d698965a72adb40449754452e99139bb1ebea8b3f94be95c31",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "游戏第一处 83.7 秒左右已经切入另一唱次，保留君の思うままでいい。后来约 121.1 秒进入的才是君の歩幅でいい。纠正旧稿前后同时列出两句的问题。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=615 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0615@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0615@a8047e38ab",
+              "title": "四角い地球を丸くする",
+              "artists": [
+                "初音ミク"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0615/sources.json",
+              "sha256": "f1b541925fc915bdbd28ac134a7eddb6a15800fefde973805ee3edfb38a314ce",
+              "decision": "check_existing_word_ranges",
+              "reason": "游戏第一处 83.7 秒左右已经切入另一唱次，保留君の思うままでいい。后来约 121.1 秒进入的才是君の歩幅でいい。纠正旧稿前后同时列出两句的问题。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=615 vocaloid/full 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_615"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_615",
+              "title": "四角い地球を丸くする",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1172,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Shikakui_Chikyuu_o_Maruku_Suru?oldid=302696",
+              "format": "项目分行 JSON",
+              "version": "vocaloid/full",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_615.json",
+              "sha256": "8b1609776dfe12c7856d077cdaae714932d7a84e8b857b1eead73ce03424c826",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "原稿两处均写歩幅，第 16 条须按实际换接后的唱词修正。第 24 条唱的是歩幅，保留。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "610571404 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "610571404"
+              ]
+            },
+            {
+              "query": "212665045 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "212665045"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "610571404",
+              "title": "四角い地球を丸くする",
+              "artists": [
+                "西沢さんP",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0042vAj10sDwL8",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/610571404/source.words.json",
+              "sha256": "17e044956b6421403583c395cae7bb2b7c686a1e89afac21538f8be4fe8bec8b",
+              "vocalId": 1172,
+              "checkedRows": [
+                25,
+                42,
+                52
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "第 42 条的原生音序和短窗对齐证据表明第一处已经切到另一唱次。第 52 条听得到歩幅。按不同位置实测复核。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            },
+            {
+              "id": "212665045",
+              "title": "四角い地球を丸くする (把方方的地球变圆) (试听版)",
+              "artists": [
+                "初音未来",
+                "西沢さんP"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/003CVv7W3RL8Dp",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/212665045/source.words.json",
+              "sha256": "26359a7a035dfbd5f5cd5f2577df2e5ffec33d0da9977b057656d7fc9a70d11b",
+              "vocalId": 1172,
+              "checkedRows": [
+                28,
+                49,
+                61
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "两次歩幅之间另有一处思うまま。对应短句和实际换接顺序一致。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "游戏第一处 83.7 秒左右已经切入另一唱次，保留君の思うままでいい。后来约 121.1 秒进入的才是君の歩幅でいい。纠正旧稿前后同时列出两句的问题。",
+        "playbackRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "checkedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 26,
+          "wordTimedLines": 26,
+          "wordUnits": 338
+        },
+        "after": {
+          "playbackLines": 25,
+          "wordTimedLines": 25,
+          "wordUnits": 339
+        },
+        "restoredRows": [],
+        "rowIndexNote": "checkedRows 为修复前行号。playbackRows 和 restoredRows 为修复后行号。",
+        "removedPriorRows": [
+          17
+        ]
+      }
+    },
+    {
+      "musicId": 618,
+      "title": "Fondant Step",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=618 vocalId=1175 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "vs_0618_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0618_01",
+              "title": "Fondant Step",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1175,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0618_01/vs_0618_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "545cad9fd32bd5bc4d3859bf5774fcdf7ab0be1c23f558ab1e0b6f66dd4c9ced",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "剪口刚好落在不思議的首音内。前一行只有首字的前半，后一行从同一首字接入。合并为一句，保留实际游戏接下来的唱词。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=618 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0618@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0618@a8047e38ab",
+              "title": "Fondant Step",
+              "artists": [
+                "初音ミク"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0618/sources.json",
+              "sha256": "c431dfe2507b59598e21571e2de8084c7f179d8494fbf8e0f65e65ba7da8b017",
+              "decision": "check_existing_word_ranges",
+              "reason": "剪口刚好落在不思議的首音内。前一行只有首字的前半，后一行从同一首字接入。合并为一句，保留实际游戏接下来的唱词。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=618 vocaloid/full 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_618"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_618",
+              "title": "Fondant Step",
+              "artists": [
+                "初音ミク"
+              ],
+              "vocalId": 1175,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Fondant_Step?oldid=279152",
+              "format": "项目分行 JSON",
+              "version": "vocaloid/full",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_618.json",
+              "sha256": "db5bebee110d0ce70bdb57e8934a5b262000014be6c809c14de0d5d508b0b945",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "第 10 条从不思議接到軽やかに，游戏保留这一句。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "392238878 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "392238878"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "392238878",
+              "title": "Fondant Step",
+              "artists": [
+                "ヘブンズP",
+                "初音未来"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000WmoLX30B1qn",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/392238878/source.words.json",
+              "sha256": "69e1bc07c8582d9e33a22784dbd0f19a705646bb5c5118e8a3ae4cf3e2b23d09",
+              "vocalId": 1175,
+              "checkedRows": [
+                23,
+                50
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "原生两个唱次开头一致，后面分开。按实装拼接后的一句显示，保留原来 YRC 后段。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "剪口刚好落在不思議的首音内。前一行只有首字的前半，后一行从同一首字接入。合并为一句，保留实际游戏接下来的唱词。",
+        "playbackRows": [
+          10
+        ],
+        "checkedRows": [
+          10,
+          11
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 17,
+          "wordTimedLines": 17,
+          "wordUnits": 239
+        },
+        "after": {
+          "playbackLines": 16,
+          "wordTimedLines": 16,
+          "wordUnits": 238
+        },
+        "restoredRows": [],
+        "rowIndexNote": "checkedRows 为修复前行号。playbackRows 和 restoredRows 为修复后行号。",
+        "removedPriorRows": [
+          10
+        ]
+      }
+    },
+    {
+      "musicId": 619,
+      "title": "Connecting",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=619 vocalId=1176 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "vs_0619_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0619_01",
+              "title": "Connecting",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "vocalId": 1176,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0619_01/vs_0619_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "426bb5b9ae75e9a297ecb01814f0b0682d26edd194ac32c250f03ef3347ff41e",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "本句的言葉用特殊读法おくりもの，保持原游戏的汉字和注音，按一句中的完整实词共同高亮。"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=619 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0619@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0619@a8047e38ab",
+              "title": "Connecting",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0619/sources.json",
+              "sha256": "3c38bf26338429d4721ac05ae4d0b506997e8a8335714dc5ecae6fa213e17fe3",
+              "decision": "check_existing_word_ranges",
+              "reason": "本句的言葉用特殊读法おくりもの，保持原游戏的汉字和注音，按一句中的完整实词共同高亮。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=619 vocaloid/full 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_619"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_619",
+              "title": "Connecting",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "vocalId": 1176,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Connecting?oldid=326683",
+              "format": "项目分行 JSON",
+              "version": "vocaloid/full",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_619.json",
+              "sha256": "8901c5f9b677e648d2754ece39147ba1866934323f9e8af8f8e5d25163fea880",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "原稿正文写言葉，与歌手演唱的おくりもの共同表示同一实词。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "101158673 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "101158673"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "101158673",
+              "title": "Connecting",
+              "artists": [
+                "halyosy;初音未来;镜音铃;镜音连;KAITO;MEIKO (森晴义)"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004DubSa0Wus1U",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/101158673/source.words.json",
+              "sha256": "8c16acb1257b33f961cc569dbcbe8f128295f12e1b13349c9383d5caaa0810e8",
+              "vocalId": 1176,
+              "checkedRows": [
+                71
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "adopt_native_words",
+              "reason": "第 71 条直接用假名写末词，和独立稿、实装及现有注音一致。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "本句的言葉用特殊读法おくりもの，保持原游戏的汉字和注音，按一句中的完整实词共同高亮。",
+        "playbackRows": [
+          22
+        ],
+        "checkedRows": [
+          22
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 31,
+          "wordTimedLines": 31,
+          "wordUnits": 218
+        },
+        "after": {
+          "playbackLines": 31,
+          "wordTimedLines": 31,
+          "wordUnits": 219
+        }
+      }
+    },
+    {
+      "musicId": 621,
+      "title": "東京サマーセッション",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=621 vocalId=1698 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0621_01",
+                "vs_0621_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0621_01",
+              "title": "東京サマーセッション",
+              "artists": [
+                "MEIKO",
+                "花里みのり",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 1698,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0621_01/se_0621_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "c996f82b2d2a118dd37959b095790cdaa42039a51e5396d9a81e597ffc22a02a",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "怒、汗是对白的语气提示，游戏没有把提示念出。放回原始注记，播放文字和翻译只保留台词。四次已有同录音卡拉时间的英语应答保留。"
+            },
+            {
+              "id": "vs_0621_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0621_01/vs_0621_01.mp3",
+              "title": "東京サマーセッション",
+              "artists": [
+                "GUMI",
+                "flower"
+              ],
+              "vocalId": 1178,
+              "vocalType": "original_song",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "9ffdcf03f5e30bd82433acc2128744046651c70c4c9e21953cf46eef20213d87",
+              "duration": 142.027755,
+              "sampleRate": 44100,
+              "decodedFrames": 6263424,
+              "decision": "control_only",
+              "reason": "核对两句语尾声带。第一句 /ka/、第二句 /mo/ 之后均有停顿，接到下一角色的声音。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=621 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0621@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0621@a8047e38ab",
+              "title": "東京サマーセッション",
+              "artists": [
+                "MEIKO",
+                "花里みのり",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0621/sources.json",
+              "sha256": "c1c03de3c775c4651291b7f4e8f74a38572240066b2a8b92611d9e5be4fef369",
+              "decision": "check_existing_word_ranges",
+              "reason": "怒、汗是对白的语气提示，游戏没有把提示念出。放回原始注记，播放文字和翻译只保留台词。四次已有同录音卡拉时间的英语应答保留。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=621 sekai/full 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_621"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_621",
+              "title": "東京サマーセッション",
+              "artists": [
+                "MEIKO",
+                "花里みのり",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 1698,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Tokyo_Summer_Session?oldid=334669",
+              "format": "项目分行 JSON",
+              "version": "sekai/full",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_621.json",
+              "sha256": "ad51991b12ffc07caa622ba56dccf260052289d7bf9f397ad8faf1c96b096de8",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "原稿第 6、7 条在括号里标出情绪，与前后人物发声分开处理。第 18 条的怒字在正文中，不受影响。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "102896175 存档 QRC 行内缺字、词序与剪辑时间",
+              "status": "ok",
+              "candidateIds": [
+                "102896175"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "102896175",
+              "title": "東京サマーセッション",
+              "artists": [
+                "MEIKO",
+                "花里みのり",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "source_url": null,
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0621/evidence/selected/source.native-words.json",
+              "sha256": "c1689394b89bf841af618292194d7d6a680013eeab12a5a3c165823aa59be333",
+              "vocalId": 1698,
+              "checkedRows": [
+                11,
+                12,
+                13,
+                14,
+                30
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "第 11 至 14 条两次语尾都没有括号注记的读音。第 30 条怒是单独的实词，与这两处不同。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "怒、汗是对白的语气提示，游戏没有把提示念出。放回原始注记，播放文字和翻译只保留台词。四次已有同录音卡拉时间的英语应答保留。",
+        "playbackRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "checkedRows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 28,
+          "wordTimedLines": 28,
+          "wordUnits": 290
+        },
+        "after": {
+          "playbackLines": 28,
+          "wordTimedLines": 28,
+          "wordUnits": 285
+        }
+      }
+    },
+    {
+      "musicId": 623,
+      "title": "とうほう☆ワンダーランド",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=623 vocalId=1180 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "vs_0623_01",
+                "se_0623_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "vs_0623_01",
+              "title": "とうほう☆ワンダーランド",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "vocalId": 1180,
+              "vocalType": "original_song",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/vs_0623_01/vs_0623_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "dba5e14f6796afb3602a534a0b2dc66a9fc54c4d9f29070a86ffec20dcae46b2",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "开头长呼连读到停顿。賽銭箱前的两次ボ均有实际发声。按实装修正爆破叫声和最后的また，附加分唱的分句界保持一致。"
+            },
+            {
+              "id": "se_0623_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0623_01/se_0623_01.mp3",
+              "title": "とうほう☆ワンダーランド",
+              "artists": [
+                "初音ミク",
+                "KAITO",
+                "天馬司",
+                "鳳えむ",
+                "草薙寧々",
+                "神代類"
+              ],
+              "vocalId": 1617,
+              "vocalType": "sekai",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "39b985c189ec5e192e92c5e1e13dd87e71786fa04366cf7c074b7e994b240a9b",
+              "duration": 122.462041,
+              "sampleRate": 44100,
+              "decodedFrames": 5400576,
+              "decision": "control_only",
+              "reason": "在 1617 的 117.18 秒和主版本的 117.17 秒附近都辨出 /ta/。中段两处同读的词以当前混音量取，版本保留独立角色。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=623 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0623@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0623@a8047e38ab",
+              "title": "とうほう☆ワンダーランド",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0623/sources.json",
+              "sha256": "4e71bee18cdd43ba973aa8a7a4e37d6f2d6876e9e20699460fdb994dc2376809",
+              "decision": "check_existing_word_ranges",
+              "reason": "开头长呼连读到停顿。賽銭箱前的两次ボ均有实际发声。按实装修正爆破叫声和最后的また，附加分唱的分句界保持一致。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=623 vocaloid/game, sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_623"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_623",
+              "title": "とうほう☆ワンダーランド",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "vocalId": 1180,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Touhou%E2%98%86Wonderland?oldid=328809",
+              "format": "项目分行 JSON",
+              "version": "vocaloid/game, sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_623.json",
+              "sha256": "55b5f4b82a37ac34cf6ccde16a3f5784c24ede08e3fc417fef64c20a15c7da85",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "两份游戏稿的两次ボ相同。第 12 和 40 条的清浊音与原生稿不同，按演唱确认。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "575360388 存档 QRC 行内缺字、词序与剪辑时间",
+              "status": "ok",
+              "candidateIds": [
+                "575360388"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "575360388",
+              "title": "とうほう☆ワンダーランド",
+              "artists": [
+                "初音ミク",
+                "鏡音リン",
+                "鏡音レン",
+                "巡音ルカ",
+                "MEIKO",
+                "KAITO"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/000b2lpO3kg9L7",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/songs/0623/evidence/selected/source.native-words.json",
+              "sha256": "a7440c2136ba2587463645b0febeeb623d0b16c0929ea467d1ec16b199dd266f",
+              "vocalId": 1180,
+              "checkedRows": [
+                8,
+                18,
+                21,
+                22,
+                23,
+                123
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "第 18 条用长横线标长音。第 21 条使用ポ，沿用两份游戏稿都写的ボ，单独复核辅音时间。第 8、22、23、123 条支持爆破音和结尾的实唱写法。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "开头长呼连读到停顿。賽銭箱前的两次ボ均有实际发声。按实装修正爆破叫声和最后的また，附加分唱的分句界保持一致。",
+        "playbackRows": [
+          9,
+          11,
+          12,
+          40
+        ],
+        "checkedRows": [
+          9,
+          11,
+          12,
+          40
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 41,
+          "wordTimedLines": 41,
+          "wordUnits": 485
+        },
+        "after": {
+          "playbackLines": 41,
+          "wordTimedLines": 41,
+          "wordUnits": 483
+        }
+      }
+    },
+    {
+      "musicId": 635,
+      "title": "ありのままのストーリーを",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=635 vocalId=1659 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0635_01",
+                "an_0635_01",
+                "an_0635_02"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0635_01",
+              "title": "ありのままのストーリーを",
+              "artists": [
+                "花里みのり",
+                "KAITO",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 1659,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0635_01/se_0635_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "b60a1e41d3de236b479bf2919bbf959b64b4051200013bf6d3033f6edfe0f88d",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "三次独立的 Ah 以游戏实际起止补齐。末段最后一声ハイ在 98.49 秒附近收尾，后面只有伴奏和静音。完整稿两条后续句不在实装。本段的唱词是惑わす，未来读あす。"
+            },
+            {
+              "id": "an_0635_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0635_01/an_0635_01.mp3",
+              "title": "ありのままのストーリーを",
+              "artists": [
+                "花里みのり"
+              ],
+              "vocalId": 1683,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "6bd003a45c896ff3bd89f525e11044eab7b1ceb5122a840a8458e146cc473658",
+              "duration": 116.140408,
+              "sampleRate": 44100,
+              "decodedFrames": 5121792,
+              "decision": "control_only",
+              "reason": "1683 与主唱的 /ma/、/do/ 可核实。核对最后两段在其他人声中的实际发声，最终仍以本游戏文件的静音和伴奏为准。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            },
+            {
+              "id": "an_0635_02",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0635_02/an_0635_02.mp3",
+              "title": "ありのままのストーリーを",
+              "artists": [
+                "KAITO"
+              ],
+              "vocalId": 1828,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "50b809909d932eecbf58bd81ab0c1c950729445c74687fd81bcee467ae2c9407",
+              "duration": 117.995102,
+              "sampleRate": 44100,
+              "decodedFrames": 5203584,
+              "decision": "control_only",
+              "reason": "1683 与主唱的 /ma/、/do/ 可核实。核对最后两段在其他人声中的实际发声，最终仍以本游戏文件的静音和伴奏为准。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=635 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0635@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0635@a8047e38ab",
+              "title": "ありのままのストーリーを",
+              "artists": [
+                "花里みのり",
+                "KAITO",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0635/sources.json",
+              "sha256": "04bb0e003ebe09ca70cd04f785f044489358bfe9abf1e7fb0a446a1d0151c2f0",
+              "decision": "check_existing_word_ranges",
+              "reason": "三次独立的 Ah 以游戏实际起止补齐。末段最后一声ハイ在 98.49 秒附近收尾，后面只有伴奏和静音。完整稿两条后续句不在实装。本段的唱词是惑わす，未来读あす。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=635 sekai/full 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_635"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_635",
+              "title": "ありのままのストーリーを",
+              "artists": [
+                "花里みのり",
+                "KAITO",
+                "桐谷遥",
+                "桃井愛莉",
+                "日野森雫"
+              ],
+              "vocalId": 1659,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Ari_no_Mama_no_Story_o?oldid=334918",
+              "format": "项目分行 JSON",
+              "version": "sekai/full",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_635.json",
+              "sha256": "0d76fc557faa32e342c781205af08499dadd77fc283262d5b1e4062e8b5881de",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "完整第 3、5、7 行保留实唱的元音与惑わす，原来第 19、20 条是完整版的后续段落。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "649508771 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "649508771"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "649508771",
+              "title": "ありのままのストーリーを (Our True Story)",
+              "artists": [
+                "MORE MORE JUMP！"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/0004MnbX0Slpqn",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/649508771/source.words.json",
+              "sha256": "b7aff98b1055ada7b8c47c9cebb4bf43659d2e4293fd665294023188a58341d0",
+              "vocalId": 1659,
+              "checkedRows": [
+                6,
+                8,
+                10,
+                20,
+                21,
+                28
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "第 10 条为迷わず，与本唱次听到的 /ma do wa su/ 不一致。第 20、21 条属于实装唱段之后的完整稿。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "三次独立的 Ah 以游戏实际起止补齐。末段最后一声ハイ在 98.49 秒附近收尾，后面只有伴奏和静音。完整稿两条后续句不在实装。本段的唱词是惑わす，未来读あす。",
+        "playbackRows": [
+          2,
+          3,
+          5,
+          7,
+          8,
+          18
+        ],
+        "checkedRows": [
+          2,
+          3,
+          5,
+          7,
+          8,
+          18,
+          19,
+          20
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 21,
+          "wordTimedLines": 21,
+          "wordUnits": 194
+        },
+        "after": {
+          "playbackLines": 19,
+          "wordTimedLines": 19,
+          "wordUnits": 181
+        },
+        "restoredRows": [],
+        "rowIndexNote": "checkedRows 为修复前行号。playbackRows 和 restoredRows 为修复后行号。",
+        "removedPriorRows": [
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "musicId": 642,
+      "title": "このまんまでいこう",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=642 vocalId=1762 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0642_01",
+                "an_0642_01"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0642_01",
+              "title": "このまんまでいこう",
+              "artists": [
+                "日野森志歩",
+                "巡音ルカ",
+                "星乃一歌",
+                "天馬咲希",
+                "望月穂波"
+              ],
+              "vocalId": 1762,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0642_01/se_0642_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "ed5440e98b84890c21a4891bce3c4eb7274a44f8c97f1e2361e5ad91553c2bb2",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "与前一句原先共用整段显示，实际只有一次どうせ。保持已核过的剪口首字，末句按实际元音拖长显示ろう。"
+            },
+            {
+              "id": "an_0642_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0642_01/an_0642_01.mp3",
+              "title": "このまんまでいこう",
+              "artists": [
+                "日野森志歩"
+              ],
+              "vocalId": 1799,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "eda4c981cf0be4d8f322c4825775da9dee112fb43ad416448710481ef847efcd",
+              "duration": 118.021224,
+              "sampleRate": 44100,
+              "decodedFrames": 5204736,
+              "decision": "control_only",
+              "reason": "1799 与主唱在约 82.4 秒处均进入 /ro/，约 83.57 秒已到下句。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=642 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0642@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0642@a8047e38ab",
+              "title": "このまんまでいこう",
+              "artists": [
+                "日野森志歩",
+                "巡音ルカ",
+                "星乃一歌",
+                "天馬咲希",
+                "望月穂波"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0642/sources.json",
+              "sha256": "5be9625e383569893ac667b045fd9b6d348e5ab7714f65aa08910d61e15570fb",
+              "decision": "check_existing_word_ranges",
+              "reason": "与前一句原先共用整段显示，实际只有一次どうせ。保持已核过的剪口首字，末句按实际元音拖长显示ろう。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=642 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_642"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_642",
+              "title": "このまんまでいこう",
+              "artists": [
+                "日野森志歩",
+                "巡音ルカ",
+                "星乃一歌",
+                "天馬咲希",
+                "望月穂波"
+              ],
+              "vocalId": 1762,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Kono_Manma_de_Ikou?oldid=330575",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_642.json",
+              "sha256": "e027ddb5f1fc722cf045e27cd95efaa2ea0916aa54becee512b2c9871a9c1dad",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "原分唱稿的句中助词与原生资料有差异。保留此前核对过的も，书面语尾用ろう。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "722525502 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "722525502"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "722525502",
+              "title": "このまんまでいこう",
+              "artists": [
+                "Leo/need"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/004ezD0T2N7lod",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/722525502/source.words.json",
+              "sha256": "677b12b426f1cfee987d0ec4f4607c65a527e6c255508d57b17e5ecbfb37c8e0",
+              "vocalId": 1762,
+              "checkedRows": [
+                18,
+                47
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "review_native_record",
+              "reason": "两处原生均以ろ收尾。当前同唱次是一个连贯的长音，没有第二次独立的う。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "与前一句原先共用整段显示，实际只有一次どうせ。保持已核过的剪口首字，末句按实际元音拖长显示ろう。",
+        "playbackRows": [
+          14,
+          15
+        ],
+        "checkedRows": [
+          14,
+          15
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 20,
+          "wordTimedLines": 20,
+          "wordUnits": 202
+        },
+        "after": {
+          "playbackLines": 20,
+          "wordTimedLines": 20,
+          "wordUnits": 201
+        }
+      }
+    },
+    {
+      "musicId": 646,
+      "title": "透明なパレット",
+      "wordTimingSearch": false,
+      "providers": {
+        "game": {
+          "queries": [
+            {
+              "query": "JP musicVocals musicId=646 vocalId=1652 定位实际唱段与行内漏字",
+              "status": "ok",
+              "candidateIds": [
+                "se_0646_01",
+                "an_0646_01",
+                "an_0646_02"
+              ],
+              "evidence": "reports/word-timing-search/2026-12-28-game-cut-inventory.json"
+            }
+          ],
+          "fetched": [
+            {
+              "id": "se_0646_01",
+              "title": "透明なパレット",
+              "artists": [
+                "望月穂波",
+                "鏡音リン",
+                "星乃一歌",
+                "天馬咲希",
+                "日野森志歩"
+              ],
+              "vocalId": 1652,
+              "vocalType": "sekai",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/se_0646_01/se_0646_01.mp3",
+              "access": "local_game_library",
+              "pulled": true,
+              "format": "MP3",
+              "hasLyricWordUnits": false,
+              "sha256": "0ed658cb8f184febcbfac7c1758228fbf9f750af31d4265b56eab6a0fbf34407",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+              "decision": "use_game_recording_for_word_alignment",
+              "reason": "语尾的しょ与书面う属同一持续音。末次副歌在实际游戏中唱最高のデザートを，按原生第 42 条和当前实装的元音恢复。"
+            },
+            {
+              "id": "an_0646_01",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0646_01/an_0646_01.mp3",
+              "title": "透明なパレット",
+              "artists": [
+                "望月穂波"
+              ],
+              "vocalId": 1797,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "3afcc2d107d599938cbf5cc411f5108bb778f2294e81557d2a96d34aaf340d38",
+              "duration": 120.006531,
+              "sampleRate": 44100,
+              "decodedFrames": 5292288,
+              "decision": "control_only",
+              "reason": "对照两个实装声部可核对长音后新句的 /sho/。末句名词前实唱 /o/，以本次人声位置为准。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            },
+            {
+              "id": "an_0646_02",
+              "source_url": "https://assets.unipjsk.com/ondemand/music/long/an_0646_02/an_0646_02.mp3",
+              "title": "透明なパレット",
+              "artists": [
+                "鏡音リン"
+              ],
+              "vocalId": 1798,
+              "vocalType": "another_vocal",
+              "format": "MP3",
+              "access": "local_game_library",
+              "pulled": true,
+              "hasLyricWordUnits": false,
+              "sha256": "5895353999b5b02d796e04271234cb6a0ec85786e85f1ac028d91444d0480434",
+              "duration": 120.006531,
+              "sampleRate": 44100,
+              "decodedFrames": 5292288,
+              "decision": "control_only",
+              "reason": "对照两个实装声部可核对长音后新句的 /sho/。末句名词前实唱 /o/，以本次人声位置为准。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectLyrics": {
+          "queries": [
+            {
+              "query": "musicId=646 当前播放文字、独立增强稿、译文与原引用来源对应关系",
+              "status": "ok",
+              "candidateIds": [
+                "0646@a8047e38ab"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "0646@a8047e38ab",
+              "title": "透明なパレット",
+              "artists": [
+                "望月穂波",
+                "鏡音リン",
+                "星乃一歌",
+                "天馬咲希",
+                "日野森志歩"
+              ],
+              "format": "项目 JSON、LRC 与增强 LRC",
+              "pulled": true,
+              "hasLyricWordUnits": true,
+              "source_url": "lyrics/0646/sources.json",
+              "sha256": "54bc0bfa2e2bba9c5c0c9b120aa18ddd981cd66535e6d78f0e28fa27e9e78e5a",
+              "decision": "check_existing_word_ranges",
+              "reason": "语尾的しょ与书面う属同一持续音。末次副歌在实际游戏中唱最高のデザートを，按原生第 42 条和当前实装的元音恢复。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "projectArchive": {
+          "queries": [
+            {
+              "query": "musicId=646 sekai/game 演唱版本及行内文字",
+              "status": "ok",
+              "candidateIds": [
+                "music_646"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "music_646",
+              "title": "透明なパレット",
+              "artists": [
+                "望月穂波",
+                "鏡音リン",
+                "星乃一歌",
+                "天馬咲希",
+                "日野森志歩"
+              ],
+              "vocalId": 1652,
+              "provider": "Sekaipedia",
+              "source_url": "https://www.sekaipedia.org/wiki/Toumei_na_Palette?oldid=330776",
+              "format": "项目分行 JSON",
+              "version": "sekai/game",
+              "rawEvidence": "alignment-archive/round3/stage/song-lyrics-v3/lyrics/music_646.json",
+              "sha256": "a18ade0dc5855ac13c9f2647c4424a50d545ddec0cd5f5534dc80c5e1070bb39",
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "hasLyricWordUnits": false,
+              "decision": "check_project_variant",
+              "reason": "第 12 句虽然书面写でしょう，实际末音只起一次。第 21 句组合稿的に和实装及原有罗马音不同。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ]
+        },
+        "qqArchive": {
+          "queries": [
+            {
+              "query": "659875223 既有 QRC 存档 复核本次游戏剪辑的唱词及字界",
+              "status": "ok",
+              "candidateIds": [
+                "659875223"
+              ]
+            }
+          ],
+          "fetched": [
+            {
+              "id": "659875223",
+              "title": "透明なパレット",
+              "artists": [
+                "Leo/need"
+              ],
+              "source_url": "https://y.qq.com/n/ryqq/songDetail/001Oa3FN1sycAD",
+              "format": "QRC",
+              "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/659875223/source.words.json",
+              "sha256": "2b7f55491c5795f141b21c2a769fa70e873d2ddb4543e532cccced44bb058db5",
+              "vocalId": 1652,
+              "checkedRows": [
+                15,
+                24,
+                42
+              ],
+              "hasLyricWordUnits": true,
+              "pulled": true,
+              "fetchedFromArchive": true,
+              "decision": "adopt_native_words",
+              "reason": "第 15 条为短写でしょ。第 24 和 42 条都写の，末次剪辑实际采用第 42 条的后一组逐字，助词在 165937 至 166449 毫秒。",
+              "evidence": "reports/evidence/2026-12-28-game-cut-34.json"
+            }
+          ],
+          "reviewedSavedRecords": []
+        }
+      },
+      "audioReview": {
+        "decision": "use_game_recording_for_word_alignment",
+        "reason": "语尾的しょ与书面う属同一持续音。末次副歌在实际游戏中唱最高のデザートを，按原生第 42 条和当前实装的元音恢复。",
+        "playbackRows": [
+          11,
+          12,
+          21
+        ],
+        "checkedRows": [
+          11,
+          12,
+          21
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-34.json",
+        "before": {
+          "playbackLines": 22,
+          "wordTimedLines": 22,
+          "wordUnits": 224
+        },
+        "after": {
+          "playbackLines": 22,
+          "wordTimedLines": 22,
+          "wordUnits": 224
+        }
+      }
+    }
+  ]
+}
