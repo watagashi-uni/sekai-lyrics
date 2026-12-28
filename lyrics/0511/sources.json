@@ -428,10 +428,18 @@
       "assetbundle": null,
       "selectedJobId": "0511-1513-sekai",
       "rows": [
+        12
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "previousPlaybackRows": [
         12,
         14
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "retiredWordTimingRows": [
+        14
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-31.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（剪口保留及同源缺词）",
@@ -447,6 +455,105 @@
       "wordUnits": 1,
       "note": "剪口前半来自原生 QRC 第二遍和后半来自末遍。第一字「散」是第二遍实际保留的剪口片段，原始游戏归档单独保存了该字及真实剪切端点。",
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0494-0788-retained-phrases.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0511_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0511_01/se_0511_01.mp3",
+      "license": null,
+      "vocalId": 1513,
+      "assetbundle": "se_0511_01",
+      "audioSha256": "b537b7dbcaeffa7da9bd31c584b2bc71cb15a01e74bfbeaeaca66bd601b52b28",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "retimedRows": [
+        14
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-31.json",
+      "note": "开头两字共用一次实际拖长的元音。按实装分开同区间里的两句，保留同词的其他歌手在同一时间轴。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "f3000e008dc4aef8399cae7250b7b2ca4db607c0",
+        "retiredWordTimingRows": [
+          14
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "583032501",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "priorSections": [
+        [
+          0,
+          17,
+          212
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        14
+      ],
+      "pairedPeaks": 152,
+      "note": "两段分别可以核实开头与句末的读音，偏差相近。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0511-cut-31",
+      "playbackRows": [
+        14
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "date": "2026-12-28",
+      "note": "合并开口长音，独立稿同步本唱次。"
     }
   ]
 }

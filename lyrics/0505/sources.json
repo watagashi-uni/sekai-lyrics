@@ -113,6 +113,13 @@
       "selectedJobId": "0505-1514-sekai",
       "rows": [
         13,
+        16,
+        23,
+        28
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "previousPlaybackRows": [
+        13,
         14,
         16,
         17,
@@ -121,7 +128,14 @@
         27,
         28
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "retiredWordTimingRows": [
+        14,
+        17,
+        18,
+        27
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-31.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（补齐）",
@@ -134,11 +148,19 @@
       "assetbundle": null,
       "selectedJobId": "0505-1514-sekai",
       "rows": [
-        24,
         26
       ],
       "note": "按同一默认游戏录音的相邻逐字行核对原生来源，保留分句、剪辑及歌词显示差异中可对应的完整原生单元。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-split-formatting.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-split-formatting.json",
+      "previousPlaybackRows": [
+        24,
+        26
+      ],
+      "retiredWordTimingRows": [
+        24
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-31.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -172,6 +194,168 @@
       "wordUnits": 5,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0505-distinct-vocal-callouts.json",
       "note": "五个单独出现并着色的短词组各沿用一个原始字幕单元。视频与默认游戏录音逐窗匹配，沿用现有词形、翻译和分唱，各版本共享。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0505_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0505_01/se_0505_01.mp3",
+      "license": null,
+      "vocalId": 1514,
+      "assetbundle": "se_0505_01",
+      "audioSha256": "cdf2f9ef6733f657c5142eb3dadf81b501297b6e366ec7e2305362d6be5f3187",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "retimedRows": [
+        14,
+        17,
+        18,
+        24,
+        27
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-31.json",
+      "note": "按游戏剪辑保留五处已有的分唱插话时刻，单独核对笑声、欢呼和英语应答。两段主唱在原生稿上分别后移 228 和 279 毫秒。独立稿旧 83.59 至 86 秒的完整唱词在游戏为间奏杂声，约 86.33 秒才进入下一句。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "f3000e008dc4aef8399cae7250b7b2ca4db607c0",
+        "retiredWordTimingRows": [
+          14,
+          17,
+          18,
+          24,
+          27
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "586642154",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15,
+        19,
+        20,
+        21,
+        22,
+        25
+      ],
+      "priorSections": [
+        [
+          0,
+          18,
+          228
+        ],
+        [
+          19,
+          28,
+          279
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        13,
+        14,
+        16,
+        17,
+        18,
+        23,
+        24,
+        26,
+        27,
+        28
+      ],
+      "pairedPeaks": 143,
+      "note": "两段主唱分开测量，另有五处按原游戏声部切换记录保留插话。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0505-cut-31",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "date": "2026-12-28",
+      "note": "按实装保留不同角色各自的插话。仅出现在独立稿的两条剪掉的文字在变更证据保留。"
     }
   ]
 }

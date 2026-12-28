@@ -102,12 +102,43 @@
         14,
         15,
         16,
+        17
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
         17,
         18
       ],
-      "wordUnits": 76,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 76,
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-31.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-31.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（同录音保留唱词）",
@@ -122,16 +153,78 @@
         9,
         10,
         11,
+        12,
         13,
         14,
         15,
         16,
-        17,
-        18
+        17
       ],
       "wordUnits": 11,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0521-0774-retained-lexical-units.json",
-      "note": "原唱 MEIKO 官方发行与游戏可玩版两侧波形相符。恢复已保留的原生首字。早一遍「レゾナンス」的末字落在实际剪走的区域，另一遍末字继续使用其自己的原生单位。"
+      "note": "原唱 MEIKO 官方发行与游戏可玩版两侧波形相符。恢复已保留的原生首字。早一遍「レゾナンス」的末字落在实际剪走的区域，另一遍末字继续使用其自己的原生单位。",
+      "priorRowMapping": {
+        "rows": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-31.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "逐字文字范围复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0523_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0523_01/vs_0523_01.mp3",
+      "license": null,
+      "vocalId": 1080,
+      "assetbundle": "vs_0523_01",
+      "audioSha256": "0bbd5ba2897b0bbea5d8233ac87b43b9ee138fb11f89912405ee5455a87fb656",
+      "date": "2026-12-28",
+      "playbackRows": [
+        11
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-31.json",
+      "note": "两处完整录音里的词序不同，游戏只保留一行。将剪口后一行唯一保留的末字接回上行，保留实际时点和原本的译文。 所有时间均来自这些行既有的来源。录音只作校对。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        12
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          12
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+        "reason": "两处完整录音里的词序不同，游戏只保留一行。将剪口后一行唯一保留的末字接回上行，保留实际时点和原本的译文。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "f3000e008dc4aef8399cae7250b7b2ca4db607c0",
+        "retiredWordTimingRows": [
+          12
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0523-cut-31",
+      "playbackRows": [
+        11
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "date": "2026-12-28",
+      "note": "沿用当前双语及游戏前半句人称，把后半末字放回对应位置。"
     }
   ]
 }

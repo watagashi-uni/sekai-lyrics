@@ -114,13 +114,37 @@
         4,
         5,
         7,
+        17
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
+      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。",
+      "previousPlaybackRows": [
+        0,
+        4,
+        5,
+        7,
         8,
         9,
         11
       ],
-      "wordUnits": 64,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-publisher-audio.json",
-      "note": "依据正式同版录音、独立声学剪辑映射和存档 QRC 原生时刻。受当前行界约束，只补有证据的完整原生单元或原映射保留的真实剪辑片段。"
+      "previousWordUnits": 64,
+      "retiredWordTimingRows": [
+        8,
+        9
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-31.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          4,
+          5,
+          7,
+          11
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-31.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（同录音保留唱词）",
@@ -134,11 +158,20 @@
       "rows": [
         0,
         4,
-        11
+        17
       ],
       "wordUnits": 7,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0521-0774-retained-lexical-units.json",
-      "note": "ツミキ／初音ミク发行与可玩版前后分段匹配。恢复明确保留的原生句尾。「踊れない」早一遍的最后两个字位于实装剪口之后，留在复核记录。"
+      "note": "ツミキ／初音ミク发行与可玩版前后分段匹配。恢复明确保留的原生句尾。「踊れない」早一遍的最后两个字位于实装剪口之后，留在复核记录。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          4,
+          11
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-31.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "歌词文字、逐字与罗马音复核",
@@ -149,6 +182,148 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "evidence": "reports/word-timing-search/2026-12-01-romaji-2.json",
       "note": "2026-12-01 删除「誰もロックンロールスター…」一行，其「な」「い」两个原生单元归还上一行「踊れない？」。第 8 行之后的行号减 1，本文件此前条目里的 playbackRows 按旧行号。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0529_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0529_01/vs_0529_01.mp3",
+      "license": null,
+      "vocalId": 1086,
+      "assetbundle": "vs_0529_01",
+      "audioSha256": "c10b75e0846b62fdb7fc41537f13598c498bfb109f533076f3a4d003959c0233",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "retimedRows": [
+        8,
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-31.json",
+      "note": "间奏四轮问答各两句，恢复漏列的三轮及第一轮的实际拼写。以频谱中八次独立进入、间隔和每条原生词点定位，复核前后主唱的起点。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "previousTimingScope": {
+        "previousCommit": "f3000e008dc4aef8399cae7250b7b2ca4db607c0",
+        "retiredWordTimingRows": [
+          8,
+          9
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "423564262",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "playbackRows": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "note": "原生第 33 至 40 条分别用于实装对应唱次的长短和分词核对。每一轮结合游戏人声单独定位。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0529-cut-31",
+      "playbackRows": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "date": "2026-12-28",
+      "note": "恢复各次英文分词和实际轮数，沿用实装双语底稿的英文。"
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "423564262",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-31.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "priorSections": [
+        [
+          0,
+          17,
+          -249
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        8,
+        9
+      ],
+      "pairedPeaks": 50,
+      "note": "主歌和结尾按游戏混音纠正。中段八条各自核定。 所列区段均按旧索引，另行复核的行以实测说明为准。"
     }
   ]
 }
