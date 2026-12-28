@@ -144,12 +144,20 @@
       "sourceFormat": "QRC",
       "gameVocalId": 1855,
       "playbackRows": [
+        3
+      ],
+      "evidence": "reports/word-timing-search/2026-11-27-native-high-remaining-recordings.json",
+      "note": "沿用现有同录音 QRC，字形差异只取相同单位，剪辑处仅采用原文件中实际剩余的已定位单元。",
+      "previousPlaybackRows": [
         3,
         13
       ],
-      "wordUnits": 9,
-      "evidence": "reports/word-timing-search/2026-11-27-native-high-remaining-recordings.json",
-      "note": "沿用现有同录音 QRC，字形差异只取相同单位，剪辑处仅采用原文件中实际剩余的已定位单元。"
+      "previousWordUnits": 9,
+      "retiredWordTimingRows": [
+        13
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-37.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字校对",
@@ -224,7 +232,7 @@
       "note": "QQ 原生行 37 的原句及词尾在两版实装重新接入对应录音之前结束，退役完整版残留字幕。相邻唱句、译文及各演唱版本分唱继续对齐同一游戏轴。"
     },
     {
-      "usage": "歌词分唱",
+      "usage": "历史歌词分唱",
       "provider": "Sekaipedia",
       "recordId": "rev:354533",
       "url": "https://www.sekaipedia.org/wiki/Heredity?oldid=354533",
@@ -232,10 +240,64 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "vocalId": 2077,
       "evidence": "reports/singer-search/sekaipedia-2026-12-01.json",
+      "playbackRows": [],
+      "note": "游戏版分页漏了此句，取完整版（Sekaipedia lyrics-3／MoeSekai sekai full）。",
+      "priorRowMapping": {
+        "rows": [
+          13
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-37.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      },
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-37.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0811_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0811_01/vs_0811_01.mp3",
+      "license": null,
+      "vocalId": 1855,
+      "assetbundle": "vs_0811_01",
+      "audioSha256": "675ba728ac1950182fed0567bdad916b7957516e28da89542698bd281ed570c4",
+      "date": "2026-12-28",
       "playbackRows": [
+        12
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-37.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-37.json",
+      "note": "实装由日進月歩切往氾濫。之前在更早剪段留下的 74 毫秒候选仍位于前句尾音内。两套实装均没有独立唱出这条引语，移回原文记录。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
         13
       ],
-      "note": "游戏版分页漏了此句，取完整版（Sekaipedia lyrics-3／MoeSekai sekai full）。"
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          13
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-37.json",
+        "reason": "实装由日進月歩切往氾濫。之前在更早剪段留下的 74 毫秒候选仍位于前句尾音内。两套实装均没有独立唱出这条引语，移回原文记录。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "912899cefe0583d8a3291fc9440e5d97257731a3",
+        "retiredWordTimingRows": [
+          13
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0811-cut-37",
+      "playbackRows": [
+        12,
+        13
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-37.json",
+      "date": "2026-12-28",
+      "note": "两套演唱共用同一剪口。原来第 14 行氾濫的时刻和角色不变，后续顺序重排。"
     }
   ]
 }

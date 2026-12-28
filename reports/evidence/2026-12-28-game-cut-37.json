@@ -1,0 +1,3699 @@
+{
+  "date": "2026-12-28",
+  "baseCommit": "912899cefe0583d8a3291fc9440e5d97257731a3",
+  "rowIndex": "zero_based",
+  "snapshot": "reports/word-timing-search/2026-12-28-game-cut-inventory.json",
+  "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-37.json",
+  "timeOrigin": "selected_game_recording_start_including_pre_roll",
+  "scope": "逐一核对未亮范围与实际发声。音频测点为毫秒精度的声学估计，尽量保留可验证的原生时间和原始空隙。多音连读不能可靠拆开时合为一个单元。同歌词的不同歌手共用时间。",
+  "unitColumns": [
+    "fromUtf16",
+    "toUtf16",
+    "startMs",
+    "endMs"
+  ],
+  "method": "以游戏混音、中置与侧向人声估计、频谱和音素识别作交叉检查。每一遍按该处原声独立定位。声学记录只列出部分置信度达到 0.4 的无提示峰，可能有误识别。其时间包含变速还原及原始游戏偏移，只辅助定位。词点按实际录音复核，未用平均切分。",
+  "peakColumns": [
+    "phoneOrLetter",
+    "ms"
+  ],
+  "songs": [
+    {
+      "musicId": 796,
+      "title": "ジグソーパズル",
+      "vocalId": 1353,
+      "assetbundle": "vs_0796_01",
+      "inputSha256": "11c7f5cef78bd47d19180ba4715d895da147147551b1d1a185256e0361e00e15",
+      "previousHashes": {
+        "lyrics.json": "66edb0a78b23780d562cfd1399b50d6333a5ba353cf4893c38f6136a84e8e252",
+        "game.lrc": "8535423b82865a10c7e6ce70a994887467414f83f9ae9e931c41dbc4640aea30",
+        "game.enhanced.lrc": "4be1f9c95498991d8096a9bee7fe8dbd7f24bb26fc82969d96a1f0eb8badc8b6",
+        "game.zh-CN.lrc": "5d2877392472a1cc01f4bb4a26de3c67733130ba7a730e1035846191d4bce3b5",
+        "game.bilingual.json": "d37b8a4a185252270b5fd8b6012addcab7badac2db6a4db8127b21a701a3e211",
+        "sources.json": "66b413fca1718ee3f86b11a6bf4af947cd5b6a05cbc4c88eb3f614dbabb1c167"
+      },
+      "productHashes": {
+        "lyrics.json": "57bafed26407eacda4375201413eaa338e6b2e2a8d113530b43a6be26debdd37",
+        "game.lrc": "8535423b82865a10c7e6ce70a994887467414f83f9ae9e931c41dbc4640aea30",
+        "game.enhanced.lrc": "ce356fca7b3fd46d3544a6e9f807c6508fa72444183b39e078b68f904138117a",
+        "game.zh-CN.lrc": "5d2877392472a1cc01f4bb4a26de3c67733130ba7a730e1035846191d4bce3b5",
+        "game.bilingual.json": "4c47466e33b63556ae448b9d64bd70ab68ac03bd3f448c8f6524270aec0d4164",
+        "sources.json": "92e8e0516e1e1f85c415c62cda3d092afbea37058f4d7dd8fd1e3d00c1906196"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 1,
+          "provider": "作者发布原曲 MV",
+          "recordId": "ta9zslmSRqg",
+          "rows": [
+            18,
+            31,
+            36
+          ],
+          "mapping": "listed"
+        },
+        {
+          "sourceIndex": 4,
+          "provider": "酷狗音乐",
+          "recordId": "301359758",
+          "rows": [
+            35
+          ],
+          "mapping": "listed"
+        },
+        {
+          "sourceIndex": 5,
+          "provider": "酷狗音乐",
+          "recordId": "301359758",
+          "rows": [
+            18,
+            31,
+            36
+          ],
+          "mapping": "listed"
+        },
+        {
+          "sourceIndex": 9,
+          "provider": "作者发布原曲 MV ＋ 游戏实装音频",
+          "recordId": "sm34214810",
+          "rows": [
+            18,
+            31,
+            36
+          ],
+          "mapping": "listed"
+        }
+      ],
+      "review": "三次标题呼声中第一、末次的长音和前一假名连读，分别保留到该次实唱实际回落。中间有跨唱次拼接，后段只能稳定定位一个持续音群。最后快唱的助词用游戏实测的短音定位。",
+      "before": {
+        "playbackLines": 37,
+        "wordTimedLines": 37,
+        "wordUnits": 334
+      },
+      "after": {
+        "playbackLines": 37,
+        "wordTimedLines": 37,
+        "wordUnits": 336
+      },
+      "rows": [
+        {
+          "row": 18,
+          "decision": "acoustic",
+          "reason": "本次在 66.208434 秒进入。ソ与长音符号连用一个持续元音，实际到约 69.515 秒回落。沿用独立复核过的前三个入口。",
+          "textSha256": "b1f877cecb985a16114cc07a0bc023d221c46157b190756d908c6967d2f2d621",
+          "previousDisplay": [
+            66.208434,
+            69.944
+          ],
+          "displaySeconds": [
+            66.208434,
+            69.515
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              66208,
+              66503
+            ],
+            [
+              1,
+              2,
+              66503,
+              66820
+            ],
+            [
+              2,
+              3,
+              66820,
+              67132
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              66208,
+              66503
+            ],
+            [
+              1,
+              2,
+              66503,
+              66820
+            ],
+            [
+              2,
+              4,
+              66820,
+              69515
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              2,
+              3,
+              66820,
+              67132
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              2,
+              4,
+              66820,
+              69515
+            ]
+          ],
+          "previousRanges": [
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "row": 31,
+          "decision": "acoustic",
+          "reason": "105.287 秒处已有ジ，至 105.597 秒附近短停。另一唱次从约 105.625 秒的剪口接入，105.627 秒有明显突起，之后是延长且音色有变化的音群。后段至约 108.46 秒转入效果尾声，边界为估计，不把其他唱次的原生时长照搬。",
+          "textSha256": "b1f877cecb985a16114cc07a0bc023d221c46157b190756d908c6967d2f2d621",
+          "previousDisplay": [
+            105.287,
+            108.48
+          ],
+          "displaySeconds": [
+            105.287,
+            108.463
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              105287,
+              105597
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              105287,
+              105597
+            ],
+            [
+              1,
+              4,
+              105625,
+              108463
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              1,
+              4,
+              105625,
+              108463
+            ]
+          ],
+          "previousRanges": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "row": 35,
+          "decision": "acoustic",
+          "reason": "120.53 秒起的グ之后在 120.69 秒附近另有短促变化，下一次辅音在约 120.94 秒。以当前游戏该音群和两侧保留单元约束轻声に。混音中辅音不清，此处为估计。",
+          "textSha256": "0fa6133d03ced0fe5e32683c788bede251a57825fcf6a48a9d7ee760b180fac8",
+          "previousDisplay": [
+            119.328,
+            121.955
+          ],
+          "displaySeconds": [
+            119.328,
+            121.955
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              119328,
+              119507
+            ],
+            [
+              1,
+              2,
+              119507,
+              119672
+            ],
+            [
+              2,
+              3,
+              119672,
+              119815
+            ],
+            [
+              3,
+              4,
+              119815,
+              120064
+            ],
+            [
+              4,
+              5,
+              120064,
+              120218
+            ],
+            [
+              5,
+              6,
+              120218,
+              120384
+            ],
+            [
+              6,
+              7,
+              120384,
+              120515
+            ],
+            [
+              7,
+              8,
+              120515,
+              120672
+            ],
+            [
+              9,
+              10,
+              120872,
+              121072
+            ],
+            [
+              10,
+              11,
+              121072,
+              121442
+            ],
+            [
+              11,
+              12,
+              121442,
+              121619
+            ],
+            [
+              12,
+              13,
+              121619,
+              121820
+            ],
+            [
+              13,
+              14,
+              121820,
+              121955
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              119328,
+              119507
+            ],
+            [
+              1,
+              2,
+              119507,
+              119672
+            ],
+            [
+              2,
+              3,
+              119672,
+              119815
+            ],
+            [
+              3,
+              4,
+              119815,
+              120064
+            ],
+            [
+              4,
+              5,
+              120064,
+              120218
+            ],
+            [
+              5,
+              6,
+              120218,
+              120384
+            ],
+            [
+              6,
+              7,
+              120384,
+              120515
+            ],
+            [
+              7,
+              8,
+              120515,
+              120672
+            ],
+            [
+              8,
+              9,
+              120676,
+              120865
+            ],
+            [
+              9,
+              10,
+              120872,
+              121072
+            ],
+            [
+              10,
+              11,
+              121072,
+              121442
+            ],
+            [
+              11,
+              12,
+              121442,
+              121619
+            ],
+            [
+              12,
+              13,
+              121619,
+              121820
+            ],
+            [
+              13,
+              14,
+              121820,
+              121955
+            ]
+          ],
+          "removedOrAdjusted": [],
+          "newOrAdjusted": [
+            [
+              8,
+              9,
+              120676,
+              120865
+            ]
+          ],
+          "previousRanges": [
+            [
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "row": 36,
+          "decision": "acoustic",
+          "reason": "本次在 121.986 秒进入。ソ与长音符号连用一个持续元音，实际到约 126.534 秒回落。沿用独立复核过的前三个入口。",
+          "textSha256": "b1f877cecb985a16114cc07a0bc023d221c46157b190756d908c6967d2f2d621",
+          "previousDisplay": [
+            121.986,
+            126.749
+          ],
+          "displaySeconds": [
+            121.986,
+            126.534
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              121986,
+              122324
+            ],
+            [
+              1,
+              2,
+              122324,
+              122482
+            ],
+            [
+              2,
+              3,
+              122482,
+              122661
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              121986,
+              122324
+            ],
+            [
+              1,
+              2,
+              122324,
+              122482
+            ],
+            [
+              2,
+              4,
+              122482,
+              126534
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              2,
+              3,
+              122482,
+              122661
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              2,
+              4,
+              122482,
+              126534
+            ]
+          ],
+          "previousRanges": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            104.217,
+            110.19
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "j",
+              105271
+            ],
+            [
+              "i",
+              105289
+            ],
+            [
+              "ch",
+              105615
+            ],
+            [
+              "a",
+              105650
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            104.44,
+            109.35
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.72,
+          "peaks": [
+            [
+              "i",
+              105291
+            ],
+            [
+              "a",
+              105651
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            111.006,
+            124.811
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "i",
+              119240
+            ],
+            [
+              "t",
+              119576
+            ],
+            [
+              "i",
+              119941
+            ],
+            [
+              "t",
+              120277
+            ],
+            [
+              "k",
+              120963
+            ],
+            [
+              "i",
+              120992
+            ],
+            [
+              "e",
+              121693
+            ],
+            [
+              "i",
+              122029
+            ],
+            [
+              "t",
+              122365
+            ],
+            [
+              "a",
+              122394
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            118.39,
+            128.459
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "i",
+              119255
+            ],
+            [
+              "a",
+              119599
+            ],
+            [
+              "i",
+              119943
+            ],
+            [
+              "t",
+              120270
+            ],
+            [
+              "o",
+              120304
+            ],
+            [
+              "i",
+              120992
+            ],
+            [
+              "a",
+              121354
+            ],
+            [
+              "d",
+              121663
+            ],
+            [
+              "e",
+              121698
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            65.27,
+            71.654
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "k",
+              66204
+            ],
+            [
+              "i",
+              66221
+            ],
+            [
+              "s",
+              66548
+            ],
+            [
+              "o",
+              66582
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            65.58,
+            70.46
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.67,
+          "peaks": [
+            [
+              "i",
+              66216
+            ],
+            [
+              "o",
+              66578
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            95.816,
+            111.566
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "ch",
+              105262
+            ],
+            [
+              "i",
+              105291
+            ],
+            [
+              "e",
+              106167
+            ],
+            [
+              "y",
+              107262
+            ],
+            [
+              "o",
+              107291
+            ]
+          ]
+        }
+      ],
+      "coverageBefore": {
+        "lineOnlyRows": 0,
+        "partialRows": 4,
+        "charactersOutsideUnits": 6,
+        "fullyCovered": false
+      },
+      "coverageAfter": {
+        "lineOnlyRows": 0,
+        "partialRows": 0,
+        "charactersOutsideUnits": 0,
+        "fullyCovered": true
+      },
+      "priorReviews": [],
+      "standaloneRows": [
+        {
+          "row": 18,
+          "originalJapaneseRows": [
+            18
+          ],
+          "originalTranslationRows": [
+            18
+          ],
+          "cue": "[01:06.208]",
+          "japaneseCue": "[01:06.208]",
+          "priorJapanese": [
+            "ジグソー"
+          ]
+        },
+        {
+          "row": 31,
+          "originalJapaneseRows": [
+            31
+          ],
+          "originalTranslationRows": [
+            31
+          ],
+          "cue": "[01:45.287]",
+          "japaneseCue": "[01:45.287]",
+          "priorJapanese": [
+            "ジグソー"
+          ]
+        },
+        {
+          "row": 35,
+          "originalJapaneseRows": [
+            35
+          ],
+          "originalTranslationRows": [
+            35
+          ],
+          "cue": "[01:59.328]",
+          "japaneseCue": "[01:59.328]",
+          "priorJapanese": [
+            "ジグザグジグザグに切り裂いて"
+          ]
+        },
+        {
+          "row": 36,
+          "originalJapaneseRows": [
+            36
+          ],
+          "originalTranslationRows": [
+            36
+          ],
+          "cue": "[02:01.986]",
+          "japaneseCue": "[02:01.986]",
+          "priorJapanese": [
+            "ジグソー"
+          ]
+        }
+      ],
+      "otherEvidence": [
+        {
+          "previousEvidence": [
+            "reports/word-timing-search/2026-11-27-native-0621-0693-0796-playable.json",
+            "reports/word-timing-search/2026-11-28-0796-line-clock-recheck.json",
+            "reports/word-timing-search/2026-11-28-0796-intraline-score-delay.json"
+          ]
+        },
+        {
+          "priorAudioChecks": [
+            "reports/evidence/0796-2026-11-21-krc-alignment.json",
+            "reports/evidence/0796-2026-11-21-krc-recheck.json"
+          ],
+          "observedMs": {
+            "firstVocalEnd": 69515,
+            "crossfadeSecondOnset": 105627,
+            "penultimateParticle": 120689,
+            "lastVocalEnd": 126534
+          },
+          "note": "采用前人声对照确定的三个起音。长音按各自实装频谱复核，不依前次时长。"
+        }
+      ]
+    },
+    {
+      "musicId": 804,
+      "title": "正解",
+      "vocalId": 2074,
+      "assetbundle": "se_0804_01",
+      "inputSha256": "5d8429a8de360ecfd35b86a588dbc6f9a77498b0da078292da30cf6f1c5caf94",
+      "previousHashes": {
+        "lyrics.json": "9ae394201fae2c030c6160d85816d7e89c9a8ab659fb69832030eceeafbba7a6",
+        "game.lrc": "d7150b3914b7527107ea754ff22d789349a7bd14cac436927a62a38b25237695",
+        "game.enhanced.lrc": "134bbe26fd3c0c843f5cf3feccec730aefd67907a28fe8edee063a8ef4435e95",
+        "game.zh-CN.lrc": "e92fe81c8d0369a19aeeca8c3e179f635a0d8798edd235a834200ced02586a62",
+        "game.bilingual.json": "89b5d253c296af3ed167eac4f1b70085473ae3730fb568f238622d657e3d0f66",
+        "sources.json": "db20451f0dd1ffab4f25a7a4e239606a1da0efe4ce5ed882c7adfbc5c4aaeb62"
+      },
+      "productHashes": {
+        "lyrics.json": "c54e0940d47d09d70b312abd0c5691bcf315e75223bb3568d0eda656da616439",
+        "game.lrc": "d7150b3914b7527107ea754ff22d789349a7bd14cac436927a62a38b25237695",
+        "game.enhanced.lrc": "4be62366b1102fb837be02a062f2034d7a1e87ee5278346d63680001ac6c3e78",
+        "game.zh-CN.lrc": "e92fe81c8d0369a19aeeca8c3e179f635a0d8798edd235a834200ced02586a62",
+        "game.bilingual.json": "27b79742b24a45dcf0625fb5758cbb542935a3132f6a002d93200b06cdc44f36",
+        "sources.json": "9721ed080dbfa7d2783b5d74629ace586202c9a3b44fa8648c0b327c3c6eea33"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "730104583",
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "actual_game_phrase_observation",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 8,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 13,
+          "provider": "YouTube · 雨良 Amala",
+          "recordId": "wpYrUuQgztk",
+          "rows": [
+            25
+          ],
+          "mapping": "listed"
+        }
+      ],
+      "review": "合唱原先用三次 MV 字框起点，屏幕最后没有再切字。保留三处已核实的入口，以实装侧声的两次收尾换音复核后面两声。",
+      "before": {
+        "playbackLines": 36,
+        "wordTimedLines": 36,
+        "wordUnits": 494
+      },
+      "after": {
+        "playbackLines": 36,
+        "wordTimedLines": 36,
+        "wordUnits": 496
+      },
+      "rows": [
+        {
+          "row": 25,
+          "decision": "acoustic",
+          "reason": "前两声在 90.18 和 90.73 秒附近各有短时回落。第三处之后侧声在约 91.21、91.64 秒有可辨的谐波转折，并于 92.03 秒进入下一句。末两处与主唱同拍，均为叠声估计。",
+          "textSha256": "92e0cdfc785fed48a652e0eb252441252b944c8f129137a4d7a1a5a2010aaed5",
+          "previousDisplay": [
+            89.54,
+            92.05
+          ],
+          "displaySeconds": [
+            89.54,
+            92.05
+          ],
+          "previousUnits": [
+            [
+              1,
+              5,
+              89837,
+              89837
+            ],
+            [
+              6,
+              10,
+              90254,
+              90254
+            ],
+            [
+              11,
+              15,
+              90795,
+              90795
+            ]
+          ],
+          "units": [
+            [
+              1,
+              5,
+              89837,
+              90184
+            ],
+            [
+              6,
+              10,
+              90254,
+              90730
+            ],
+            [
+              11,
+              15,
+              90795,
+              91206
+            ],
+            [
+              16,
+              18,
+              91208,
+              91625
+            ],
+            [
+              19,
+              21,
+              91625,
+              92028
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              1,
+              5,
+              89837,
+              89837
+            ],
+            [
+              6,
+              10,
+              90254,
+              90254
+            ],
+            [
+              11,
+              15,
+              90795,
+              90795
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              1,
+              5,
+              89837,
+              90184
+            ],
+            [
+              6,
+              10,
+              90254,
+              90730
+            ],
+            [
+              11,
+              15,
+              90795,
+              91206
+            ],
+            [
+              16,
+              18,
+              91208,
+              91625
+            ],
+            [
+              19,
+              21,
+              91625,
+              92028
+            ]
+          ],
+          "previousRanges": [
+            [
+              15,
+              22
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            85.934,
+            101.684
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "k",
+              89321
+            ],
+            [
+              "i",
+              92066
+            ],
+            [
+              "k",
+              92226
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            88.415,
+            94.76
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "i",
+              92049
+            ],
+            [
+              "k",
+              92220
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            88.415,
+            94.76
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "p",
+              92032
+            ],
+            [
+              "k",
+              92221
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.29,
+            92.26
+          ],
+          "model": "Wav2Vec2",
+          "voice": "dem",
+          "rate": 0.81,
+          "peaks": [
+            [
+              "|",
+              89486
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.29,
+            92.26
+          ],
+          "model": "Wav2Vec2",
+          "voice": "demside",
+          "rate": 0.76,
+          "peaks": [
+            [
+              "|",
+              89479
+            ],
+            [
+              "|",
+              90163
+            ],
+            [
+              "R",
+              92230
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.35,
+            92.41
+          ],
+          "model": "HuBERT",
+          "voice": "c1848",
+          "rate": 0.6,
+          "peaks": [
+            [
+              "e",
+              92045
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            89.35,
+            92.41
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.67,
+          "peaks": [
+            [
+              "k",
+              92224
+            ]
+          ]
+        }
+      ],
+      "coverageBefore": {
+        "lineOnlyRows": 0,
+        "partialRows": 1,
+        "charactersOutsideUnits": 4,
+        "fullyCovered": false
+      },
+      "coverageAfter": {
+        "lineOnlyRows": 0,
+        "partialRows": 0,
+        "charactersOutsideUnits": 0,
+        "fullyCovered": true
+      },
+      "priorReviews": [],
+      "standaloneRows": [
+        {
+          "row": 25,
+          "originalJapaneseRows": [
+            34
+          ],
+          "originalTranslationRows": [
+            23
+          ],
+          "cue": "[01:29.540]",
+          "japaneseCue": "[01:29.540]",
+          "priorJapanese": [
+            "(Woah woah woah oh oh)"
+          ]
+        }
+      ],
+      "otherEvidence": [
+        {
+          "secondaryRecordingCheck": {
+            "windows": [
+              [
+                89.0,
+                92.6
+              ]
+            ],
+            "points": [
+              89.14,
+              89.49,
+              89.84,
+              90.19,
+              90.54,
+              90.89,
+              91.24,
+              91.59,
+              91.94,
+              92.29
+            ],
+            "durationSeconds": 0.36,
+            "searchRadius": 0.85,
+            "bandsHz": [
+              400,
+              5500
+            ],
+            "data": {
+              "1848": {
+                "side": [
+                  [
+                    0,
+                    0.4142
+                  ],
+                  [
+                    0,
+                    0.5079
+                  ],
+                  [
+                    801,
+                    0.1454
+                  ],
+                  [
+                    0,
+                    0.1966
+                  ],
+                  [
+                    -253,
+                    -0.1753
+                  ],
+                  [
+                    1543,
+                    0.1562
+                  ],
+                  [
+                    -12538,
+                    -0.1584
+                  ],
+                  [
+                    -7531,
+                    0.1243
+                  ],
+                  [
+                    0,
+                    0.1762
+                  ],
+                  [
+                    0,
+                    0.1905
+                  ]
+                ],
+                "mid": [
+                  [
+                    0,
+                    0.3643
+                  ],
+                  [
+                    0,
+                    0.2617
+                  ],
+                  [
+                    13121,
+                    -0.1937
+                  ],
+                  [
+                    8356,
+                    0.1457
+                  ],
+                  [
+                    -237,
+                    0.1515
+                  ],
+                  [
+                    -3579,
+                    -0.2005
+                  ],
+                  [
+                    -10881,
+                    0.1698
+                  ],
+                  [
+                    -13326,
+                    -0.1429
+                  ],
+                  [
+                    7611,
+                    0.1391
+                  ],
+                  [
+                    1014,
+                    0.1589
+                  ]
+                ],
+                "defaultLag16k": 0
+              }
+            }
+          },
+          "method": "以所列辅助音源作同曲对照。每个中心窗取 0.36 秒，以 16 kHz 的中置及侧声道作相关。每项依次为样本差及相关系数，低相关处不采用其位移。missing 与 only 类测点仅是短时频谱相减和共通部分的估计。不同声部的词点仍按当前录音核对。"
+        },
+        {
+          "previousEvidence": [
+            "reports/word-timing-search/2026-11-27-native-high-word-overlays.json",
+            "reports/word-timing-search/2026-11-28-0804-game-breath.json"
+          ]
+        },
+        {
+          "sideVoiceFluxMs": [
+            89679,
+            90285,
+            90861,
+            91215,
+            91639,
+            92029
+          ],
+          "note": "主唱和呼声同时进行，前三个已有 MV 字框只显示起点，保留为视觉入口。末两处为实际音色转折附近的词界估计。"
+        }
+      ]
+    },
+    {
+      "musicId": 809,
+      "title": "敗走",
+      "vocalId": 1853,
+      "assetbundle": "vs_0809_01",
+      "inputSha256": "74ecc71fbf670436e6586abcbea2a5211e8dd751185b685c5c5b88a25884da93",
+      "previousHashes": {
+        "lyrics.json": "56e778258c5955426d946f805c478a3cbb713c8efaf35370ebf49f638f9fa033",
+        "game.lrc": "97b2f5999dcf9a6e0e889a5b88334ae9ab303c83a9f83f63b3cbf5e2dff544ed",
+        "game.enhanced.lrc": "0b38a326cc6a63727e0d092ddd52be22925af7a791600a8928e067faf16253cd",
+        "game.zh-CN.lrc": "6e5940e5604268c82d643177298b687a6d85e57d531538e5b5e86d3aa889faf8",
+        "game.bilingual.json": "8d4cea6669d485f0989bd2d139b00103bbd53ca2f788811e53cfd67dbed0dee2",
+        "sources.json": "0f4e4912a480360597a9d09297cc4079af18bfda310e2846303f50d62d726d51"
+      },
+      "productHashes": {
+        "lyrics.json": "b9ac5ba9c5af0abe42a1345d4db88f7675c0721e0245d7dfb6fec0e8fbec7f96",
+        "game.lrc": "9d217abf3d92a3f0dba39f3b25ca4c5b264e80a50e729fb6cff3c39fc939b971",
+        "game.enhanced.lrc": "5471f1b94b3db0ec75e2a2b8ade037e91d47498d80602444895daa9e78527793",
+        "game.zh-CN.lrc": "934a40de71bf784afba6076cd4d4b3c1d3deafb0d00f5bfb162cd0b691f85138",
+        "game.bilingual.json": "de1e9692c44a5686bcc2071b31988ee4c1a02014488da1bbf6519361ab342a0a",
+        "sources.json": "eb27b5236d1fab2502c22687b0d5cc51db01cf08ca64236840dbb16a851b25a4"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "423564257",
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 9,
+          "provider": "QQ音乐",
+          "recordId": "423564257",
+          "rows": [
+            9
+          ],
+          "mapping": "listed"
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "QQ音乐",
+          "recordId": "423564257",
+          "rows": [
+            9
+          ],
+          "mapping": "listed"
+        },
+        {
+          "sourceIndex": 11,
+          "provider": "QQ音乐",
+          "recordId": "423564257",
+          "rows": [
+            10
+          ],
+          "mapping": "listed"
+        }
+      ],
+      "review": "问句先后两个完整唱次在で处切接，实装只有一遍。裁点两边合并为同一假名，末尾すか按后段实唱保留。",
+      "before": {
+        "playbackLines": 16,
+        "wordTimedLines": 16,
+        "wordUnits": 182
+      },
+      "after": {
+        "playbackLines": 15,
+        "wordTimedLines": 15,
+        "wordUnits": 181
+      },
+      "rows": [
+        {
+          "row": 9,
+          "decision": "text_span",
+          "reason": "75.304 秒前后で字在同一持续音上衔接。接入约 76.38 秒的す与约 76.66 秒的か，末音约 77.29 秒回落。前行在今后有空格，换接后将位置对应至前行。",
+          "textSha256": "735e5963f293a691323925943ce36afd211ffc357ea64ce58f7caf748577be44",
+          "previousDisplay": [
+            71.201,
+            75.304
+          ],
+          "displaySeconds": [
+            71.250455,
+            77.299
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              71250,
+              72034
+            ],
+            [
+              2,
+              3,
+              72034,
+              72410
+            ],
+            [
+              3,
+              4,
+              72410,
+              72854
+            ],
+            [
+              4,
+              5,
+              72854,
+              73206
+            ],
+            [
+              5,
+              6,
+              73206,
+              73629
+            ],
+            [
+              6,
+              7,
+              73629,
+              74042
+            ],
+            [
+              7,
+              8,
+              74042,
+              74465
+            ],
+            [
+              8,
+              9,
+              74465,
+              74816
+            ],
+            [
+              9,
+              10,
+              74816,
+              75225
+            ],
+            [
+              10,
+              11,
+              75225,
+              75304
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              71250,
+              72034
+            ],
+            [
+              2,
+              3,
+              72034,
+              72410
+            ],
+            [
+              3,
+              4,
+              72410,
+              72854
+            ],
+            [
+              4,
+              5,
+              72854,
+              73206
+            ],
+            [
+              5,
+              6,
+              73206,
+              73629
+            ],
+            [
+              6,
+              7,
+              73629,
+              74042
+            ],
+            [
+              7,
+              8,
+              74042,
+              74465
+            ],
+            [
+              8,
+              9,
+              74465,
+              74816
+            ],
+            [
+              9,
+              10,
+              74816,
+              75225
+            ],
+            [
+              10,
+              11,
+              75225,
+              76379
+            ],
+            [
+              11,
+              12,
+              76379,
+              76659
+            ],
+            [
+              12,
+              13,
+              76659,
+              77030
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              10,
+              11,
+              75225,
+              75304
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              10,
+              11,
+              75225,
+              76379
+            ],
+            [
+              11,
+              12,
+              76379,
+              76659
+            ],
+            [
+              12,
+              13,
+              76659,
+              77030
+            ]
+          ],
+          "previousRanges": [
+            [
+              11,
+              14
+            ]
+          ],
+          "finalPlaybackRow": 9
+        },
+        {
+          "row": 10,
+          "decision": "omit_nonvocal_or_cut",
+          "reason": "保留的三个字已接回第 9 行。直到下一句只有一次完整问句，撤下重复的全句和译文。",
+          "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "previousDisplay": [
+            75.304,
+            77.507
+          ],
+          "displaySeconds": null,
+          "previousUnits": [
+            [
+              9,
+              10,
+              75304,
+              76379
+            ],
+            [
+              10,
+              11,
+              76379,
+              76659
+            ],
+            [
+              11,
+              12,
+              76659,
+              77030
+            ]
+          ],
+          "units": [],
+          "removedOrAdjusted": [
+            [
+              9,
+              10,
+              75304,
+              76379
+            ],
+            [
+              10,
+              11,
+              76379,
+              76659
+            ],
+            [
+              11,
+              12,
+              76659,
+              77030
+            ]
+          ],
+          "newOrAdjusted": [],
+          "previousText": "今勝てないと終わりですか？",
+          "newText": "",
+          "previousRanges": [
+            [
+              0,
+              9
+            ]
+          ],
+          "finalPlaybackRow": null,
+          "archivedRecord": {
+            "start": 75.304,
+            "end": 77.507,
+            "text": "今勝てないと終わりですか？",
+            "translation": "难道现在赢不了 一切就彻底结束了吗？",
+            "segments": [
+              {
+                "text": "今勝てないと終わりですか？",
+                "performerIds": [
+                  "歌唱者-26"
+                ]
+              }
+            ],
+            "performerIds": [],
+            "ruby": [
+              {
+                "from": 0,
+                "to": 1,
+                "reading": "いま"
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "reading": "か"
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "reading": "お"
+              }
+            ],
+            "romaji": "ima katenai to owari desu ka?",
+            "romajiSource": "sekaipedia",
+            "words": [
+              {
+                "start": 75.304,
+                "end": 76.379176,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "start": 76.379176,
+                "end": 76.658912,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "start": 76.658912,
+                "end": 77.029563,
+                "from": 11,
+                "to": 12
+              }
+            ]
+          },
+          "removedFromPlayback": true,
+          "previousTranslation": "难道现在赢不了 一切就彻底结束了吗？",
+          "translation": null
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            67.61,
+            83.36
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "e",
+              71420
+            ],
+            [
+              "a",
+              71800
+            ],
+            [
+              "k",
+              72165
+            ],
+            [
+              "a",
+              72194
+            ],
+            [
+              "t",
+              72559
+            ],
+            [
+              "e",
+              72574
+            ],
+            [
+              "n",
+              72953
+            ],
+            [
+              "o",
+              72983
+            ],
+            [
+              "i",
+              73406
+            ],
+            [
+              "m",
+              73771
+            ],
+            [
+              "o",
+              73800
+            ],
+            [
+              "a",
+              74559
+            ],
+            [
+              "r",
+              74924
+            ],
+            [
+              "i",
+              74939
+            ],
+            [
+              "u",
+              75362
+            ],
+            [
+              "r",
+              76238
+            ],
+            [
+              "a",
+              76282
+            ],
+            [
+              "sh",
+              76472
+            ],
+            [
+              "i",
+              76487
+            ],
+            [
+              "w",
+              76779
+            ],
+            [
+              "a",
+              76808
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            70.263,
+            78.445
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "m",
+              71760
+            ],
+            [
+              "a",
+              71791
+            ],
+            [
+              "k",
+              72150
+            ],
+            [
+              "a",
+              72181
+            ],
+            [
+              "t",
+              72555
+            ],
+            [
+              "e",
+              72571
+            ],
+            [
+              "n",
+              72961
+            ],
+            [
+              "a",
+              72992
+            ],
+            [
+              "i",
+              73398
+            ],
+            [
+              "k",
+              73756
+            ],
+            [
+              "o",
+              73788
+            ],
+            [
+              "a",
+              74583
+            ],
+            [
+              "r",
+              74926
+            ],
+            [
+              "i",
+              74942
+            ],
+            [
+              "e",
+              75379
+            ],
+            [
+              "sh",
+              76471
+            ],
+            [
+              "i",
+              76502
+            ],
+            [
+              "a",
+              76798
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            70.263,
+            78.445
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "e",
+              71403
+            ],
+            [
+              "a",
+              71799
+            ],
+            [
+              "k",
+              72160
+            ],
+            [
+              "a",
+              72195
+            ],
+            [
+              "t",
+              72556
+            ],
+            [
+              "e",
+              72573
+            ],
+            [
+              "e",
+              72797
+            ],
+            [
+              "n",
+              72951
+            ],
+            [
+              "a",
+              72986
+            ],
+            [
+              "i",
+              73416
+            ],
+            [
+              "m",
+              73760
+            ],
+            [
+              "o",
+              73794
+            ],
+            [
+              "w",
+              74517
+            ],
+            [
+              "a",
+              74551
+            ],
+            [
+              "r",
+              74929
+            ],
+            [
+              "i",
+              74947
+            ],
+            [
+              "u",
+              75359
+            ],
+            [
+              "r",
+              75944
+            ],
+            [
+              "s",
+              76477
+            ],
+            [
+              "u",
+              76495
+            ],
+            [
+              "g",
+              76770
+            ],
+            [
+              "a",
+              76804
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            70.93,
+            77.88
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.72,
+          "peaks": [
+            [
+              "a",
+              71796
+            ],
+            [
+              "k",
+              72156
+            ],
+            [
+              "a",
+              72185
+            ],
+            [
+              "t",
+              72545
+            ],
+            [
+              "e",
+              72573
+            ],
+            [
+              "n",
+              72962
+            ],
+            [
+              "a",
+              73005
+            ],
+            [
+              "i",
+              73409
+            ],
+            [
+              "o",
+              73783
+            ],
+            [
+              "r",
+              74921
+            ],
+            [
+              "i",
+              74949
+            ],
+            [
+              "sh",
+              76476
+            ],
+            [
+              "b",
+              76764
+            ],
+            [
+              "a",
+              76793
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            74.58,
+            77.49
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.55,
+          "peaks": [
+            [
+              "i",
+              76492
+            ],
+            [
+              "g",
+              76767
+            ]
+          ]
+        }
+      ],
+      "originalToFinalRows": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          14
+        ]
+      ],
+      "indexNote": "row 及旧来源行号按修复前。新补回行的 row 为空。实际播放顺序见 finalPlaybackRow。",
+      "coverageBefore": {
+        "lineOnlyRows": 0,
+        "partialRows": 2,
+        "charactersOutsideUnits": 11,
+        "fullyCovered": false
+      },
+      "coverageAfter": {
+        "lineOnlyRows": 0,
+        "partialRows": 0,
+        "charactersOutsideUnits": 0,
+        "fullyCovered": true
+      },
+      "priorReviews": [],
+      "archivedNonplayingRows": {
+        "10": {
+          "reason": "保留的三个字已接回第 9 行。直到下一句只有一次完整问句，撤下重复的全句和译文。",
+          "jp": 13,
+          "zh": 10,
+          "bi": 10,
+          "archivedBilingual": {
+            "id": "full-000038",
+            "order": 37,
+            "index": 37,
+            "start": 75.304,
+            "end": 77.507,
+            "japanese": "今勝てないと終わりですか？",
+            "zh-CN": "难道现在赢不了 一切就彻底结束了吗？",
+            "segments": [
+              {
+                "text": "今勝てないと終わりですか？",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "勝",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "てないと"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わりですか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": [],
+            "shared_interval": false,
+            "words": [
+              {
+                "start": 75.304,
+                "end": 76.379176,
+                "from": 9,
+                "to": 10
+              },
+              {
+                "start": 76.379176,
+                "end": 76.658912,
+                "from": 10,
+                "to": 11
+              },
+              {
+                "start": 76.658912,
+                "end": 77.029563,
+                "from": 11,
+                "to": 12
+              }
+            ]
+          }
+        }
+      },
+      "standaloneRows": [
+        {
+          "row": 9,
+          "originalJapaneseRows": [
+            12
+          ],
+          "originalTranslationRows": [
+            9
+          ],
+          "cue": "[01:11.250]",
+          "japaneseCue": "[01:11.250]",
+          "priorJapanese": [
+            "今 勝てないと終わりで"
+          ]
+        },
+        {
+          "row": 10,
+          "removedJapaneseRows": [
+            13
+          ],
+          "removedTranslationRows": [
+            10
+          ],
+          "priorJapanese": [
+            "ですか？"
+          ]
+        }
+      ],
+      "otherEvidence": [
+        {
+          "previousEvidence": [
+            "reports/word-timing-search/2026-11-27-native-high-residual-cues.json",
+            "reports/word-timing-search/2026-11-27-native-symbol-cues.json"
+          ]
+        }
+      ]
+    },
+    {
+      "musicId": 811,
+      "title": "ヘレディティ",
+      "vocalId": 1855,
+      "assetbundle": "vs_0811_01",
+      "inputSha256": "675ba728ac1950182fed0567bdad916b7957516e28da89542698bd281ed570c4",
+      "previousHashes": {
+        "lyrics.json": "17b15bc36350079ca9dc922e3b7b8ab0961a0b1531ab225c7e37d343dddfe923",
+        "game.lrc": "ab3ed7c7284ae76014c3142492bb636f6c26d3d0f9529c7d1251433b65fa99ff",
+        "game.enhanced.lrc": "a093f9042ef0fa5f7588cade671f554ea16a6ddb5f55c8e8129c66a1d26fddc6",
+        "game.zh-CN.lrc": "734c9b92b6e31740547446ad2a5058c9ce76befb73ece7b2a68f113dfc23b32d",
+        "game.bilingual.json": "187b195d0e4d9db2810090862a35d7684ad9ca1aa8240c7a877c4eb9459c4cc7",
+        "sources.json": "969e29041f3951bbcc0738e162af7540dd7fb383f4d7be44bb4c4b3867b68753"
+      },
+      "productHashes": {
+        "lyrics.json": "bc588b31ccac41abd69c761b6e30844575af56e267f133a8f34c9a7698c87b40",
+        "game.lrc": "e209c6bb20e760525e2d4e5c6157c768aeb9af89019b9cdcd82c87111e9feea8",
+        "game.enhanced.lrc": "3c17f56a09a2f0488f4d4e36aecec5538fc4c07caa4f455d61a90db9575df1ad",
+        "game.zh-CN.lrc": "992d45b61bc04a87c73428c2ec71f881c20af09914ff88edc747dc927ea3db57",
+        "game.bilingual.json": "3f5a1b46f6d51e359db50dfcfea26b31e10fa28991dbc98780e83d79d0df623d",
+        "sources.json": "5d79114cfb444f0eaa87cb9304ac65ea405038b0eef3d64d02ba9f97f9f5abbd"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 5,
+          "provider": "QQ音乐",
+          "recordId": "719365369",
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 6,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 7,
+          "provider": "game_audio_review",
+          "recordId": null,
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        },
+        {
+          "sourceIndex": 10,
+          "provider": "QQ音乐",
+          "recordId": "719365369",
+          "rows": [
+            13
+          ],
+          "mapping": "listed"
+        }
+      ],
+      "review": "实装由日進月歩切往氾濫。之前在更早剪段留下的 74 毫秒候选仍位于前句尾音内。两套实装均没有独立唱出这条引语，移回原文记录。",
+      "before": {
+        "playbackLines": 36,
+        "wordTimedLines": 36,
+        "wordUnits": 309
+      },
+      "after": {
+        "playbackLines": 35,
+        "wordTimedLines": 35,
+        "wordUnits": 308
+      },
+      "rows": [
+        {
+          "row": 12,
+          "decision": "acoustic",
+          "reason": "约 58.55 秒处出现歩的爆破音，持续到 58.78 秒附近换接。保留该声部本句，接到既有氾濫开头之前。",
+          "textSha256": "ba4bfeb21739036b553719a287b45a1cd482fc192b6090fd3588966b17563dce",
+          "previousDisplay": [
+            57.795608,
+            58.675404
+          ],
+          "displaySeconds": [
+            57.795608,
+            58.777
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              57796,
+              58021
+            ],
+            [
+              1,
+              2,
+              58021,
+              58246
+            ],
+            [
+              2,
+              3,
+              58246,
+              58435
+            ],
+            [
+              3,
+              4,
+              58435,
+              58675
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              57796,
+              58021
+            ],
+            [
+              1,
+              2,
+              58021,
+              58246
+            ],
+            [
+              2,
+              3,
+              58246,
+              58435
+            ],
+            [
+              3,
+              4,
+              58435,
+              58777
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              3,
+              4,
+              58435,
+              58675
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              3,
+              4,
+              58435,
+              58777
+            ]
+          ],
+          "previousRanges": [],
+          "finalPlaybackRow": 12
+        },
+        {
+          "row": 13,
+          "decision": "omit_nonvocal_or_cut",
+          "reason": "旧字点 58.710 至 58.784 秒在前句收尾。此前撤下的エンドコンテンツ是另一个录音片段。本次复核剪前剩余的想，未辨出该引语。",
+          "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "previousDisplay": [
+            58.695,
+            58.784
+          ],
+          "displaySeconds": null,
+          "previousUnits": [
+            [
+              1,
+              2,
+              58710,
+              58784
+            ]
+          ],
+          "units": [],
+          "removedOrAdjusted": [
+            [
+              1,
+              2,
+              58710,
+              58784
+            ]
+          ],
+          "newOrAdjusted": [],
+          "previousText": "\"想像して！\"って",
+          "newText": "",
+          "previousRanges": [
+            [
+              2,
+              9
+            ]
+          ],
+          "finalPlaybackRow": null,
+          "archivedRecord": {
+            "start": 58.695,
+            "end": 58.784,
+            "text": "\"想像して！\"って",
+            "translation": "「去想象吧」",
+            "segments": [
+              {
+                "text": "\"想像して！\"って",
+                "performerIds": [
+                  "外部歌唱者-28"
+                ]
+              }
+            ],
+            "performerIds": [],
+            "ruby": [
+              {
+                "from": 1,
+                "to": 3,
+                "reading": "そうぞう"
+              }
+            ],
+            "romaji": "\"souzou shite!\"tte",
+            "romajiSource": "generated",
+            "words": [
+              {
+                "start": 58.71,
+                "end": 58.784,
+                "from": 1,
+                "to": 2
+              }
+            ]
+          },
+          "removedFromPlayback": true,
+          "previousTranslation": "「去想象吧」",
+          "translation": null
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            51.522,
+            67.272
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "k",
+              57610
+            ],
+            [
+              "i",
+              57625
+            ],
+            [
+              "n",
+              57902
+            ],
+            [
+              "i",
+              57917
+            ],
+            [
+              "s",
+              58121
+            ],
+            [
+              "e",
+              58136
+            ],
+            [
+              "g",
+              58340
+            ],
+            [
+              "e",
+              58355
+            ],
+            [
+              "o",
+              58574
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            56.02,
+            61.47
+          ],
+          "model": "HuBERT",
+          "voice": "c2077",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "k",
+              57567
+            ],
+            [
+              "i",
+              57582
+            ],
+            [
+              "n",
+              57655
+            ],
+            [
+              "a",
+              57670
+            ],
+            [
+              "i",
+              57772
+            ],
+            [
+              "n",
+              57874
+            ],
+            [
+              "i",
+              57903
+            ],
+            [
+              "sh",
+              58093
+            ],
+            [
+              "i",
+              58122
+            ],
+            [
+              "N",
+              58224
+            ],
+            [
+              "g",
+              58312
+            ],
+            [
+              "cl",
+              58458
+            ],
+            [
+              "p",
+              58546
+            ],
+            [
+              "u",
+              58575
+            ],
+            [
+              "ch",
+              58765
+            ],
+            [
+              "a",
+              58794
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            56.02,
+            61.47
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.67,
+          "peaks": [
+            [
+              "k",
+              57594
+            ],
+            [
+              "i",
+              57621
+            ],
+            [
+              "n",
+              57674
+            ],
+            [
+              "a",
+              57701
+            ],
+            [
+              "i",
+              57849
+            ],
+            [
+              "n",
+              57902
+            ],
+            [
+              "i",
+              57916
+            ],
+            [
+              "i",
+              58130
+            ],
+            [
+              "g",
+              58344
+            ],
+            [
+              "e",
+              58358
+            ],
+            [
+              "o",
+              58572
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            56.404,
+            61.494
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "k",
+              57596
+            ],
+            [
+              "i",
+              57613
+            ],
+            [
+              "n",
+              57665
+            ],
+            [
+              "a",
+              57699
+            ],
+            [
+              "i",
+              57837
+            ],
+            [
+              "n",
+              57906
+            ],
+            [
+              "i",
+              57923
+            ],
+            [
+              "i",
+              58129
+            ],
+            [
+              "N",
+              58267
+            ],
+            [
+              "g",
+              58336
+            ],
+            [
+              "e",
+              58353
+            ],
+            [
+              "cl",
+              58456
+            ],
+            [
+              "p",
+              58559
+            ],
+            [
+              "o",
+              58576
+            ]
+          ]
+        }
+      ],
+      "originalToFinalRows": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          23,
+          22
+        ],
+        [
+          24,
+          23
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          26,
+          25
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          28,
+          27
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          30,
+          29
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          34,
+          33
+        ],
+        [
+          35,
+          34
+        ]
+      ],
+      "indexNote": "row 及旧来源行号按修复前。新补回行的 row 为空。实际播放顺序见 finalPlaybackRow。",
+      "coverageBefore": {
+        "lineOnlyRows": 0,
+        "partialRows": 1,
+        "charactersOutsideUnits": 5,
+        "fullyCovered": false
+      },
+      "coverageAfter": {
+        "lineOnlyRows": 0,
+        "partialRows": 0,
+        "charactersOutsideUnits": 0,
+        "fullyCovered": true
+      },
+      "priorReviews": [],
+      "archivedNonplayingRows": {
+        "13": {
+          "reason": "旧字点 58.710 至 58.784 秒在前句收尾。此前撤下的エンドコンテンツ是另一个录音片段。本次复核剪前剩余的想，未辨出该引语。",
+          "jp": 12,
+          "zh": 13,
+          "bi": 13,
+          "archivedBilingual": {
+            "id": "full-000014",
+            "order": 13,
+            "index": 13,
+            "start": 58.695,
+            "end": 58.784,
+            "japanese": "\"想像して！\"って",
+            "zh-CN": "「去想象吧」",
+            "segments": [
+              {
+                "text": "\"想像して！\"って",
+                "performerIds": [
+                  "外部歌唱者-28"
+                ],
+                "ruby": [
+                  {
+                    "text": "\""
+                  },
+                  {
+                    "text": "想像",
+                    "reading": "そうぞう"
+                  },
+                  {
+                    "text": "して！\"って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": [],
+            "stanzaBreakBefore": true,
+            "shared_interval": false,
+            "words": [
+              {
+                "start": 58.71,
+                "end": 58.784,
+                "from": 1,
+                "to": 2
+              }
+            ]
+          }
+        }
+      },
+      "standaloneRows": [
+        {
+          "row": 12,
+          "originalJapaneseRows": [
+            11
+          ],
+          "originalTranslationRows": [
+            12
+          ],
+          "cue": "[00:57.796]",
+          "japaneseCue": "[00:57.796]",
+          "priorJapanese": [
+            "日進月歩"
+          ]
+        },
+        {
+          "row": 13,
+          "removedJapaneseRows": [
+            12
+          ],
+          "removedTranslationRows": [
+            13
+          ],
+          "priorJapanese": [
+            "\"想"
+          ]
+        }
+      ],
+      "otherEvidence": [
+        {
+          "secondaryRecordingCheck": {
+            "windows": [
+              [
+                56.43,
+                60.4
+              ]
+            ],
+            "points": [
+              56.57,
+              56.92,
+              57.27,
+              57.62,
+              57.97,
+              58.32,
+              58.67,
+              59.02,
+              59.37,
+              59.72,
+              60.07
+            ],
+            "durationSeconds": 0.36,
+            "searchRadius": 0.85,
+            "bandsHz": [
+              400,
+              5500
+            ],
+            "data": {
+              "2077": {
+                "side": [
+                  [
+                    11,
+                    0.1665
+                  ],
+                  [
+                    8,
+                    -0.1218
+                  ],
+                  [
+                    11,
+                    0.1863
+                  ],
+                  [
+                    8,
+                    -0.212
+                  ],
+                  [
+                    -1759,
+                    -0.0919
+                  ],
+                  [
+                    0,
+                    0.0837
+                  ],
+                  [
+                    7,
+                    -0.284
+                  ],
+                  [
+                    11,
+                    0.2439
+                  ],
+                  [
+                    11,
+                    0.3238
+                  ],
+                  [
+                    8,
+                    -0.2384
+                  ],
+                  [
+                    8,
+                    -0.2782
+                  ]
+                ],
+                "mid": [
+                  [
+                    -12290,
+                    -0.0886
+                  ],
+                  [
+                    1527,
+                    0.1005
+                  ],
+                  [
+                    -3572,
+                    -0.1546
+                  ],
+                  [
+                    -7247,
+                    0.2008
+                  ],
+                  [
+                    -8673,
+                    0.1258
+                  ],
+                  [
+                    12224,
+                    0.1019
+                  ],
+                  [
+                    9758,
+                    0.126
+                  ],
+                  [
+                    -165,
+                    -0.1074
+                  ],
+                  [
+                    9652,
+                    -0.1804
+                  ],
+                  [
+                    11385,
+                    0.1331
+                  ],
+                  [
+                    8,
+                    -0.0962
+                  ]
+                ],
+                "defaultLag16k": 11
+              }
+            }
+          },
+          "method": "以所列辅助音源作同曲对照。每个中心窗取 0.36 秒，以 16 kHz 的中置及侧声道作相关。每项依次为样本差及相关系数，低相关处不采用其位移。missing 与 only 类测点仅是短时频谱相减和共通部分的估计。不同声部的词点仍按当前录音核对。"
+        },
+        {
+          "previousEvidence": [
+            "reports/word-timing-search/2026-11-28-0811-retire-cut-line.json",
+            "reports/word-timing-search/2026-11-27-native-0755-0811-secondary-karaoke.json",
+            "reports/word-timing-search/2026-11-27-native-0763-0811-backing-visuals.json"
+          ]
+        }
+      ]
+    },
+    {
+      "musicId": 830,
+      "title": "再会",
+      "vocalId": 1874,
+      "assetbundle": "vs_0830_01",
+      "inputSha256": "228dfd79732bd49552586533d8000b169d49a321ef1228d8eac5b657171dfba8",
+      "previousHashes": {
+        "lyrics.json": "b37e25b970c0a5872f43e7c5300b65d3c6dfc38f5ee710dc9490b8b89d3e565f",
+        "game.lrc": "c441f0d0b275c070093775f1e84163ec18d019ee319fa3c1b12410dc5637315d",
+        "game.enhanced.lrc": "6c0ec66696699334429220f057b8165415eafb484dc0d87391b2e38438c59d79",
+        "game.zh-CN.lrc": "792b3353f21b5b386c563bee764ea51e11286fd7b73a256cd7f42fb5e990904d",
+        "game.bilingual.json": "5bd4b40b27319eff843c50f1d49b3cceaeffe3556d4310ac8686d27a0fed7add",
+        "sources.json": "a7c184f6ddfd1a3489f8320e23b10c4154c1e9a2de127b7fbb85ded3328c90e8"
+      },
+      "productHashes": {
+        "lyrics.json": "cee813e1ef3bc3d32d59dad9c3c315e458ef8c3293a788a265aaba57bf2e9fcb",
+        "game.lrc": "c441f0d0b275c070093775f1e84163ec18d019ee319fa3c1b12410dc5637315d",
+        "game.enhanced.lrc": "09e1eec4cac2ebe085334fcc13afaaca8f4e335078a781830475a81e544bb1b6",
+        "game.zh-CN.lrc": "792b3353f21b5b386c563bee764ea51e11286fd7b73a256cd7f42fb5e990904d",
+        "game.bilingual.json": "25a5ff7ef5a95c64e1f19e811149b3551351867e5fef27f5a57b82b5257c964a",
+        "sources.json": "1c0a162ea412e7952fa8b2bf85f5ea16c8a0e81aa0ae463417ae1e7b561d52ab"
+      },
+      "priorSourceEntries": [
+        {
+          "sourceIndex": 4,
+          "provider": "はるまきごはん NicoNico 原曲",
+          "recordId": "sm35330510",
+          "rows": null,
+          "mapping": "song_level_or_scope_in_original_evidence"
+        }
+      ],
+      "review": "游戏换接前最后一个持续音把たい收在一起。后一个原生单位的入口已经越过本唱次的剪口，不单独造点。保留下一句此前已核实的首音。",
+      "before": {
+        "playbackLines": 28,
+        "wordTimedLines": 28,
+        "wordUnits": 317
+      },
+      "after": {
+        "playbackLines": 28,
+        "wordTimedLines": 28,
+        "wordUnits": 317
+      },
+      "rows": [
+        {
+          "row": 15,
+          "decision": "text_span",
+          "reason": "从约 80.15 秒起长元音延续，83.75 秒附近转音，约 83.81 秒只有非常短的 /i/。已核过的原生い若单独平移到 83.850562 秒会越过 83.845 秒的剪口，故两字共用既有音群，保留 83.89 秒的下一句入口。",
+          "textSha256": "21d6fac5f2a6efe7179f0dde720c0a560b1d88dc4a02c936b544e02d5be330ec",
+          "previousDisplay": [
+            78.224563,
+            83.845
+          ],
+          "displaySeconds": [
+            78.224563,
+            83.845
+          ],
+          "previousUnits": [
+            [
+              0,
+              1,
+              78225,
+              78453
+            ],
+            [
+              1,
+              2,
+              78453,
+              78681
+            ],
+            [
+              2,
+              3,
+              78681,
+              79265
+            ],
+            [
+              3,
+              4,
+              79715,
+              79906
+            ],
+            [
+              4,
+              5,
+              79906,
+              80104
+            ],
+            [
+              5,
+              6,
+              80104,
+              83845
+            ]
+          ],
+          "units": [
+            [
+              0,
+              1,
+              78225,
+              78453
+            ],
+            [
+              1,
+              2,
+              78453,
+              78681
+            ],
+            [
+              2,
+              3,
+              78681,
+              79265
+            ],
+            [
+              3,
+              4,
+              79715,
+              79906
+            ],
+            [
+              4,
+              5,
+              79906,
+              80104
+            ],
+            [
+              5,
+              7,
+              80104,
+              83845
+            ]
+          ],
+          "removedOrAdjusted": [
+            [
+              5,
+              6,
+              80104,
+              83845
+            ]
+          ],
+          "newOrAdjusted": [
+            [
+              5,
+              7,
+              80104,
+              83845
+            ]
+          ],
+          "previousRanges": [
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      ],
+      "acousticChecks": [
+        {
+          "rangeSeconds": [
+            73.317,
+            89.067
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.73,
+          "peaks": [
+            [
+              "t",
+              78179
+            ],
+            [
+              "o",
+              78208
+            ],
+            [
+              "d",
+              78617
+            ],
+            [
+              "e",
+              78646
+            ],
+            [
+              "i",
+              79741
+            ],
+            [
+              "k",
+              79931
+            ],
+            [
+              "I",
+              79945
+            ],
+            [
+              "t",
+              80150
+            ],
+            [
+              "a",
+              80179
+            ],
+            [
+              "i",
+              83814
+            ],
+            [
+              "r",
+              83887
+            ],
+            [
+              "a",
+              83916
+            ],
+            [
+              "i",
+              84019
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            77.286,
+            85.555
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.78,
+          "peaks": [
+            [
+              "s",
+              78190
+            ],
+            [
+              "o",
+              78205
+            ],
+            [
+              "i",
+              83806
+            ],
+            [
+              "r",
+              83884
+            ],
+            [
+              "a",
+              83915
+            ],
+            [
+              "i",
+              84009
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            77.286,
+            85.555
+          ],
+          "model": "HuBERT",
+          "voice": "mix",
+          "rate": 0.86,
+          "peaks": [
+            [
+              "e",
+              78650
+            ],
+            [
+              "i",
+              83810
+            ],
+            [
+              "y",
+              83879
+            ],
+            [
+              "a",
+              83913
+            ],
+            [
+              "i",
+              84016
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            77.98,
+            84.23
+          ],
+          "model": "HuBERT",
+          "voice": "c2127",
+          "rate": 0.7,
+          "peaks": [
+            [
+              "n",
+              79735
+            ],
+            [
+              "i",
+              79945
+            ],
+            [
+              "a",
+              83907
+            ],
+            [
+              "i",
+              84019
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            77.98,
+            84.23
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.6,
+          "peaks": [
+            [
+              "s",
+              78192
+            ],
+            [
+              "o",
+              78203
+            ],
+            [
+              "d",
+              78624
+            ],
+            [
+              "e",
+              78648
+            ],
+            [
+              "k",
+              79932
+            ],
+            [
+              "i",
+              83820
+            ],
+            [
+              "r",
+              83892
+            ],
+            [
+              "i",
+              84012
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            80.43,
+            84.12
+          ],
+          "model": "HuBERT",
+          "voice": "c2127",
+          "rate": 0.6,
+          "peaks": [
+            [
+              "a",
+              83906
+            ],
+            [
+              "i",
+              84014
+            ]
+          ]
+        },
+        {
+          "rangeSeconds": [
+            80.43,
+            84.12
+          ],
+          "model": "HuBERT",
+          "voice": "dem",
+          "rate": 0.76,
+          "peaks": [
+            [
+              "a",
+              83917
+            ],
+            [
+              "i",
+              84024
+            ]
+          ]
+        }
+      ],
+      "coverageBefore": {
+        "lineOnlyRows": 0,
+        "partialRows": 1,
+        "charactersOutsideUnits": 1,
+        "fullyCovered": false
+      },
+      "coverageAfter": {
+        "lineOnlyRows": 0,
+        "partialRows": 0,
+        "charactersOutsideUnits": 0,
+        "fullyCovered": true
+      },
+      "priorReviews": [],
+      "standaloneRows": [
+        {
+          "row": 15,
+          "originalJapaneseRows": [
+            15
+          ],
+          "originalTranslationRows": [
+            15
+          ],
+          "cue": "[01:18.225]",
+          "japaneseCue": "[01:18.225]",
+          "priorJapanese": [
+            "飛んで往きたい"
+          ]
+        }
+      ],
+      "otherEvidence": [
+        {
+          "secondaryRecordingCheck": {
+            "windows": [
+              [
+                77.89,
+                84.07
+              ]
+            ],
+            "points": [
+              78.03,
+              78.38,
+              78.73,
+              79.08,
+              79.43,
+              79.78,
+              80.13,
+              80.48,
+              80.83,
+              81.18,
+              81.53,
+              81.88,
+              82.23,
+              82.58,
+              82.93,
+              83.28,
+              83.63
+            ],
+            "durationSeconds": 0.36,
+            "searchRadius": 0.85,
+            "bandsHz": [
+              400,
+              5500
+            ],
+            "data": {
+              "2127": {
+                "side": [
+                  [
+                    -9284,
+                    -0.1329
+                  ],
+                  [
+                    -4519,
+                    0.1545
+                  ],
+                  [
+                    12342,
+                    -0.2397
+                  ],
+                  [
+                    8994,
+                    -0.2098
+                  ],
+                  [
+                    13009,
+                    -0.1287
+                  ],
+                  [
+                    -4342,
+                    -0.1442
+                  ],
+                  [
+                    -7204,
+                    0.1602
+                  ],
+                  [
+                    -13093,
+                    -0.1701
+                  ],
+                  [
+                    -3613,
+                    -0.1407
+                  ],
+                  [
+                    -9644,
+                    0.1429
+                  ],
+                  [
+                    -13558,
+                    -0.1287
+                  ],
+                  [
+                    -12809,
+                    0.1043
+                  ],
+                  [
+                    5806,
+                    0.1529
+                  ],
+                  [
+                    -7362,
+                    -0.0876
+                  ],
+                  [
+                    -12256,
+                    -0.1047
+                  ],
+                  [
+                    13403,
+                    -0.1038
+                  ],
+                  [
+                    12141,
+                    0.1146
+                  ]
+                ],
+                "mid": [
+                  [
+                    1495,
+                    0.1254
+                  ],
+                  [
+                    -9172,
+                    -0.1581
+                  ],
+                  [
+                    382,
+                    0.1633
+                  ],
+                  [
+                    -450,
+                    0.1463
+                  ],
+                  [
+                    -5220,
+                    0.1192
+                  ],
+                  [
+                    -5658,
+                    -0.1481
+                  ],
+                  [
+                    -478,
+                    0.1423
+                  ],
+                  [
+                    -3912,
+                    -0.1608
+                  ],
+                  [
+                    -10617,
+                    0.1746
+                  ],
+                  [
+                    -13580,
+                    -0.1842
+                  ],
+                  [
+                    1386,
+                    0.078
+                  ],
+                  [
+                    -4164,
+                    0.093
+                  ],
+                  [
+                    -13566,
+                    -0.085
+                  ],
+                  [
+                    2164,
+                    -0.0976
+                  ],
+                  [
+                    -3244,
+                    0.0885
+                  ],
+                  [
+                    -9054,
+                    -0.1068
+                  ],
+                  [
+                    12767,
+                    0.0776
+                  ]
+                ],
+                "defaultLag16k": 0
+              }
+            }
+          },
+          "method": "以所列辅助音源作同曲对照。每个中心窗取 0.36 秒，以 16 kHz 的中置及侧声道作相关。每项依次为样本差及相关系数，低相关处不采用其位移。missing 与 only 类测点仅是短时频谱相减和共通部分的估计。不同声部的词点仍按当前录音核对。"
+        },
+        {
+          "previousEvidence": [
+            "reports/word-timing-search/2026-11-28-0830-qrc-clock.json",
+            "reports/word-timing-search/2026-11-27-0830-miku-game-cut.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

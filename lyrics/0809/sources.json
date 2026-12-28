@@ -109,7 +109,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
     },
     {
-      "usage": "逐字时间轴（同录音补齐）",
+      "usage": "历史逐字时间轴（同录音补齐）",
       "provider": "QQ音乐",
       "recordId": "423564257",
       "url": "https://y.qq.com/n/ryqq/songDetail/000iNPo52uyipK",
@@ -121,7 +121,13 @@
       ],
       "wordUnits": 3,
       "evidence": "reports/word-timing-search/2026-11-27-native-high-residual-cues.json",
-      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。"
+      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-37.json",
+      "retiredWordTimingRows": [
+        10
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-37.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -136,6 +142,53 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-symbol-cues.json",
       "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
+    },
+    {
+      "usage": "逐字文字范围复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0809_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0809_01/vs_0809_01.mp3",
+      "license": null,
+      "vocalId": 1853,
+      "assetbundle": "vs_0809_01",
+      "audioSha256": "74ecc71fbf670436e6586abcbea2a5211e8dd751185b685c5c5b88a25884da93",
+      "date": "2026-12-28",
+      "playbackRows": [
+        9
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-37.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-37.json",
+      "note": "问句先后两个完整唱次在で处切接，实装只有一遍。裁点两边合并为同一假名，末尾すか按后段实唱保留。 所有时间均来自这些行既有的来源。录音只作校对。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        10
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          10
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-37.json",
+        "reason": "问句先后两个完整唱次在で处切接，实装只有一遍。裁点两边合并为同一假名，末尾すか按后段实唱保留。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "912899cefe0583d8a3291fc9440e5d97257731a3",
+        "retiredWordTimingRows": [
+          10
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0809-cut-37",
+      "playbackRows": [
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-37.json",
+      "date": "2026-12-28",
+      "note": "保留同一歌手的一次完整实唱，合并剪口的两段で。"
     }
   ]
 }
