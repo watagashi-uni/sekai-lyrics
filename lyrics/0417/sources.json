@@ -69,7 +69,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "583031867",
       "url": "https://y.qq.com/n/ryqq/songDetail/003F2BuI05GY4d",
@@ -82,10 +82,16 @@
       "rows": [
         16
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-28.json",
+      "retiredWordTimingRows": [
+        16
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "583031867",
       "url": "https://y.qq.com/n/ryqq/songDetail/003F2BuI05GY4d",
@@ -98,7 +104,143 @@
       "rows": [
         23
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-standalone.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-28.json",
+      "retiredWordTimingRows": [
+        23
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0417_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0417_01/se_0417_01.mp3",
+      "license": null,
+      "vocalId": 1443,
+      "assetbundle": "se_0417_01",
+      "audioSha256": "e7b05cfbb302820a509ba5216d1d53de4ae90ac32308c04186d0d85650830a52",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "retimedRows": [
+        16,
+        20,
+        23
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-28.json",
+      "note": "游戏版两个剪段里，原生稿的亮字普遍早于发声。按各段音素分别校正。修正第一段接回处的问句和末段句尾，保留两次相似句的独立时点。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "b089c09a084212887300674733595caefbbeeb89",
+        "retiredWordTimingRows": [
+          16,
+          20,
+          23
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "583031867",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27
+      ],
+      "priorSections": [
+        [
+          0,
+          15,
+          200
+        ],
+        [
+          16,
+          27,
+          163
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        16,
+        20,
+        23
+      ],
+      "pairedPeaks": 237,
+      "note": "两处剪接的前后音素偏差不同，分别校准。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0417-cut-28",
+      "playbackRows": [
+        16,
+        20,
+        23
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "date": "2026-12-28",
+      "note": "按本唱次合并独立稿中两句的残片，恢复问句和尾音。"
     }
   ]
 }

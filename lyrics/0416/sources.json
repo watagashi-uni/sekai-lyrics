@@ -188,13 +188,22 @@
       "vocalId": 954,
       "assetbundle": "vs_0416_01",
       "rows": [
+        3
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-opening-verses.json",
+      "note": "24 fps 原生字幕逐帧观察，配合16 kHz 双唱段分频对时，恢复第 2 遍；起音在实际剪口之外的字不强行加时间。",
+      "previousPlaybackRows": [
         0,
         1,
         3
       ],
-      "wordUnits": 24,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-opening-verses.json",
-      "note": "24 fps 原生字幕逐帧观察，配合16 kHz 双唱段分频对时，恢复第 2 遍；起音在实际剪口之外的字不强行加时间。"
+      "previousWordUnits": 24,
+      "retiredWordTimingRows": [
+        0,
+        1
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生句首和句尾补齐）",
@@ -258,6 +267,36 @@
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0416-third-karaoke-onset.json",
       "note": "第 2、3 次同文的独立卡拉扫色起、止两帧间距均 9.583 秒。对应 QRC 的两次词位间距在帧误差内，音频持续使用同一唱段相位。补第三次的原生「こ」，其端点紧接已有「の」。保留当前显示首点，仅裁切 1.424 ms。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0416_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0416_01/vs_0416_01.mp3",
+      "license": null,
+      "vocalId": 954,
+      "assetbundle": "vs_0416_01",
+      "audioSha256": "71bc67bfd9f80ac53eaf1bfb89e3c347b21765392abc7bb2a920199e7fe08b96",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1
+      ],
+      "retimedRows": [
+        0,
+        1
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-28.json",
+      "note": "首个呼气后的开口音在约 9.3 秒，旧稿在同处从第二字亮起。按本段两句实际起声、鼻音和停顿重新校对，后续已切换录音位置的行不作同样时移。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "b089c09a084212887300674733595caefbbeeb89",
+        "retiredWordTimingRows": [
+          0,
+          1
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

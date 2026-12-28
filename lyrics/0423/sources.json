@@ -156,11 +156,9 @@
       "vocalId": 1424,
       "assetbundle": "se_0423_01",
       "rows": [
-        12,
         13,
         15
       ],
-      "wordUnits": 43,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0423-0477-retained-qq.json",
       "note": "同一默认 Leo/need × KAITO 发行版和实装分段独立对齐，补齐前切口后正文与实际晚遍副歌。保留开头「特」的显示字样，原生词点在剪接前，逐字从实装留下的「別」开始。四条可玩演唱版共同剪掉旧 r15，旧显示归档于本报告。",
       "preservedHistoricalCutEvidence": [
@@ -168,7 +166,127 @@
           "previousPlaybackRow": 15,
           "evidence": "reports/word-timing-search/2026-11-27-native-0423-0477-retained-qq.json"
         }
-      ]
+      ],
+      "previousPlaybackRows": [
+        12,
+        13,
+        15
+      ],
+      "previousWordUnits": 43,
+      "retiredWordTimingRows": [
+        12
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0423_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0423_01/se_0423_01.mp3",
+      "license": null,
+      "vocalId": 1424,
+      "assetbundle": "se_0423_01",
+      "audioSha256": "a399eb1ce6b038bfdd8d9358938f08524fe8445d608ebc5070db17a6c0e4038a",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "retimedRows": [
+        12
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-28.json",
+      "note": "实装在切入后有清晰的首字两音，旧记录仅按原生剪口从第二字开始。按本次发音接回，核对整曲实际起词时钟。第一次副歌先唱的句子原在后一行，现与实际演唱顺序对齐。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [],
+      "previousTimingScope": {
+        "previousCommit": "b089c09a084212887300674733595caefbbeeb89",
+        "retiredWordTimingRows": [
+          12
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "513191562",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "priorSections": [
+        [
+          0,
+          20,
+          158
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        12
+      ],
+      "pairedPeaks": 150,
+      "note": "按同版游戏实唱和原生词首的成组偏移，保留所有原词内停顿。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0423-cut-28",
+      "playbackRows": [
+        7,
+        8,
+        12
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "date": "2026-12-28",
+      "note": "恢复独立稿与双语稿一致的实唱顺序，歌手与各自的句子一同移动。"
     }
   ]
 }

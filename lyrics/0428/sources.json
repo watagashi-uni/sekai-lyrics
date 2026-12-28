@@ -131,6 +131,40 @@
         18,
         20,
         21,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        16,
+        19,
+        10
+      ],
+      "evidence": "reports/word-timing-search/2026-11-26-native-audio-late.json",
+      "note": "Mitchie M 的同阵容原始录音及三段实际剪辑已经归档。此次用同一 QRC 补齐普通行、重复副歌和实测剪口。原生源文字不同的单字保持不高亮。",
+      "previousPlaybackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
         28,
         29,
         30,
@@ -145,9 +179,134 @@
         10,
         33
       ],
-      "wordUnits": 300,
-      "evidence": "reports/word-timing-search/2026-11-26-native-audio-late.json",
-      "note": "Mitchie M 的同阵容原始录音及三段实际剪辑已经归档。此次用同一 QRC 补齐普通行、重复副歌和实测剪口。原生源文字不同的单字保持不高亮。"
+      "previousWordUnits": 300,
+      "retiredWordTimingRows": [
+        22,
+        33
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          20,
+          21,
+          28,
+          29,
+          30,
+          31,
+          32,
+          34,
+          35,
+          36,
+          16,
+          19,
+          10
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-28.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0428_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0428_01/vs_0428_01.mp3",
+      "license": null,
+      "vocalId": 966,
+      "assetbundle": "vs_0428_01",
+      "audioSha256": "ebe37822334a194764004d7b4f9e212e63d230d71c632795efa7fa84f049f848",
+      "date": "2026-12-28",
+      "playbackRows": [
+        10,
+        22,
+        23,
+        24,
+        25,
+        32
+      ],
+      "retimedRows": [
+        32
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-28.json",
+      "note": "两处单字与原生文本有清浊或助词差异，按游戏声核对。器乐过门尾部的标题在旧来源保留了两个切前的点，但实装对应处只有打击音。撤下这次多余的独立行，后面确实唱出歌名的一遍保留。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        22
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          22
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+        "reason": "两处单字与原生文本有清浊或助词差异，按游戏声核对。器乐过门尾部的标题在旧来源保留了两个切前的点，但实装对应处只有打击音。撤下这次多余的独立行，后面确实唱出歌名的一遍保留。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "b089c09a084212887300674733595caefbbeeb89",
+        "retiredWordTimingRows": [
+          22,
+          33
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "427632168",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "priorSections": [
+        [
+          23,
+          26,
+          132
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [],
+      "pairedPeaks": 35,
+      "note": "原生剪段从 84.54 秒附近进入，一直到下一个标题前，各行共同提前。只校正本段。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0428-cut-28",
+      "playbackRows": [
+        10,
+        32
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "date": "2026-12-28",
+      "note": "修正促音后助词的显示及罗马音。与旧原生写法不同的清音沿用当前游戏稿，时间来自原同一音。"
     }
   ]
 }

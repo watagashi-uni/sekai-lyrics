@@ -124,11 +124,19 @@
       "assetbundle": null,
       "selectedJobId": "0434-1417-sekai",
       "rows": [
-        15,
         22
       ],
       "note": "按同一默认游戏录音的相邻逐字行核对原生来源，保留分句、剪辑及歌词显示差异中可对应的完整原生单元。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-fragment-formatting.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-full-native-fragment-formatting.json",
+      "previousPlaybackRows": [
+        15,
+        22
+      ],
+      "retiredWordTimingRows": [
+        15
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（存档词块及分句补齐）",
@@ -188,12 +196,20 @@
       "url": "https://y.qq.com/n/ryqq/songDetail/001c5X7f357FwT",
       "format": "qrc",
       "rows": [
+        18
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-symbol-cues.json",
+      "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。",
+      "previousPlaybackRows": [
         17,
         18
       ],
-      "wordUnits": 2,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-symbol-cues.json",
-      "note": "采用同录音已保存的原生符号时间，并用独立增强 LRC 确认毫秒端点。"
+      "previousWordUnits": 2,
+      "retiredWordTimingRows": [
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（恢复旧句界旁的实装词点）",
@@ -204,12 +220,20 @@
       "vocalId": 1417,
       "assetbundle": "se_0434_01",
       "rows": [
+        22
+      ],
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-mid-retained-phrase-ends.json",
+      "note": "增强日文 LRC 已有该次的原生字词。按同 QRC 的既有附近精确词点定位，再以同阵容实际录音波形逐个覆盖新增区间。更新播放和双语稿里的旧句界。",
+      "previousPlaybackRows": [
         15,
         22
       ],
-      "wordUnits": 15,
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-mid-retained-phrase-ends.json",
-      "note": "增强日文 LRC 已有该次的原生字词。按同 QRC 的既有附近精确词点定位，再以同阵容实际录音波形逐个覆盖新增区间。更新播放和双语稿里的旧句界。"
+      "previousWordUnits": 15,
+      "retiredWordTimingRows": [
+        15
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-28.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "歌词文字与注音复核",
@@ -219,6 +243,128 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0434_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0434_01/se_0434_01.mp3",
+      "license": null,
+      "vocalId": 1417,
+      "assetbundle": "se_0434_01",
+      "audioSha256": "642ba513f5b23cc42ad0a621fa426c167a427e951a04af93b15dab358b8d035b",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "retimedRows": [
+        15,
+        16,
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-28.json",
+      "note": "恢复游戏后段的首个元音。把跨行重复的「一」并回量词，保留这次实际发声。按游戏人声分别校准间奏前后，修正两段共用整行时间的显示。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "b089c09a084212887300674733595caefbbeeb89",
+        "retiredWordTimingRows": [
+          15,
+          16,
+          17
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "580084745",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "priorSections": [
+        [
+          0,
+          14,
+          122
+        ],
+        [
+          15,
+          23,
+          232
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        15,
+        16,
+        17
+      ],
+      "pairedPeaks": 134,
+      "note": "间奏后原有词点与前段存在不同程度提前，分开估计。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0434-cut-28",
+      "playbackRows": [
+        15,
+        16,
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-28.json",
+      "date": "2026-12-28",
+      "note": "合并重复量词，显示读音、分唱及译文对应新的分行。"
     }
   ]
 }
