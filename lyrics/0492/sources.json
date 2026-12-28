@@ -289,7 +289,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "485348918",
       "url": "https://y.qq.com/n/ryqq/songDetail/0012XXPl0oRb7U",
@@ -301,10 +301,16 @@
       ],
       "assetbundle": "se_0492_01",
       "note": "与当前默认演唱及音频时长一致的已存游戏版映射。按存档的逐字原生时间及输出文字对应，保留实际存在的单元和剪辑位置。显示字形为经确认的同读音时，对应原生完整词块。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-stage-display-forms.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-30.json",
+      "retiredWordTimingRows": [
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-30.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "逐字时间轴（同源行内补齐）",
+      "usage": "历史逐字时间轴（同源行内补齐）",
       "provider": "QQ音乐",
       "recordId": "485348918",
       "url": "https://y.qq.com/n/ryqq/songDetail/0012XXPl0oRb7U",
@@ -316,7 +322,13 @@
       ],
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-inline-across-source-rows.json",
-      "note": "从当前行已采用的同一 QRC 词单位锁定该次唱段的时间。相同显示、同词异写及已有注音对应未覆盖词位，保留原词级粒度。"
+      "note": "从当前行已采用的同一 QRC 词单位锁定该次唱段的时间。相同显示、同词异写及已有注音对应未覆盖词位，保留原词级粒度。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-30.json",
+      "retiredWordTimingRows": [
+        17
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-30.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴及合声文字复核",
@@ -334,6 +346,127 @@
       "nativeSourceRow": 20,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0492-native-dare.json",
       "note": "首遍 QRC 源行确认三次发音。首音归回原主唱，并补两次应答的四个原生字。默认录音核对及三份 VSQx 乐谱一致，校正第三个重复括注。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0492_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0492_01/se_0492_01.mp3",
+      "license": null,
+      "vocalId": 1468,
+      "assetbundle": "se_0492_01",
+      "audioSha256": "8b36e3cb9973ca3620b58adeff80601ea5f3f063c107e6520d1c74adfa5b0dbd",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "retimedRows": [
+        17
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-30.json",
+      "note": "夜明有一次主唱及两次重复。旧播放文本多写了一次，核对两份演唱对照与原生稿后保留能确认的三组，分别标记。后一句的每次雨改用完整读音。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ea9181260028f8e4d766f46651ee89a3bf70d4ed",
+        "retiredWordTimingRows": [
+          17
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "485348918",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "priorSections": [
+        [
+          0,
+          16,
+          142
+        ],
+        [
+          17,
+          25,
+          118
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        17,
+        18
+      ],
+      "pairedPeaks": 135,
+      "note": "两段按各自音素位置修正原有时钟。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0492-cut-30",
+      "playbackRows": [
+        17,
+        18
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "date": "2026-12-28",
+      "note": "日文、中文、假名注音、罗马音与一次主唱两次应答的实际顺序一致。原分唱保持。"
     }
   ]
 }

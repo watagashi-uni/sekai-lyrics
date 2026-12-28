@@ -107,13 +107,147 @@
       "vocalId": 1465,
       "assetbundle": "se_0484_01",
       "rows": [
+        28
+      ],
+      "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/583425352/source.words.json",
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-recovered-splits.json",
+      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。",
+      "previousPlaybackRows": [
         27,
         28
       ],
-      "wordUnits": 11,
-      "rawEvidence": "alignment-archive/deliverables/qq-native-sources/sources/583425352/source.words.json",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-mid-native-recovered-splits.json",
-      "note": "按所选游戏档案中的原生单元，或同版发行录音的独立声学验证及已采用词块约束，补入该次演唱的词点。仅修正有明确证据的无逐字回退句界。"
+      "previousWordUnits": 11,
+      "retiredWordTimingRows": [
+        27
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-30.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0484_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0484_01/se_0484_01.mp3",
+      "license": null,
+      "vocalId": 1465,
+      "assetbundle": "se_0484_01",
+      "audioSha256": "ae550826b132898415e4650d0d0d5040ad282c73fa6f966ee109862f93844e00",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "retimedRows": [
+        27
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-30.json",
+      "note": "尾声剪回时实唱为「何度も」。保留下来的第三个音与完整原唱早先另一次写法不同。按实装改正词、中文和读音，分别校准两段旧时钟。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ea9181260028f8e4d766f46651ee89a3bf70d4ed",
+        "retiredWordTimingRows": [
+          27
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "583425352",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "priorSections": [
+        [
+          0,
+          15,
+          217
+        ],
+        [
+          16,
+          28,
+          157
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        27
+      ],
+      "pairedPeaks": 185,
+      "note": "按游戏录音每段原声校准，末句另外测量。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0484-cut-30",
+      "playbackRows": [
+        27
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "date": "2026-12-28",
+      "note": "将原生长句末尾单独放回播放分行，采用实装的三字读法。"
     }
   ]
 }

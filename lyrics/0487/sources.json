@@ -107,19 +107,35 @@
         35,
         36,
         55,
-        56,
         57,
         58,
         59
       ],
-      "wordUnits": 144,
       "mapping": {
         "method": "既有原生 QRC 与官方媒体同录音，精确复核完整仿射时钟。",
         "intercept": 9.046660114564517,
         "scale": 0.9988601789053214
       },
       "note": "只恢复显示文字各自可以匹配的源单位；双语有原有完整括注时也保留对应的实际原生区间。",
-      "evidence": "reports/word-timing-search/2026-11-27-mid-qrc-affine-and-omitted-parts.json"
+      "evidence": "reports/word-timing-search/2026-11-27-mid-qrc-affine-and-omitted-parts.json",
+      "previousPlaybackRows": [
+        0,
+        4,
+        34,
+        35,
+        36,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "previousWordUnits": 144,
+      "retiredWordTimingRows": [
+        56
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-30.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同录音补齐）",
@@ -144,6 +160,44 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0487_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0487_01/vs_0487_01.mp3",
+      "license": null,
+      "vocalId": 1025,
+      "assetbundle": "vs_0487_01",
+      "audioSha256": "035766b90dcb4b352e20a3724919347ac9d424edc3e87da54e83e82f3056ee70",
+      "date": "2026-12-28",
+      "playbackRows": [
+        56
+      ],
+      "retimedRows": [
+        56
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-30.json",
+      "note": "独立歌词和双语底稿的助词不同。当前实装读的是は。用本句真实声母恢复开头助词，同时按实唱检查其后的重复问句。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "ea9181260028f8e4d766f46651ee89a3bf70d4ed",
+        "retiredWordTimingRows": [
+          56
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0487-cut-30",
+      "playbackRows": [
+        56
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-30.json",
+      "date": "2026-12-28",
+      "note": "实际本唱次的助词按原生与双语稿统一。"
     }
   ]
 }
