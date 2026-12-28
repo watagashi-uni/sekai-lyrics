@@ -133,6 +133,37 @@
         19,
         20,
         21,
+        25,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "evidence": "reports/word-timing-search/2026-11-26-native-audio-late.json",
+      "note": "已直接与 DECO*27 的 162.112 秒官方原声作波形核对，匹配 QQ 原唱的时长和四个游戏保留片段。分别采用每遍副歌原生词块，按实测剪切裁去边缘；末段衬词用紧接主词的两次原声，保留当前显示文字。",
+      "previousPlaybackRows": [
+        5,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
         23,
         25,
         28,
@@ -155,9 +186,18 @@
         46,
         47
       ],
-      "wordUnits": 517,
-      "evidence": "reports/word-timing-search/2026-11-26-native-audio-late.json",
-      "note": "已直接与 DECO*27 的 162.112 秒官方原声作波形核对，匹配 QQ 原唱的时长和四个游戏保留片段。分别采用每遍副歌原生词块，按实测剪切裁去边缘；末段衬词用紧接主词的两次原声，保留当前显示文字。"
+      "previousWordUnits": 517,
+      "retiredWordTimingRows": [
+        23,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-36.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（原生 TTML 词范围）",
@@ -183,7 +223,7 @@
       "note": "用 EnchStudio 的贡献 TTML 源行 L2 中原生四个范围。KARENT 单曲音轨在两处时间附近与游戏比对，并用早段这一次的区间。"
     },
     {
-      "usage": "逐字时间轴（同录音 ASS 原生起点）",
+      "usage": "历史逐字时间轴（同录音 ASS 原生起点）",
       "provider": "Karaoke Mugen · puyo",
       "recordId": "6a37627e-cfd4-4408-9c64-e5f5f89bc283",
       "url": "https://github.com/karamoe/karaokebase/blob/eb32412cd1eeece03ed6a178f6ac79404413cd8b/lyrics/6a37627e-cfd4-4408-9c64-e5f5f89bc283.ass",
@@ -204,7 +244,13 @@
       ],
       "wordUnits": 1,
       "evidence": "reports/word-timing-search/2026-11-27-native-high-puyo-cut-and-revisions.json",
-      "note": "采用后段本次 Love 的 ASS 独立词起点。精确短窗证实它在游戏切入前保留。该原生词的其余时长与后续三个词超出此处保留片段。"
+      "note": "采用后段本次 Love 的 ASS 独立词起点。精确短窗证实它在游戏切入前保留。该原生词的其余时长与后续三个词超出此处保留片段。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-36.json",
+      "retiredWordTimingRows": [
+        24
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-36.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同录音保留唱词）",
@@ -221,6 +267,87 @@
       "wordUnits": 16,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0521-0774-retained-lexical-units.json",
       "note": "已测实装在「もうや」后切换到后一次「やっぱアピってラビったらいいじゃん」。首三个现有词点保留，之后采用本次实际播放的原生 QRC 第 69、70 行；后一次「や」与前一块共同显示，保留已存在的字点。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0774_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0774_01/vs_0774_01.mp3",
+      "license": null,
+      "vocalId": 1331,
+      "assetbundle": "vs_0774_01",
+      "audioSha256": "e5938b46e71d5449bff203ec9f10fb70d2a48cf10679638059ecbec664321f2d",
+      "date": "2026-12-28",
+      "playbackRows": [
+        23,
+        24,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "retimedRows": [
+        23,
+        24,
+        42,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-36.json",
+      "note": "中段实装在口令之后只有一个短促 Love，随后直接跳到新歌段。尾声两轮各四行，旧播放稿仅列后一轮。按两个实际段落各自的辅音和元音恢复完整轮数，保留最终台词。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "previousTimingScope": {
+        "previousCommit": "61b62290018987dc0a7b98d027968abf6b0c4aca",
+        "retiredWordTimingRows": [
+          23,
+          24,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0774-cut-36",
+      "playbackRows": [
+        23,
+        24,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "date": "2026-12-28",
+      "note": "游戏中段只保留一次 Love。恢复尾奏两次各四行、各自的实际短音及中文。沿用同一角色，不复用另一唱次时间。"
     }
   ]
 }

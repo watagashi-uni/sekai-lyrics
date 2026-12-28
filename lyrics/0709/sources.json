@@ -120,11 +120,31 @@
         14,
         15,
         17,
-        23
+        24
       ],
       "wordUnits": 280,
       "evidence": "reports/word-timing-search/2026-11-27-native-four-publisher-editions.json",
-      "note": "按正式同发行录音的独立波形、保存的游戏剪辑和原始 QRC 时钟定位；括号、读法或拆句的显示差异按其实际原生单元映射。"
+      "note": "按正式同发行录音的独立波形、保存的游戏剪辑和原始 QRC 时钟定位；括号、读法或拆句的显示差异按其实际原生单元映射。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          23
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（剪接及剩余发声补齐）",
@@ -139,11 +159,22 @@
         4,
         5,
         12,
-        22
+        23
       ],
       "wordUnits": 86,
       "evidence": "reports/word-timing-search/2026-11-27-native-high-provider-rechecks.json",
-      "note": "用 278 个已使用的本版原生单元复算时钟。约 38–46、68–71 和 104–109 秒的短窗与正式剧场版录音逐窗吻合。调整部分旧句界内外的原生段落，快速末句只取确实落在当前对应行内的末尾单元。"
+      "note": "用 278 个已使用的本版原生单元复算时钟。约 38–46、68–71 和 104–109 秒的短窗与正式剧场版录音逐窗吻合。调整部分旧句界内外的原生段落，快速末句只取确实落在当前对应行内的末尾单元。",
+      "priorRowMapping": {
+        "rows": [
+          3,
+          4,
+          5,
+          12,
+          22
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（独立主旋律 UST 与实装核对）",
@@ -156,12 +187,22 @@
       "playbackRows": [
         18,
         19,
-        20,
-        21
+        21,
+        22
       ],
       "wordUnits": 19,
       "evidence": "reports/word-timing-search/2026-11-27-native-late-score-rechecks.json",
-      "note": "谱面 200 BPM、每拍 480 ticks。同发行和实装的相邻可辨旋律均核对时钟，四句引用按 UST 中本次出现的逐音素时间。采用止于原曲快速尾段开始前。"
+      "note": "谱面 200 BPM、每拍 480 ticks。同发行和实装的相邻可辨旋律均核对时钟，四句引用按 UST 中本次出现的逐音素时间。采用止于原曲快速尾段开始前。",
+      "priorRowMapping": {
+        "rows": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（同录音高速唱段）",
@@ -172,11 +213,18 @@
       "gameVocalId": 1266,
       "gameAssetbundle": "vs_0709_01",
       "playbackRows": [
-        22
+        23
       ],
       "wordUnits": 16,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0709-theatrical-fast-passage.json",
-      "note": "正式剧场版发行与实装在高速段两个频带都连续匹配，沿用此前由 278 个原生词点确定的时钟。补回上一句结束后、旧显示起点前后的 16 个连续字，说明标签、前四句插词和之前已采用的字点照原样使用。"
+      "note": "正式剧场版发行与实装在高速段两个频带都连续匹配，沿用此前由 278 个原生词点确定的时钟。补回上一句结束后、旧显示起点前后的 16 个连续字，说明标签、前四句插词和之前已采用的字点照原样使用。",
+      "priorRowMapping": {
+        "rows": [
+          22
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "歌词文字与注音复核",
@@ -186,6 +234,56 @@
       "license": null,
       "note": "核对已存 MoeSekai 分段、独立 LRC/增强 LRC、人工罗马音和字典。保留当前演唱版本、原始句钟和逐字时间。逐行证据见 reports/word-timing-search/2026-11-29-inline-ruby.json",
       "evidence": "reports/word-timing-search/2026-11-29-inline-ruby.json"
+    },
+    {
+      "usage": "逐字文字范围复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0709_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0709_01/vs_0709_01.mp3",
+      "license": null,
+      "vocalId": 1266,
+      "assetbundle": "vs_0709_01",
+      "audioSha256": "707ca6b3509c5616684d1287894cb2a18a78f1c867ee29d2d48e27b6b5329e4a",
+      "date": "2026-12-28",
+      "playbackRows": [
+        11,
+        20,
+        23
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-36.json",
+      "note": "CPU 的括号是读法，转回注音，保留本来表现声音断裂的字母。快唱前半与四句独立引语相叠，按实装和同录音原生词组另列接入，不延长引语。速度提示只在档案保留。 所有时间均来自这些行既有的来源。录音只作校对。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [],
+      "newPlaybackRows": [
+        20
+      ]
+    },
+    {
+      "usage": "歌词、词序及原生逐字复核",
+      "provider": "QQ音乐",
+      "recordId": "202607683",
+      "sourceFormat": "QRC",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "playbackRows": [
+        20,
+        23
+      ],
+      "note": "从原生第 42 条取 97314 至 98096 毫秒两组词，沿用原来的 278 处原生单元复核过的同唱次时钟。第 43、44 条及独立引语原有词点不动。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0709-cut-36",
+      "playbackRows": [
+        11,
+        20,
+        23
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "date": "2026-12-28",
+      "note": "读法放入 CPU 的注音。高速歌唱与插话按各声部起点显示，移出速度提示。"
     }
   ]
 }

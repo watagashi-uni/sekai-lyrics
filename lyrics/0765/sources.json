@@ -85,7 +85,7 @@
       "note": "Game Version; exact normalized text; heuristic lines excluded. Existing text oldid is not asserted as the romaji revision."
     },
     {
-      "usage": "逐字时间轴（剪口保留及同源缺词）",
+      "usage": "历史逐字时间轴（剪口保留及同源缺词）",
       "provider": "QQ音乐",
       "recordId": "712767148",
       "url": "https://y.qq.com/n/ryqq/songDetail/001p1Aof03qB7C",
@@ -98,7 +98,14 @@
       ],
       "wordUnits": 26,
       "note": "用同阵容 QRC 末段及 维护服务器 已选实装时钟，复原两句的主唱。官方 2DMV 证实实装在此之前已换至末段。原生文本无独立 ooh、应答复唱或 Uuh 时间。",
-      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0494-0788-retained-phrases.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0494-0788-retained-phrases.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-36.json",
+      "retiredWordTimingRows": [
+        8,
+        9
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-36.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（同录音补齐）",
@@ -114,6 +121,97 @@
       ],
       "evidence": "reports/word-timing-search/2026-11-28-native-0686-0765-stems-and-karaoke.json",
       "note": "由同一实装团体录音的原生视频将两个先后呼声投影到游戏，按现有合写字幕保留为一个整体高亮。"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0765_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0765_01/se_0765_01.mp3",
+      "license": null,
+      "vocalId": 2051,
+      "assetbundle": "se_0765_01",
+      "audioSha256": "4c37857a5da265594f7701eca96eaa675110313e5880d9103596f7497742ed0e",
+      "date": "2026-12-28",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "retimedRows": [
+        8,
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-36.json",
+      "note": "角色交替之后是一次独立长呼。下一行两组同词分别由不同演员先后唱出。保留各自分唱，末行已确认的单独声部时刻不变。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "61b62290018987dc0a7b98d027968abf6b0c4aca",
+        "retiredWordTimingRows": [
+          8,
+          9
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "原有逐字时钟按游戏混音校准",
+      "provider": "QQ音乐",
+      "recordId": "712767148",
+      "date": "2026-12-28",
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceFormat": "QRC",
+      "playbackRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "priorSections": [
+        [
+          0,
+          11,
+          387
+        ]
+      ],
+      "columns": [
+        "priorFirstRow",
+        "priorLastRow",
+        "gameCorrectionMs"
+      ],
+      "separatelyReviewedPriorRows": [
+        8,
+        9
+      ],
+      "pairedPeaks": 106,
+      "note": "原有词点整体早于当前实际语音。两组应答按主唱及侧向唱声另标。 所列区段均按旧索引，另行复核的行以实测说明为准。"
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0765-cut-36",
+      "playbackRows": [
+        8,
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "date": "2026-12-28",
+      "note": "恢复原始合唱与括号回答的歌词和翻译，独立稿同步分行。"
     }
   ]
 }

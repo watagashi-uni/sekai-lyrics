@@ -110,7 +110,7 @@
       "alignmentEvidence": "reports/word-timing-search/2026-11-26-native-archive.json"
     },
     {
-      "usage": "逐字时间轴（补齐）",
+      "usage": "历史逐字时间轴（补齐）",
       "provider": "QQ音乐",
       "recordId": "714253757",
       "url": "https://y.qq.com/n/ryqq/songDetail/000IPuZy2byoCz",
@@ -124,7 +124,14 @@
         3,
         7
       ],
-      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-native.json"
+      "alignmentEvidence": "reports/word-timing-search/2026-11-26-remaining-native.json",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-36.json",
+      "retiredWordTimingRows": [
+        3,
+        7
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-36.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
       "usage": "逐字时间轴（实装同录音原生 QRC）",
@@ -173,6 +180,36 @@
       "wordUnits": 4,
       "note": "初音ミク原唱实装与 on vocal 片源两段固定偏移。分别读对应两个「ああ」，并按显示对应「嗚呼」。",
       "evidence": "reports/word-timing-search/2026-11-27-native-0703-distinct-visual-phrases.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "se_0703_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/se_0703_01/se_0703_01.mp3",
+      "license": null,
+      "vocalId": 1774,
+      "assetbundle": "se_0703_01",
+      "audioSha256": "7946a69945cd5876e9cea5fbba73ac69c671c6c79ced2d93efeb6a59cc8d0126",
+      "date": "2026-12-28",
+      "playbackRows": [
+        3,
+        7
+      ],
+      "retimedRows": [
+        3,
+        7
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-36.json",
+      "note": "两处未对应的汉字是原生字体与本稿字形不同。用本次录音重新确认起声，避免为減沿用原生 10 毫秒的极短显示。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。",
+      "previousTimingScope": {
+        "previousCommit": "61b62290018987dc0a7b98d027968abf6b0c4aca",
+        "retiredWordTimingRows": [
+          3,
+          7
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
     }
   ]
 }

@@ -128,7 +128,7 @@
       "note": "Snapshot 20261110-all-v2; only recorded aligned lines; no cross-version word transfer; shared intervals retained."
     },
     {
-      "usage": "逐字时间轴（同录音补齐）",
+      "usage": "历史逐字时间轴（同录音补齐）",
       "provider": "QQ音乐",
       "recordId": "726591363",
       "url": "https://y.qq.com/n/ryqq/songDetail/003skdKF4WY8P0",
@@ -140,10 +140,16 @@
       ],
       "wordUnits": 1,
       "evidence": "reports/word-timing-search/2026-11-27-native-high-residual-cues.json",
-      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。"
+      "note": "复核已使用的 QQ 音乐原生记录。已有同一游戏录音逐字端点用于复算实际剪辑区间内的 QRC 时钟。",
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-36.json",
+      "retiredWordTimingRows": [
+        10
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-36.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。"
     },
     {
-      "usage": "歌词分唱",
+      "usage": "历史歌词分唱",
       "provider": "Sekaipedia",
       "recordId": "rev:355097",
       "url": "https://www.sekaipedia.org/wiki/Emerald?oldid=355097",
@@ -151,10 +157,63 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "vocalId": 2082,
       "evidence": "reports/singer-search/sekaipedia-2026-12-01.json",
+      "playbackRows": [],
+      "note": "此行是上一句末尾保留的「よ」，沿用同一句的歌手。",
+      "priorRowMapping": {
+        "rows": [
+          10
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      },
+      "timingSupersededBy": "reports/evidence/2026-12-28-game-cut-36.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0730_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0730_01/vs_0730_01.mp3",
+      "license": null,
+      "vocalId": 1287,
+      "assetbundle": "vs_0730_01",
+      "audioSha256": "bf006fae561be57ef313276120523e51771eb68e9ff0550d4abc36c3b40657ea",
+      "date": "2026-12-28",
       "playbackRows": [
+        9
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-36.json",
+      "note": "两个不同唱次在同一个句尾拼接。保留这一处完整的よ与原分唱，去掉重复的一整行及译文。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
         10
       ],
-      "note": "此行是上一句末尾保留的「よ」，沿用同一句的歌手。"
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          10
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+        "reason": "两个不同唱次在同一个句尾拼接。保留这一处完整的よ与原分唱，去掉重复的一整行及译文。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "61b62290018987dc0a7b98d027968abf6b0c4aca",
+        "retiredWordTimingRows": [
+          10
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0730-cut-36",
+      "playbackRows": [
+        9
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "date": "2026-12-28",
+      "note": "游戏版只保留一次完整唱词。两版的角色次序和后续索引同步。"
     }
   ]
 }

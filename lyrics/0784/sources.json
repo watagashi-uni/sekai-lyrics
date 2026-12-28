@@ -110,12 +110,45 @@
         37,
         38,
         39,
+        40
+      ],
+      "evidence": "reports/word-timing-search/2026-11-27-native-high-remaining-recordings.json",
+      "note": "官方原始单曲与 Critical Damage 版本的发行信息分别保留。原始 QRC 与当前采用记录一致，319 个游戏端点验证 QRC 到相同存档参考音轨的时钟，随后按已存的不同源剪辑片段映射。",
+      "previousPlaybackRows": [
+        0,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
         40,
         41
       ],
-      "wordUnits": 117,
-      "evidence": "reports/word-timing-search/2026-11-27-native-high-remaining-recordings.json",
-      "note": "官方原始单曲与 Critical Damage 版本的发行信息分别保留。原始 QRC 与当前采用记录一致，319 个游戏端点验证 QRC 到相同存档参考音轨的时钟，随后按已存的不同源剪辑片段映射。"
+      "previousWordUnits": 117,
+      "retiredWordTimingRows": [
+        32
+      ],
+      "wordTimingReview": "reports/evidence/2026-12-28-game-cut-36.json",
+      "wordTimingNote": "所列撤下行的旧时间不完全覆盖保留的实唱，或与实际词音有偏移。原有数据及此次修订依据按播放行存于复核记录。其余部分沿用原记录。",
+      "priorRowMapping": {
+        "rows": [
+          0,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "逐字时间轴（原生符号）",
@@ -140,11 +173,18 @@
       "assetbundle": "vs_0784_01",
       "vocalId": 1341,
       "rows": [
-        33
+        32
       ],
       "wordUnits": 1,
       "alignmentEvidence": "reports/word-timing-search/2026-11-27-native-0402-0809-audible-fragments.json",
-      "note": "现有句界 91.064 秒晚于实装的相位转换。原生第 66 行「飽」投影 90.460664–90.972714，出版录音验证 90.675 秒已经稳定进入本唱次，只保留实际可确认的后段。前行长音及后续原生单位保留。"
+      "note": "现有句界 91.064 秒晚于实装的相位转换。原生第 66 行「飽」投影 90.460664–90.972714，出版录音验证 90.675 秒已经稳定进入本唱次，只保留实际可确认的后段。前行长音及后续原生单位保留。",
+      "priorRowMapping": {
+        "rows": [
+          33
+        ],
+        "review": "reports/evidence/2026-12-28-game-cut-36.json",
+        "comment": "按游戏剪辑调整行数，后续播放索引相应变动。原始时间记录沿用原行号。"
+      }
     },
     {
       "usage": "历史时间轴（重复尾奏显示）",
@@ -159,6 +199,53 @@
       ],
       "note": "原生词点只用于真实唱出的前行。末尾第二条来自同一原稿索引，所在实装时间已越过原唱的最后一句。退役镜像中多出来的尾奏重显。",
       "evidence": "reports/word-timing-search/2026-11-28-native-0444-0735-0784-echo-and-outro.json"
+    },
+    {
+      "usage": "行内逐字、分组与实唱时间复核",
+      "provider": "game_vocal_alignment",
+      "recordId": "vs_0784_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0784_01/vs_0784_01.mp3",
+      "license": null,
+      "vocalId": 1341,
+      "assetbundle": "vs_0784_01",
+      "audioSha256": "9b61af8f09c1d211da66a9e828c76890b0858fc9374b4dbfeeeef91a3cb96b5a",
+      "date": "2026-12-28",
+      "playbackRows": [
+        32
+      ],
+      "retimedRows": [],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "sourceReview": "reports/word-timing-search/2026-12-28-game-cut-36.json",
+      "note": "游戏在间奏末尾换段，进入的是飽和。此前原稿把大前提一句放在同一位置，只有首字旧点，还与新句重叠。核对相位及当前实唱后撤下该行。 原点为实装录音开头，含前置静音。对照记录逐行列出新旧单元。只改文字范围的单元沿用原时点。同词版本共用时间。 本条为更新后行号。原始来源中撤下的行及旧报告使用更新前行号。",
+      "removedPriorRows": [
+        32
+      ],
+      "newPlaybackRows": [],
+      "removedFromPlayback": {
+        "beforeRows": [
+          32
+        ],
+        "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+        "reason": "游戏在间奏末尾换段，进入的是飽和。此前原稿把大前提一句放在同一位置，只有首字旧点，还与新句重叠。核对相位及当前实唱后撤下该行。"
+      },
+      "previousTimingScope": {
+        "previousCommit": "61b62290018987dc0a7b98d027968abf6b0c4aca",
+        "retiredWordTimingRows": [
+          32
+        ],
+        "note": "所列行的旧逐字点现仅作历史参考。来源条目没有列出适用行时，沿用原条目的证据范围，不推断它为某行提供过时间。"
+      }
+    },
+    {
+      "usage": "游戏剪辑唱词、显示与译文复核",
+      "provider": "project_lyrics_review",
+      "recordId": "0784-cut-36",
+      "playbackRows": [
+        32
+      ],
+      "evidence": "reports/evidence/2026-12-28-game-cut-36.json",
+      "date": "2026-12-28",
+      "note": "保留实装换入的飽和，不显示完整原曲中段的另一句。旧起音证据仍保留。"
     }
   ]
 }
