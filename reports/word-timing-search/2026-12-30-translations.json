@@ -1,10 +1,11 @@
 {
   "date": "2026-12-30",
-  "scope": "核查译文取自网易云音乐的 11 首歌。MoeSekai 有译文的改用 MoeSekai，其余改用译者允许署名转载的投稿。只改中文译文，原文、注音、分唱和时间轴不变。",
+  "scope": "核查译文取自网易云音乐的 11 首歌。MoeSekai 有译文的改用 MoeSekai，其次改用译者允许署名转载的投稿，其余由 Claude Opus 5.6 翻译。只改中文译文，原文、注音、分唱和时间轴不变。",
   "rowIndex": "zero_based",
   "translationSourceOrder": [
     "MoeSekai",
-    "译者允许署名转载的公开投稿"
+    "译者允许署名转载的公开投稿",
+    "Claude 翻译并署名"
   ],
   "songs": [
     {
@@ -423,15 +424,15 @@
           ]
         }
       },
-      "status": "translation_source_not_found",
+      "status": "translation_replaced",
       "translationReview": {
         "previous": "网易云音乐",
-        "current": "网易云音乐（未替换）",
+        "current": "Claude Opus 5.6",
         "translationCredits": {
-          "translation": "状況P"
+          "translation": "Claude Opus 5.6"
         },
-        "rows": null,
-        "note": "没有找到译者署名明确且允许转载的译文，暂时保留原译文，待决定。"
+        "rows": 29,
+        "note": "没有找到译者署名明确且允许转载的译文，由 Claude Opus 5.6 按实装唱段的日文翻译。"
       }
     },
     {
@@ -530,15 +531,15 @@
           ]
         }
       },
-      "status": "translation_source_not_found",
+      "status": "translation_replaced",
       "translationReview": {
         "previous": "网易云音乐",
-        "current": "网易云音乐（未替换）",
+        "current": "Claude Opus 5.6",
         "translationCredits": {
-          "translation": "糖果Oyfe"
+          "translation": "Claude Opus 5.6"
         },
-        "rows": null,
-        "note": "没有找到译者署名明确且允许转载的译文，暂时保留原译文，待决定。"
+        "rows": 27,
+        "note": "没有找到译者署名明确且允许转载的译文，由 Claude Opus 5.6 按实装唱段的日文翻译。"
       }
     },
     {
@@ -738,8 +739,8 @@
                 "translation": "月勳"
               },
               "repostTerms": "由於是新手，拿取翻譯時請謹慎小心思考，並附上譯者名字與來源，請不要擅自修改翻譯。",
-              "decision": "adopted_translation",
-              "reason": "译者允许转载，译文覆盖本曲实装唱段。"
+              "decision": "withdrawn_translation",
+              "reason": "译者允许转载，但不得修改。因有误译撤下。"
             }
           ]
         }
@@ -747,17 +748,22 @@
       "status": "translation_replaced",
       "translationReview": {
         "previous": "网易云音乐",
-        "current": "巴哈姆特创作大厅",
+        "current": "Claude Opus 5.6",
         "translationCredits": {
-          "translation": "月勳"
+          "translation": "Claude Opus 5.6"
         },
         "rows": 50,
-        "doubtfulRows": [
-          {
-            "row": 12,
-            "note": "「超担ってる」指应援、激推，译文与下一行合作「超级肩负着……」。第 40、41 行同。"
-          }
-        ]
+        "withdrawnRepost": {
+          "provider": "巴哈姆特创作大厅",
+          "translator": "月勳",
+          "doubtfulRows": [
+            {
+              "row": 12,
+              "note": "「超担ってる」指应援、激推，译文与下一行合作「超级肩负着……」。第 40、41 行同。"
+            }
+          ]
+        },
+        "note": "曾改用月勳的投稿。该译文有误译，译者要求不得修改，当日改用 Claude Opus 5.6 的译文。"
       }
     },
     {
@@ -938,8 +944,8 @@
                 "translation": "月勳"
               },
               "repostTerms": "由於是新手，拿取翻譯時請謹慎小心思考，並附上譯者名字與來源，請不要擅自修改翻譯。",
-              "decision": "adopted_translation",
-              "reason": "译者允许转载，译文覆盖本曲实装唱段。"
+              "decision": "withdrawn_translation",
+              "reason": "译者允许转载，但不得修改。因有误译撤下。"
             }
           ]
         },
@@ -971,29 +977,34 @@
       "status": "translation_replaced",
       "translationReview": {
         "previous": "网易云音乐",
-        "current": "巴哈姆特创作大厅",
+        "current": "Claude Opus 5.6",
         "translationCredits": {
-          "translation": "月勳"
+          "translation": "Claude Opus 5.6"
         },
         "rows": 32,
-        "doubtfulRows": [
-          {
-            "row": 11,
-            "note": "「どう転がっても」意为无论怎样，译文作「无论怎么跌倒」。"
-          },
-          {
-            "row": 16,
-            "note": "「暴動」译文作「咆哮」。"
-          },
-          {
-            "row": 21,
-            "note": "「しんどいです」意为难受、累人，译文作「他依旧令人厌烦」。"
-          },
-          {
-            "row": 29,
-            "note": "「奈落上等」意为下地狱也无所谓，译文作「上等地狱」。"
-          }
-        ]
+        "withdrawnRepost": {
+          "provider": "巴哈姆特创作大厅",
+          "translator": "月勳",
+          "doubtfulRows": [
+            {
+              "row": 11,
+              "note": "「どう転がっても」意为无论怎样，译文作「无论怎么跌倒」。"
+            },
+            {
+              "row": 16,
+              "note": "「暴動」译文作「咆哮」。"
+            },
+            {
+              "row": 21,
+              "note": "「しんどいです」意为难受、累人，译文作「他依旧令人厌烦」。"
+            },
+            {
+              "row": 29,
+              "note": "「奈落上等」意为下地狱也无所谓，译文作「上等地狱」。"
+            }
+          ]
+        },
+        "note": "曾改用月勳的投稿。该译文有误译，译者要求不得修改，当日改用 Claude Opus 5.6 的译文。"
       }
     },
     {
@@ -1058,15 +1069,15 @@
           "fetched": []
         }
       },
-      "status": "translation_source_not_found",
+      "status": "translation_replaced",
       "translationReview": {
         "previous": "网易云音乐",
-        "current": "网易云音乐（未替换）",
+        "current": "Claude Opus 5.6",
         "translationCredits": {
-          "translation": "Eternal_QAQ_"
+          "translation": "Claude Opus 5.6"
         },
-        "rows": null,
-        "note": "没有找到译者署名明确且允许转载的译文，暂时保留原译文，待决定。"
+        "rows": 39,
+        "note": "没有找到译者署名明确且允许转载的译文，由 Claude Opus 5.6 按实装唱段的日文翻译。"
       }
     }
   ]
