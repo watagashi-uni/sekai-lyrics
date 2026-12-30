@@ -1,0 +1,121 @@
+{
+  "musicId": 823,
+  "title": "メンタルチェンソー",
+  "sources": [
+    {
+      "usage": "歌词文字、分句",
+      "provider": "Vocaloid Lyrics Wiki",
+      "recordId": "%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC_(Mental_Chainsaw)",
+      "url": "https://vocaloidlyrics.miraheze.org/wiki/%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC_(Mental_Chainsaw)",
+      "license": null,
+      "playbackRowRanges": [
+        [
+          0,
+          31
+        ]
+      ],
+      "note": "VocaDB 歌词条目 85865 转录。取实装唱段，与平台歌词和游戏录音逐句核对。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "中文译文",
+      "provider": "网易云音乐",
+      "recordId": "3324045181",
+      "url": "https://music.163.com/song?id=3324045181",
+      "license": null,
+      "sourceFormat": "LRC",
+      "lrcVersion": 3,
+      "translationVersion": 4,
+      "translationCredits": {
+        "translation": "桜与知世"
+      },
+      "playbackRowRanges": [
+        [
+          0,
+          31
+        ]
+      ],
+      "note": "「もう嗚呼イヤイヤ」一行去掉译文中日文没有对应的「NO！」，长句按空格拆行。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐句时间、逐字时间",
+      "provider": "QQ音乐",
+      "recordId": "410439726",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001U7x6R4XnQ4g",
+      "license": null,
+      "sourceFormat": "qrc",
+      "playbackRowRanges": [
+        [
+          0,
+          31
+        ]
+      ],
+      "piecewiseGameMinusSource": [
+        {
+          "gameFrom": 9,
+          "gameTo": 59.66,
+          "gameMinusSourceSeconds": 8.5977
+        },
+        {
+          "gameFrom": 59.66,
+          "gameTo": 134,
+          "gameMinusSourceSeconds": -42.466
+        }
+      ],
+      "note": "按剪口分段平移到游戏时间，再用游戏人声校准。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐字时间校准",
+      "provider": "游戏音频人声对齐",
+      "recordId": "vs_0823_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0823_01/vs_0823_01.mp3",
+      "license": null,
+      "sourceFormat": "MP3",
+      "vocalId": 1867,
+      "assetbundle": "vs_0823_01",
+      "audioSha256": "1165efc1a626789014462e27c270fe936b99567ed35a01107e3e37640d29fd6d",
+      "playbackRowRanges": [
+        [
+          0,
+          31
+        ]
+      ],
+      "wordUnits": 484,
+      "alignmentEvidence": "reports/evidence/2026-12-30-new-songs-vocal-alignment.json",
+      "note": "分离人声的日语音素起点，逐字中位修正 -20 毫秒。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏版本、演唱者",
+      "provider": "Project SEKAI JP master",
+      "recordId": "1867",
+      "url": null,
+      "license": null,
+      "dataVersion": "7.2.0.51",
+      "note": "musicVocals 1867，vs_0823_01，初音ミク。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏剪辑核对",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "HbSMzi9niVg",
+      "url": "https://www.youtube.com/watch?v=HbSMzi9niVg",
+      "license": null,
+      "note": "按波形互相关核对剪口与各段偏移。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "注音、罗马音",
+      "provider": "实装读音复核与 Janome 0.5.0",
+      "recordId": "vs_0823_01",
+      "url": null,
+      "license": null,
+      "reviewedReadings": "lyrics/0823/readings.reviewed.json",
+      "note": "注音按平台假名表或日文词形整理，与录音核对。罗马音经 add-romaji.py 生成，复核项见 readings.reviewed.json。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    }
+  ],
+  "searchEvidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+}

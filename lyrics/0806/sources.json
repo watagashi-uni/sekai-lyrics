@@ -1,0 +1,126 @@
+{
+  "musicId": 806,
+  "title": "テレパシ",
+  "sources": [
+    {
+      "usage": "歌词文字、分句",
+      "provider": "作者 YouTube 官方日文字幕",
+      "recordId": "c56TpxfO9q0",
+      "url": "https://www.youtube.com/watch?v=c56TpxfO9q0",
+      "license": null,
+      "playbackRowRanges": [
+        [
+          0,
+          50
+        ]
+      ],
+      "note": "原视频日文字幕轨。取实装唱段，与平台歌词和游戏录音逐句核对。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "中文译文",
+      "provider": "网易云音乐",
+      "recordId": "2672829798",
+      "url": "https://music.163.com/song?id=2672829798",
+      "license": null,
+      "sourceFormat": "LRC",
+      "lrcVersion": 12,
+      "translationVersion": 11,
+      "translationCredits": {
+        "translation": "鲨鱼字幕组"
+      },
+      "playbackRowRanges": [
+        [
+          0,
+          50
+        ]
+      ],
+      "note": "感叹词并入后一句。应援行没有译文。译文标签另署 Super丶过。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐字时间初值、文字对应",
+      "provider": "酷狗音乐",
+      "recordId": "321839761",
+      "url": "https://lyrics.kugou.com/",
+      "license": null,
+      "sourceFormat": "KRC",
+      "playbackRowRanges": [
+        [
+          0,
+          50
+        ]
+      ],
+      "piecewiseGameMinusSource": [
+        {
+          "gameFrom": 9,
+          "gameTo": 15.46,
+          "gameMinusSourceSeconds": 8.9022
+        },
+        {
+          "gameFrom": 15.46,
+          "gameTo": 66.98,
+          "gameMinusSourceSeconds": 4.2193
+        },
+        {
+          "gameFrom": 66.98,
+          "gameTo": 137,
+          "gameMinusSourceSeconds": -0.4636
+        }
+      ],
+      "note": "同一录音。只提供初值，最终时间见游戏音频人声对齐。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐句与逐字时间轴",
+      "provider": "游戏音频人声对齐",
+      "recordId": "vs_0806_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0806_01/vs_0806_01.mp3",
+      "license": null,
+      "sourceFormat": "MP3",
+      "vocalId": 1850,
+      "assetbundle": "vs_0806_01",
+      "audioSha256": "807f67f59ded7599a93891be0a76b962ab3d9a390260f5f27aba1a2cb65b5295",
+      "playbackRowRanges": [
+        [
+          0,
+          50
+        ]
+      ],
+      "wordUnits": 614,
+      "alignmentEvidence": "reports/evidence/2026-12-30-new-songs-vocal-alignment.json",
+      "note": "声学估计。以平台逐字为文字对应与初值，再按游戏人声逐字重定；连音处的误差可能达到约 0.1 秒。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏版本、演唱者",
+      "provider": "Project SEKAI JP master",
+      "recordId": "1850",
+      "url": null,
+      "license": null,
+      "dataVersion": "7.2.0.51",
+      "note": "musicVocals 1850，vs_0806_01，初音ミク。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏剪辑核对",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "c56TpxfO9q0",
+      "url": "https://www.youtube.com/watch?v=c56TpxfO9q0",
+      "license": null,
+      "note": "按波形互相关核对剪口与各段偏移。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "注音、罗马音",
+      "provider": "实装读音复核与 Janome 0.5.0",
+      "recordId": "vs_0806_01",
+      "url": null,
+      "license": null,
+      "reviewedReadings": "lyrics/0806/readings.reviewed.json",
+      "note": "注音按平台假名表或日文词形整理，与录音核对。罗马音经 add-romaji.py 生成，复核项见 readings.reviewed.json。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    }
+  ],
+  "searchEvidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+}

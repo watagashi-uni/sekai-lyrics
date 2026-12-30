@@ -1,0 +1,136 @@
+{
+  "musicId": 768,
+  "title": "骸骨楽団とリリア",
+  "sources": [
+    {
+      "usage": "歌词文字、分句",
+      "provider": "初音ミク Wiki",
+      "recordId": "16709.html",
+      "url": "https://w.atwiki.jp/hmiku/pages/16709.html",
+      "license": null,
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "note": "VocaDB 歌词条目 26857 转录。取实装唱段，与平台歌词和游戏录音逐句核对。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "中文译文",
+      "provider": "网易云音乐",
+      "recordId": "1824728647",
+      "url": "https://music.163.com/song?id=1824728647",
+      "license": null,
+      "sourceFormat": "LRC",
+      "lrcVersion": 4,
+      "translationVersion": 3,
+      "translationCredits": {
+        "translation": "状況P"
+      },
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "note": "按实装唱段取译文，保留译者署名。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐字时间初值、文字对应",
+      "provider": "QQ音乐",
+      "recordId": "105458009",
+      "url": "https://y.qq.com/n/ryqq/songDetail/004dYKSz0zfUqs",
+      "license": null,
+      "sourceFormat": "qrc",
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "piecewiseGameMinusSource": [
+        {
+          "gameFrom": 8.5,
+          "gameTo": 18.52,
+          "gameMinusSourceSeconds": 8.6586
+        },
+        {
+          "gameFrom": 18.52,
+          "gameTo": 68.4,
+          "gameMinusSourceSeconds": 4.9664
+        },
+        {
+          "gameFrom": 68.4,
+          "gameTo": 88.06,
+          "gameMinusSourceSeconds": -46.726
+        },
+        {
+          "gameFrom": 88.06,
+          "gameTo": 104.28,
+          "gameMinusSourceSeconds": -54.1106
+        },
+        {
+          "gameFrom": 104.28,
+          "gameTo": 137.5,
+          "gameMinusSourceSeconds": -61.4953
+        }
+      ],
+      "note": "同一录音。只提供初值，最终时间见游戏音频人声对齐。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐句与逐字时间轴",
+      "provider": "游戏音频人声对齐",
+      "recordId": "vs_0768_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0768_01/vs_0768_01.mp3",
+      "license": null,
+      "sourceFormat": "MP3",
+      "vocalId": 1325,
+      "assetbundle": "vs_0768_01",
+      "audioSha256": "a6068e19d478f27333cf8c755248c63df67b1a117456e48aae78166b3ffe4b40",
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "wordUnits": 324,
+      "alignmentEvidence": "reports/evidence/2026-12-30-new-songs-vocal-alignment.json",
+      "note": "声学估计。以平台逐字为文字对应与初值，再按游戏人声逐字重定；连音处的误差可能达到约 0.1 秒。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏版本、演唱者",
+      "provider": "Project SEKAI JP master",
+      "recordId": "1325",
+      "url": null,
+      "license": null,
+      "dataVersion": "7.2.0.51",
+      "note": "musicVocals 1325，vs_0768_01，初音ミク。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏剪辑核对",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "-fJ03NXRQUo",
+      "url": "https://www.youtube.com/watch?v=-fJ03NXRQUo",
+      "license": null,
+      "note": "按波形互相关核对剪口与各段偏移。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "注音、罗马音",
+      "provider": "实装读音复核与 Janome 0.5.0",
+      "recordId": "vs_0768_01",
+      "url": null,
+      "license": null,
+      "reviewedReadings": "lyrics/0768/readings.reviewed.json",
+      "note": "注音按平台假名表或日文词形整理，与录音核对。罗马音经 add-romaji.py 生成，复核项见 readings.reviewed.json。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    }
+  ],
+  "searchEvidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+}

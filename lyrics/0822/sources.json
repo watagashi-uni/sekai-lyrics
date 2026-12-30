@@ -1,0 +1,126 @@
+{
+  "musicId": 822,
+  "title": "今はいいんだよ。",
+  "sources": [
+    {
+      "usage": "歌词文字、分句",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "340OXvocRMM",
+      "url": "https://www.youtube.com/watch?v=340OXvocRMM",
+      "license": null,
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "note": "VocaDB 歌词条目 118773 转录。取实装唱段，与平台歌词和游戏录音逐句核对。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "中文译文",
+      "provider": "网易云音乐",
+      "recordId": "3389476080",
+      "url": "https://music.163.com/song?id=3389476080",
+      "license": null,
+      "sourceFormat": "LRC",
+      "lrcVersion": 4,
+      "translationVersion": 5,
+      "translationCredits": {
+        "translation": "gurantouw"
+      },
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "note": "按实装唱段取译文，保留译者署名。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐句时间、逐字时间",
+      "provider": "QQ音乐",
+      "recordId": "389191567",
+      "url": "https://y.qq.com/n/ryqq/songDetail/003ryRGt49QaLM",
+      "license": null,
+      "sourceFormat": "qrc",
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "piecewiseGameMinusSource": [
+        {
+          "gameFrom": 8.5,
+          "gameTo": 82.34,
+          "gameMinusSourceSeconds": 8.5525
+        },
+        {
+          "gameFrom": 82.34,
+          "gameTo": 87.26,
+          "gameMinusSourceSeconds": -2.7416
+        },
+        {
+          "gameFrom": 87.26,
+          "gameTo": 120.5,
+          "gameMinusSourceSeconds": -25.3299
+        }
+      ],
+      "note": "按剪口分段平移到游戏时间，再用游戏人声校准。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐字时间校准",
+      "provider": "游戏音频人声对齐",
+      "recordId": "vs_0822_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0822_01/vs_0822_01.mp3",
+      "license": null,
+      "sourceFormat": "MP3",
+      "vocalId": 1866,
+      "assetbundle": "vs_0822_01",
+      "audioSha256": "ee2706aa1b6a9b4e7e6ac9e61b1d04e1b1a2747b56ae82f6ed39be13650cedd7",
+      "playbackRowRanges": [
+        [
+          0,
+          28
+        ]
+      ],
+      "wordUnits": 307,
+      "alignmentEvidence": "reports/evidence/2026-12-30-new-songs-vocal-alignment.json",
+      "note": "分离人声的日语音素起点，逐字中位修正 -10 毫秒。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏版本、演唱者",
+      "provider": "Project SEKAI JP master",
+      "recordId": "1866",
+      "url": null,
+      "license": null,
+      "dataVersion": "7.2.0.51",
+      "note": "musicVocals 1866，vs_0822_01，KAFU。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏剪辑核对",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "340OXvocRMM",
+      "url": "https://www.youtube.com/watch?v=340OXvocRMM",
+      "license": null,
+      "note": "按波形互相关核对剪口与各段偏移。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "注音、罗马音",
+      "provider": "实装读音复核与 Janome 0.5.0",
+      "recordId": "vs_0822_01",
+      "url": null,
+      "license": null,
+      "reviewedReadings": "lyrics/0822/readings.reviewed.json",
+      "note": "注音按平台假名表或日文词形整理，与录音核对。罗马音经 add-romaji.py 生成，复核项见 readings.reviewed.json。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    }
+  ],
+  "searchEvidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+}

@@ -1,0 +1,116 @@
+{
+  "musicId": 821,
+  "title": "デイバイデイズ",
+  "sources": [
+    {
+      "usage": "歌词文字、分句",
+      "provider": "Piapro 作者投稿",
+      "recordId": "T0La",
+      "url": "https://piapro.jp/t/T0La",
+      "license": null,
+      "playbackRowRanges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "note": "T0La。取实装唱段，与平台歌词和游戏录音逐句核对。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "中文译文",
+      "provider": "网易云音乐",
+      "recordId": "2676706709",
+      "url": "https://music.163.com/song?id=2676706709",
+      "license": null,
+      "sourceFormat": "LRC",
+      "lrcVersion": 3,
+      "translationVersion": 3,
+      "translationCredits": {
+        "translation": "桜与知世"
+      },
+      "playbackRowRanges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "note": "按实装唱段取译文，保留译者署名。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐字时间初值、文字对应",
+      "provider": "酷狗音乐",
+      "recordId": "103152067",
+      "url": "https://lyrics.kugou.com/",
+      "license": null,
+      "sourceFormat": "KRC",
+      "playbackRowRanges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "piecewiseGameMinusSource": [
+        {
+          "gameFrom": 9,
+          "gameTo": 137.5,
+          "gameMinusSourceSeconds": 8.5985
+        }
+      ],
+      "note": "同一录音。只提供初值，最终时间见游戏音频人声对齐。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐句与逐字时间轴",
+      "provider": "游戏音频人声对齐",
+      "recordId": "vs_0821_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0821_01/vs_0821_01.mp3",
+      "license": null,
+      "sourceFormat": "MP3",
+      "vocalId": 1865,
+      "assetbundle": "vs_0821_01",
+      "audioSha256": "c79fdfde34ff9c00dd735b40c13dd7f1913d9bd51414cffbd65eee7536d0a988",
+      "playbackRowRanges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "wordUnits": 706,
+      "alignmentEvidence": "reports/evidence/2026-12-30-new-songs-vocal-alignment.json",
+      "note": "声学估计。以平台逐字为文字对应与初值，再按游戏人声逐字重定；连音处的误差可能达到约 0.1 秒。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏版本、演唱者",
+      "provider": "Project SEKAI JP master",
+      "recordId": "1865",
+      "url": null,
+      "license": null,
+      "dataVersion": "7.2.0.51",
+      "note": "musicVocals 1865，vs_0821_01，初音ミク、KAFU。没有来源说明哪一句由谁演唱，行内不标歌手。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏剪辑核对",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "p00a6QGVjP0",
+      "url": "https://www.youtube.com/watch?v=p00a6QGVjP0",
+      "license": null,
+      "note": "按波形互相关核对剪口与各段偏移。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "注音、罗马音",
+      "provider": "实装读音复核与 Janome 0.5.0",
+      "recordId": "vs_0821_01",
+      "url": null,
+      "license": null,
+      "reviewedReadings": "lyrics/0821/readings.reviewed.json",
+      "note": "注音按平台假名表或日文词形整理，与录音核对。罗马音经 add-romaji.py 生成，复核项见 readings.reviewed.json。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    }
+  ],
+  "searchEvidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+}

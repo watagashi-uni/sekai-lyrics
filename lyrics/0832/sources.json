@@ -1,0 +1,131 @@
+{
+  "musicId": 832,
+  "title": "アイラ",
+  "sources": [
+    {
+      "usage": "歌词文字、分句",
+      "provider": "初音ミク Wiki",
+      "recordId": "32421.html",
+      "url": "https://www5.atwiki.jp/hmiku/pages/32421.html",
+      "license": null,
+      "playbackRowRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "note": "VocaDB 歌词条目 44247 转录。取实装唱段，与平台歌词和游戏录音逐句核对。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "中文译文",
+      "provider": "网易云音乐",
+      "recordId": "2634534078",
+      "url": "https://music.163.com/song?id=2634534078",
+      "license": null,
+      "sourceFormat": "LRC",
+      "lrcVersion": 3,
+      "translationVersion": 4,
+      "translationCredits": {
+        "translation": "OALIKA"
+      },
+      "playbackRowRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "note": "译文标签另署 栄華秀英。「君だって笑ってよ」「願っていたい」两处与日文有出入，按译者原文保留。末句「アイラ」为曲名，补 AIRA。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐句时间、逐字时间",
+      "provider": "QQ音乐",
+      "recordId": "252115988",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000NFwkN1xDHQV",
+      "license": null,
+      "sourceFormat": "qrc",
+      "playbackRowRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "piecewiseGameMinusSource": [
+        {
+          "gameFrom": 9,
+          "gameTo": 19.68,
+          "gameMinusSourceSeconds": 8.5739
+        },
+        {
+          "gameFrom": 19.68,
+          "gameTo": 85.3,
+          "gameMinusSourceSeconds": -1.5314
+        },
+        {
+          "gameFrom": 85.3,
+          "gameTo": 115.72,
+          "gameMinusSourceSeconds": -123.1102
+        },
+        {
+          "gameFrom": 115.72,
+          "gameTo": 128.3,
+          "gameMinusSourceSeconds": -133.2155
+        }
+      ],
+      "note": "按剪口分段平移到游戏时间，再用游戏人声校准。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "逐字时间校准",
+      "provider": "游戏音频人声对齐",
+      "recordId": "vs_0832_01",
+      "url": "https://assets.unipjsk.com/ondemand/music/long/vs_0832_01/vs_0832_01.mp3",
+      "license": null,
+      "sourceFormat": "MP3",
+      "vocalId": 1876,
+      "assetbundle": "vs_0832_01",
+      "audioSha256": "a27185104d15407c03c26183427d59a9de29140a298aa1831d941fa195fc11ae",
+      "playbackRowRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "wordUnits": 248,
+      "alignmentEvidence": "reports/evidence/2026-12-30-new-songs-vocal-alignment.json",
+      "note": "分离人声的日语音素起点，逐字中位修正 0 毫秒。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏版本、演唱者",
+      "provider": "Project SEKAI JP master",
+      "recordId": "1876",
+      "url": null,
+      "license": null,
+      "dataVersion": "7.2.0.51",
+      "note": "musicVocals 1876，vs_0832_01，GUMI。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "游戏剪辑核对",
+      "provider": "作者 YouTube 投稿",
+      "recordId": "ihgrM14jrFY",
+      "url": "https://www.youtube.com/watch?v=ihgrM14jrFY",
+      "license": null,
+      "note": "按波形互相关核对剪口与各段偏移。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    },
+    {
+      "usage": "注音、罗马音",
+      "provider": "实装读音复核与 Janome 0.5.0",
+      "recordId": "vs_0832_01",
+      "url": null,
+      "license": null,
+      "reviewedReadings": "lyrics/0832/readings.reviewed.json",
+      "note": "注音按平台假名表或日文词形整理，与录音核对。罗马音经 add-romaji.py 生成，复核项见 readings.reviewed.json。",
+      "evidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+    }
+  ],
+  "searchEvidence": "reports/word-timing-search/2026-12-30-new-songs.json"
+}
